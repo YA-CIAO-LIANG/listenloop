@@ -21,6 +21,10 @@ import {
  */
 const ROUND = process.env.QA_ROUND ?? "1";
 const LIVE = !!process.env.QA_BASE_URL;
+// The E2E server's port (E2E_PORT, as in playwright.config.ts), so a sweep
+// in a second checkout scans its own server, not port 3200's.
+const BASE_URL =
+  process.env.QA_BASE_URL ?? `http://localhost:${process.env.E2E_PORT ?? 3200}`;
 const OUT = join(process.cwd(), "qa-results", `round-${ROUND}`);
 const FINDINGS = join(OUT, "findings.jsonl");
 
@@ -399,11 +403,9 @@ async function open(browser: Browser, combo: Combo, role: Role) {
     colorScheme: combo.scheme,
     locale: combo.locale === "en" ? "en-US" : "zh-TW",
     timezoneId: "Asia/Taipei",
-    baseURL: process.env.QA_BASE_URL ?? "http://localhost:3200",
+    baseURL: BASE_URL,
   });
-  const host = new URL(
-    process.env.QA_BASE_URL ?? "http://localhost:3200",
-  ).toString();
+  const host = new URL(BASE_URL).toString();
   // The usage notice dismissed, as a returning visitor would have it.
   await context.addCookies([
     { name: "ll-locale", value: combo.locale, url: host },
