@@ -51,6 +51,13 @@ const PERSONAL_DATA_PREFIXES = [
   "ll-writing:v1:",
   "ll-writing-draft:v1:",
   "ll-writing-notebook:v1",
+  // Its settings, practice log (streaks, XP), chats, and own prompts: also
+  // the account's, synced by lib/writing/store.ts. Left behind, the next
+  // account signed in here would merge them into its own.
+  "ll-writing-settings:v1",
+  "ll-writing-log:v1",
+  "ll-writing-chats:v1",
+  "ll-writing-custom:v1",
 ];
 
 export const SETTINGS_DOCUMENT = "settings";

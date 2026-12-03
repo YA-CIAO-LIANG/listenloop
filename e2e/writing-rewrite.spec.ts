@@ -165,3 +165,29 @@ test("the default level is remembered in the writing settings", async ({
       .getByRole("heading", { name: "只改錯", exact: true }),
   ).toBeVisible();
 });
+
+test("signing out leaves no writing settings for the next account", async ({
+  page,
+}) => {
+  await signInWithEmail(page, "e2e-rw-first", "rw-first@example.com");
+  await page.goto("/writing/settings");
+  await page.getByRole("radio", { name: /^只改錯/ }).check();
+  await expect(page.getByRole("radio", { name: /^只改錯/ })).toBeChecked();
+  await page.getByRole("button", { name: "帳號" }).click();
+  await page.getByRole("button", { name: "登出" }).click();
+  await expect(page.getByRole("link", { name: "登入" }).first()).toBeVisible();
+  const left = await page.evaluate(() =>
+    Object.keys(localStorage).filter(
+      (key) => key.startsWith("ll-writing") && key !== "ll-writing-filter:v1",
+    ),
+  );
+  expect(left).toEqual([]);
+
+  // Someone else on the same browser: their own (default) settings, and
+  // the first account's choice isn't taken into theirs.
+  await signInWithEmail(page, "e2e-rw-second", "rw-second@example.com");
+  await page.goto("/writing/settings");
+  await expect(page.getByRole("radio", { name: /^自然/ })).toBeChecked();
+  await page.reload();
+  await expect(page.getByRole("radio", { name: /^自然/ })).toBeChecked();
+});

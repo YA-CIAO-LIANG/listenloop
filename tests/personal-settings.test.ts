@@ -10,6 +10,14 @@ import {
   SETTINGS_AT_KEY,
 } from "@/lib/personal-settings";
 import { ACCOUNT_KEY } from "@/lib/sync/sync";
+import { CHATS_KEY } from "@/lib/writing/chat/history";
+import { CUSTOM_KEY } from "@/lib/writing/custom";
+import { WRITING_FILTER_KEY } from "@/lib/writing/library";
+import { LOG_KEY } from "@/lib/writing/log";
+import { NOTEBOOK_KEY } from "@/lib/writing/notebook";
+import { WRITING_KEY_PREFIX } from "@/lib/writing/progress";
+import { SETTINGS_KEY } from "@/lib/writing/settings";
+import { DRAFT_KEY_PREFIX } from "@/lib/writing/store";
 
 /** Personal settings belong to an account (D138). */
 function memoryStorage(entries: Record<string, string> = {}): Storage {
@@ -46,6 +54,25 @@ describe("personal settings (D138)", () => {
     expect(
       Array.from({ length: storage.length }, (_, i) => storage.key(i)),
     ).toEqual(["ll-device:v1", "ll-gen-speed:v1"]);
+  });
+
+  it("clears all of the account's writing at sign-out, so the next account doesn't take it in", () => {
+    // Everything lib/writing/store.ts syncWriting merges with the account.
+    const storage = memoryStorage({
+      [`${WRITING_KEY_PREFIX}daily-perfect-weekend`]: "{}",
+      [`${DRAFT_KEY_PREFIX}daily-perfect-weekend:1`]: "{}",
+      [NOTEBOOK_KEY]: "{}",
+      [SETTINGS_KEY]: "{}",
+      [LOG_KEY]: "{}",
+      [CHATS_KEY]: "{}",
+      [CUSTOM_KEY]: "{}",
+      // The library's saved filter is this device's, not the account's.
+      [WRITING_FILTER_KEY]: "m=15",
+    });
+    clearPersonalData(storage);
+    expect(
+      Array.from({ length: storage.length }, (_, i) => storage.key(i)),
+    ).toEqual([WRITING_FILTER_KEY]);
   });
 
   it("reads, checks, and applies the account's copy exactly", () => {
