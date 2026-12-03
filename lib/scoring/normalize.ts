@@ -6,7 +6,8 @@
  * these all match each other:
  *
  * - 600 = six hundred; 6 million = 6,000,000 = six million; 1.5 = one point five
- * - 1st = first, 21st = twenty-first; 90% = ninety percent
+ * - 1st = first, 21st = twenty-first; 90% = ninety percent = ninety per cent
+ * - OK = okay; Mr. = mister
  * - $5 = five dollars = 5 dollars; $3.50 = three dollars fifty
  * - 9:30 = nine thirty; 7 a.m. = seven am = 7 am
  * - 2025 = twenty twenty-five = two thousand twenty-five
@@ -34,7 +35,7 @@ export function normalizeTokens(text: string): {
     .flatMap((piece, owner) =>
       rawTokens(piece).map((word) => ({ word, owners: [owner] })),
     );
-  const merged = mergeYears(readNumbers(raw));
+  const merged = mergeYears(readNumbers(mergePerCent(raw)));
   return {
     words: merged.map((t) => t.word),
     owners: merged.map((t) => t.owners),
@@ -42,6 +43,23 @@ export function normalizeTokens(text: string): {
 }
 
 type Token = { word: string; owners: number[] };
+
+/** "per cent" (British spelling) → "percent": one word, as 90% reads. */
+function mergePerCent(tokens: Token[]): Token[] {
+  const out: Token[] = [];
+  for (let i = 0; i < tokens.length; i++) {
+    if (tokens[i].word === "per" && tokens[i + 1]?.word === "cent") {
+      out.push({
+        word: "percent",
+        owners: [...tokens[i].owners, ...tokens[i + 1].owners],
+      });
+      i++;
+      continue;
+    }
+    out.push(tokens[i]);
+  }
+  return out;
+}
 
 /** One piece of text → raw words, before numbers are read across pieces. */
 function rawTokens(piece: string): string[] {
@@ -120,6 +138,9 @@ const CONTRACTIONS: Record<string, string> = {
   "mustn't": "must not",
   "can't": "can not",
   cannot: "can not",
+  // Spellings of one word (D126): written either way, heard the same.
+  ok: "okay",
+  mr: "mister",
 };
 
 const ONES: Record<string, number> = {

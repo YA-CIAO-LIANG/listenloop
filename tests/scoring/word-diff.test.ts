@@ -27,6 +27,15 @@ describe("wordDiff", () => {
     ).toBe("Memory overwrite, [90%.]");
   });
 
+  it("matches 10% to ten per cent and OK to okay, showing each as written", () => {
+    const diff = wordDiff(
+      "OK, about 10% of them.",
+      "okay about ten per cent of them",
+    );
+    expect(show(diff.reference)).toBe("OK, about 10% of them.");
+    expect(show(diff.answer)).toBe("okay about ten per cent of them");
+  });
+
   it("marks a wrong word on both lines", () => {
     const diff = wordDiff("We moved to the city.", "We move to the city.");
     expect(show(diff.answer)).toBe("We [move] to the city.");
