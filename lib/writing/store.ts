@@ -295,6 +295,8 @@ export type WritingCloud = ReturnType<typeof writingCloud>;
 export async function syncWriting(
   storage: Storage,
   cloud: WritingCloud,
+  /** False once this device's data was cleared (sign-out): write nothing. */
+  stillCurrent: () => boolean = () => true,
 ): Promise<boolean> {
   const [
     remote,
@@ -311,6 +313,9 @@ export async function syncWriting(
     cloud.getChats(),
     cloud.getLog(),
   ]);
+  // Signed out while the requests were out: this browser is no longer
+  // the account's, so its data must not come back here (D138).
+  if (!stillCurrent()) return false;
   let changed = false;
   const local = listLocalProgress(storage);
   const ids = new Set([...local, ...remote].map((p) => p.promptId));

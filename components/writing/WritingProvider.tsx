@@ -19,6 +19,7 @@ import type { Notebook } from "@/lib/writing/notebook";
 import type { WritingProgress } from "@/lib/writing/progress";
 import type { WritingSettings } from "@/lib/writing/settings";
 import { toLocalDate } from "@/lib/dates";
+import { personalDataClears } from "@/lib/personal-settings";
 import {
   chatEntry,
   logProgressChange,
@@ -116,7 +117,8 @@ export function WritingProvider({
       for (const key of keys) storage.removeItem(key);
     }
     let cancelled = false;
-    syncWriting(storage, cloud)
+    const clears = personalDataClears();
+    syncWriting(storage, cloud, () => personalDataClears() === clears)
       .then((changed) => {
         if (changed && !cancelled) setVersion((v) => v + 1);
       })
