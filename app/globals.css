@@ -514,6 +514,20 @@
   }
 }
 
+/*
+ * Phones (< sm) on a practice page: the main action sits in a bar fixed to
+ * the bottom, lifted above the on-screen keyboard (PracticeActions, D124).
+ * When the browser scrolls a focused answer box into view it ignores fixed
+ * bars, so the box ended up right under the bar, hidden while typing.
+ * scroll-padding tells focus scrolling and scrollIntoView to keep that
+ * strip clear (the same 6rem as PracticeActionsSpacer).
+ */
+@media (width < 40rem) {
+  html:has([data-practice-primary]) {
+    scroll-padding-bottom: 6rem;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   ::before,
