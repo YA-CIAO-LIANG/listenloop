@@ -70,16 +70,19 @@ test("a school account is verified for a year and can join the list", async ({
   await page.goto("/pricing");
   const card = studentCard(page);
   // The mock verifies at the real time (not the page clock) and the page
-  // shows Taipei's date: a year from today, give or take a day.
+  // shows Taipei's date: a year from today, give or take a day. The page
+  // doesn't pad the month and day (2027/12/3), so accept both forms; a
+  // padded-only pattern failed on days 1–9 of every month.
   const yearLater = [-1, 0, 1].map((days) => {
     const date = new Date(Date.now() + days * 86_400_000);
     date.setFullYear(date.getFullYear() + 1);
-    return date
+    const [year, month, day] = date
       .toLocaleDateString("en-CA", { timeZone: "Asia/Taipei" })
-      .replaceAll("-", "/");
+      .split("-");
+    return `${year}/0?${Number(month)}/0?${Number(day)}`;
   });
   await expect(card.getByTestId("student-status")).toContainText(
-    new RegExp(`已認證學生身分，有效到 (${yearLater.join("|")})`),
+    new RegExp(`已認證學生身分，有效到 (${yearLater.join("|")})(?!\\d)`),
   );
   // Their plan comes first, marked for them (D179).
   await expect(card.getByText("適合你", { exact: true })).toBeVisible();
