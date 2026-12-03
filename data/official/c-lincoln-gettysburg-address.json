@@ -3,7 +3,7 @@
   "series": "classics",
   "title": "The Gettysburg Address",
   "titleZh": "蓋茲堡演說",
-  "subtitle": "原文節錄：林肯 1863 年蓋茲堡演說全文（布利斯版本）",
+  "subtitle": "原文全文：林肯 1863 年蓋茲堡演說（布利斯版本）",
   "format": "monologue",
   "accent": "us",
   "meta": {
@@ -18,7 +18,7 @@
     "name": "Abraham Lincoln, Gettysburg Address (Bliss copy), November 19, 1863",
     "title": "Gettysburg Address",
     "url": "https://www.loc.gov/exhibits/gettysburg-address/",
-    "basis": "Delivered and published 1863; public domain.",
+    "basis": "Delivered in 1863; the Bliss copy was written out by Lincoln in 1864. Public domain.",
     "adapted": false
   },
   "sentences": [

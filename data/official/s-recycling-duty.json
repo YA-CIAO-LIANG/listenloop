@@ -57,7 +57,7 @@
             "examples": [
               {
                 "en": "Put the cans in the recycling.",
-                "zh": "把罐子放到回收裡。"
+                "zh": "把罐子放進回收箱。"
               }
             ]
           }
@@ -561,7 +561,7 @@
                 "zh": "你的手機怎麼了？"
               }
             ],
-            "pitfall": "介系詞用 to，不說 what happens with。"
+            "pitfall": "問「某物的下場、會變成怎樣」時，介系詞用 to：what happens to the bottles。"
           }
         ],
         "chunks": [],
