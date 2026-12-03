@@ -328,6 +328,8 @@ export type WritingCloud = ReturnType<typeof writingCloud>;
 export async function syncWriting(
   storage: Storage,
   cloud: WritingCloud,
+  /** False once this device's data was cleared (sign-out): write nothing. */
+  stillCurrent: () => boolean = () => true,
 ): Promise<boolean> {
   const [
     remoteAll,
@@ -346,6 +348,9 @@ export async function syncWriting(
     cloud.getLog(),
     cloud.getRemoved(),
   ]);
+  // Signed out while the requests were out: this browser is no longer
+  // the account's, so its data must not come back here (D138).
+  if (!stillCurrent()) return false;
   let changed = false;
   const uploads: Promise<void>[] = [];
   // Removed progress (D224) stays removed on every device.
