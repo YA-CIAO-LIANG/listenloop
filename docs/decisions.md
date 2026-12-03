@@ -4355,3 +4355,10 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **頁首新增教材庫連結**：聽力區「教材庫」→ `/#library`，寫作區「題目庫」→ `/writing#writing-library`。不用「官方教材」這個名字，因為管理員的頁首已經有「官方教材」（後台 `/admin/official`），同名會混淆，E2E 也會撞名。
 - **寫作區頁首對照**：教材庫→題目庫、學習進度→寫作學習進度、我的教材→我的題目（`/writing/mine`）、公開教材→不顯示；學習分析、班級不變。
 - **要改時**：`components/SiteHeader.tsx`、`components/AreaNavLink.tsx`、`components/writing/MyPromptsList.tsx`、`app/writing/mine/page.tsx`；文字在 `common.library`、`common.promptLibrary`、`writingCustom.mineIntro`、`writingCustom.notStarted`。
+
+## D226 評分把同一個字的常見拼法視為相同：per cent、OK、Mr.（2026-12-17，全站檢查代理人 A；原為 12/03 的 PR #294）
+
+- **問題**：聽寫與跟讀時，把正確答案寫成另一種常見拼法會被算錯：`About 10% of them.` 輸入 `about ten per cent of them` 只得 67%；`I'm OK.` 輸入 `I am okay` 67%；`Mr. Smith is here.` 輸入 `mister smith is here` 75%（Nielsen 嚴重度 2）。
+- **做法**：`per cent`（英式拼法）兩個字合併成 `percent`，所以 `10%` = `ten percent` = `ten per cent`；單獨的 `per`、`cent` 不受影響。`ok` → `okay`、`mr` → `mister`，放在既有縮寫展開的同一張表，和 D126 的數字寫法共用同一套正規化。螢光筆仍標在使用者寫的原字上。
+- **只收沒有歧義的寫法**：`Mrs.`、`Dr.` 不展開（`Dr.` 也可能是 Drive）。前面沒有數字的 `point five` 不當成小數，因為 "at this point one…" 會被誤讀（列為嚴重度 1，不處理）。
+- **要改時看**：`lib/scoring/normalize.ts`；測試 `tests/scoring/normalize.test.ts`、`tests/scoring/word-diff.test.ts`。

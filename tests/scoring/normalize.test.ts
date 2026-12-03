@@ -78,4 +78,22 @@ describe("normalizeWords", () => {
   it("keeps accented letters", () => {
     expect(normalizeWords("Café")).toEqual(["café"]);
   });
+
+  it("reads one word's spellings the same: OK = okay, Mr. = mister, per cent = percent", () => {
+    expect(normalizeWords("I'm OK.")).toEqual(normalizeWords("i am okay"));
+    expect(normalizeWords("Mr. Smith is here.")).toEqual(
+      normalizeWords("mister smith is here"),
+    );
+    expect(normalizeWords("About 10% of them.")).toEqual(
+      normalizeWords("about ten per cent of them"),
+    );
+    // "per" alone, and "cent" alone, stay as they are.
+    expect(normalizeWords("five per day, one cent")).toEqual([
+      "5",
+      "per",
+      "day",
+      "1",
+      "cent",
+    ]);
+  });
 });
