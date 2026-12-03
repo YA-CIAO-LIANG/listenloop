@@ -141,7 +141,7 @@
     },
     {
       "en": "Many students in Taiwan now draft their essays in Chinese and then translate them with an online tool.",
-      "zh": "現在台灣很多學生先用中文寫論文草稿，再用線上工具翻譯。",
+      "zh": "現在台灣很多學生先用中文寫作業草稿，再用線上工具翻譯。",
       "speaker": null,
       "notes": {
         "v": 2,
@@ -168,7 +168,7 @@
             "inSentence": "essays",
             "kind": "word",
             "pos": "n.",
-            "zh": "論文；短文",
+            "zh": "（課堂）報告；短文",
             "ipa": "/ˈeseɪ/",
             "collocations": ["write an essay", "essay topic"],
             "examples": [
