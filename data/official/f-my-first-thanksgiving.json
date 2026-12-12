@@ -1,0 +1,597 @@
+{
+  "slug": "f-my-first-thanksgiving",
+  "series": "category",
+  "title": "My First Thanksgiving",
+  "titleZh": "我的第一個感恩節",
+  "subtitle": "台灣留學生第一次到美國同學家過感恩節",
+  "format": "monologue",
+  "accent": "us",
+  "meta": {
+    "category": "culture",
+    "scenario": "us-holidays",
+    "level": "beginner",
+    "exam": null,
+    "examTarget": null
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Last November, I had my first Thanksgiving in America.",
+      "zh": "去年 11 月，我在美國過了第一個感恩節。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "Thanksgiving",
+            "inSentence": "Thanksgiving",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "感恩節（美國在 11 月第四個星期四）",
+            "ipa": "/ˌθæŋksˈɡɪvɪŋ/",
+            "collocations": ["Thanksgiving dinner", "Happy Thanksgiving"],
+            "examples": [
+              {
+                "en": "We eat turkey on Thanksgiving.",
+                "zh": "我們感恩節吃火雞。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "My classmate Emma invited me to her family's home.",
+      "zh": "我的同學艾瑪邀請我去她家。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "invite",
+            "inSentence": "invited me",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "邀請",
+            "ipa": "/ɪnˈvaɪt/",
+            "collocations": ["invite someone to", "invite friends over"],
+            "examples": [
+              {
+                "en": "She invited me to her party.",
+                "zh": "她邀請我去她的派對。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "invited me",
+            "soundsLike": "in-vai-dih-me",
+            "note": "invited 的 t 在母音之間，美式念成輕快的 d。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "I was a little nervous.",
+      "zh": "我有一點緊張。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "nervous",
+            "inSentence": "nervous",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "緊張的",
+            "ipa": "/ˈnɜːrvəs/",
+            "collocations": ["feel nervous", "nervous about"],
+            "examples": [
+              {
+                "en": "I'm nervous about the test.",
+                "zh": "我對考試很緊張。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I didn't know her family very well.",
+      "zh": "我跟她的家人不太熟。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "know her family very well",
+            "note": "know someone well＝跟某人很熟。"
+          }
+        ],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I didn't know what to bring.",
+      "zh": "我不知道該帶什麼。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [],
+        "grammar": [
+          {
+            "point": "疑問詞 + to + 原形動詞",
+            "quote": "what to bring",
+            "explanation": "what to、where to、how to 加原形動詞，表示「該……什麼／哪裡／怎麼」。",
+            "examples": [
+              {
+                "en": "I don't know where to go.",
+                "zh": "我不知道該去哪裡。"
+              },
+              {
+                "en": "Can you show me how to do it?",
+                "zh": "你可以教我怎麼做嗎？"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Emma said, \"Just bring yourself!\"",
+      "zh": "艾瑪說：「人來就好！」",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "Just bring yourself",
+            "note": "美國人邀請客人時常說，意思是「什麼都不用帶，人來就好」。"
+          }
+        ],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "But I made some pineapple cakes anyway.",
+      "zh": "但我還是做了一些鳳梨酥。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "pineapple cake",
+            "inSentence": "pineapple cakes",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "鳳梨酥",
+            "ipa": "/ˈpaɪnæpl keɪk/",
+            "collocations": ["a box of pineapple cakes"],
+            "examples": [
+              {
+                "en": "Pineapple cakes are a popular gift from Taiwan.",
+                "zh": "鳳梨酥是很受歡迎的台灣伴手禮。"
+              }
+            ]
+          },
+          {
+            "term": "anyway",
+            "inSentence": "anyway",
+            "kind": "word",
+            "pos": "adv.",
+            "zh": "還是；無論如何",
+            "ipa": "/ˈeniweɪ/",
+            "collocations": ["do it anyway", "thanks anyway"],
+            "examples": [
+              {
+                "en": "It was raining, but we went anyway.",
+                "zh": "在下雨，但我們還是去了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Her family loved them.",
+      "zh": "她的家人很喜歡。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "loved them",
+            "note": "them 弱化成 /əm/，聽起來像 lov-dem 或 lov-em。"
+          }
+        ],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "We had a big turkey, mashed potatoes, and pumpkin pie.",
+      "zh": "我們吃了一大隻火雞、馬鈴薯泥和南瓜派。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "turkey",
+            "inSentence": "turkey",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "火雞",
+            "ipa": "/ˈtɜːrki/",
+            "collocations": ["roast turkey", "turkey sandwich"],
+            "examples": [
+              {
+                "en": "Dad cooked the turkey.",
+                "zh": "爸爸烤了火雞。"
+              }
+            ]
+          },
+          {
+            "term": "mashed potatoes",
+            "inSentence": "mashed potatoes",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "馬鈴薯泥",
+            "ipa": "/mæʃt pəˈteɪtoʊz/",
+            "collocations": ["a bowl of mashed potatoes"],
+            "examples": [
+              {
+                "en": "I love mashed potatoes.",
+                "zh": "我很愛馬鈴薯泥。"
+              }
+            ]
+          },
+          {
+            "term": "pumpkin pie",
+            "inSentence": "pumpkin pie",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "南瓜派",
+            "ipa": "/ˈpʌmpkɪn paɪ/",
+            "collocations": ["a slice of pumpkin pie"],
+            "examples": [
+              {
+                "en": "Can I have more pumpkin pie?",
+                "zh": "我可以再吃一點南瓜派嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Before dinner, everyone said one thing they were thankful for.",
+      "zh": "晚餐前，每個人都說一件感謝的事。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "be thankful for",
+            "inSentence": "thankful for",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "感謝；感激（某事）",
+            "ipa": "/ˈθæŋkfl fɔːr/",
+            "collocations": ["thankful for my family"],
+            "examples": [
+              {
+                "en": "I'm thankful for your help.",
+                "zh": "我很感謝你的幫忙。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "介系詞放句尾",
+            "quote": "one thing they were thankful for",
+            "explanation": "形容詞子句省略 that 時，介系詞 for 留在句尾，口語很常見。",
+            "examples": [
+              {
+                "en": "This is the house I grew up in.",
+                "zh": "這是我長大的房子。"
+              }
+            ],
+            "pitfall": "for 不能省略，否則意思不完整。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I said I was thankful for new friends.",
+      "zh": "我說我很感謝有新朋友。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "I said I was",
+            "note": "轉述自己說過的話，動詞也用過去式 was。"
+          }
+        ],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Emma's grandma gave me a big hug.",
+      "zh": "艾瑪的奶奶給了我一個大大的擁抱。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "hug",
+            "inSentence": "a big hug",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "擁抱",
+            "ipa": "/hʌɡ/",
+            "collocations": ["give someone a hug", "a big hug"],
+            "examples": [
+              {
+                "en": "Mom gave me a hug.",
+                "zh": "媽媽抱了我一下。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "After dinner, we watched football on TV.",
+      "zh": "晚餐後，我們看電視上的美式足球。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "football",
+            "inSentence": "football",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "（美國）美式足球",
+            "ipa": "/ˈfʊtbɔːl/",
+            "collocations": ["football game", "watch football"],
+            "examples": [
+              {
+                "en": "In America, football and soccer are different sports.",
+                "zh": "在美國，football 和 soccer 是不同的運動。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I didn't understand the rules at all.",
+      "zh": "我完全看不懂規則。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "at all",
+            "note": "at all 連讀，聽起來像 a-tall。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "not at all",
+            "inSentence": "at all",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "完全（不）；一點也（不）",
+            "ipa": "/ət ɔːl/",
+            "collocations": ["not at all", "at all"],
+            "examples": [
+              {
+                "en": "I'm not tired at all.",
+                "zh": "我一點也不累。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "But it was fun to cheer with everyone.",
+      "zh": "但跟大家一起加油很好玩。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "cheer",
+            "inSentence": "cheer",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "歡呼；加油",
+            "ipa": "/tʃɪr/",
+            "collocations": ["cheer for a team", "cheer up"],
+            "examples": [
+              {
+                "en": "We cheered for our team.",
+                "zh": "我們幫我們的隊伍加油。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "it was fun to + 原形動詞",
+            "quote": "it was fun to cheer",
+            "explanation": "用 it 當虛主詞，真正的主詞是後面的 to＋動詞。",
+            "examples": [
+              {
+                "en": "It is easy to learn.",
+                "zh": "這很容易學。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I went home full and happy.",
+      "zh": "我吃得飽飽的、開開心心地回家。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "full",
+            "inSentence": "full",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "吃飽的",
+            "ipa": "/fʊl/",
+            "collocations": ["I'm full", "full of"],
+            "examples": [
+              {
+                "en": "No more, thanks. I'm full.",
+                "zh": "不用了，謝謝，我飽了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Now Thanksgiving is one of my favorite holidays.",
+      "zh": "現在感恩節是我最喜歡的節日之一。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [],
+        "grammar": [
+          {
+            "point": "one of + 複數名詞",
+            "quote": "one of my favorite holidays",
+            "explanation": "「……之一」：one of 後面接複數名詞。",
+            "examples": [
+              {
+                "en": "She is one of my best friends.",
+                "zh": "她是我最好的朋友之一。"
+              }
+            ],
+            "pitfall": "不要說 one of my favorite holiday。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I can't wait for next year.",
+      "zh": "我好期待明年。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "can't wait for",
+            "inSentence": "can't wait for",
+            "kind": "idiom",
+            "pos": "phr.",
+            "zh": "等不及；很期待",
+            "ipa": "/kænt weɪt fɔːr/",
+            "collocations": ["can't wait to see you"],
+            "examples": [
+              {
+                "en": "I can't wait for summer.",
+                "zh": "我好期待夏天。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

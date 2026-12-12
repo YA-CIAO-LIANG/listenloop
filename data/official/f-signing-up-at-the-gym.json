@@ -1,0 +1,580 @@
+{
+  "slug": "f-signing-up-at-the-gym",
+  "series": "category",
+  "title": "Signing Up at the Gym",
+  "titleZh": "在健身房辦會員",
+  "subtitle": "大學新生第一次到校園健身房，問時間、課程和毛巾",
+  "format": "dialogue",
+  "accent": "us",
+  "meta": {
+    "category": "leisure",
+    "scenario": "gym-signup",
+    "level": "beginner",
+    "exam": null,
+    "examTarget": null
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Hi, I want to sign up for the gym.",
+      "zh": "你好，我想辦健身房的會員。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "sign up for",
+            "inSentence": "sign up for",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "報名；註冊",
+            "ipa": "/saɪn ʌp fɔːr/",
+            "collocations": ["sign up for a class", "sign up online"],
+            "examples": [
+              {
+                "en": "I signed up for a cooking class.",
+                "zh": "我報名了烹飪課。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "want to",
+            "soundsLike": "wanna",
+            "note": "want to 後面接動詞時，口語常念成 wanna。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Great! Are you a student here?",
+      "zh": "太好了！你是這裡的學生嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Yes, I'm a first-year student.",
+      "zh": "對，我是一年級的學生。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "first-year",
+            "inSentence": "first-year student",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "一年級的；第一年的",
+            "ipa": "/ˌfɜːrst ˈjɪr/",
+            "collocations": ["first-year student", "second-year"],
+            "examples": [
+              {
+                "en": "She is a second-year student.",
+                "zh": "她是二年級學生。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I just moved into the dorm.",
+      "zh": "我剛搬進宿舍。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "move into",
+            "inSentence": "moved into",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "搬進",
+            "ipa": "/muːv ˈɪntuː/",
+            "collocations": ["move into a new apartment"],
+            "examples": [
+              {
+                "en": "We moved into a new house.",
+                "zh": "我們搬進了新房子。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Then the gym is free for you.",
+      "zh": "那健身房對你是免費的。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "free",
+            "inSentence": "free for you",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "免費的",
+            "ipa": "/friː/",
+            "collocations": ["for free", "free of charge"],
+            "examples": [
+              {
+                "en": "The museum is free on Sundays.",
+                "zh": "博物館星期天免費。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "You just need to show your student card.",
+      "zh": "你只需要出示學生證。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "show",
+            "inSentence": "show your student card",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "出示；給……看",
+            "ipa": "/ʃoʊ/",
+            "collocations": ["show your ID", "show me"],
+            "examples": [
+              {
+                "en": "Please show me your ticket.",
+                "zh": "請給我看你的票。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Really? That's great. Here it is.",
+      "zh": "真的嗎？太好了。在這裡。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "Here it is",
+            "note": "把東西遞給對方時說「在這裡、給你」。"
+          }
+        ],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Thanks. What time do you usually work out?",
+      "zh": "謝謝。你通常什麼時候運動？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "work out",
+            "inSentence": "work out",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "健身；運動",
+            "ipa": "/wɜːrk aʊt/",
+            "collocations": ["work out at the gym", "work out every day"],
+            "examples": [
+              {
+                "en": "I work out three times a week.",
+                "zh": "我一週健身三次。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Probably after class, around five.",
+      "zh": "大概下課後，5 點左右。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "probably",
+            "inSentence": "Probably",
+            "kind": "word",
+            "pos": "adv.",
+            "zh": "大概；可能",
+            "ipa": "/ˈprɑːbəbli/",
+            "collocations": ["probably not"],
+            "examples": [
+              {
+                "en": "It will probably rain.",
+                "zh": "大概會下雨。"
+              }
+            ]
+          },
+          {
+            "term": "around",
+            "inSentence": "around five",
+            "kind": "word",
+            "pos": "prep.",
+            "zh": "大約（時間、數量）",
+            "ipa": "/əˈraʊnd/",
+            "collocations": ["around noon", "around ten people"],
+            "examples": [
+              {
+                "en": "See you around eight.",
+                "zh": "8 點左右見。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Hmm, five to seven is our busiest time.",
+      "zh": "嗯，5 點到 7 點是我們最忙的時候。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [],
+        "grammar": [
+          {
+            "point": "最高級 -est",
+            "quote": "our busiest time",
+            "explanation": "短的形容詞變最高級：busy → busiest（y 改 i 加 -est），前面通常有 the 或所有格。",
+            "examples": [
+              {
+                "en": "This is the busiest street in town.",
+                "zh": "這是鎮上最熱鬧的街。"
+              }
+            ],
+            "pitfall": "不要說 most busiest。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "If you come in the morning, it's much quieter.",
+      "zh": "如果你早上來，會安靜很多。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "quiet",
+            "inSentence": "quieter",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "安靜的（比較級 quieter）",
+            "ipa": "/ˈkwaɪət/",
+            "collocations": ["a quiet place", "keep quiet"],
+            "examples": [
+              {
+                "en": "The library is quiet.",
+                "zh": "圖書館很安靜。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "if + 現在式",
+            "quote": "If you come in the morning",
+            "explanation": "說「如果……就……」的一般情況，if 子句用現在式。",
+            "examples": [
+              {
+                "en": "If it rains, we stay home.",
+                "zh": "如果下雨，我們就待在家。"
+              }
+            ],
+            "pitfall": "if 子句不要用 will：不說 If you will come。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Good tip. Do you have yoga classes?",
+      "zh": "好建議。你們有瑜伽課嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "tip",
+            "inSentence": "Good tip",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "小建議；訣竅",
+            "ipa": "/tɪp/",
+            "collocations": ["a useful tip", "travel tips"],
+            "examples": [
+              {
+                "en": "Thanks for the tip.",
+                "zh": "謝謝你的建議。"
+              }
+            ]
+          },
+          {
+            "term": "yoga",
+            "inSentence": "yoga classes",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "瑜伽",
+            "ipa": "/ˈjoʊɡə/",
+            "collocations": ["do yoga", "yoga mat"],
+            "examples": [
+              {
+                "en": "I do yoga every morning.",
+                "zh": "我每天早上做瑜伽。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Yes, every Tuesday and Friday at noon.",
+      "zh": "有，每週二和週五中午。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "noon",
+            "inSentence": "at noon",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "中午 12 點",
+            "ipa": "/nuːn/",
+            "collocations": ["at noon", "before noon"],
+            "examples": [
+              {
+                "en": "Let's meet at noon.",
+                "zh": "我們中午見。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The classes are free too, but you need to book online.",
+      "zh": "課也是免費的，但要上網預約。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "book",
+            "inSentence": "book online",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "預約；預訂",
+            "ipa": "/bʊk/",
+            "collocations": ["book a table", "book a ticket"],
+            "examples": [
+              {
+                "en": "I booked a table for two.",
+                "zh": "我訂了兩人桌。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "need to",
+            "soundsLike": "nee-da",
+            "note": "need 的 d 和 to 連在一起，to 弱化，聽起來像 nee-da。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Okay. Do I need my own towel?",
+      "zh": "好。我需要帶自己的毛巾嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "towel",
+            "inSentence": "towel",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "毛巾",
+            "ipa": "/ˈtaʊəl/",
+            "collocations": ["bath towel", "a clean towel"],
+            "examples": [
+              {
+                "en": "Can I have a clean towel?",
+                "zh": "可以給我一條乾淨的毛巾嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "No, we have towels at the front desk.",
+      "zh": "不用，櫃檯有毛巾。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "front desk",
+            "inSentence": "the front desk",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "櫃檯",
+            "ipa": "/ˌfrʌnt ˈdesk/",
+            "collocations": ["ask at the front desk"],
+            "examples": [
+              {
+                "en": "Please ask at the front desk.",
+                "zh": "請到櫃檯詢問。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Perfect. Can I start today?",
+      "zh": "太好了。我今天就可以開始嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "Perfect",
+            "note": "口語「太好了、完美」，表示很滿意。"
+          }
+        ],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Of course. Have a good workout!",
+      "zh": "當然。運動愉快！",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "workout",
+            "note": "名詞 workout 是一個字；動詞 work out 是兩個字。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "workout",
+            "inSentence": "workout",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "一次運動、鍛鍊",
+            "ipa": "/ˈwɜːrkaʊt/",
+            "collocations": ["a good workout", "a morning workout"],
+            "examples": [
+              {
+                "en": "That was a hard workout.",
+                "zh": "那次運動好累。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}
