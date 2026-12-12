@@ -14,6 +14,7 @@ import {
 import type { TextSourceLanguage } from "@/lib/custom-practice/split";
 import { practiceLibraryItem } from "@/lib/library";
 import { Button } from "./Button";
+import { ButtonLink } from "./ButtonLink";
 import { FilterChip } from "./FilterChip";
 import { MaterialCard } from "./MaterialCard";
 
@@ -44,7 +45,20 @@ export function ExploreList({
   const [filter, setFilter] = useState<ExploreFilter>(NO_FILTER);
 
   if (practices.length === 0) {
-    return <p className="mt-8 text-ink-muted">{t("none")}</p>;
+    // Not a dead end (2026-12-12 review): point to what can be practised.
+    return (
+      <div className="mt-8 space-y-4">
+        <p className="text-ink-muted">{t("none")}</p>
+        <div className="flex flex-wrap gap-3">
+          <ButtonLink href="/#library" variant="primary" arrow>
+            {t("noneLibrary")}
+          </ButtonLink>
+          <ButtonLink href="/materials/new" variant="secondary">
+            {t("noneCreate")}
+          </ButtonLink>
+        </div>
+      </div>
+    );
   }
 
   const shown = filterPublicPractices(practices, filter);

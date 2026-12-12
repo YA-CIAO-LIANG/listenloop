@@ -82,9 +82,15 @@ describe("ExploreList", () => {
     expect(screen.queryAllByRole("button", { pressed: true })).toEqual([]);
   });
 
-  it("says so when nothing is shared yet", () => {
+  it("says so when nothing is shared yet, and where to go instead", () => {
     renderWithIntl(<ExploreList practices={[]} />);
-    expect(screen.getByText("目前還沒有公開的練習。")).toBeTruthy();
+    expect(screen.getByText(/目前還沒有其他人公開的練習/)).toBeTruthy();
+    expect(
+      screen.getByRole("link", { name: /去官方教材庫/ }).getAttribute("href"),
+    ).toBe("/#library");
+    expect(
+      screen.getByRole("link", { name: "建立自己的教材" }).getAttribute("href"),
+    ).toBe("/materials/new");
     expect(screen.queryByLabelText("搜尋標題")).toBeNull();
   });
 });
