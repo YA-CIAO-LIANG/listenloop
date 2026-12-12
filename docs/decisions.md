@@ -4307,3 +4307,14 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **聲音**：官方範文句子預先用女聲產生（D195）；選男聲時，登入者第一次練到才產生並計入聲音額度（Azure F0 免費字數），訪客沒有快取時用瀏覽器語音。
 - **測試**：`tests/writing-day-formats.test.ts`（解析、列入個人設定）；E2E `e2e/writing-formats.spec.ts`：在寫作設定改了之後重新整理仍在，聽力聽寫頁看到同樣的值。
 - **要改時看哪裡**：`lib/playback.ts`、`components/usePlayback.ts`、`components/PlaybackControls.tsx`、`components/useWordSound.ts`、`components/useLoopingPlayback.ts`、`lib/writing/audio.ts`（聲音）。
+
+## D221 外部試用評估的修正：程度測驗不能空白、字幕提示更明顯、公開教材空狀態有出口（2026-12-12，Joe 轉來的 muse 試用評估）
+
+- **評估與現況**：評估寫於 2026-12-10，部分內容和正式站不符，逐項核對後：
+  - 「初級＋美式 0 筆、全站只有 1 課」：不符。正式站教材庫 109 份，初級＋美式 12 份（伺服器端就有，不是只在瀏覽器載入）。教材另外在 `content/beginner-us-materials` 補。
+  - 「YouTube 字幕預設開啟」：`cc_load_policy: 0` 早就設了；字幕跟著使用者自己的 YouTube 偏好，官方沒有能強制關閉的參數，也不能隱藏或遮住播放器（YouTube 條款，見 CLAUDE.md），所以「預設隱藏影片」不能做。能做的是把提示做明顯：`CaptionHint` 改成框起來的提示框，開頭粗體「先關掉字幕。」。只有 YouTube 教材（目前 5 份 Blender 片段）會出現；其他都是音檔，沒有字幕問題。
+  - 「程度測驗空白也能下一題」：屬實。`LevelTest` 空白送出時不前進，輸入框標 `aria-invalid`，下方 `role="alert"` 說明「請先打出你聽到的字……打你聽到的部分就好」（和測驗規則「打不出來也沒關係」一致：只要求打一點，不要求打對）。選這個而不是停用按鈕：停用的按鈕不能聚焦、螢幕閱讀器使用者不知道為什麼按不了，表單驗證的業界做法是送出時說明原因。
+  - 「公開教材區是空的」：屬實。不藏導覽（藏起來的入口，有人分享後使用者也找不到），改成空狀態給出口：連到官方教材庫與建立教材。
+  - 「讓免費使用者體驗一次 AI 回饋」：免費方案已經有寫作試用（AI 批改，`lib/plans.ts` 的 `FREE_WRITING`），聽力的聽寫評分不是 AI、本來就全部免費，所以這次不改。
+  - 「Day 2 的登入和完成 Day 1 條件寫在一起」：在正式站未登入的教材頁只看到「未解鎖」與「雙語講義：完成第 1 天後開放」，沒有重現；之後有具體畫面再修。
+- **要改時**：`components/LevelTest.tsx`、`components/CaptionHint.tsx`、`components/ExploreList.tsx`；文字在翻譯檔 `levelTest.blank`、`player.captionHintTitle`、`explore.none*`。

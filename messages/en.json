@@ -462,6 +462,7 @@
       "loadFailed": "The video was blocked by your browser. Turn off ad blocking (for example, Brave Shields) or try another browser, then reload.",
       "blocked": "The video was blocked by your browser. Turn off ad blocking (for example, Brave Shields) or try another browser, then reload."
     },
+    "captionHintTitle": "Turn captions off first.",
     "captionHint": "If captions appear, turn them off with the CC button at the bottom right of the player so they don’t give away the answer.",
     "audio": {
       "title": "Audio practice",
@@ -1178,7 +1179,9 @@
   "explore": {
     "title": "Shared materials",
     "intro": "Practices others have shared, each on the seven-day loop. Everyone can preview the first three sentences; Listening, All-in-One, and class plans practice them in full. Official materials are in the library on the home page.",
-    "none": "No shared practices yet.",
+    "none": "No one has shared a practice yet. The official library has over a hundred free materials to start with.",
+    "noneLibrary": "Go to the official library",
+    "noneCreate": "Make your own material",
     "searchLabel": "Search titles",
     "searchPlaceholder": "For example: interview",
     "languageLabel": "Written in",
@@ -3503,6 +3506,7 @@
     "progress": "Sentence {n} of {total}",
     "replay": "Replay",
     "stop": "Stop",
+    "blank": "Type what you heard first. A few words is fine: type the part you caught.",
     "answerLabel": "What you heard",
     "next": "Next",
     "finish": "See my result",

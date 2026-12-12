@@ -47,6 +47,9 @@ export function LevelTest({
   const [step, setStep] = useState<number | null>(null);
   const [answers, setAnswers] = useState<string[]>([]);
   const [typed, setTyped] = useState("");
+  // Set when "next" is pressed with nothing typed: a blank answer would
+  // score 0 and make the result meaningless (2026-12-12 review).
+  const [blank, setBlank] = useState(false);
   const [result, setResult] = useState<LevelTestResult | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const { playing, toggle } = useSamplePlayer((id) =>
@@ -78,6 +81,12 @@ export function LevelTest({
   function submit(event: FormEvent) {
     event.preventDefault();
     if (step === null) return;
+    if (typed.trim() === "") {
+      setBlank(true);
+      inputRef.current?.focus();
+      return;
+    }
+    setBlank(false);
     const next = [...answers, typed];
     setAnswers(next);
     setTyped("");
@@ -193,9 +202,23 @@ export function LevelTest({
           autoCapitalize="off"
           spellCheck={false}
           value={typed}
-          onChange={(event) => setTyped(event.target.value)}
+          aria-invalid={blank || undefined}
+          aria-describedby={blank ? "level-answer-blank" : undefined}
+          onChange={(event) => {
+            setTyped(event.target.value);
+            if (blank) setBlank(false);
+          }}
           className="block w-full rounded-base border border-line bg-surface px-4 py-3 focus-visible:border-accent"
         />
+        {blank && (
+          <p
+            id="level-answer-blank"
+            role="alert"
+            className="text-supporting text-error"
+          >
+            {t("blank")}
+          </p>
+        )}
         <Button type="submit" variant="primary">
           {step + 1 < sentences.length ? t("next") : t("finish")}
         </Button>

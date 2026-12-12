@@ -18,6 +18,11 @@ test("the level test suggests a level and a first material", async ({
   await expect(page.getByText("第 1 句，共 1 句")).toBeVisible();
   const field = page.getByLabel("你聽到的句子");
   await expect(field).toBeFocused();
+  // A blank answer doesn't move on (2026-12-12 review): it asks first.
+  await page.getByRole("button", { name: "看結果" }).click();
+  await expect(page.getByText(/請先打出你聽到的字/)).toBeVisible();
+  await expect(page.getByText("第 1 句，共 1 句")).toBeVisible();
+  await expect(field).toHaveAttribute("aria-invalid", "true");
   await field.fill("can I see your passport please");
   await field.press("Enter");
 
