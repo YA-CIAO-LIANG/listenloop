@@ -1,0 +1,578 @@
+{
+  "slug": "f-calling-to-book-a-checkup",
+  "series": "category",
+  "title": "Calling to Book a Checkup",
+  "titleZh": "打電話預約健康檢查",
+  "subtitle": "第一次打電話到診所預約，學會說時間和要帶的證件",
+  "format": "dialogue",
+  "accent": "us",
+  "meta": {
+    "category": "health",
+    "scenario": "appointment-booking",
+    "level": "beginner",
+    "exam": null,
+    "examTarget": null
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Good morning, Green Valley Clinic. How can I help you?",
+      "zh": "早安，綠谷診所。有什麼可以幫你的嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "How can I help you",
+            "note": "接電話、櫃檯服務的固定開場。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "clinic",
+            "inSentence": "Clinic",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "診所",
+            "ipa": "/ˈklɪnɪk/",
+            "collocations": ["dental clinic", "go to the clinic"],
+            "examples": [
+              {
+                "en": "The clinic opens at nine.",
+                "zh": "診所 9 點開門。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Hi, I'd like to make an appointment for a checkup.",
+      "zh": "你好，我想預約健康檢查。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "make an appointment",
+            "inSentence": "make an appointment",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "預約",
+            "ipa": "/meɪk ən əˈpɔɪntmənt/",
+            "collocations": [
+              "make an appointment with",
+              "cancel an appointment"
+            ],
+            "examples": [
+              {
+                "en": "I need to make an appointment with the dentist.",
+                "zh": "我需要跟牙醫預約。"
+              }
+            ]
+          },
+          {
+            "term": "checkup",
+            "inSentence": "a checkup",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "健康檢查",
+            "ipa": "/ˈtʃekʌp/",
+            "collocations": ["a yearly checkup", "go for a checkup"],
+            "examples": [
+              {
+                "en": "I have a checkup next week.",
+                "zh": "我下週要做健康檢查。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "I'd like to + 原形動詞",
+            "quote": "I'd like to make",
+            "explanation": "I'd like to＝I would like to，比 I want to 更禮貌。",
+            "examples": [
+              {
+                "en": "I'd like to order now.",
+                "zh": "我想現在點餐。"
+              }
+            ],
+            "pitfall": "I'd like 後面接 to＋原形動詞，不要說 I'd like make。"
+          }
+        ],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "I'd like to",
+            "soundsLike": "I-like-ta",
+            "note": "I'd 的 d 很輕，to 弱化成 /tə/，聽起來像 I like ta。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Sure. Are you a new patient?",
+      "zh": "好的。你是新病人嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "patient",
+            "inSentence": "patient",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "病人",
+            "ipa": "/ˈpeɪʃnt/",
+            "collocations": ["new patient", "a patient in the hospital"],
+            "examples": [
+              {
+                "en": "The doctor has many patients today.",
+                "zh": "醫生今天有很多病人。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Yes, I am. This is my first visit.",
+      "zh": "是的，這是我第一次來。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "visit",
+            "inSentence": "visit",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "來訪；看診",
+            "ipa": "/ˈvɪzɪt/",
+            "collocations": ["first visit", "a short visit"],
+            "examples": [
+              {
+                "en": "This is my first visit to New York.",
+                "zh": "這是我第一次來紐約。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Okay. Can I have your name, please?",
+      "zh": "好。可以告訴我你的名字嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "Can I have your name",
+            "note": "禮貌地問對方名字，比 What's your name 更正式。"
+          }
+        ],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "It's Kevin Lin. L-I-N.",
+      "zh": "我叫林凱文。L-I-N。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "L-I-N",
+            "note": "在電話上報名字時，常一個字母一個字母拼出來。"
+          }
+        ],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Thank you. When are you free?",
+      "zh": "謝謝。你什麼時候有空？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "free",
+            "inSentence": "free",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "有空的",
+            "ipa": "/friː/",
+            "collocations": ["free time", "are you free"],
+            "examples": [
+              {
+                "en": "Are you free tonight?",
+                "zh": "你今晚有空嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I have class in the morning, so the afternoon is better.",
+      "zh": "我早上有課，所以下午比較好。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "have class",
+            "note": "「有課」，class 前面不加 a。"
+          }
+        ],
+        "vocab": [],
+        "grammar": [
+          {
+            "point": "so 表示結果",
+            "quote": "so the afternoon is better",
+            "explanation": "so 連接原因和結果：「……，所以……」。",
+            "examples": [
+              {
+                "en": "It was raining, so I took a taxi.",
+                "zh": "那時在下雨，所以我搭了計程車。"
+              }
+            ],
+            "pitfall": "中文說「因為……所以……」，英文 because 和 so 只能用一個。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "How about Thursday at two thirty?",
+      "zh": "星期四 2 點半可以嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "How about",
+            "note": "提出建議：「……怎麼樣？」"
+          },
+          {
+            "text": "two thirty",
+            "note": "時間常直接念數字：two thirty＝2:30。"
+          }
+        ],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Thursday works for me.",
+      "zh": "星期四我可以。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "work for",
+            "inSentence": "works for me",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "（時間、安排）對某人可行",
+            "ipa": "/wɜːrk fɔːr/",
+            "collocations": ["that works for me", "does Monday work for you"],
+            "examples": [
+              {
+                "en": "Does Friday work for you?",
+                "zh": "星期五你可以嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Great. Let me put you down for two thirty.",
+      "zh": "好。我幫你登記 2 點半。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "put someone down for",
+            "inSentence": "put you down for",
+            "kind": "idiom",
+            "pos": "phr. v.",
+            "zh": "幫某人登記（某時間、某項目）",
+            "ipa": "/pʊt ... daʊn fɔːr/",
+            "collocations": ["put me down for"],
+            "examples": [
+              {
+                "en": "Put me down for two tickets.",
+                "zh": "幫我登記兩張票。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "put you",
+            "soundsLike": "pu-chu",
+            "note": "t 和 you 連在一起，常念成 /tʃ/，像 pu-chu。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Please come fifteen minutes early.",
+      "zh": "請提早 15 分鐘到。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "early",
+            "inSentence": "early",
+            "kind": "word",
+            "pos": "adv.",
+            "zh": "提早；早",
+            "ipa": "/ˈɜːrli/",
+            "collocations": ["come early", "early in the morning"],
+            "examples": [
+              {
+                "en": "Please come early tomorrow.",
+                "zh": "明天請早點來。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "You need to fill out some forms.",
+      "zh": "你需要填一些表格。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "fill out",
+            "inSentence": "fill out",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "填寫（表格）",
+            "ipa": "/fɪl aʊt/",
+            "collocations": ["fill out a form", "fill out an application"],
+            "examples": [
+              {
+                "en": "Please fill out this form.",
+                "zh": "請填寫這張表格。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "It takes about ten minutes.",
+      "zh": "大約要 10 分鐘。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "It takes",
+            "note": "It takes＋時間＝「要花多少時間」。"
+          }
+        ],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Should I bring anything?",
+      "zh": "我需要帶什麼東西嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "anything",
+            "inSentence": "anything",
+            "kind": "word",
+            "pos": "pron.",
+            "zh": "任何東西（用在問句、否定句）",
+            "ipa": "/ˈeniθɪŋ/",
+            "collocations": ["anything else", "need anything"],
+            "examples": [
+              {
+                "en": "Do you need anything?",
+                "zh": "你需要什麼嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Yes, bring your student ID and your insurance card.",
+      "zh": "要，請帶學生證和保險卡。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "student ID",
+            "inSentence": "student ID",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "學生證",
+            "ipa": "/ˈstuːdnt ˌaɪ ˈdiː/",
+            "collocations": ["show your student ID"],
+            "examples": [
+              {
+                "en": "Can I see your student ID?",
+                "zh": "可以看一下你的學生證嗎？"
+              }
+            ]
+          },
+          {
+            "term": "insurance card",
+            "inSentence": "insurance card",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "保險卡",
+            "ipa": "/ɪnˈʃʊrəns kɑːrd/",
+            "collocations": ["health insurance card"],
+            "examples": [
+              {
+                "en": "Don't forget your insurance card.",
+                "zh": "別忘了你的保險卡。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Got it. I'll be there.",
+      "zh": "知道了，我會準時到。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "I'll be there",
+            "note": "「我會到」，答應赴約的常用說法。"
+          }
+        ],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "See you on Thursday, Kevin.",
+      "zh": "星期四見，凱文。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "See you on Thursday",
+            "note": "星期幾前面用 on。"
+          }
+        ],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Thanks. Bye!",
+      "zh": "謝謝，再見！",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

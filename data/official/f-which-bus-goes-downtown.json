@@ -1,0 +1,652 @@
+{
+  "slug": "f-which-bus-goes-downtown",
+  "series": "category",
+  "title": "Which Bus Goes Downtown?",
+  "titleZh": "哪一班公車到市中心？",
+  "subtitle": "剛到美國的留學生在公車站問路、問車資",
+  "format": "dialogue",
+  "accent": "us",
+  "meta": {
+    "category": "daily-life",
+    "scenario": "directions",
+    "level": "beginner",
+    "exam": null,
+    "examTarget": null
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Hi, sorry to bother you.",
+      "zh": "嗨，不好意思打擾你。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "bother",
+            "inSentence": "bother you",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "打擾",
+            "ipa": "/ˈbɑːðər/",
+            "collocations": ["sorry to bother you", "don't bother me"],
+            "examples": [
+              {
+                "en": "Sorry to bother you, but can I ask something?",
+                "zh": "不好意思打擾，可以問一下嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Which bus goes downtown?",
+      "zh": "哪一班公車到市中心？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "downtown",
+            "inSentence": "downtown",
+            "kind": "word",
+            "pos": "adv.",
+            "zh": "到市中心；在市中心",
+            "ipa": "/ˌdaʊnˈtaʊn/",
+            "collocations": ["go downtown", "downtown area"],
+            "examples": [
+              {
+                "en": "Let's go downtown this weekend.",
+                "zh": "這週末我們去市中心吧。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "You can take the number twelve bus.",
+      "zh": "你可以搭 12 號公車。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "take",
+            "inSentence": "take the number twelve bus",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "搭乘（交通工具）",
+            "ipa": "/teɪk/",
+            "collocations": ["take a bus", "take a taxi"],
+            "examples": [
+              {
+                "en": "I take the train to work.",
+                "zh": "我搭火車上班。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "It stops right across the street.",
+      "zh": "它就停在對街。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "right",
+            "note": "right 放在地點前面表示「就在」。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "across the street",
+            "inSentence": "across the street",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "在對街",
+            "ipa": "/əˈkrɔːs ðə striːt/",
+            "collocations": [
+              "walk across the street",
+              "live across the street"
+            ],
+            "examples": [
+              {
+                "en": "The bank is across the street.",
+                "zh": "銀行在對街。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "How often does it come?",
+      "zh": "多久來一班？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "how often",
+            "inSentence": "How often",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "多久一次",
+            "ipa": "/haʊ ˈɔːfn/",
+            "collocations": ["how often do you"],
+            "examples": [
+              {
+                "en": "How often do you exercise?",
+                "zh": "你多久運動一次？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "About every fifteen minutes during the day.",
+      "zh": "白天大約每 15 分鐘一班。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "every fifteen minutes",
+            "note": "every＋時間＝「每隔多久」。fifteen 重音在後，和 fifty 不同。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "during",
+            "inSentence": "during the day",
+            "kind": "word",
+            "pos": "prep.",
+            "zh": "在……期間",
+            "ipa": "/ˈdʊrɪŋ/",
+            "collocations": ["during the day", "during class"],
+            "examples": [
+              {
+                "en": "Don't use your phone during class.",
+                "zh": "上課時不要用手機。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "But it's slower at night, maybe every half hour.",
+      "zh": "但晚上比較慢，大概每半小時一班。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "half hour",
+            "inSentence": "half hour",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "半小時",
+            "ipa": "/hæf aʊər/",
+            "collocations": ["every half hour", "a half hour"],
+            "examples": [
+              {
+                "en": "The show is a half hour long.",
+                "zh": "這個節目長半小時。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "比較級 -er",
+            "quote": "slower",
+            "explanation": "短的形容詞加 -er 變比較級：slow → slower。",
+            "examples": [
+              {
+                "en": "The bus is slower than the train.",
+                "zh": "公車比火車慢。"
+              }
+            ],
+            "pitfall": "不要說 more slower。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "How much is the fare?",
+      "zh": "車資多少錢？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "fare",
+            "inSentence": "the fare",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "車資；票價",
+            "ipa": "/fer/",
+            "collocations": ["bus fare", "pay the fare"],
+            "examples": [
+              {
+                "en": "The bus fare went up.",
+                "zh": "公車票價漲了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "It's two dollars and fifty cents.",
+      "zh": "2 美元 50 美分。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "cent",
+            "inSentence": "cents",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "分（美元的百分之一）",
+            "ipa": "/sent/",
+            "collocations": ["fifty cents", "ten cents"],
+            "examples": [
+              {
+                "en": "It costs ninety-nine cents.",
+                "zh": "它要 99 美分。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Do you have a bus card?",
+      "zh": "你有公車卡嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "bus card",
+            "inSentence": "bus card",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "公車卡",
+            "ipa": "/ˈbʌs kɑːrd/",
+            "collocations": ["top up a bus card"],
+            "examples": [
+              {
+                "en": "I lost my bus card.",
+                "zh": "我的公車卡不見了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "No, I just got here last week.",
+      "zh": "沒有，我上星期才到這裡。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "just got here",
+            "note": "just＋過去式＝「才剛……」。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "get here",
+            "inSentence": "got here",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "到達這裡",
+            "ipa": "/ɡet hɪr/",
+            "collocations": ["get here early", "how did you get here"],
+            "examples": [
+              {
+                "en": "How did you get here?",
+                "zh": "你怎麼來的？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Then have some coins ready.",
+      "zh": "那就先準備好零錢。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "coin",
+            "inSentence": "coins",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "硬幣",
+            "ipa": "/kɔɪn/",
+            "collocations": ["a gold coin", "some coins"],
+            "examples": [
+              {
+                "en": "I need some coins for the machine.",
+                "zh": "我需要一些硬幣投機器。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "have + 物 + ready",
+            "quote": "have some coins ready",
+            "explanation": "「把某物準備好」：have＋名詞＋ready。",
+            "examples": [
+              {
+                "en": "Have your ticket ready.",
+                "zh": "請準備好你的票。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The driver can't give you change.",
+      "zh": "司機沒辦法找零。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "change",
+            "inSentence": "change",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "零錢；找的錢",
+            "ipa": "/tʃeɪndʒ/",
+            "collocations": ["keep the change", "small change"],
+            "examples": [
+              {
+                "en": "Here's your change.",
+                "zh": "這是找您的錢。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "So bring the exact amount.",
+      "zh": "所以要帶剛好的金額。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "exact amount",
+            "inSentence": "exact amount",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "剛好的金額",
+            "ipa": "/ɪɡˈzækt əˈmaʊnt/",
+            "collocations": ["the exact amount", "exact change"],
+            "examples": [
+              {
+                "en": "Please pay the exact amount.",
+                "zh": "請付剛好的金額。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Oh, good to know.",
+      "zh": "喔，還好有先知道。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "good to know",
+            "note": "聽到有用的資訊時的回應：「知道了真好」。"
+          }
+        ],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Where should I get off for the city library?",
+      "zh": "要去市立圖書館，我應該在哪一站下車？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "get off",
+            "inSentence": "get off",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "下（車）",
+            "ipa": "/ɡet ɔːf/",
+            "collocations": ["get off the bus", "get off at"],
+            "examples": [
+              {
+                "en": "Get off at the next stop.",
+                "zh": "在下一站下車。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "get off",
+            "soundsLike": "geh-doff",
+            "note": "get 的 t 夾在母音中間，美式常念成輕快的 d，和 off 連在一起。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Get off at Main Street. It's the fourth stop.",
+      "zh": "在主街下車，是第 4 站。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "stop",
+            "inSentence": "the fourth stop",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "（公車）站",
+            "ipa": "/stɑːp/",
+            "collocations": ["bus stop", "next stop"],
+            "examples": [
+              {
+                "en": "My stop is next.",
+                "zh": "下一站我就下車。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The library is a short walk from there.",
+      "zh": "圖書館從那裡走路一下就到。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "a short walk",
+            "inSentence": "a short walk",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "走一小段路",
+            "ipa": "/ə ʃɔːrt wɔːk/",
+            "collocations": ["a short walk from", "a ten-minute walk"],
+            "examples": [
+              {
+                "en": "The beach is a short walk from here.",
+                "zh": "海邊從這裡走一下就到。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "You'll see it on your left.",
+      "zh": "你會看到它在你的左手邊。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "on your left",
+            "note": "指路的固定說法「在你的左手邊」。"
+          }
+        ],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Thank you so much!",
+      "zh": "非常謝謝你！",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "You're welcome. Good luck!",
+      "zh": "不客氣，祝你順利！",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "Good luck",
+            "note": "祝對方順利、好運。"
+          }
+        ],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

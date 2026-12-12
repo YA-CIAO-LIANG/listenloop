@@ -1,0 +1,643 @@
+{
+  "slug": "f-finding-eggs-at-the-supermarket",
+  "series": "category",
+  "title": "Finding Eggs at the Supermarket",
+  "titleZh": "在超市找雞蛋",
+  "subtitle": "在美國超市找不到東西，開口問店員在哪一排",
+  "format": "dialogue",
+  "accent": "us",
+  "meta": {
+    "category": "daily-life",
+    "scenario": "supermarket",
+    "level": "beginner",
+    "exam": null,
+    "examTarget": null
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Excuse me, can you help me?",
+      "zh": "不好意思，可以幫我一下嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "excuse me",
+            "inSentence": "Excuse me",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "不好意思（引起注意）",
+            "ipa": "/ɪkˈskjuːz miː/",
+            "collocations": ["excuse me, sir", "excuse me, where is"],
+            "examples": [
+              {
+                "en": "Excuse me, where is the restroom?",
+                "zh": "不好意思，請問廁所在哪裡？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Sure. What are you looking for?",
+      "zh": "當然。你在找什麼？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "look for",
+            "inSentence": "looking for",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "尋找",
+            "ipa": "/lʊk fɔːr/",
+            "collocations": ["look for a job", "look for my keys"],
+            "examples": [
+              {
+                "en": "I'm looking for my phone.",
+                "zh": "我在找我的手機。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I can't find the eggs.",
+      "zh": "我找不到雞蛋。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "can't find",
+            "note": "can't 的 t 常常幾乎聽不到，要靠母音 /æ/ 拉長、重音落在 can't 來分辨 can 和 can't。"
+          }
+        ],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "They're in aisle seven, next to the milk.",
+      "zh": "在第 7 走道，牛奶旁邊。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "aisle",
+            "inSentence": "aisle seven",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "（超市、飛機的）走道",
+            "ipa": "/aɪl/",
+            "collocations": ["aisle seat", "in aisle three"],
+            "examples": [
+              {
+                "en": "The rice is in aisle four.",
+                "zh": "米在第 4 走道。"
+              }
+            ]
+          },
+          {
+            "term": "next to",
+            "inSentence": "next to the milk",
+            "kind": "phrase",
+            "pos": "prep.",
+            "zh": "在……旁邊",
+            "ipa": "/nekst tuː/",
+            "collocations": ["next to me", "right next to"],
+            "examples": [
+              {
+                "en": "Sit next to me.",
+                "zh": "坐我旁邊。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "next to",
+            "soundsLike": "nex-to",
+            "note": "next 的 t 和 to 的 t 連在一起只念一次。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Aisle seven? Is that near the bread?",
+      "zh": "第 7 走道？在麵包附近嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "Aisle",
+            "note": "aisle 的 s 不發音，念 /aɪl/，和 I'll 同音。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "near",
+            "inSentence": "near the bread",
+            "kind": "word",
+            "pos": "prep.",
+            "zh": "在……附近",
+            "ipa": "/nɪr/",
+            "collocations": ["near here", "near the station"],
+            "examples": [
+              {
+                "en": "Is there a bank near here?",
+                "zh": "這附近有銀行嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "No, the bread is in aisle two, by the front door.",
+      "zh": "不是，麵包在第 2 走道，靠近前門。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "by",
+            "inSentence": "by the front door",
+            "kind": "word",
+            "pos": "prep.",
+            "zh": "在……旁邊；靠近",
+            "ipa": "/baɪ/",
+            "collocations": ["by the window", "by the door"],
+            "examples": [
+              {
+                "en": "Let's sit by the window.",
+                "zh": "我們坐窗邊吧。"
+              }
+            ]
+          },
+          {
+            "term": "front door",
+            "inSentence": "front door",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "前門；大門",
+            "ipa": "/ˌfrʌnt ˈdɔːr/",
+            "collocations": ["lock the front door", "at the front door"],
+            "examples": [
+              {
+                "en": "Someone is at the front door.",
+                "zh": "有人在前門。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Aisle seven is at the back of the store.",
+      "zh": "第 7 走道在店的後面。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "at the back of",
+            "inSentence": "at the back of the store",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "在……的後面（裡面的後方）",
+            "ipa": "/ət ðə bæk əv/",
+            "collocations": [
+              "at the back of the room",
+              "at the back of the bus"
+            ],
+            "examples": [
+              {
+                "en": "I sat at the back of the class.",
+                "zh": "我坐在教室後面。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Got it. Do you sell brown eggs too?",
+      "zh": "了解。你們也有賣褐色的蛋嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "Got it",
+            "note": "口語「我懂了、知道了」。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "sell",
+            "inSentence": "sell",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "賣",
+            "ipa": "/sel/",
+            "collocations": ["sell out", "sell online"],
+            "examples": [
+              {
+                "en": "Do they sell stamps here?",
+                "zh": "這裡有賣郵票嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Yes, we have brown eggs and white eggs.",
+      "zh": "有，我們有褐色蛋和白色蛋。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "brown",
+            "inSentence": "brown eggs",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "褐色的；棕色的",
+            "ipa": "/braʊn/",
+            "collocations": ["brown rice", "brown bread"],
+            "examples": [
+              {
+                "en": "I like brown rice.",
+                "zh": "我喜歡糙米。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Which ones are better?",
+      "zh": "哪一種比較好？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "Which ones",
+            "note": "ones 代替前面說過的 eggs，避免重複。"
+          }
+        ],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "They taste almost the same, to be honest.",
+      "zh": "老實說，吃起來幾乎一樣。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "taste",
+            "inSentence": "taste",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "吃起來；嚐起來",
+            "ipa": "/teɪst/",
+            "collocations": ["taste good", "taste sweet"],
+            "examples": [
+              {
+                "en": "This soup tastes great.",
+                "zh": "這碗湯很好喝。"
+              }
+            ]
+          },
+          {
+            "term": "to be honest",
+            "inSentence": "to be honest",
+            "kind": "idiom",
+            "pos": "phr.",
+            "zh": "老實說",
+            "ipa": "/tə bi ˈɑːnɪst/",
+            "collocations": ["to be honest with you"],
+            "examples": [
+              {
+                "en": "To be honest, I don't like it.",
+                "zh": "老實說，我不喜歡。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "almost the same",
+            "soundsLike": "almos-the-same",
+            "note": "almost 的 t 碰到 the，常常被省略。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "The brown ones are a little more expensive.",
+      "zh": "褐色的稍微貴一點。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "expensive",
+            "inSentence": "expensive",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "貴的",
+            "ipa": "/ɪkˈspensɪv/",
+            "collocations": ["too expensive", "an expensive car"],
+            "examples": [
+              {
+                "en": "This hotel is too expensive.",
+                "zh": "這間旅館太貴了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "a little + 比較級",
+            "quote": "a little more expensive",
+            "explanation": "比較級前面加 a little 表示「稍微、一點點」；加 much 表示「……得多」。",
+            "examples": [
+              {
+                "en": "It's a little colder today.",
+                "zh": "今天稍微冷一點。"
+              },
+              {
+                "en": "This one is much cheaper.",
+                "zh": "這個便宜得多。"
+              }
+            ],
+            "pitfall": "不要說 a little expensiver；長的形容詞用 more。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "How much is a dozen?",
+      "zh": "一打多少錢？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "dozen",
+            "inSentence": "a dozen",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "一打（12 個）",
+            "ipa": "/ˈdʌzn/",
+            "collocations": ["a dozen eggs", "half a dozen"],
+            "examples": [
+              {
+                "en": "I bought a dozen roses.",
+                "zh": "我買了一打玫瑰。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "A dozen white eggs is three ninety-nine.",
+      "zh": "一打白色蛋是 3.99 美元。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "three ninety-nine",
+            "note": "價錢常這樣念：三 九十九＝$3.99，省略 dollars 和 cents。"
+          }
+        ],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Okay, I'll take the white ones. Thanks a lot!",
+      "zh": "好，我買白色的。非常感謝！",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "Thanks a lot",
+            "note": "比 thank you 更口語的「非常感謝」。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "take",
+            "inSentence": "I'll take",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "（購物時）要、買",
+            "ipa": "/teɪk/",
+            "collocations": ["I'll take it", "I'll take two"],
+            "examples": [
+              {
+                "en": "I'll take this shirt.",
+                "zh": "我要買這件襯衫。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Do you need a bag?",
+      "zh": "你需要袋子嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "bag",
+            "inSentence": "a bag",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "袋子；包包",
+            "ipa": "/bæɡ/",
+            "collocations": ["plastic bag", "paper bag"],
+            "examples": [
+              {
+                "en": "Paper or plastic bag?",
+                "zh": "要紙袋還是塑膠袋？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "No, thanks. I brought my own bag.",
+      "zh": "不用，謝謝。我有帶自己的袋子。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "bring",
+            "inSentence": "brought",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "帶來（過去式 brought）",
+            "ipa": "/brɪŋ/",
+            "collocations": ["bring a friend", "bring your ID"],
+            "examples": [
+              {
+                "en": "I brought my lunch today.",
+                "zh": "我今天有帶午餐。"
+              }
+            ]
+          },
+          {
+            "term": "my own",
+            "inSentence": "my own bag",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "我自己的",
+            "ipa": "/maɪ oʊn/",
+            "collocations": ["on my own", "my own room"],
+            "examples": [
+              {
+                "en": "I want my own room.",
+                "zh": "我想要自己的房間。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "No problem. Have a nice day!",
+      "zh": "沒問題。祝你有美好的一天！",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "Have a nice day",
+            "note": "店員送客時最常說的話。"
+          }
+        ],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "You too!",
+      "zh": "你也是！",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "You too",
+            "note": "回應祝福時說「你也是」。"
+          }
+        ],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

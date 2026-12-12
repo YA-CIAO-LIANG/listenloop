@@ -1,0 +1,665 @@
+{
+  "slug": "f-my-morning-routine",
+  "series": "school",
+  "title": "My Morning Routine",
+  "titleZh": "我的早晨作息",
+  "subtitle": "國中生的早上：賴床五分鐘、校車和穿錯襪子的弟弟",
+  "format": "monologue",
+  "accent": "us",
+  "meta": {
+    "category": "school",
+    "scenario": "junior-passage",
+    "level": "beginner",
+    "exam": null,
+    "examTarget": null
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "My alarm goes off at six thirty every morning.",
+      "zh": "我的鬧鐘每天早上 6 點半響。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "alarm",
+            "inSentence": "My alarm",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "鬧鐘",
+            "ipa": "/əˈlɑːrm/",
+            "collocations": ["set an alarm", "alarm clock"],
+            "examples": [
+              {
+                "en": "I set my alarm for seven.",
+                "zh": "我把鬧鐘設在 7 點。"
+              }
+            ]
+          },
+          {
+            "term": "go off",
+            "inSentence": "goes off",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "（鬧鐘）響",
+            "ipa": "/ɡoʊ ɔːf/",
+            "collocations": ["the alarm went off"],
+            "examples": [
+              {
+                "en": "The alarm went off at five.",
+                "zh": "鬧鐘 5 點就響了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "goes off at",
+            "soundsLike": "go-zof-fat",
+            "note": "goes 的 s 接 off、off 的 f 接 at，三個字連成一串。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "I don't get up right away.",
+      "zh": "我不會馬上起床。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "get up",
+            "inSentence": "get up",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "起床",
+            "ipa": "/ɡet ʌp/",
+            "collocations": ["get up early", "get up late"],
+            "examples": [
+              {
+                "en": "I get up at seven.",
+                "zh": "我 7 點起床。"
+              }
+            ]
+          },
+          {
+            "term": "right away",
+            "inSentence": "right away",
+            "kind": "phrase",
+            "pos": "adv.",
+            "zh": "馬上；立刻",
+            "ipa": "/raɪt əˈweɪ/",
+            "collocations": ["do it right away"],
+            "examples": [
+              {
+                "en": "Please call me right away.",
+                "zh": "請馬上打給我。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I stay in bed for five more minutes.",
+      "zh": "我會在床上多待 5 分鐘。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "stay in bed",
+            "inSentence": "stay in bed",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "待在床上；賴床",
+            "ipa": "/steɪ ɪn bed/",
+            "collocations": ["stay in bed all day"],
+            "examples": [
+              {
+                "en": "I stayed in bed because I was sick.",
+                "zh": "我生病了，所以待在床上。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "數字 + more + 名詞",
+            "quote": "five more minutes",
+            "explanation": "「再多……」：數字放在 more 前面。",
+            "examples": [
+              {
+                "en": "Can I have two more cookies?",
+                "zh": "我可以再吃兩塊餅乾嗎？"
+              }
+            ],
+            "pitfall": "不要說 more five minutes。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Then I wash my face and brush my teeth.",
+      "zh": "然後我洗臉、刷牙。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "wash my face",
+            "inSentence": "wash my face",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "洗臉",
+            "ipa": "/wɑːʃ maɪ feɪs/",
+            "collocations": ["wash your hands"],
+            "examples": [
+              {
+                "en": "Wash your face before bed.",
+                "zh": "睡前要洗臉。"
+              }
+            ]
+          },
+          {
+            "term": "brush my teeth",
+            "inSentence": "brush my teeth",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "刷牙",
+            "ipa": "/brʌʃ maɪ tiːθ/",
+            "collocations": ["brush your teeth twice a day"],
+            "examples": [
+              {
+                "en": "I brush my teeth after lunch.",
+                "zh": "我午餐後會刷牙。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "My mom makes breakfast for the whole family.",
+      "zh": "我媽媽幫全家人做早餐。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "the whole family",
+            "inSentence": "the whole family",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "全家人",
+            "ipa": "/ðə hoʊl ˈfæməli/",
+            "collocations": ["the whole day", "the whole class"],
+            "examples": [
+              {
+                "en": "The whole family went to the beach.",
+                "zh": "全家人都去了海邊。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "We usually have eggs, toast, and soy milk.",
+      "zh": "我們通常吃蛋、吐司，喝豆漿。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "have",
+            "note": "have 加食物＝「吃、喝」。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "toast",
+            "inSentence": "toast",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "吐司；烤麵包",
+            "ipa": "/toʊst/",
+            "collocations": ["a piece of toast", "toast and jam"],
+            "examples": [
+              {
+                "en": "I had toast for breakfast.",
+                "zh": "我早餐吃了吐司。"
+              }
+            ]
+          },
+          {
+            "term": "soy milk",
+            "inSentence": "soy milk",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "豆漿",
+            "ipa": "/ˌsɔɪ ˈmɪlk/",
+            "collocations": ["a cup of soy milk"],
+            "examples": [
+              {
+                "en": "I drink soy milk every day.",
+                "zh": "我每天喝豆漿。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Breakfast is my favorite meal of the day.",
+      "zh": "早餐是我一天中最喜歡的一餐。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "meal",
+            "inSentence": "meal",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "一餐",
+            "ipa": "/miːl/",
+            "collocations": ["a big meal", "three meals a day"],
+            "examples": [
+              {
+                "en": "Dinner is the biggest meal of the day.",
+                "zh": "晚餐是一天中份量最多的一餐。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I eat fast because the school bus comes at seven fifteen.",
+      "zh": "我吃得很快，因為校車 7 點 15 分來。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "school bus",
+            "inSentence": "the school bus",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "校車",
+            "ipa": "/ˈskuːl bʌs/",
+            "collocations": ["take the school bus", "miss the school bus"],
+            "examples": [
+              {
+                "en": "I missed the school bus today.",
+                "zh": "我今天錯過校車了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "because 說明原因",
+            "quote": "because the school bus comes",
+            "explanation": "because 後面接完整的句子，說明原因。",
+            "examples": [
+              {
+                "en": "I'm tired because I slept late.",
+                "zh": "我很累，因為我很晚睡。"
+              }
+            ],
+            "pitfall": "because 和 so 不要一起用。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "My little brother is always slow in the morning.",
+      "zh": "我弟弟早上總是動作很慢。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "little brother",
+            "inSentence": "little brother",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "弟弟",
+            "ipa": "/ˈlɪtl ˈbrʌðər/",
+            "collocations": ["little sister", "big brother"],
+            "examples": [
+              {
+                "en": "My little brother is ten.",
+                "zh": "我弟弟 10 歲。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "頻率副詞的位置",
+            "quote": "is always slow",
+            "explanation": "always、usually 放在 be 動詞後面、一般動詞前面。",
+            "examples": [
+              {
+                "en": "She is always late.",
+                "zh": "她總是遲到。"
+              },
+              {
+                "en": "He always walks to school.",
+                "zh": "他總是走路上學。"
+              }
+            ],
+            "pitfall": "不要說 He always is slow。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Sometimes he can't find his socks.",
+      "zh": "有時候他找不到襪子。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "sock",
+            "inSentence": "socks",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "襪子",
+            "ipa": "/sɑːk/",
+            "collocations": ["a pair of socks", "put on your socks"],
+            "examples": [
+              {
+                "en": "Put on your socks.",
+                "zh": "把襪子穿上。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Last Monday, he wore two different socks to school!",
+      "zh": "上星期一，他穿了兩隻不一樣的襪子去學校！",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "different",
+            "inSentence": "different",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "不同的",
+            "ipa": "/ˈdɪfrənt/",
+            "collocations": ["different from", "very different"],
+            "examples": [
+              {
+                "en": "We have different ideas.",
+                "zh": "我們想法不同。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "過去式：wear → wore",
+            "quote": "wore",
+            "explanation": "Last Monday 是過去的時間，動詞用過去式；wear 是不規則動詞，過去式 wore。",
+            "examples": [
+              {
+                "en": "She wore a red dress yesterday.",
+                "zh": "她昨天穿了紅色洋裝。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Everyone laughed, and he laughed too.",
+      "zh": "大家都笑了，他自己也笑了。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "laughed",
+            "note": "laughed 的 -ed 念 /t/，整個字是 /læft/。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "laugh",
+            "inSentence": "laughed",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "笑（出聲）",
+            "ipa": "/læf/",
+            "collocations": ["laugh at", "laugh out loud"],
+            "examples": [
+              {
+                "en": "We laughed all night.",
+                "zh": "我們笑了一整晚。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Now he gets his clothes ready the night before.",
+      "zh": "現在他前一天晚上就把衣服準備好。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "the night before",
+            "inSentence": "the night before",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "前一天晚上",
+            "ipa": "/ðə naɪt bɪˈfɔːr/",
+            "collocations": ["the day before"],
+            "examples": [
+              {
+                "en": "I packed my bag the night before.",
+                "zh": "我前一天晚上就整理好包包。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "get + 物 + ready",
+            "quote": "gets his clothes ready",
+            "explanation": "「把某物準備好」：get＋名詞＋ready。",
+            "examples": [
+              {
+                "en": "Get your bag ready.",
+                "zh": "把你的包包準備好。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I think that's a good idea.",
+      "zh": "我覺得那是個好主意。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "good idea",
+            "inSentence": "a good idea",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "好主意",
+            "ipa": "/ɡʊd aɪˈdiːə/",
+            "collocations": ["that's a good idea"],
+            "examples": [
+              {
+                "en": "That sounds like a good idea.",
+                "zh": "聽起來是個好主意。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "It saves a lot of time.",
+      "zh": "這樣可以省很多時間。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "save time",
+            "inSentence": "saves a lot of time",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "節省時間",
+            "ipa": "/seɪv taɪm/",
+            "collocations": ["save money", "save time"],
+            "examples": [
+              {
+                "en": "Taking the train saves time.",
+                "zh": "搭火車比較省時間。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Maybe I should do it too.",
+      "zh": "也許我也該這麼做。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "maybe",
+            "inSentence": "Maybe",
+            "kind": "word",
+            "pos": "adv.",
+            "zh": "也許",
+            "ipa": "/ˈmeɪbi/",
+            "collocations": ["maybe later", "maybe not"],
+            "examples": [
+              {
+                "en": "Maybe it will rain.",
+                "zh": "也許會下雨。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Then I could sleep five more minutes!",
+      "zh": "那我就可以多睡 5 分鐘了！",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "could",
+            "note": "could 在這裡表示「（如果那樣）就可以」。"
+          }
+        ],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}
