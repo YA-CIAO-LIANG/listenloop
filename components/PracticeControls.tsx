@@ -7,7 +7,10 @@ import {
   movePractice as movePracticeAction,
 } from "@/app/materials/organize-actions";
 import type { Visibility } from "@/lib/custom-practice/organize";
+import { customPracticeId } from "@/lib/practice-material";
+import type { ProgressStore } from "@/lib/storage/progress-store";
 import { Button } from "./Button";
+import { useStores } from "./StoresProvider";
 import { useOrganizeAction } from "./useOrganizeAction";
 import { VisibilityToggle } from "./VisibilityToggle";
 
@@ -35,21 +38,51 @@ type PracticeControlsProps = {
   /** Injected in tests; the Server Actions otherwise. */
   movePractice?: typeof movePracticeAction;
   deletePractice?: typeof deletePracticeAction;
+  /** Injected in tests; defaults to the page's stores. */
+  progressStore?: ProgressStore;
 };
 
-/** A created practice's collection, public or private, and deleting it. */
+/**
+ * A created practice's collection, public or private, and deleting it
+ * (D223): either only its 7-day progress (the material stays in My
+ * materials, to start again) or the material and the progress together,
+ * so nothing is left behind in My progress.
+ */
 export function PracticeControls({
   practice,
   collections,
   hideCollection = false,
   movePractice = movePracticeAction,
   deletePractice = deletePracticeAction,
+  progressStore,
 }: PracticeControlsProps) {
   const t = useTranslations("organize");
+  const stores = useStores();
+  const progress = progressStore ?? stores.progress;
+  const videoId = customPracticeId(practice.id);
   const selectId = useId();
   const [confirming, setConfirming] = useState(false);
+  const [progressNotice, setProgressNotice] = useState<
+    "removed" | "failed" | null
+  >(null);
   const move = useOrganizeAction();
   const remove = useOrganizeAction();
+
+  async function removeProgress() {
+    try {
+      await progress.remove(videoId);
+      setProgressNotice("removed");
+      setConfirming(false);
+    } catch {
+      setProgressNotice("failed");
+    }
+  }
+
+  async function removeAll() {
+    const deleted = await remove.run(() => deletePractice(practice.id));
+    // The material is gone: its progress would only be an orphan now.
+    if (deleted) await progress.remove(videoId).catch(() => undefined);
+  }
 
   return (
     <div className="space-y-3">
@@ -97,11 +130,30 @@ export function PracticeControls({
           )
         )}
         {!confirming && (
-          <Button variant="ghost" size="sm" onClick={() => setConfirming(true)}>
+          <Button
+            variant="ghost"
+            size="sm"
+            onClick={() => {
+              setConfirming(true);
+              setProgressNotice(null);
+            }}
+          >
             {t("deletePractice")}
           </Button>
         )}
       </div>
+      {progressNotice && (
+        <p
+          role="status"
+          className={`text-supporting ${progressNotice === "failed" ? "text-error" : "text-ink-muted"}`}
+        >
+          {t(
+            progressNotice === "removed"
+              ? "progressRemoved"
+              : "progressRemoveFailed",
+          )}
+        </p>
+      )}
       {move.error && (
         <p role="alert" className="text-supporting text-error">
           {t(`errors.${move.error}`)}
@@ -112,12 +164,24 @@ export function PracticeControls({
           <p className="text-supporting">
             {t("deletePracticeConfirm", { title: practice.title })}
           </p>
+          <ul className="list-disc space-y-1 pl-5 text-supporting text-ink-muted">
+            <li>{t("deleteProgressOnlyHelp")}</li>
+            <li>{t("deleteAllHelp")}</li>
+          </ul>
           <div className="flex flex-wrap gap-3">
+            <Button
+              variant="secondary"
+              size="sm"
+              disabled={remove.pending}
+              onClick={removeProgress}
+            >
+              {t("deleteProgressOnly")}
+            </Button>
             <Button
               variant="danger"
               size="sm"
               disabled={remove.pending}
-              onClick={() => remove.run(() => deletePractice(practice.id))}
+              onClick={removeAll}
             >
               {remove.pending ? t("deleting") : t("deletePracticeButton")}
             </Button>
