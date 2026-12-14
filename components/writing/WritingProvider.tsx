@@ -26,7 +26,9 @@ import {
 } from "@/lib/writing/log";
 import { mergeCustomPrompts, type CustomPrompt } from "@/lib/writing/custom";
 import { mergeChats, type ChatRecord } from "@/lib/writing/chat/history";
+import { mergeRemoved } from "@/lib/writing/removed";
 import {
+  DRAFT_KEY_PREFIX,
   isWritingStorageKey,
   listLocalProgress,
   loadLocalNotebook,
@@ -34,12 +36,15 @@ import {
   loadLocalCustom,
   loadLocalLog,
   loadLocalProgress,
+  loadLocalRemoved,
   loadLocalSettings,
+  removeLocalProgress,
   saveLocalLog,
   saveLocalNotebook,
   saveLocalChats,
   saveLocalCustom,
   saveLocalProgress,
+  saveLocalRemoved,
   saveLocalSettings,
   syncWriting,
   writingCloud,
@@ -65,6 +70,12 @@ type WritingData = {
   saveChat(chat: ChatRecord): void;
   /** Changes the calendar's log (D201), e.g. the evening review (D203). */
   updateLog(change: (log: WritingLog) => WritingLog): void;
+  /**
+   * Removes one prompt's progress here and in the account, and remembers
+   * it so other devices don't bring it back (D224). The calendar's log
+   * and the notebook keep their history.
+   */
+  removeProgress(promptId: string): void;
 };
 
 const WritingContext = createContext<WritingData>({
@@ -76,6 +87,7 @@ const WritingContext = createContext<WritingData>({
   saveCustom: () => {},
   saveChat: () => {},
   updateLog: () => {},
+  removeProgress: () => {},
 });
 
 /** The account the device's data last belonged to (lib/sync/sync.ts). */
@@ -205,6 +217,32 @@ export function WritingProvider({
     [cloud, updateLog],
   );
 
+  const removeProgress = useCallback(
+    (promptId: string) => {
+      const storage = window.localStorage;
+      removeLocalProgress(storage, promptId);
+      // Unsent drafts for it go too: a fresh start begins empty.
+      const draftPrefix = `${DRAFT_KEY_PREFIX}${promptId}:`;
+      const drafts = Array.from({ length: storage.length }, (_, i) =>
+        storage.key(i),
+      ).filter((key): key is string => !!key?.startsWith(draftPrefix));
+      for (const key of drafts) storage.removeItem(key);
+      const removed = mergeRemoved(loadLocalRemoved(storage), {
+        [promptId]: new Date().toISOString(),
+      });
+      saveLocalRemoved(storage, removed);
+      setVersion((v) => v + 1);
+      if (cloud) {
+        void Promise.all([
+          cloud.saveRemoved(removed),
+          cloud.removeProgress(promptId),
+          ...[1, 7, 30].map((day) => cloud.removeDraft(promptId, day)),
+        ]).catch((e: unknown) => console.warn(e));
+      }
+    },
+    [cloud],
+  );
+
   const value = useMemo(
     () => ({
       cloud,
@@ -215,6 +253,7 @@ export function WritingProvider({
       saveCustom,
       saveChat,
       updateLog,
+      removeProgress,
     }),
     [
       cloud,
@@ -225,6 +264,7 @@ export function WritingProvider({
       saveCustom,
       saveChat,
       updateLog,
+      removeProgress,
     ],
   );
   return <WritingContext value={value}>{children}</WritingContext>;

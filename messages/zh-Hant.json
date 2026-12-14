@@ -6,6 +6,7 @@
     "explore": "公開教材",
     "mainNav": "主要導覽",
     "materials": "我的教材",
+    "myPrompts": "我的題目",
     "createPractice": "建立練習",
     "admin": "後台",
     "skipToContent": "跳到主要內容",
@@ -4856,6 +4857,27 @@
     "bedtimeHint": "從記憶寫出今天學到的 3 個句子。",
     "bedtimeStart": "開始回顧"
   },
+  "writingProgress": {
+    "title": "寫作學習進度",
+    "intro": "所有開始過的寫作題目和目前的進度，和聽力的學習進度分開。不想再寫的題目可以移除；移除會刪除那個題目的 7 天進度和成績（學習分析的分數也會跟著拿掉），題目本身、寫作日曆和錯誤本的紀錄會保留。",
+    "loading": "載入中…",
+    "groups": {
+      "in-progress": "進行中",
+      "repeat": "等待重新開始",
+      "passed": "已通過"
+    },
+    "count": "{count} 個",
+    "week": "第 {week} 週・已完成 {done} 天",
+    "empty": "還沒有開始的寫作。",
+    "toLibrary": "前往寫作題目庫 →",
+    "unknownPrompt": "（已刪除的題目）",
+    "remove": "移除…",
+    "removeConfirm": "確定移除「{title}」的寫作進度嗎？各天的文章、回饋和成績會刪除，學習分析也不再計入，無法復原；寫作日曆和錯誤本的紀錄會保留。",
+    "removeKeepsPrompt": "題目會留在「我的題目」，之後可以重新開始。想連題目一起刪除，請打開題目按「刪除題目…」。",
+    "removeButton": "移除進度",
+    "cancel": "取消",
+    "removed": "已移除「{title}」的寫作進度。"
+  },
   "writingStats": {
     "title": "寫作",
     "empty": "還沒有寫作紀錄。到「寫作」挑一個題目開始第 1 天。",
@@ -5004,8 +5026,8 @@
     "privateNote": "只有你看得到：題目和文章存在這台裝置與你的帳號裡，不會公開。",
     "notHere": "這台裝置找不到這個題目。登入後會從帳號同步；如果已經刪除，就看不到了。",
     "toWriting": "回到寫作練習",
-    "delete": "刪除這個題目",
-    "deleteConfirm": "確定要刪除這個題目嗎？寫過的文章紀錄會保留在學習分析裡。",
+    "delete": "刪除題目…",
+    "deleteConfirm": "要怎麼處理這個題目？",
     "metaTitle": "我的題目",
     "newTitle": "自訂題目",
     "newIntro": "寫自己的題目、日記，或自由寫作，一樣是 7 天循環：第 1 天寫，第 2～6 天聽寫回譯自己的句子，第 7 天重寫。",
@@ -5031,7 +5053,13 @@
         "hint": "想寫什麼都可以，建議 50～400 字。",
         "task": "想寫什麼都可以，用自己的話寫。"
       }
-    }
+    },
+    "deleteProgressOnly": "只移除寫作進度",
+    "deleteProgressOnlyHelp": "只移除寫作進度：這個題目的 7 天文章、回饋和成績會刪除，題目留在「我的題目」，之後可以重新開始。",
+    "deleteAll": "刪除題目和進度",
+    "deleteAllHelp": "刪除題目和進度：題目和你寫過的文章、回饋、成績都會刪除，無法復原。寫作日曆和錯誤本的紀錄會保留。",
+    "progressRemoved": "已移除寫作進度，題目還在「我的題目」。",
+    "cancel": "取消"
   },
   "writingChat": {
     "title": "聊天練習",

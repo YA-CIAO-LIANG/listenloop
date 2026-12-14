@@ -28,7 +28,7 @@ export const AREA_NAMESPACES = {
   styleguide: ["styleguide"],
   // WritingLoop (D187): its pages only; the home page's tasks use
   // "writingTasks", sent everywhere.
-  writing: ["writing", "writingChat"],
+  writing: ["writing", "writingChat", "writingProgress"],
 } as const;
 
 export type MessageArea = keyof typeof AREA_NAMESPACES;

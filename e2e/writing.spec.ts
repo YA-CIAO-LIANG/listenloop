@@ -539,11 +539,29 @@ test("my own topic, saved without review: Day 2 uses my sentences (D196)", async
   await setToday(page, day(2));
   await page.goto(`${overview}/day/2`);
   await expect(page.getByText(/第 1／[3-6] 句/).first()).toBeAttached();
-  // It's in the list on /writing, and can be deleted.
+  // Writing has its own progress page (D224), reached from the header.
+  await page.goto("/writing");
+  await page.getByRole("link", { name: "學習進度" }).click();
+  await expect(page).toHaveURL(/\/writing\/progress$/);
+  await expect(
+    page.getByRole("heading", { level: 1, name: "寫作學習進度" }),
+  ).toBeVisible();
+  await expect(page.getByRole("link", { name: "Heater email" })).toBeVisible();
+  // Its progress alone can be removed; the prompt stays (D224).
+  await page.getByRole("link", { name: "Heater email" }).click();
+  await page.getByRole("button", { name: "刪除題目…" }).click();
+  await page.getByRole("button", { name: "只移除寫作進度" }).click();
+  await expect(page.getByText(/已移除寫作進度/)).toBeVisible();
+  await page.goto("/writing/progress");
+  await expect(page.getByText("還沒有開始的寫作。")).toBeVisible();
+  // Then the prompt itself, from My prompts on /writing.
   await page.goto("/writing");
   await page.getByRole("link", { name: /Heater email/ }).click();
-  page.once("dialog", (dialog) => void dialog.accept());
-  await page.getByRole("button", { name: "刪除這個題目" }).click();
+  await page.getByRole("button", { name: "刪除題目…" }).click();
+  await expect(
+    page.getByRole("button", { name: "只移除寫作進度" }),
+  ).toHaveCount(0);
+  await page.getByRole("button", { name: "刪除題目和進度" }).click();
   await expect(page).toHaveURL(/\/writing$/);
   await expect(page.getByRole("link", { name: /Heater email/ })).toHaveCount(0);
 });

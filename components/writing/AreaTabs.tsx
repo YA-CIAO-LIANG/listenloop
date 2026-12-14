@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { inWritingArea } from "../AreaNavLink";
 
 /**
  * "Listening | Writing" in the header (D187): which half of the site the
@@ -21,7 +22,7 @@ export function AreaTabs({
   label: string;
 }) {
   const pathname = usePathname() ?? "/";
-  const inWriting = pathname === "/writing" || pathname.startsWith("/writing/");
+  const inWriting = inWritingArea(pathname);
   const item = (
     href: string,
     text: string,

@@ -32,6 +32,13 @@ import {
   type WritingSettings,
 } from "./settings";
 import {
+  isRemoved,
+  mergeRemoved,
+  parseRemoved,
+  REMOVED_KEY,
+  type RemovedProgress,
+} from "./removed";
+import {
   mergeWritingProgress,
   parseWritingProgress,
   WRITING_KEY_PREFIX,
@@ -50,7 +57,8 @@ import {
  * - `writing-settings`: the learner's settings (D194);
  * - `writing-custom`: the learner's own prompts (D196);
  * - `writing-chats`: past chats (D197);
- * - `writing-log`: the writing calendar's log (D201).
+ * - `writing-log`: the writing calendar's log (D201);
+ * - `writing-removed`: prompts whose progress was removed (D224).
  * Prompt ids are at most 40 characters, so keys fit the column's 50.
  */
 export const DRAFT_KEY_PREFIX = "ll-writing-draft:v1:";
@@ -65,6 +73,7 @@ const CLOUD_SETTINGS = "writing-settings";
 const CLOUD_CUSTOM = "writing-custom";
 const CLOUD_CHATS = "writing-chats";
 const CLOUD_LOG = "writing-log";
+const CLOUD_REMOVED = "writing-removed";
 /** Documents under "writing-" that aren't a prompt's progress. */
 const NOT_PROGRESS = new Set([
   CLOUD_NOTEBOOK,
@@ -72,6 +81,7 @@ const NOT_PROGRESS = new Set([
   CLOUD_CUSTOM,
   CLOUD_CHATS,
   CLOUD_LOG,
+  CLOUD_REMOVED,
 ]);
 
 /** Every writing key in this browser, for clearing after sign-out (D138). */
@@ -82,7 +92,8 @@ export const isWritingStorageKey = (key: string) =>
   key === SETTINGS_KEY ||
   key === CUSTOM_KEY ||
   key === CHATS_KEY ||
-  key === LOG_KEY;
+  key === LOG_KEY ||
+  key === REMOVED_KEY;
 
 function read(storage: Storage, key: string): unknown {
   try {
@@ -134,6 +145,14 @@ export function removeLocalProgress(storage: Storage, promptId: string) {
   } catch {
     // Nothing to remove.
   }
+}
+
+export function loadLocalRemoved(storage: Storage): RemovedProgress {
+  return parseRemoved(read(storage, REMOVED_KEY));
+}
+
+export function saveLocalRemoved(storage: Storage, removed: RemovedProgress) {
+  write(storage, REMOVED_KEY, removed);
 }
 
 export function loadLocalNotebook(storage: Storage): Notebook {
@@ -246,6 +265,20 @@ export function writingCloud(client: () => Promise<Supabase>, userId: string) {
     },
     saveProgress: (progress: WritingProgress) =>
       put(cloudProgressKey(progress.promptId), progress),
+    async removeProgress(promptId: string) {
+      const { error } = await (
+        await client()
+      )
+        .from("user_documents")
+        .delete()
+        .eq("user_id", userId)
+        .eq("key", cloudProgressKey(promptId));
+      fail(error);
+    },
+    async getRemoved(): Promise<RemovedProgress> {
+      return parseRemoved(await get(CLOUD_REMOVED));
+    },
+    saveRemoved: (removed: RemovedProgress) => put(CLOUD_REMOVED, removed),
     async getNotebook(): Promise<Notebook> {
       return parseNotebook(await get(CLOUD_NOTEBOOK));
     },
@@ -297,12 +330,13 @@ export async function syncWriting(
   cloud: WritingCloud,
 ): Promise<boolean> {
   const [
-    remote,
+    remoteAll,
     remoteNotebook,
     remoteSettings,
     remoteCustom,
     remoteChats,
     remoteLog,
+    remoteRemoved,
   ] = await Promise.all([
     cloud.listProgress(),
     cloud.getNotebook(),
@@ -310,11 +344,31 @@ export async function syncWriting(
     cloud.getCustom(),
     cloud.getChats(),
     cloud.getLog(),
+    cloud.getRemoved(),
   ]);
   let changed = false;
-  const local = listLocalProgress(storage);
-  const ids = new Set([...local, ...remote].map((p) => p.promptId));
   const uploads: Promise<void>[] = [];
+  // Removed progress (D224) stays removed on every device.
+  const localRemoved = loadLocalRemoved(storage);
+  const removed = mergeRemoved(localRemoved, remoteRemoved);
+  if (JSON.stringify(removed) !== JSON.stringify(localRemoved)) {
+    saveLocalRemoved(storage, removed);
+  }
+  if (JSON.stringify(removed) !== JSON.stringify(remoteRemoved)) {
+    uploads.push(cloud.saveRemoved(removed));
+  }
+  const local = listLocalProgress(storage).filter((p) => {
+    if (!isRemoved(p, removed)) return true;
+    removeLocalProgress(storage, p.promptId);
+    changed = true;
+    return false;
+  });
+  const remote = remoteAll.filter((p) => {
+    if (!isRemoved(p, removed)) return true;
+    uploads.push(cloud.removeProgress(p.promptId));
+    return false;
+  });
+  const ids = new Set([...local, ...remote].map((p) => p.promptId));
   for (const id of ids) {
     const mine = local.find((p) => p.promptId === id);
     const theirs = remote.find((p) => p.promptId === id);

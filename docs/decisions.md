@@ -4336,3 +4336,14 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **「學習進度」的移除**：自建教材（`p-`）的確認框多一行說明「移除只會刪除進度，教材會留著」，並連到「我的教材」去刪教材本身。官方教材也是 `p-`，所以文字寫「如果是你自己建立的教材」。
 - **為什麼兩個選項放同一個確認框**：破壞性操作的業界做法是在同一個地方說清楚後果、讓使用者選最小的那個（GitHub 刪 repo、Google Drive 移到垃圾桶 vs 永久刪除），而不是讓人在兩個頁面之間來回找。
 - **要改時**：`components/PracticeControls.tsx`、`components/MyPractices.tsx`；文字在翻譯檔 `organize.delete*`、`organize.progressRemove*`、`practices.removeKeepsMaterial`。寫作的對應功能見 D224。
+
+## D224 寫作有自己的學習進度頁，可以移除進度；頁首連結跟著聽力／寫作切換（2026-12-14，Joe 指定「聽力、寫作是不同系統，內容要分開」）
+
+- **問題**：頁首的「學習進度」「我的教材」「公開教材」在寫作區也連到聽力的頁面；寫作的進度沒有地方可以移除；刪除自訂題目時進度會留下。
+- **寫作學習進度** `/writing/progress`（`WritingProgressList`）：依「進行中、等待重新開始、已通過」分組，每個題目可以「移除…」，確認框說明會刪什麼、留什麼（題目本身、寫作日曆、錯誤本保留；學習分析的分數讀進度，會跟著拿掉，文字照實寫）。不需要登入，和寫作其他頁一樣先存在這台裝置。
+- **跨裝置不會長回來**：寫作進度同步是聯集合併，只刪本機和雲端的話，別台還有舊資料的裝置下次同步會再上傳。所以另外記「已移除」：`ll-writing-removed:v1`／雲端 `writing-removed`，題目 id → 移除時間，兩邊取較晚的時間合併（`lib/writing/removed.ts`）。同步時，`updatedAt` 不晚於移除時間的進度在兩邊都刪掉；之後重新開始的（`updatedAt` 較晚）保留。最多記 500 筆，超過丟最舊的。和聽力的 `synced` 清單（D15）是同一類問題，寫作用 tombstone（墓碑紀錄）是 CRDT 式同步刪除的常見做法。
+- **移除時一起清掉**：這個題目還沒送出的草稿（本機全部，雲端第 1、7、30 天），重新開始時是空白的。
+- **自訂題目的刪除**（`CustomPromptDelete`，取代 `window.confirm`）：「刪除題目…」打開確認框，和聽力 D223 一樣兩個選項：「只移除寫作進度」（有進度時才出現）、「刪除題目和進度」。
+- **頁首連結跟著區域**（`AreaNavLink`）：在 `/writing` 底下，「學習進度」連到 `/writing/progress`，「我的教材」換成「我的題目」連到 `/writing#custom-prompts`，「公開教材」（只有聽力教材）隱藏。「學習分析」本來就分成聽力和寫作兩區，不變。
+- **順手修正**：帳號頁 `/account` 的「寫作設定」表單需要寫作區的翻譯（`writing.formats`），但寫作翻譯只隨 `/writing` 的頁面送出（D120），帳號頁的那幾個欄位因此缺文字（伺服器 log 出現 `MISSING_MESSAGE: writing.formats`）。這一區改用 `AreaMessages area="writing"` 包起來；`e2e/writing-formats.spec.ts` 補上在帳號頁檢查欄位。
+- **要改時**：`lib/writing/removed.ts`、`lib/writing/store.ts` 的 `syncWriting`、`components/writing/WritingProvider.tsx` 的 `removeProgress`、`components/writing/WritingProgressList.tsx`、`components/writing/CustomPrompts.tsx`、`components/AreaNavLink.tsx`；文字在 `writingProgress`、`writingCustom.delete*`、`common.myPrompts`。

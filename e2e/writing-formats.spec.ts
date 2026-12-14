@@ -146,6 +146,12 @@ test("each day's way and the playback are set once and kept", async ({
   await expect(
     page.getByTestId("day-formats").getByLabel("第 2 天"),
   ).toHaveValue("cloze");
+  // The same form on the account page has its labels too (D224: it
+  // needed the writing messages there).
+  await page.goto("/account#writing-settings");
+  await expect(
+    page.getByTestId("day-formats").getByLabel("第 2 天"),
+  ).toHaveValue("cloze");
   const kept = page.getByTestId("playback-settings");
   await expect(kept.getByLabel("每句播放次數")).toHaveValue("2");
   await expect(kept.getByLabel("重播間隔")).toHaveValue("3");
