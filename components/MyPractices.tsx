@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
-import { titleLang } from "@/lib/practice-material";
+import { isCustomPracticeId, titleLang } from "@/lib/practice-material";
 import type { Progress, ProgressStatus } from "@/lib/progress";
 import type { ProgressStore } from "@/lib/storage/progress-store";
 import { Button } from "./Button";
@@ -159,6 +159,19 @@ export function MyPractices({ titles, store }: MyPracticesProps) {
                           <p className="text-supporting">
                             {t("removeConfirm", { title: titleOf(videoId) })}
                           </p>
+                          {/* Progress only; the material itself is deleted
+                              in My materials (D223). */}
+                          {isCustomPracticeId(videoId) && (
+                            <p className="text-supporting text-ink-muted">
+                              {t("removeKeepsMaterial")}{" "}
+                              <Link
+                                href="/materials"
+                                className={`tap ${linkClassName}`}
+                              >
+                                {t("toMaterials")}
+                              </Link>
+                            </p>
+                          )}
                           <div className="flex flex-wrap gap-3">
                             <Button
                               variant="danger"

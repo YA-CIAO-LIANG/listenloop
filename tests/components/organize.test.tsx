@@ -122,23 +122,73 @@ describe("PracticeControls", () => {
     expect(movePractice).toHaveBeenLastCalledWith("p1", null);
   });
 
-  it("deletes only after confirming", async () => {
+  const fakeProgress = () => ({
+    get: vi.fn(async () => null),
+    save: vi.fn(async () => undefined),
+    list: vi.fn(async () => []),
+    remove: vi.fn(async () => undefined),
+  });
+
+  it("deletes only after confirming, with the progress too (D223)", async () => {
     const deletePractice = ok();
+    const progressStore = fakeProgress();
     renderWithIntl(
       <PracticeControls
         practice={practice}
         collections={collections}
         movePractice={ok()}
         deletePractice={deletePractice}
+        progressStore={progressStore}
       />,
     );
-    await click("刪除練習…");
-    expect(screen.getByText(/要刪除「第一課」嗎/)).toBeTruthy();
+    await click("刪除教材…");
+    expect(screen.getByText(/要怎麼處理「第一課」/)).toBeTruthy();
     await click("取消");
     expect(deletePractice).not.toHaveBeenCalled();
-    await click("刪除練習…");
-    await click("永久刪除練習");
+    await click("刪除教材…");
+    await click("永久刪除教材和進度");
     expect(deletePractice).toHaveBeenCalledWith("p1");
+    expect(progressStore.remove).toHaveBeenCalledWith("p-p1");
+  });
+
+  it("keeps the progress when deleting the material fails", async () => {
+    const progressStore = fakeProgress();
+    renderWithIntl(
+      <PracticeControls
+        practice={practice}
+        collections={collections}
+        movePractice={ok()}
+        deletePractice={vi.fn(async () => ({
+          ok: false as const,
+          reason: "failed" as const,
+        }))}
+        progressStore={progressStore}
+      />,
+    );
+    await click("刪除教材…");
+    await click("永久刪除教材和進度");
+    expect(progressStore.remove).not.toHaveBeenCalled();
+  });
+
+  it("can remove only the progress and keep the material (D223)", async () => {
+    const deletePractice = ok();
+    const progressStore = fakeProgress();
+    renderWithIntl(
+      <PracticeControls
+        practice={practice}
+        collections={collections}
+        movePractice={ok()}
+        deletePractice={deletePractice}
+        progressStore={progressStore}
+      />,
+    );
+    await click("刪除教材…");
+    await click("只移除練習進度");
+    expect(progressStore.remove).toHaveBeenCalledWith("p-p1");
+    expect(deletePractice).not.toHaveBeenCalled();
+    expect(screen.getByRole("status").textContent).toContain(
+      "教材還在「我的教材」",
+    );
   });
 });
 
