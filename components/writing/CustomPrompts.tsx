@@ -22,7 +22,11 @@ import { Tag } from "../Tag";
 import { PromptTask } from "./PromptTask";
 import { WritingDay } from "./WritingDay";
 import { WritingOverview } from "./WritingOverview";
-import { useCustomPrompts, useWritingData } from "./WritingProvider";
+import {
+  useCustomPrompts,
+  useWritingData,
+  useWritingProgress,
+} from "./WritingProvider";
 
 /** A custom prompt's name: its title, or its kind and the day it began. */
 export function useCustomName() {
@@ -81,8 +85,6 @@ export function CustomPromptOverview({ id }: { id: string }) {
   const t = useTranslations("writingCustom");
   const prompt = useCustomWritingPrompt(id);
   const prompts = useCustomPrompts();
-  const { saveCustom } = useWritingData();
-  const router = useRouter();
   if (prompt === undefined) return null;
   if (prompt === null) return <NotHere />;
   const own = prompts?.find((p) => p.id === id);
@@ -98,22 +100,86 @@ export function CustomPromptOverview({ id }: { id: string }) {
       </header>
       <PromptTask prompt={prompt} />
       <WritingOverview promptId={prompt.id} />
-      {own && (
+      {own && <CustomPromptDelete prompt={own} />}
+    </>
+  );
+}
+
+/**
+ * Deleting one's own prompt (D224): only its writing progress (the
+ * prompt stays, to start again) or the prompt and its progress together.
+ */
+function CustomPromptDelete({ prompt }: { prompt: CustomPrompt }) {
+  const t = useTranslations("writingCustom");
+  const { saveCustom, removeProgress } = useWritingData();
+  const progress = useWritingProgress(prompt.id);
+  const router = useRouter();
+  const [confirming, setConfirming] = useState(false);
+  const [notice, setNotice] = useState(false);
+  return (
+    <div className="flex flex-col gap-3">
+      {!confirming && (
         <div>
           <Button
             variant="ghost"
             size="sm"
             onClick={() => {
-              if (!window.confirm(t("deleteConfirm"))) return;
-              saveCustom({ ...own, deleted: true });
-              router.push("/writing");
+              setConfirming(true);
+              setNotice(false);
             }}
           >
             {t("delete")}
           </Button>
         </div>
       )}
-    </>
+      {notice && (
+        <p role="status" className="text-supporting text-ink-muted">
+          {t("progressRemoved")}
+        </p>
+      )}
+      {confirming && (
+        <div className="space-y-3 rounded-base border border-error p-4">
+          <p className="text-supporting">{t("deleteConfirm")}</p>
+          <ul className="list-disc space-y-1 pl-5 text-supporting text-ink-muted">
+            {progress && <li>{t("deleteProgressOnlyHelp")}</li>}
+            <li>{t("deleteAllHelp")}</li>
+          </ul>
+          <div className="flex flex-wrap gap-3">
+            {progress && (
+              <Button
+                variant="secondary"
+                size="sm"
+                onClick={() => {
+                  removeProgress(prompt.id);
+                  setConfirming(false);
+                  setNotice(true);
+                }}
+              >
+                {t("deleteProgressOnly")}
+              </Button>
+            )}
+            <Button
+              variant="danger"
+              size="sm"
+              onClick={() => {
+                saveCustom({ ...prompt, deleted: true });
+                removeProgress(prompt.id);
+                router.push("/writing");
+              }}
+            >
+              {t("deleteAll")}
+            </Button>
+            <Button
+              variant="ghost"
+              size="sm"
+              onClick={() => setConfirming(false)}
+            >
+              {t("cancel")}
+            </Button>
+          </div>
+        </div>
+      )}
+    </div>
   );
 }
 

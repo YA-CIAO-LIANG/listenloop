@@ -10,6 +10,7 @@ import { UsageNoticeText } from "@/components/UsageNotice";
 import { BackgroundPicker } from "@/components/BackgroundPicker";
 import { clarityProjectId } from "@/lib/analytics-consent";
 import { HandsFreeSetting } from "@/components/HandsFreeSetting";
+import { AreaMessages } from "@/components/AreaMessages";
 import { WritingSettingsForm } from "@/components/writing/WritingSettingsForm";
 import { BillingSection } from "@/components/BillingSection";
 import { DeleteAccount } from "@/components/DeleteAccount";
@@ -89,7 +90,11 @@ export default async function AccountPage({
               {tWriting("settingsTitle")}
             </h2>
             <div className="mt-4">
-              <WritingSettingsForm />
+              {/* It reads the writing messages, sent only with writing's
+                  pages (D120): this section adds them here too. */}
+              <AreaMessages area="writing">
+                <WritingSettingsForm />
+              </AreaMessages>
             </div>
           </section>
           {/* Reminders need the push keys (D111); hidden until they're set. */}

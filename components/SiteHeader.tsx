@@ -7,6 +7,7 @@ import { Divider } from "./Divider";
 import { LanguageToggle } from "./LanguageToggle";
 import { RewardBadge } from "./RewardBadge";
 import { ThemeToggle } from "./ThemeToggle";
+import { AreaNavLink } from "./AreaNavLink";
 import { AreaTabs } from "./writing/AreaTabs";
 
 /**
@@ -49,12 +50,11 @@ export function SiteHeader({
             writing={t("writing")}
             label={t("practiceArea")}
           />
-          <Link
-            href="/practices"
+          <AreaNavLink
+            listening={{ href: "/practices", label: t("myPractices") }}
+            writing={{ href: "/writing/progress", label: t("myPractices") }}
             className="tap text-supporting text-ink-muted underline-offset-4 hover:text-ink hover:underline"
-          >
-            {t("myPractices")}
-          </Link>
+          />
           {showMaterials && (
             <Link
               href="/stats"
@@ -63,12 +63,11 @@ export function SiteHeader({
               {t("stats")}
             </Link>
           )}
-          <Link
-            href="/explore"
+          <AreaNavLink
+            listening={{ href: "/explore", label: t("explore") }}
+            writing={null}
             className="tap text-supporting text-ink-muted underline-offset-4 hover:text-ink hover:underline"
-          >
-            {t("explore")}
-          </Link>
+          />
           {showMaterials && (
             <Link
               href="/classroom"
@@ -78,12 +77,14 @@ export function SiteHeader({
             </Link>
           )}
           {showMaterials && (
-            <Link
-              href="/materials"
+            <AreaNavLink
+              listening={{ href: "/materials", label: t("materials") }}
+              writing={{
+                href: "/writing#custom-prompts",
+                label: t("myPrompts"),
+              }}
               className="tap text-supporting text-ink-muted underline-offset-4 hover:text-ink hover:underline"
-            >
-              {t("materials")}
-            </Link>
+            />
           )}
           {showAdmin && (
             <Link

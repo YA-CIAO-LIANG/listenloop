@@ -6,6 +6,7 @@
     "explore": "Shared",
     "mainNav": "Main",
     "materials": "My materials",
+    "myPrompts": "My prompts",
     "createPractice": "Create a practice",
     "admin": "Admin",
     "skipToContent": "Skip to main content",
@@ -4858,6 +4859,27 @@
     "bedtimeHint": "Write three sentences you learned today from memory.",
     "bedtimeStart": "Start the review"
   },
+  "writingProgress": {
+    "title": "Writing progress",
+    "intro": "Every writing prompt you've started and where you are, kept apart from listening progress. Remove a prompt you don't want to continue: its 7-day progress and scores are deleted (and leave your analytics); the prompt, the writing calendar, and the notebook keep their history.",
+    "loading": "Loading…",
+    "groups": {
+      "in-progress": "In progress",
+      "repeat": "Waiting to repeat",
+      "passed": "Passed"
+    },
+    "count": "{count}",
+    "week": "Week {week} · {done} days done",
+    "empty": "You haven't started any writing yet.",
+    "toLibrary": "Go to the writing prompts →",
+    "unknownPrompt": "(Deleted prompt)",
+    "remove": "Remove…",
+    "removeConfirm": "Remove your writing progress for “{title}”? Each day's essays, feedback, and scores are deleted for good and leave your analytics; the writing calendar and the notebook keep their history.",
+    "removeKeepsPrompt": "The prompt stays in My prompts, so you can start again. To delete the prompt too, open it and choose “Delete prompt…”.",
+    "removeButton": "Remove progress",
+    "cancel": "Cancel",
+    "removed": "Removed your writing progress for “{title}”."
+  },
   "writingStats": {
     "title": "Writing",
     "empty": "No writing yet. Pick a prompt under Writing to start Day 1.",
@@ -5006,8 +5028,8 @@
     "privateNote": "Only you can see it: the prompt and your essays stay on this device and in your account, never public.",
     "notHere": "This prompt isn’t on this device. Signed in, it syncs from your account; if it was deleted, it’s gone.",
     "toWriting": "Back to writing",
-    "delete": "Delete this prompt",
-    "deleteConfirm": "Delete this prompt? Your past results stay in your learning stats.",
+    "delete": "Delete prompt…",
+    "deleteConfirm": "What should happen to this prompt?",
     "metaTitle": "My prompt",
     "newTitle": "Write my own",
     "newIntro": "Your own topic, a diary, or free writing, in the same seven-day loop: write on Day 1, back-translate your own sentences on days 2–6, rewrite on Day 7.",
@@ -5033,7 +5055,13 @@
         "hint": "Anything you like; 50–400 words.",
         "task": "Write about anything you like, in your own words."
       }
-    }
+    },
+    "deleteProgressOnly": "Remove writing progress only",
+    "deleteProgressOnlyHelp": "Remove writing progress only: this prompt's 7-day essays, feedback, and scores are deleted; the prompt stays in My prompts, so you can start again.",
+    "deleteAll": "Delete prompt and progress",
+    "deleteAllHelp": "Delete prompt and progress: the prompt and your essays, feedback, and scores are deleted for good. The writing calendar and the notebook keep their history.",
+    "progressRemoved": "Writing progress removed. The prompt is still in My prompts.",
+    "cancel": "Cancel"
   },
   "writingChat": {
     "title": "Chat practice",
