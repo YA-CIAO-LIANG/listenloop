@@ -4347,3 +4347,11 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **頁首連結跟著區域**（`AreaNavLink`）：在 `/writing` 底下，「學習進度」連到 `/writing/progress`，「我的教材」換成「我的題目」連到 `/writing#custom-prompts`，「公開教材」（只有聽力教材）隱藏。「學習分析」本來就分成聽力和寫作兩區，不變。
 - **順手修正**：帳號頁 `/account` 的「寫作設定」表單需要寫作區的翻譯（`writing.formats`），但寫作翻譯只隨 `/writing` 的頁面送出（D120），帳號頁的那幾個欄位因此缺文字（伺服器 log 出現 `MISSING_MESSAGE: writing.formats`）。這一區改用 `AreaMessages area="writing"` 包起來；`e2e/writing-formats.spec.ts` 補上在帳號頁檢查欄位。
 - **要改時**：`lib/writing/removed.ts`、`lib/writing/store.ts` 的 `syncWriting`、`components/writing/WritingProvider.tsx` 的 `removeProgress`、`components/writing/WritingProgressList.tsx`、`components/writing/CustomPrompts.tsx`、`components/AreaNavLink.tsx`；文字在 `writingProgress`、`writingCustom.delete*`、`common.myPrompts`。
+
+## D225 頁首每個連結都到自己區域的頁面：寫作有「我的題目」頁、「題目庫」連結（2026-12-14，Joe 指定）
+
+- **問題**：D224 之後，寫作區的「我的題目」只跳到 `/writing` 頁中間的清單，看不到進度、也不能刪除；頁首沒有連到教材庫的入口。Joe 在正式站找不到刪除寫作的地方。
+- **「我的題目」頁** `/writing/mine`（`MyPromptsList`）：自訂寫作題目一個一行，顯示類型和「第 N 週・已完成 N 天」（沒開始的寫「還沒開始」），每個都有「刪除題目…」（同 D224 的兩個選項，刪完留在這一頁）。官方題目的進度在「學習進度」移除，頁面說明有寫。
+- **頁首新增教材庫連結**：聽力區「教材庫」→ `/#library`，寫作區「題目庫」→ `/writing#writing-library`。不用「官方教材」這個名字，因為管理員的頁首已經有「官方教材」（後台 `/admin/official`），同名會混淆，E2E 也會撞名。
+- **寫作區頁首對照**：教材庫→題目庫、學習進度→寫作學習進度、我的教材→我的題目（`/writing/mine`）、公開教材→不顯示；學習分析、班級不變。
+- **要改時**：`components/SiteHeader.tsx`、`components/AreaNavLink.tsx`、`components/writing/MyPromptsList.tsx`、`app/writing/mine/page.tsx`；文字在 `common.library`、`common.promptLibrary`、`writingCustom.mineIntro`、`writingCustom.notStarted`。
