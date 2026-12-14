@@ -5,9 +5,11 @@ import { renderWithIntl } from "../render";
 
 vi.mock("@/i18n/actions", () => ({ setLocale: vi.fn() }));
 // The language switch leaves a ?hl= address with the router (D167).
+let pathname = "/";
 vi.mock("next/navigation", async (original) => ({
   ...(await original<typeof import("next/navigation")>()),
   useRouter: () => ({ replace: vi.fn() }),
+  usePathname: () => pathname,
 }));
 
 const navLinks = () =>
@@ -20,6 +22,7 @@ describe("SiteHeader", () => {
       "ListenLoop",
       "聽力",
       "寫作",
+      "教材庫",
       "學習進度",
       "公開教材",
     ]);
@@ -40,6 +43,7 @@ describe("SiteHeader", () => {
       ["ListenLoop", "/"],
       ["聽力", "/"],
       ["寫作", "/writing"],
+      ["教材庫", "/#library"],
       ["學習進度", "/practices"],
       ["學習分析", "/stats"],
       ["公開教材", "/explore"],
@@ -47,6 +51,24 @@ describe("SiteHeader", () => {
       ["我的教材", "/materials"],
     ]);
     expect(screen.queryByRole("link", { name: /建立練習/ })).toBeNull();
+  });
+
+  it("goes to writing's own pages in the writing area (D224, D225)", () => {
+    pathname = "/writing/progress";
+    renderWithIntl(<SiteHeader showMaterials />);
+    pathname = "/";
+    expect(
+      [...navLinks()].map((a) => [a.textContent, a.getAttribute("href")]),
+    ).toEqual([
+      ["ListenLoop", "/"],
+      ["聽力", "/"],
+      ["寫作", "/writing"],
+      ["題目庫", "/writing#writing-library"],
+      ["學習進度", "/writing/progress"],
+      ["學習分析", "/stats"],
+      ["班級", "/classroom"],
+      ["我的題目", "/writing/mine"],
+    ]);
   });
 
   it("shows Create a practice to admins who can create", () => {

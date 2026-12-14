@@ -51,6 +51,14 @@ export function SiteHeader({
             label={t("practiceArea")}
           />
           <AreaNavLink
+            listening={{ href: "/#library", label: t("library") }}
+            writing={{
+              href: "/writing#writing-library",
+              label: t("promptLibrary"),
+            }}
+            className="tap text-supporting text-ink-muted underline-offset-4 hover:text-ink hover:underline"
+          />
+          <AreaNavLink
             listening={{ href: "/practices", label: t("myPractices") }}
             writing={{ href: "/writing/progress", label: t("myPractices") }}
             className="tap text-supporting text-ink-muted underline-offset-4 hover:text-ink hover:underline"
@@ -80,7 +88,7 @@ export function SiteHeader({
             <AreaNavLink
               listening={{ href: "/materials", label: t("materials") }}
               writing={{
-                href: "/writing#custom-prompts",
+                href: "/writing/mine",
                 label: t("myPrompts"),
               }}
               className="tap text-supporting text-ink-muted underline-offset-4 hover:text-ink hover:underline"

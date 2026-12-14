@@ -539,8 +539,13 @@ test("my own topic, saved without review: Day 2 uses my sentences (D196)", async
   await setToday(page, day(2));
   await page.goto(`${overview}/day/2`);
   await expect(page.getByText(/第 1／[3-6] 句/).first()).toBeAttached();
-  // Writing has its own progress page (D224), reached from the header.
+  // Writing has its own progress page (D224), reached from the header,
+  // and the header's library link goes to the writing prompts (D225).
   await page.goto("/writing");
+  await expect(page.getByRole("link", { name: "題目庫" })).toHaveAttribute(
+    "href",
+    "/writing#writing-library",
+  );
   await page.getByRole("link", { name: "學習進度" }).click();
   await expect(page).toHaveURL(/\/writing\/progress$/);
   await expect(
@@ -554,14 +559,15 @@ test("my own topic, saved without review: Day 2 uses my sentences (D196)", async
   await expect(page.getByText(/已移除寫作進度/)).toBeVisible();
   await page.goto("/writing/progress");
   await expect(page.getByText("還沒有開始的寫作。")).toBeVisible();
-  // Then the prompt itself, from My prompts on /writing.
-  await page.goto("/writing");
-  await page.getByRole("link", { name: /Heater email/ }).click();
+  // Then the prompt itself, from My prompts in the header (D225).
+  await page.getByRole("link", { name: "我的題目" }).click();
+  await expect(page).toHaveURL(/\/writing\/mine$/);
+  await expect(page.getByText(/還沒開始/)).toBeVisible();
   await page.getByRole("button", { name: "刪除題目…" }).click();
   await expect(
     page.getByRole("button", { name: "只移除寫作進度" }),
   ).toHaveCount(0);
   await page.getByRole("button", { name: "刪除題目和進度" }).click();
-  await expect(page).toHaveURL(/\/writing$/);
+  await expect(page).toHaveURL(/\/writing\/mine$/);
   await expect(page.getByRole("link", { name: /Heater email/ })).toHaveCount(0);
 });

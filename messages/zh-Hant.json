@@ -3,6 +3,8 @@
     "appName": "ListenLoop",
     "dayN": "第 {day} 天",
     "myPractices": "學習進度",
+    "library": "教材庫",
+    "promptLibrary": "題目庫",
     "explore": "公開教材",
     "mainNav": "主要導覽",
     "materials": "我的教材",
@@ -5059,7 +5061,9 @@
     "deleteAll": "刪除題目和進度",
     "deleteAllHelp": "刪除題目和進度：題目和你寫過的文章、回饋、成績都會刪除，無法復原。寫作日曆和錯誤本的紀錄會保留。",
     "progressRemoved": "已移除寫作進度，題目還在「我的題目」。",
-    "cancel": "取消"
+    "cancel": "取消",
+    "notStarted": "還沒開始",
+    "mineIntro": "你自己建立的寫作題目，只有你看得到。每個題目可以只移除寫作進度（題目留著，可以重新開始），或連題目一起刪除。官方題目的進度在「學習進度」移除。"
   },
   "writingChat": {
     "title": "聊天練習",

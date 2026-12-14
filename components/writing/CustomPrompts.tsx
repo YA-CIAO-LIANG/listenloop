@@ -109,7 +109,14 @@ export function CustomPromptOverview({ id }: { id: string }) {
  * Deleting one's own prompt (D224): only its writing progress (the
  * prompt stays, to start again) or the prompt and its progress together.
  */
-function CustomPromptDelete({ prompt }: { prompt: CustomPrompt }) {
+export function CustomPromptDelete({
+  prompt,
+  stay = false,
+}: {
+  prompt: CustomPrompt;
+  /** In a list (My prompts): stay on the page after deleting. */
+  stay?: boolean;
+}) {
   const t = useTranslations("writingCustom");
   const { saveCustom, removeProgress } = useWritingData();
   const progress = useWritingProgress(prompt.id);
@@ -164,7 +171,7 @@ function CustomPromptDelete({ prompt }: { prompt: CustomPrompt }) {
               onClick={() => {
                 saveCustom({ ...prompt, deleted: true });
                 removeProgress(prompt.id);
-                router.push("/writing");
+                if (!stay) router.push("/writing");
               }}
             >
               {t("deleteAll")}

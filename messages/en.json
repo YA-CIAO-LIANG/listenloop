@@ -3,6 +3,8 @@
     "appName": "ListenLoop",
     "dayN": "Day {day}",
     "myPractices": "Progress",
+    "library": "Library",
+    "promptLibrary": "Prompts",
     "explore": "Shared",
     "mainNav": "Main",
     "materials": "My materials",
@@ -5061,7 +5063,9 @@
     "deleteAll": "Delete prompt and progress",
     "deleteAllHelp": "Delete prompt and progress: the prompt and your essays, feedback, and scores are deleted for good. The writing calendar and the notebook keep their history.",
     "progressRemoved": "Writing progress removed. The prompt is still in My prompts.",
-    "cancel": "Cancel"
+    "cancel": "Cancel",
+    "notStarted": "Not started",
+    "mineIntro": "The writing prompts you made; only you can see them. For each, remove only its writing progress (the prompt stays, to start again) or delete the prompt too. Progress on official prompts is removed in My progress."
   },
   "writingChat": {
     "title": "Chat practice",
