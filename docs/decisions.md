@@ -4355,3 +4355,11 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **頁首新增教材庫連結**：聽力區「教材庫」→ `/#library`，寫作區「題目庫」→ `/writing#writing-library`。不用「官方教材」這個名字，因為管理員的頁首已經有「官方教材」（後台 `/admin/official`），同名會混淆，E2E 也會撞名。
 - **寫作區頁首對照**：教材庫→題目庫、學習進度→寫作學習進度、我的教材→我的題目（`/writing/mine`）、公開教材→不顯示；學習分析、班級不變。
 - **要改時**：`components/SiteHeader.tsx`、`components/AreaNavLink.tsx`、`components/writing/MyPromptsList.tsx`、`app/writing/mine/page.tsx`；文字在 `common.library`、`common.promptLibrary`、`writingCustom.mineIntro`、`writingCustom.notStarted`。
+
+## D238 手機鍵盤打開時，答案框不被底部按鈕列蓋住；QA 掃描跟著 E2E_PORT（2026-12-17，全站檢查代理人 D，接手 2026-12-03 的 #297）
+
+- **問題**：手機（`< 40rem`）的練習頁，主要按鈕固定在畫面底部並跟著鍵盤往上抬（D124）。瀏覽器把聚焦的輸入框捲進畫面時不會考慮固定的元素，所以聽寫的答案框剛好落在按鈕列下面，打字時看不到自己打的字（嚴重度 3）。
+- **做法**：有底部按鈕列的頁面（`html:has([data-practice-primary])`），手機寬度時 `html` 設 `scroll-padding-bottom: 6rem`（和 `PracticeActionsSpacer` 同高）。聚焦捲動、`scrollIntoView`、錨點跳轉都會遵守，不需要用 JavaScript 量鍵盤高度。對應 WCAG 2.2 的 2.4.11 Focus Not Obscured。
+- **QA 掃描的網址**：`qa/sweep.spec.ts` 原本寫死 `localhost:3200`，在別的 port 跑時整輪都是假的警報。改成預設用 `E2E_PORT`（沒設時仍是 3200），和 `playwright.config.ts` 一致。
+- **測試**：`e2e/practice-layout.spec.ts`「on a phone, the on-screen keyboard doesn't push the answer box under the bottom bar」：375×740 點答案框，再把畫面縮成 375×400 模擬鍵盤，檢查答案框完整在按鈕列上方、送出按鈕在畫面內。
+- **要改時**：`app/globals.css`、`components/PracticeActions.tsx`、`qa/sweep.spec.ts`。

@@ -37,6 +37,28 @@ test("on a phone, Submit and Next sit in the same bottom bar for every sentence"
   await expect(page.getByRole("contentinfo")).toBeInViewport();
 });
 
+test("on a phone, the on-screen keyboard doesn't push the answer box under the bottom bar", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 375, height: 740 });
+  await page.route(/youtube|ytimg/, (route) => route.abort());
+  await page.goto("/videos/sintel/day/1");
+  const input = page.getByRole("textbox");
+  await input.click();
+  // The keyboard opens: the visible area shrinks to about half the screen
+  // and the browser scrolls the focused box into view.
+  await page.setViewportSize({ width: 375, height: 400 });
+  await page.keyboard.type("hi");
+  const bar = page.locator("[data-practice-primary]");
+  await expect(async () => {
+    const box = (await input.boundingBox())!;
+    const top = (await bar.boundingBox())!.y;
+    expect(box.y).toBeGreaterThanOrEqual(0);
+    expect(box.y + box.height).toBeLessThanOrEqual(top);
+  }).toPass();
+  await expect(page.getByRole("button", { name: "送出" })).toBeInViewport();
+});
+
 test("on a laptop, the main button is on the right, below the answer, and doesn't move", async ({
   page,
 }) => {
