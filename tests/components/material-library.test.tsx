@@ -166,6 +166,27 @@ describe("MaterialLibraryView", () => {
     ).toBeNull();
   });
 
+  it("counts each chip within the other groups' filters (D227)", () => {
+    show({ levels: ["beginner"] });
+    const sidebar = screen.getByRole("complementary", { name: "篩選" });
+    const group = (name: string) =>
+      within(sidebar).getByRole("group", { name });
+    // The only TOEIC material is intermediate: choosing it would find none.
+    expect(
+      within(group("考試英文")).getByRole("button", { name: /多益 TOEIC/ })
+        .textContent,
+    ).toContain("（0）");
+    // A group's own choice doesn't narrow its chips ("any of").
+    expect(
+      within(group("程度")).getByRole("button", { name: /中級/ }).textContent,
+    ).toContain("（2）");
+    expect(
+      within(group("我今天有幾分鐘")).getByRole("button", {
+        name: /^30 分鐘內/,
+      }).textContent,
+    ).toContain("（1）");
+  });
+
   it("puts exams first (D215), then the minutes I have, level, and category (D127)", () => {
     show();
     const sidebar = screen.getByRole("complementary", { name: "篩選" });

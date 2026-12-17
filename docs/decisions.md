@@ -4363,6 +4363,13 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **只收沒有歧義的寫法**：`Mrs.`、`Dr.` 不展開（`Dr.` 也可能是 Drive）。前面沒有數字的 `point five` 不當成小數，因為 "at this point one…" 會被誤讀（列為嚴重度 1，不處理）。
 - **要改時看**：`lib/scoring/normalize.ts`；測試 `tests/scoring/normalize.test.ts`、`tests/scoring/word-diff.test.ts`。
 
+## D227 教材庫篩選的數字跟著其他篩選變（2026-12-17，全站檢查代理人 A）
+
+- **問題**：教材庫每個篩選選項後面的數字，原本是整個教材庫裡有這個值的份數，不管其他篩選。做完程度測驗後首頁會自動套用「初級」，這時點「多益 TOEIC（1）」卻得到「0 份教材」：數字說有一份，選了卻是空的（Nielsen 嚴重度 2，系統狀態不一致、走進死路）。
+- **做法**：每個選項的數字 =「其他組的篩選（含搜尋文字）都套用後，再加上這個選項」會剩幾份。同一組自己的選擇不算進去，因為同一組多選是「任一個」（例如已選初級時，「中級」仍顯示加選後會多幾份）。分類的數字同時不看情境（情境跟著分類）。長度沒有數字，不變。
+- **為什麼**：這是電商與圖書館目錄常見的「分面搜尋」（faceted search，例如 Amazon、Algolia 的 disjunctive faceting）做法：數字代表「選了會看到幾份」，使用者在點之前就知道會不會落空。分類的排序（最常見的 6 個先顯示，D127）仍用整個教材庫的份數，避免選了別的篩選後分類位置跳動。
+- **要改時看**：`components/MaterialLibrary.tsx` 的 `LibraryFilters`（`countWithout`）；測試 `tests/components/material-library.test.tsx`「counts each chip within the other groups' filters」。
+
 ## D234 登出時清掉寫作的所有個人資料，登出前送出的同步不會把資料寫回來（2026-12-17，全站檢查代理人 C；接手 2026-12-03 的 #295）
 
 - **問題**（Nielsen 嚴重度 4，跨帳號資料外洩）：登出（`clearPersonalData`，D138）只清掉聽力的資料與寫作的作文、草稿、筆記本，沒清掉寫作設定、自訂題目（日記）、聊天、寫作日曆紀錄（`ll-writing-settings:v1`、`ll-writing-custom:v1`、`ll-writing-chats:v1`、`ll-writing-log:v1`）。登出也移除了 `ll-account:v1`，`WritingProvider` 認不出這些資料是誰的，同一台電腦換人登入後，下一個人會看到前一個人的日記和聊天，寫作同步還會把它們合併上傳到新帳號。
