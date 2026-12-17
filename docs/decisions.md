@@ -4355,3 +4355,23 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **頁首新增教材庫連結**：聽力區「教材庫」→ `/#library`，寫作區「題目庫」→ `/writing#writing-library`。不用「官方教材」這個名字，因為管理員的頁首已經有「官方教材」（後台 `/admin/official`），同名會混淆，E2E 也會撞名。
 - **寫作區頁首對照**：教材庫→題目庫、學習進度→寫作學習進度、我的教材→我的題目（`/writing/mine`）、公開教材→不顯示；學習分析、班級不變。
 - **要改時**：`components/SiteHeader.tsx`、`components/AreaNavLink.tsx`、`components/writing/MyPromptsList.tsx`、`app/writing/mine/page.tsx`；文字在 `common.library`、`common.promptLibrary`、`writingCustom.mineIntro`、`writingCustom.notStarted`。
+
+## D245 影片跟讀教材的做法：手寫內容放 repo 內建影片，時間點直接用官方字幕（2026-12-17，教材擴充代理人 F）
+
+- **兩種現有做法**：repo 內建影片（`data/videos/*.json`，Sintel、Tears of Steel：中文、單字、文法手寫，不呼叫 AI）與資料庫的 YouTube 官方教材（D118：由語言模型產生每句的講解 v2，存成官方草稿）。
+- **決定**：這次新增的影片一律用 **repo 內建影片**。理由：
+  - 內容是 Claude 直接手寫（任務規定不呼叫付費 AI），和 CLAUDE.md「內建內容庫：中文翻譯、單字、文法手寫」的規則一致；資料庫官方教材的講解格式（每句 IPA、搭配、意群、連音）是為 AI 產生設計的，手寫的份量和品質都難以維持；
+  - 走 PR 審查、build 驗證（授權、`excerptOf`、正式影片至少 1 分鐘）與測試，不需要寫入正式資料庫。
+  - 資料庫裡既有的 Blender 草稿（D118）沿用原本的做法，檢查後在資料庫發布（見 D246）。
+- **時間點**：用官方字幕檔的時間，不用猜、不用點按模式。先確認 YouTube 上的版本和字幕檔是同一個剪輯：YouTube 片長（秒）和字幕最後一句的結束時間吻合（相差不超過片尾畫面的長度），且上傳者是權利人的官方頻道。對不上的影片不做成正式影片，列給 Joe（`docs/video-candidates.md`）。
+  - 原本的流程要 Joe 用 `/videos/<id>/timing` 點按校正（`docs/content-workflow.md` 第 5 步）；官方字幕的時間本來就是對著同一支影片做的，點按只會更不準，所以這一步改成「只有沒有官方字幕時才需要」。
+- **句子**：字幕切成一行一行的，依句尾標點（. ? !）合併成一句；中間停頓超過 2 秒照規則拆開（`MAX_MERGE_GAP`）。只有音效或音樂說明的字幕（例如 `[music]`）略過。都記在每支影片的 `attribution.changes`。
+- **要改時**：`docs/content-workflow.md`、`docs/video-candidates.md`、`docs/content-sources.md` 的「影片教材」。
+
+## D246 Blender 開放電影：Tears of Steel 4 支上架、Elephants Dream 3 份資料庫教材發布（2026-12-17，教材擴充代理人 F）
+
+- **Tears of Steel**（Part 1～3＋完整對白版，2026-10-30 合併的草稿）：句子與時間點都取自官方 `TOS-en.srt`；YouTube 官方上傳（`R6MlUcmOul8`，Blender 頻道 `UCSMOQeBJ2RAnuFungnQOxLg`）片長 734 秒＝12:14，和官方影片相同（2026-12-17 再確認，可嵌入）。依 D245 直接用官方時間，拿掉 `draft`。
+- **Elephants Dream（1）（2）（3）**（資料庫官方草稿，D118）：字幕取自 Wikimedia Commons，片長和 YouTube 官方上傳相同（654 秒）。發布前用 `officialProblems` 檢查沒有問題，並人工修正翻譯：「你這個病男人！」→「你有病！」（_you're a sick man_ 是「你有病、你瘋了」）、「答我！」→「回答我！」、「可能會很容易喪命」→「很可能會送命」，刪掉刪節號後多餘的空格、單一的「…」改成「……」。發布用和後台相同的欄位（`officialColumns("published")`），並寫進管理稽核（`practice.official-state`）。
+  - 後台發布時會預先產生單字測驗的發音（D136，呼叫聲音 API）；這次直接寫資料庫，沒有預先產生，第一次有人做單字測驗時才產生（和預先產生失敗時一樣）。
+- **Sprite Fright（2）沒有發布**：台詞有 _What the bloody hell_、_It's like a gnome shagged a mushroom_（性暗示的英式俚語），不適合以學生為主的教材庫，和 D118 排除開頭片段的理由相同。草稿保留，由 Joe 決定（例如略過這兩句後再發布）。
+- **要改時**：`data/videos/tears-of-steel-*.json`；資料庫教材在 `/admin/official`。
