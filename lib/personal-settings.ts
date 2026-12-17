@@ -52,6 +52,21 @@ const PERSONAL_DATA_PREFIXES = [
   "ll-writing-draft:v1:",
   "ll-writing-notebook:v1",
 ];
+/**
+ * WritingLoop's settings, own prompts (diaries), chats, calendar log
+ * (D196–D201), and removed progress (D224): lib/writing/store.ts
+ * WRITING_DOCUMENT_KEYS. They must go at sign-out: the next account's sync
+ * would otherwise merge them into its cloud (sign-out removes
+ * ll-account:v1, so WritingProvider can't tell whose they were) — the
+ * removed list would even delete the next account's own progress.
+ */
+const PERSONAL_WRITING_KEYS = [
+  "ll-writing-settings:v1",
+  "ll-writing-custom:v1",
+  "ll-writing-chats:v1",
+  "ll-writing-log:v1",
+  "ll-writing-removed:v1",
+];
 
 export const SETTINGS_DOCUMENT = "settings";
 
@@ -96,8 +111,17 @@ export function applySettings(storage: Storage, settings: SettingsDocument) {
   storage.setItem(SETTINGS_AT_KEY, String(settings.at));
 }
 
+/**
+ * Counts clearPersonalData calls in this page. A sync that started before
+ * a sign-out compares it when its requests come back and then writes
+ * nothing here, so the signed-out account's data doesn't return.
+ */
+let clearedTimes = 0;
+export const personalDataClears = () => clearedTimes;
+
 /** Removes everything personal from this device (signing out, D138). */
 export function clearPersonalData(storage: Storage) {
+  clearedTimes += 1;
   const keys: string[] = [];
   for (let i = 0; i < storage.length; i++) {
     const key = storage.key(i);
@@ -105,6 +129,7 @@ export function clearPersonalData(storage: Storage) {
       key &&
       ((PERSONAL_SETTING_KEYS as readonly string[]).includes(key) ||
         PERSONAL_DATA_KEYS.includes(key) ||
+        PERSONAL_WRITING_KEYS.includes(key) ||
         PERSONAL_DATA_PREFIXES.some((prefix) => key.startsWith(prefix)))
     ) {
       keys.push(key);

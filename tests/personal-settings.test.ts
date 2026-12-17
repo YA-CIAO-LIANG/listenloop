@@ -10,6 +10,16 @@ import {
   SETTINGS_AT_KEY,
 } from "@/lib/personal-settings";
 import { ACCOUNT_KEY } from "@/lib/sync/sync";
+import {
+  isWritingStorageKey,
+  WRITING_DOCUMENT_KEYS,
+} from "@/lib/writing/store";
+import { REMOVED_KEY } from "@/lib/writing/removed";
+import { SETTINGS_KEY as WRITING_SETTINGS_KEY } from "@/lib/writing/settings";
+import { CUSTOM_KEY } from "@/lib/writing/custom";
+import { CHATS_KEY } from "@/lib/writing/chat/history";
+import { LOG_KEY } from "@/lib/writing/log";
+import { NOTEBOOK_KEY } from "@/lib/writing/notebook";
 
 /** Personal settings belong to an account (D138). */
 function memoryStorage(entries: Record<string, string> = {}): Storage {
@@ -46,6 +56,33 @@ describe("personal settings (D138)", () => {
     expect(
       Array.from({ length: storage.length }, (_, i) => storage.key(i)),
     ).toEqual(["ll-device:v1", "ll-gen-speed:v1"]);
+  });
+
+  it("clears every writing key, so no diary or chat reaches the next account", () => {
+    // Sign-out removes ll-account:v1, so WritingProvider can't tell whose
+    // writing is left: all of it must go here (D138, D196–D201).
+    const keys = [
+      "ll-writing:v1:p1",
+      "ll-writing-draft:v1:p1:1",
+      NOTEBOOK_KEY,
+      WRITING_SETTINGS_KEY,
+      CUSTOM_KEY,
+      CHATS_KEY,
+      LOG_KEY,
+      // Removed progress (D224): another account's list would delete the
+      // next account's own progress at its first sync.
+      REMOVED_KEY,
+      // Any key added later is checked too.
+      ...WRITING_DOCUMENT_KEYS,
+    ];
+    for (const key of keys) expect(isWritingStorageKey(key)).toBe(true);
+    const storage = memoryStorage(
+      Object.fromEntries([...keys, "ll-device:v1"].map((k) => [k, "{}"])),
+    );
+    clearPersonalData(storage);
+    expect(
+      Array.from({ length: storage.length }, (_, i) => storage.key(i)),
+    ).toEqual(["ll-device:v1"]);
   });
 
   it("reads, checks, and applies the account's copy exactly", () => {
