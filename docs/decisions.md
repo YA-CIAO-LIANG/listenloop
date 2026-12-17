@@ -4355,3 +4355,12 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **頁首新增教材庫連結**：聽力區「教材庫」→ `/#library`，寫作區「題目庫」→ `/writing#writing-library`。不用「官方教材」這個名字，因為管理員的頁首已經有「官方教材」（後台 `/admin/official`），同名會混淆，E2E 也會撞名。
 - **寫作區頁首對照**：教材庫→題目庫、學習進度→寫作學習進度、我的教材→我的題目（`/writing/mine`）、公開教材→不顯示；學習分析、班級不變。
 - **要改時**：`components/SiteHeader.tsx`、`components/AreaNavLink.tsx`、`components/writing/MyPromptsList.tsx`、`app/writing/mine/page.tsx`；文字在 `common.library`、`common.promptLibrary`、`writingCustom.mineIntro`、`writingCustom.notStarted`。
+
+## D242 內容校對的後續：查證後修正英文、同步時連分類一起更新（2026-12-17，代理人 E）
+
+- **查證**：上一輪校對（PR #292）回報但沒改的項目，對照 NPS〈Old Faithful Geyser〉與 NASA〈Moon Facts〉原文：
+  - 老忠實泉：NPS 寫周圍建築退後約 0.2 公里（聯邦法律規定），但老忠實旅館東翼與 Old Faithful Lodge 例外 → "all kept" 改成 "most buildings … are kept"；高度 30～55 公尺 → "more than fifty meters" 改成 "as high as fifty-five meters"。
+  - 月球：夜間 -173°C，原句「約零下 170 度」正確；自轉和公轉相同的是 rate（週期）→ "speed" 改成 "rate"。每年遠離 3.8 公分維持（月球雷射測距的公認數值；Moon Facts 頁寫約 1 英吋）。
+  - 二手書交換：第 2 句「今年」和第 9 句「去年也辦」矛盾 → "So once again this year"。
+- **同步時連分類一起更新**：D215 把 3 份學測風格聽力在檔案裡改成高中英聽（`hs-listening`），但 `SYNC=1` 只更新內容，正式站那 3 份仍是 `gsat`，在「考試英文 → 高中英聽」篩選裡找不到。`scripts/official-written.record.ts` 的同步現在也更新 `category`、`scenario`、`level`、`exam`、`exam_target`（以檔案為準）。同步前用唯讀比對確認其他 60 份的分類和檔案一致，只有這 3 份不同。
+- **要改時**：同步邏輯在 `scripts/official-written.record.ts` 的 `SYNC` 區塊。
