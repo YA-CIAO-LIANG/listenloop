@@ -397,8 +397,8 @@
       }
     },
     {
-      "en": "The water can shoot more than fifty meters into the sky.",
-      "zh": "水柱可以衝上 50 多公尺的高空。",
+      "en": "The water can shoot as high as fifty-five meters into the sky.",
+      "zh": "水柱最高可以衝上 55 公尺的高空。",
       "speaker": null,
       "notes": {
         "v": 2,
@@ -421,17 +421,17 @@
             ]
           },
           {
-            "term": "more than",
-            "inSentence": "more than fifty meters",
+            "term": "as high as",
+            "inSentence": "as high as",
             "kind": "phrase",
             "pos": "phr.",
-            "zh": "超過；多於",
-            "ipa": "/mɔr ðæn/",
-            "collocations": ["more than half"],
+            "zh": "高達…；最高可到…",
+            "ipa": "/æz haɪ æz/",
+            "collocations": ["as high as 30%", "as much as"],
             "examples": [
               {
-                "en": "More than half of the students passed.",
-                "zh": "超過一半的學生及格了。"
+                "en": "Prices can go as high as ten dollars.",
+                "zh": "價格最高可能到 10 美元。"
               }
             ]
           }
@@ -534,8 +534,8 @@
       }
     },
     {
-      "en": "Today, the buildings around it are all kept about two hundred meters away, as required by federal law.",
-      "zh": "如今，周圍的建築物都依照聯邦法律的規定，和它保持大約 200 公尺的距離。",
+      "en": "Today, most buildings around it are kept about two hundred meters away, as required by federal law.",
+      "zh": "如今，周圍大部分的建築物都依照聯邦法律的規定，和它保持大約 200 公尺的距離。",
       "speaker": null,
       "notes": {
         "v": 2,
@@ -576,7 +576,7 @@
         "grammar": [
           {
             "point": "passive with keep",
-            "quote": "are all kept about two hundred meters away",
+            "quote": "are kept about two hundred meters away",
             "explanation": "keep + 受詞 + 補語的被動式：建築物被保持在一定距離外。",
             "examples": [
               {
@@ -584,17 +584,17 @@
                 "zh": "門在晚上都保持上鎖。"
               }
             ],
-            "pitfall": "all 放在 be 動詞後面：are all kept，不要寫成 all are kept 後再加主詞。"
+            "pitfall": "被動式要有 be 動詞：are kept，不要只寫 kept。"
           }
         ],
         "chunks": [
           {
-            "text": "Today, the buildings around it",
+            "text": "Today, most buildings around it",
             "role": "main",
-            "zh": "如今，周圍的建築物"
+            "zh": "如今，周圍大部分的建築物"
           },
           {
-            "text": "are all kept about two hundred meters away,",
+            "text": "are kept about two hundred meters away,",
             "role": "main",
             "zh": "都保持大約 200 公尺的距離"
           },
