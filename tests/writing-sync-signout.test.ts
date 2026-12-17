@@ -1,6 +1,7 @@
 import { describe, expect, it, vi } from "vitest";
 import { clearPersonalData, personalDataClears } from "@/lib/personal-settings";
 import { CUSTOM_KEY } from "@/lib/writing/custom";
+import { REMOVED_KEY } from "@/lib/writing/removed";
 import { DEFAULT_WRITING_SETTINGS } from "@/lib/writing/settings";
 import {
   emptyNotebook,
@@ -44,7 +45,11 @@ function slowCloud() {
     getCustom: () => later([diary]),
     getChats: () => later([]),
     getLog: () => later({ entries: {} }),
+    // Removed progress (D224): the account's list comes down too.
+    getRemoved: () => later({ "gept-letter-1": "2026-10-31T10:00:00.000Z" }),
     saveProgress: saves,
+    saveRemoved: saves,
+    removeProgress: saves,
     saveNotebook: saves,
     saveSettings: saves,
     saveCustom: saves,
@@ -62,6 +67,7 @@ describe("writing sync and signing out (D138)", () => {
     release();
     await sync;
     expect(storage.getItem(CUSTOM_KEY)).toContain("Secret diary");
+    expect(storage.getItem(REMOVED_KEY)).toContain("gept-letter-1");
   });
 
   it("writes nothing here when signed out while its requests were out", async () => {
@@ -77,6 +83,7 @@ describe("writing sync and signing out (D138)", () => {
     release();
     expect(await sync).toBe(false);
     expect(storage.getItem(CUSTOM_KEY)).toBeNull();
+    expect(storage.getItem(REMOVED_KEY)).toBeNull();
     expect(saves).not.toHaveBeenCalled();
   });
 });

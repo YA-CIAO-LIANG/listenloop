@@ -10,7 +10,11 @@ import {
   SETTINGS_AT_KEY,
 } from "@/lib/personal-settings";
 import { ACCOUNT_KEY } from "@/lib/sync/sync";
-import { isWritingStorageKey } from "@/lib/writing/store";
+import {
+  isWritingStorageKey,
+  WRITING_DOCUMENT_KEYS,
+} from "@/lib/writing/store";
+import { REMOVED_KEY } from "@/lib/writing/removed";
 import { SETTINGS_KEY as WRITING_SETTINGS_KEY } from "@/lib/writing/settings";
 import { CUSTOM_KEY } from "@/lib/writing/custom";
 import { CHATS_KEY } from "@/lib/writing/chat/history";
@@ -65,6 +69,11 @@ describe("personal settings (D138)", () => {
       CUSTOM_KEY,
       CHATS_KEY,
       LOG_KEY,
+      // Removed progress (D224): another account's list would delete the
+      // next account's own progress at its first sync.
+      REMOVED_KEY,
+      // Any key added later is checked too.
+      ...WRITING_DOCUMENT_KEYS,
     ];
     for (const key of keys) expect(isWritingStorageKey(key)).toBe(true);
     const storage = memoryStorage(

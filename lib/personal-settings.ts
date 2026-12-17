@@ -53,17 +53,19 @@ const PERSONAL_DATA_PREFIXES = [
   "ll-writing-notebook:v1",
 ];
 /**
- * WritingLoop's settings, own prompts (diaries), chats, and calendar log
- * (D196–D201): lib/writing/store.ts isWritingStorageKey. They must go at
- * sign-out: the next account's sync would otherwise merge them into its
- * cloud (sign-out removes ll-account:v1, so WritingProvider can't tell
- * whose they were).
+ * WritingLoop's settings, own prompts (diaries), chats, calendar log
+ * (D196–D201), and removed progress (D224): lib/writing/store.ts
+ * WRITING_DOCUMENT_KEYS. They must go at sign-out: the next account's sync
+ * would otherwise merge them into its cloud (sign-out removes
+ * ll-account:v1, so WritingProvider can't tell whose they were) — the
+ * removed list would even delete the next account's own progress.
  */
 const PERSONAL_WRITING_KEYS = [
   "ll-writing-settings:v1",
   "ll-writing-custom:v1",
   "ll-writing-chats:v1",
   "ll-writing-log:v1",
+  "ll-writing-removed:v1",
 ];
 
 export const SETTINGS_DOCUMENT = "settings";

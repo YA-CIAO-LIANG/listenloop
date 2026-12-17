@@ -84,16 +84,25 @@ const NOT_PROGRESS = new Set([
   CLOUD_REMOVED,
 ]);
 
+/**
+ * WritingLoop's single-document keys in this browser. Every one is the
+ * account's: lib/personal-settings.ts clears them at sign-out (a test
+ * checks each one here is cleared, so a new key can't be forgotten).
+ */
+export const WRITING_DOCUMENT_KEYS: readonly string[] = [
+  NOTEBOOK_KEY,
+  SETTINGS_KEY,
+  CUSTOM_KEY,
+  CHATS_KEY,
+  LOG_KEY,
+  REMOVED_KEY,
+];
+
 /** Every writing key in this browser, for clearing after sign-out (D138). */
 export const isWritingStorageKey = (key: string) =>
   key.startsWith(WRITING_KEY_PREFIX) ||
   key.startsWith(DRAFT_KEY_PREFIX) ||
-  key === NOTEBOOK_KEY ||
-  key === SETTINGS_KEY ||
-  key === CUSTOM_KEY ||
-  key === CHATS_KEY ||
-  key === LOG_KEY ||
-  key === REMOVED_KEY;
+  WRITING_DOCUMENT_KEYS.includes(key);
 
 function read(storage: Storage, key: string): unknown {
   try {
