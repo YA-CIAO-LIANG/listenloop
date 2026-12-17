@@ -85,6 +85,17 @@
 
 2026-11-25 新增的 22 份寫作題目（多益 3、國中程度 3、托福 1、雅思 Task 1 與 Task 2 各 1、全民英檢 1、學測 2、日記 5、生活寫作 5）全部是 ListenLoop 原創，只模仿考試的題型格式；範文與翻譯也是原創。
 
+## 影片教材（YouTube 嵌入播放，D245～D247）
+
+只用 YouTube 官方上傳嵌入播放，不下載影片或音檔。句子與時間點取自官方字幕檔，YouTube 片長和字幕對得上才上架。
+
+| 教材                                                                       | 片段                                            | 來源（YouTube）                                                               | 授權依據                                                                                | 字幕來源                                                                                                                         | 狀態                                        |
+| -------------------------------------------------------------------------- | ----------------------------------------------- | ----------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
+| Sintel（`sintel`）                                                         | 1:47–3:52                                       | [eRsGyueVLvQ](https://www.youtube.com/watch?v=eRsGyueVLvQ)（Blender）         | CC BY 3.0，[durian.blender.org/sharing](https://durian.blender.org/sharing/)            | 官方 [sintel_en.srt](https://durian.blender.org/wp-content/content/subtitles/sintel_en.srt)                                      | 已上架                                      |
+| Tears of Steel · Part 1～3、完整對白版（`tears-of-steel-1`～`3`、`-full`） | 0:23–2:18、3:11–5:28、5:39–9:27；完整 0:23–9:27 | [R6MlUcmOul8](https://www.youtube.com/watch?v=R6MlUcmOul8)（Blender）         | CC BY 3.0，[mango.blender.org/sharing](https://mango.blender.org/sharing/)              | 官方 [TOS-en.srt](https://download.blender.org/demo/movies/ToS/subtitles/TOS-en.srt)                                             | 已上架（D246）                              |
+| Elephants Dream（1）（2）（3）（資料庫官方教材）                           | 0:15–3:14、4:26–6:20、6:40–9:00                 | [TLkA0RELQ1g](https://www.youtube.com/watch?v=TLkA0RELQ1g)（Blender）         | CC BY 2.5，[orange.blender.org](https://orange.blender.org/)                            | [Wikimedia Commons 字幕](https://commons.wikimedia.org/wiki/TimedText:Elephants_Dream.ogv.en.srt)（CC BY-SA 4.0）                | 已發布（D246）                              |
+| Sprite Fright（2）（資料庫官方草稿）                                       | 2:36–4:09                                       | [\_cMxraX_5RE](https://www.youtube.com/watch?v=_cMxraX_5RE)（Blender Studio） | CC BY，[studio.blender.org](https://studio.blender.org/films/sprite-fright/pages/about) | [Wikimedia Commons 字幕](https://commons.wikimedia.org/wiki/TimedText:Sprite_Fright_-_Blender_Open_Movie-full_movie.webm.en.srt) | 草稿：粗話與性暗示俚語，等 Joe 決定（D246） |
+
 ## 台灣考試試題（學測、分科測驗、國中會考）的查證
 
 - 著作權法第 9 條第 1 項第 5 款：「依法令舉行之各類考試試題及其備用試題」不得為著作權之標的。學測、分科測驗（大學入學考試中心依大學法及大學多元入學方案辦理）、國中教育會考（依國民教育法及高級中等教育法相關規定辦理）屬於依法令舉行的考試，試題本身原則上不受著作權保護。
