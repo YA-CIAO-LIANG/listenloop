@@ -4372,3 +4372,11 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **競態**：登出前已經送出的寫作同步，回應在登出之後才回來時整批丟掉。`clearPersonalData` 每執行一次就把計數加 1（`personalDataClears()`），`syncWriting` 的 `stillCurrent` 在請求回來時比對，值變了本機和雲端都不寫。這是處理過期非同步結果的常見做法（generation counter，和 AbortController 同一個概念）。
 - **測試**：`tests/personal-settings.test.ts`、`tests/writing-sync-signout.test.ts`；E2E `e2e/account-switch.spec.ts`（登出後除了篩選以外沒有任何 `ll-writing*`；換人登入後 `/writing`、`/writing/progress`、`/writing/mine` 都看不到前一個人的日記）。
 - **要改時看**：`lib/personal-settings.ts`、`lib/writing/store.ts`、`components/writing/WritingProvider.tsx`。
+
+## D238 手機鍵盤打開時，答案框不被底部按鈕列蓋住；QA 掃描跟著 E2E_PORT（2026-12-17，全站檢查代理人 D，接手 2026-12-03 的 #297）
+
+- **問題**：手機（`< 40rem`）的練習頁，主要按鈕固定在畫面底部並跟著鍵盤往上抬（D124）。瀏覽器把聚焦的輸入框捲進畫面時不會考慮固定的元素，所以聽寫的答案框剛好落在按鈕列下面，打字時看不到自己打的字（嚴重度 3）。
+- **做法**：有底部按鈕列的頁面（`html:has([data-practice-primary])`），手機寬度時 `html` 設 `scroll-padding-bottom: 6rem`（和 `PracticeActionsSpacer` 同高）。聚焦捲動、`scrollIntoView`、錨點跳轉都會遵守，不需要用 JavaScript 量鍵盤高度。對應 WCAG 2.2 的 2.4.11 Focus Not Obscured。
+- **QA 掃描的網址**：`qa/sweep.spec.ts` 原本寫死 `localhost:3200`，在別的 port 跑時整輪都是假的警報。改成預設用 `E2E_PORT`（沒設時仍是 3200），和 `playwright.config.ts` 一致。
+- **測試**：`e2e/practice-layout.spec.ts`「on a phone, the on-screen keyboard doesn't push the answer box under the bottom bar」：375×740 點答案框，再把畫面縮成 375×400 模擬鍵盤，檢查答案框完整在按鈕列上方、送出按鈕在畫面內。
+- **要改時**：`app/globals.css`、`components/PracticeActions.tsx`、`qa/sweep.spec.ts`。
