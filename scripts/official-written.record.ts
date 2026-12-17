@@ -196,6 +196,13 @@ it(
           .update({
             title_zh: m.titleZh,
             subtitle: m.subtitle,
+            // Where it's filed too: D215 moved the GSAT-style ones to
+            // hs-listening in the files, but the live rows kept "gsat".
+            category: m.meta.category,
+            scenario: m.meta.scenario,
+            level: m.meta.level,
+            exam: m.meta.exam,
+            exam_target: m.meta.examTarget,
             vocab: joined.vocab,
             grammar: joined.grammar,
           })
