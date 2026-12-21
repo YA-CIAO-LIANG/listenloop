@@ -1,0 +1,85 @@
+{
+  "id": "toefl-quiet-or-social-library",
+  "type": "toefl",
+  "level": "intermediate",
+  "title": {
+    "en": "A Quiet Library or a Social One?",
+    "zh": "圖書館該安靜還是熱鬧？"
+  },
+  "subtitle": "原創模擬題：學術討論題，談新圖書館該怎麼規劃空間",
+  "task": "Your professor is teaching a class on campus planning. Write a post responding to the professor's question. In your response, express and support your opinion, and make a contribution to the discussion.\n\nDr. Lee: Our university is about to renovate the main library. Some people want most of the space to be silent study areas. Others want more group study rooms and even a small café. If you were on the planning committee, which would you choose, and why?\n\nMark: The library is the only truly quiet place on campus. If it becomes noisy, students who need to concentrate will have nowhere to go.\n\nAisha: Students today work in teams all the time. The library should give us places where we can talk, share screens and work together.\n\nWrite at least 100 words.",
+  "taskZh": "校園規劃課的教授提問：學校即將翻修總圖書館，有人希望大部分空間是安靜的自習區，也有人希望多一些小組討論室，甚至開一間小咖啡館。如果你是規劃委員，你會怎麼選？為什麼？Mark 認為圖書館是校園裡唯一真正安靜的地方，變吵了需要專心的人就無處可去；Aisha 認為現在的學生常常分組合作，圖書館應該提供能討論、分享螢幕的空間。請寫一則貼文表態、提出理由，並對討論有新的貢獻。至少寫 100 字。",
+  "words": {
+    "min": 100,
+    "max": 160
+  },
+  "minutes": 10,
+  "focus": [
+    "直接回答教授的問題並清楚表態",
+    "回應同學的觀點，再提出新的理由或折衷方案",
+    "用親身經驗或具體例子支持看法",
+    "句型多樣，文法與用字正確"
+  ],
+  "model": {
+    "en": [
+      "I understand Mark's point that students need a quiet place to concentrate, but I think the new library should mainly offer group study spaces. Today, many courses require team projects, and students often have nowhere on campus to meet and talk. Last semester, my group had to discuss our presentation in a noisy fast-food restaurant because every classroom was locked in the evening.",
+      "That said, the library does not have to choose one or the other. It could put the group rooms and the café on the ground floor and keep the upper floors completely silent. This way, students who want to talk and students who want to focus would both have a place that suits them."
+    ],
+    "zh": [
+      "我理解 Mark 的觀點，學生需要一個安靜的地方專心，但我認為新圖書館應該以小組討論空間為主。現在很多課程都要求分組報告，而學生在校園裡常常找不到地方碰面討論。上學期，因為晚上每間教室都鎖起來了，我們小組只好在一家吵雜的速食店討論報告。",
+      "話雖如此，圖書館不一定要二選一。它可以把討論室和咖啡館設在一樓，樓上幾層則保持完全安靜。這樣一來，想討論的學生和想專心的學生，都能找到適合自己的地方。"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "I understand …'s point that …, but I think …",
+      "zh": "先承認同學的觀點，再提出自己的立場",
+      "example": "I understand Mark's point that students need a quiet place to concentrate, but I think the new library should mainly offer group study spaces.",
+      "keys": ["i understand", "point that", "but i think"]
+    },
+    {
+      "pattern": "… had to … because …",
+      "zh": "用親身經驗說明問題",
+      "example": "Last semester, my group had to discuss our presentation in a noisy fast-food restaurant because every classroom was locked in the evening.",
+      "keys": ["had to", "because"]
+    },
+    {
+      "pattern": "That said, … does not have to choose one or the other.",
+      "zh": "話雖如此，不必二選一（帶出折衷方案）",
+      "example": "That said, the library does not have to choose one or the other.",
+      "keys": ["that said", "one or the other"]
+    },
+    {
+      "pattern": "This way, … would both …",
+      "zh": "說明折衷方案能讓雙方都滿意",
+      "example": "This way, students who want to talk and students who want to focus would both have a place that suits them.",
+      "keys": ["this way", "would both"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": [
+        "The library could put the group rooms on the ground floor.",
+        "It could keep the upper floors completely silent."
+      ],
+      "answer": "The library could put the group rooms on the ground floor and keep the upper floors completely silent."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "Students often have nowhere on campus to meet and talk.",
+      "answers": [
+        "Students often cannot find a place on campus to meet.",
+        "There is often no space on campus where students can meet and talk."
+      ]
+    },
+    {
+      "sentence": "The library does not have to choose one or the other.",
+      "answers": [
+        "The library can have both kinds of space.",
+        "The library does not need to pick only one option."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

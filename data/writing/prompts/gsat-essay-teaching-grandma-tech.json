@@ -1,0 +1,98 @@
+{
+  "id": "gsat-essay-teaching-grandma-tech",
+  "type": "gsat",
+  "level": "advanced",
+  "title": {
+    "en": "Teaching My Grandmother to Use Her Phone",
+    "zh": "教奶奶用手機"
+  },
+  "subtitle": "原創模擬題（學測風格）：經驗與看法兩段式作文，談幫長輩學科技",
+  "task": "Many older people find smartphones and other new technology difficult to use. Write an English composition of at least 120 words in two paragraphs. In the first paragraph, describe a time when you taught an older family member to use a phone or another kind of technology. In the second paragraph, explain what you learned from the experience and how young people can help older people with technology.",
+  "taskZh": "很多長輩覺得智慧型手機和其他新科技很難用。請寫一篇至少 120 字、兩段的英文作文。第一段描述一次你教家中長輩使用手機或其他科技產品的經驗；第二段說明你從這次經驗學到什麼，以及年輕人可以怎麼幫助長輩使用科技。",
+  "words": {
+    "min": 120,
+    "max": 180
+  },
+  "minutes": 30,
+  "focus": [
+    "內容：第一段經驗具體、有轉折，第二段的心得與建議有深度",
+    "組織：經驗段依時間順序，心得段由個人推到年輕人整體",
+    "文法句構：過去完成式、名詞子句、not … but … 等句型正確",
+    "字彙拼字：描寫情緒與態度的用字精確"
+  ],
+  "model": {
+    "en": [
+      "Last winter vacation, I spent an afternoon teaching my grandmother how to make video calls on her new smartphone. She wanted to see my cousin, who had just moved to Canada for college. At first, she kept pressing the wrong buttons and became frustrated, saying that she was too old to learn. Instead of doing it for her, I wrote each step on a card in large letters and let her practice again and again. By the end of the day, she was proudly calling my cousin all by herself.",
+      "This experience taught me that patience is more important than technical knowledge. What older people need is not a quick answer but someone who is willing to explain things slowly. Young people can help by spending a little time with their grandparents and treating their questions with respect. After all, our grandparents once taught us how to hold a spoon and tie our shoes; now it is our turn to return the favor."
+    ],
+    "zh": [
+      "去年寒假，我花了一個下午教奶奶用她的新智慧型手機視訊通話。她想看看剛到加拿大念大學的表哥。一開始，她一直按錯按鈕，越來越沮喪，說自己年紀太大學不會了。我沒有直接幫她做，而是用大字把每個步驟寫在卡片上，讓她一遍又一遍地練習。到了傍晚，她已經能自己一個人得意地打電話給表哥了。",
+      "這次經驗讓我學到，耐心比科技知識更重要。長輩需要的不是快速的答案，而是一個願意慢慢解釋的人。年輕人可以多花一點時間陪伴祖父母，並尊重他們提出的問題，就能幫上忙。畢竟，祖父母曾經教我們怎麼拿湯匙、綁鞋帶；現在輪到我們回報他們了。"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "…, who had just …",
+      "zh": "用關係子句補充人物資訊（過去完成式）",
+      "example": "She wanted to see my cousin, who had just moved to Canada for college.",
+      "keys": ["who had just"]
+    },
+    {
+      "pattern": "Instead of …, I …",
+      "zh": "不是……，而是……（說明自己的做法）",
+      "example": "Instead of doing it for her, I wrote each step on a card in large letters and let her practice again and again.",
+      "keys": ["instead of", "again and again"]
+    },
+    {
+      "pattern": "By the end of the day, …",
+      "zh": "交代事情的結果",
+      "example": "By the end of the day, she was proudly calling my cousin all by herself.",
+      "keys": ["by the end of the day", "all by herself"]
+    },
+    {
+      "pattern": "What … need is not … but …",
+      "zh": "名詞子句當主詞，強調真正需要的東西",
+      "example": "What older people need is not a quick answer but someone who is willing to explain things slowly.",
+      "keys": ["what older people need is not", "but"]
+    },
+    {
+      "pattern": "After all, …; now it is our turn to …",
+      "zh": "畢竟……；現在輪到我們……（有力的結尾）",
+      "example": "After all, our grandparents once taught us how to hold a spoon and tie our shoes; now it is our turn to return the favor.",
+      "keys": ["after all", "now it is our turn to"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": [
+        "She kept pressing the wrong buttons.",
+        "She became frustrated."
+      ],
+      "answer": "She kept pressing the wrong buttons and became frustrated."
+    },
+    {
+      "parts": [
+        "I wrote each step on a card in large letters.",
+        "I let her practice again and again."
+      ],
+      "answer": "I wrote each step on a card in large letters and let her practice again and again."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "Patience is more important than technical knowledge.",
+      "answers": [
+        "Being patient matters more than knowing a lot about technology.",
+        "Technical knowledge is less important than patience."
+      ]
+    },
+    {
+      "sentence": "Now it is our turn to return the favor.",
+      "answers": [
+        "Now we should help them in return.",
+        "Now it is time for us to pay them back."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

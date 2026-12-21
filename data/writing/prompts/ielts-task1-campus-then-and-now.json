@@ -1,0 +1,110 @@
+{
+  "id": "ielts-task1-campus-then-and-now",
+  "type": "ielts-task1",
+  "level": "intermediate",
+  "title": {
+    "en": "A University Campus, Then and Now",
+    "zh": "大學校園的今昔變化"
+  },
+  "subtitle": "原創模擬題：地圖題，描述校園 2005 年與 2025 年的配置變化（以表格呈現）",
+  "task": "The table below describes the layout of Eastfield University's campus in 2005 and in 2025. (In the exam, this information would be shown on two maps.) Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+  "taskZh": "下表描述 Eastfield 大學（虛構）校園在 2005 年與 2025 年的配置（考試中會以兩張地圖呈現）。請挑出並報告主要特徵，在適當的地方加以比較。至少寫 150 字。",
+  "chart": {
+    "title": "Eastfield University campus, 2005 and 2025",
+    "columns": ["Area", "2005", "2025"],
+    "rows": [
+      ["North", "Car park", "Sports centre"],
+      ["East", "Old library", "New, larger library with a café"],
+      ["South", "Playing fields", "Three blocks of student housing"],
+      [
+        "West",
+        "Science building",
+        "Science building, extended towards the centre"
+      ],
+      ["Centre", "Lawn", "Lawn, with a bus stop on its southern edge"]
+    ]
+  },
+  "words": {
+    "min": 150,
+    "max": 200
+  },
+  "minutes": 20,
+  "focus": [
+    "Task Achievement：Overview 點出整體變化（更多建築、更重視學生生活、沒有停車場）",
+    "Coherence and Cohesion：依「改變很大」與「大致不變」分段，方位詞清楚",
+    "Lexical Resource：replaced by、knocked down、gave way to 等描述改建的說法要有變化",
+    "Grammatical Range and Accuracy：被動語態與過去完成式正確"
+  ],
+  "model": {
+    "en": [
+      "The table describes how the main areas of Eastfield University's campus changed between 2005 and 2025.",
+      "Overall, the campus became more developed and more focused on student life, with several open spaces replaced by buildings and the car park removed.",
+      "In the north, the car park that existed in 2005 was replaced by a sports centre. To the east, the old library was knocked down, and a larger library with a café was built in its place. The most dramatic change happened in the south, where the playing fields gave way to three blocks of student housing.",
+      "Meanwhile, some features remained largely unchanged. The science building in the west was still in use in 2025, although it had been extended towards the centre of the campus. The central lawn was also kept, but a bus stop was added on its southern edge, making the campus easier to reach without a car."
+    ],
+    "zh": [
+      "這張表描述 Eastfield 大學校園的主要區域在 2005 年到 2025 年之間有哪些變化。",
+      "整體而言，校園變得更加開發，也更重視學生生活：好幾處空地蓋起了建築物，停車場也被移除了。",
+      "在北邊，2005 年原有的停車場改建成運動中心。在東邊，舊圖書館被拆除，原地蓋了一座附設咖啡館、更大的圖書館。最大的變化發生在南邊，原本的運動場改建成三棟學生宿舍。",
+      "另一方面，有些設施大致沒有改變。西邊的理學大樓在 2025 年仍在使用，不過已經往校園中心擴建。中央草坪也保留了下來，但南側邊緣增設了一個公車站，讓人不開車也更容易到達校園。"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "Overall, …, with … replaced by …",
+      "zh": "Overview：用 with 補充整體變化的細節",
+      "example": "Overall, the campus became more developed and more focused on student life, with several open spaces replaced by buildings and the car park removed.",
+      "keys": ["overall", "with", "replaced by"]
+    },
+    {
+      "pattern": "… was knocked down, and … was built in its place.",
+      "zh": "描述拆除與原地新建（被動語態）",
+      "example": "To the east, the old library was knocked down, and a larger library with a café was built in its place.",
+      "keys": ["was knocked down", "in its place"]
+    },
+    {
+      "pattern": "The most dramatic change happened in …, where … gave way to …",
+      "zh": "點出最大的變化，並用 where 補充",
+      "example": "The most dramatic change happened in the south, where the playing fields gave way to three blocks of student housing.",
+      "keys": ["the most dramatic change", "where", "gave way to"]
+    },
+    {
+      "pattern": "…, although it had been extended …",
+      "zh": "說明保留下來但有局部改變的設施",
+      "example": "The science building in the west was still in use in 2025, although it had been extended towards the centre of the campus.",
+      "keys": ["although", "had been extended"]
+    },
+    {
+      "pattern": "…, making …",
+      "zh": "用分詞構句說明改變帶來的結果",
+      "example": "The central lawn was also kept, but a bus stop was added on its southern edge, making the campus easier to reach without a car.",
+      "keys": ["making"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": [
+        "The central lawn was kept.",
+        "A bus stop was added on its southern edge."
+      ],
+      "answer": "The central lawn was kept, but a bus stop was added on its southern edge."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "The playing fields gave way to three blocks of student housing.",
+      "answers": [
+        "Three blocks of student housing replaced the playing fields.",
+        "The playing fields were replaced by three student housing blocks."
+      ]
+    },
+    {
+      "sentence": "Some features remained largely unchanged.",
+      "answers": [
+        "A few parts of the campus stayed mostly the same.",
+        "Some areas did not change very much."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

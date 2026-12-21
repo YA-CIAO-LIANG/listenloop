@@ -1,0 +1,104 @@
+{
+  "id": "toeic-opinion-meet-in-person",
+  "type": "toeic",
+  "level": "advanced",
+  "title": {
+    "en": "Video Calls or Meeting in Person?",
+    "zh": "視訊會議還是面對面開會？"
+  },
+  "subtitle": "原創模擬題（多益寫作風格）：意見論述題，比較視訊與實體會議",
+  "task": "Directions: Read the question below. You have 30 minutes to plan, write and revise your essay. Typically, an effective response will contain a minimum of 300 words.\n\nSome people think that important business meetings should be held in person. Others think that video meetings are just as effective. Which view do you agree with? Give reasons or examples to support your opinion.",
+  "taskZh": "有些人認為重要的商務會議應該面對面進行，有些人則認為視訊會議一樣有效。你同意哪一種看法？請提出理由或例子支持你的意見。建議至少寫 300 字，30 分鐘內完成構思、寫作與修改。",
+  "words": {
+    "min": 280,
+    "max": 350
+  },
+  "minutes": 30,
+  "focus": [
+    "立場：開頭就明確選邊，全文一致",
+    "論點：每段一個理由，搭配具體的職場例子",
+    "組織：First、Second、Admittedly、Therefore 讓段落分工清楚",
+    "文法與用字：讓步句、過去完成式正確，商業字彙使用恰當"
+  ],
+  "model": {
+    "en": [
+      "In many companies today, employees can choose whether to meet face to face or on a video call. Although video meetings are convenient, I believe that important meetings should still be held in person. There are two main reasons for my opinion.",
+      "First, in-person meetings make communication clearer. When people sit in the same room, they can see each other's reactions and respond immediately. Body language and tone of voice also reveal whether someone truly agrees or simply wants the meeting to end. In my previous job at a trading company, our team often misunderstood instructions during online meetings because several people kept their cameras off. After we started meeting in person every Monday, the number of mistakes in our orders dropped noticeably.",
+      "Second, face-to-face meetings help build trust between colleagues and clients. A short chat before or after a meeting is often where people get to know each other. For example, when my manager visited a client in Kaohsiung instead of calling, the client agreed to a two-year contract that had been delayed for months. Clients also tend to remember a person they have met much better than a face on a screen. Such relationships are difficult to develop through a screen alone.",
+      "Admittedly, video meetings save time and travel costs, and they are useful for quick updates or for teams in different cities. Recorded online meetings also allow absent staff to catch up later. However, these advantages do not outweigh the value of real human contact when a decision really matters.",
+      "Therefore, I think companies should use video calls for routine updates but keep in-person meetings for discussions that require trust and careful communication. In this way, they can enjoy the convenience of technology without losing the benefits of meeting face to face."
+    ],
+    "zh": [
+      "現在很多公司的員工可以選擇面對面開會，或用視訊通話開會。雖然視訊會議很方便，但我認為重要的會議仍然應該面對面進行。我這麼認為有兩個主要理由。",
+      "第一，面對面開會能讓溝通更清楚。大家坐在同一個房間裡，就能看到彼此的反應並立即回應。肢體語言和語氣也會透露出一個人是真的同意，還是只想趕快結束會議。我以前在一家貿易公司工作時，因為好幾個人都關著鏡頭，我們團隊在線上會議中常常誤解指示。後來我們改成每週一面對面開會，訂單出錯的次數就明顯減少了。",
+      "第二，面對面開會有助於建立同事之間以及與客戶之間的信任。會議前後的簡短閒聊，往往就是大家彼此認識的時候。例如，我的主管曾親自去高雄拜訪一位客戶，而不是打電話，結果對方簽下了拖延好幾個月的兩年合約。客戶對見過面的人，記憶也往往比螢幕上的一張臉深刻得多。這樣的關係很難只透過螢幕建立。",
+      "誠然，視訊會議節省時間和交通費，用來快速更新進度或讓不同城市的團隊開會都很實用。錄下來的線上會議也能讓缺席的員工事後補看。然而，當決定真正重要的時候，這些優點都比不上真實的人際接觸。",
+      "因此，我認為公司應該用視訊通話處理例行的進度更新，但需要信任和細心溝通的討論，就應該保留面對面開會。如此一來，公司既能享受科技的便利，也不會失去面對面開會的好處。"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "Although …, I believe that …",
+      "zh": "先讓步，再表明立場",
+      "example": "Although video meetings are convenient, I believe that important meetings should still be held in person.",
+      "keys": ["although", "i believe that"]
+    },
+    {
+      "pattern": "After we started …, the number of … dropped noticeably.",
+      "zh": "用前後對比的結果支持論點",
+      "example": "After we started meeting in person every Monday, the number of mistakes in our orders dropped noticeably.",
+      "keys": ["after we started", "the number of", "dropped noticeably"]
+    },
+    {
+      "pattern": "… instead of …, … that had been …",
+      "zh": "舉例時說明選擇與結果（過去完成式交代更早的事）",
+      "example": "For example, when my manager visited a client in Kaohsiung instead of calling, the client agreed to a two-year contract that had been delayed for months.",
+      "keys": ["instead of", "had been delayed"]
+    },
+    {
+      "pattern": "Admittedly, …",
+      "zh": "承認對方論點的優點（讓步段的開頭）",
+      "example": "Admittedly, video meetings save time and travel costs, and they are useful for quick updates or for teams in different cities.",
+      "keys": ["admittedly"]
+    },
+    {
+      "pattern": "In this way, … without losing …",
+      "zh": "結論中說明折衷做法的好處",
+      "example": "In this way, they can enjoy the convenience of technology without losing the benefits of meeting face to face.",
+      "keys": ["in this way", "without losing"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": [
+        "Video meetings are convenient.",
+        "Important meetings should still be held in person."
+      ],
+      "answer": "Although video meetings are convenient, important meetings should still be held in person."
+    },
+    {
+      "parts": [
+        "Our team often misunderstood instructions.",
+        "Several people kept their cameras off."
+      ],
+      "answer": "Our team often misunderstood instructions because several people kept their cameras off."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "These advantages do not outweigh the value of real human contact.",
+      "answers": [
+        "Real human contact is more valuable than these advantages.",
+        "These benefits are less important than meeting people in person."
+      ]
+    },
+    {
+      "sentence": "In-person meetings make communication clearer.",
+      "answers": [
+        "People communicate more clearly when they meet face to face.",
+        "Meeting in person helps people understand each other better."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

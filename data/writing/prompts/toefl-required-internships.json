@@ -1,0 +1,85 @@
+{
+  "id": "toefl-required-internships",
+  "type": "toefl",
+  "level": "intermediate",
+  "title": {
+    "en": "Should Internships Be Required?",
+    "zh": "實習該列為畢業門檻嗎？"
+  },
+  "subtitle": "原創模擬題：學術討論題，談大學是否該要求每個學生實習",
+  "task": "Your professor is teaching a class on higher education. Write a post responding to the professor's question. In your response, express and support your opinion, and make a contribution to the discussion.\n\nDr. Alvarez: More and more employers say that new graduates lack work experience. As a result, some universities now require every student to complete an internship before graduating. Do you think this is a good policy? Why or why not?\n\nKenji: Yes. Internships teach things that classes cannot, like how to work with a manager and meet real deadlines. Every student should have that experience.\n\nSofia: I disagree. Many internships are unpaid, so students who have to work to pay their bills cannot afford to take them. A requirement would be unfair to them.\n\nWrite at least 100 words.",
+  "taskZh": "高等教育課的教授提問：越來越多雇主說應屆畢業生缺乏工作經驗，因此有些大學要求每個學生畢業前都要完成實習。你認為這是好政策嗎？為什麼？Kenji 認為實習能學到課堂學不到的東西，每個學生都該有這種經驗；Sofia 不同意，因為很多實習沒有薪水，需要打工付帳單的學生負擔不起，硬性規定對他們不公平。請寫一則貼文表態、提出理由，並對討論有新的貢獻。至少寫 100 字。",
+  "words": {
+    "min": 100,
+    "max": 160
+  },
+  "minutes": 10,
+  "focus": [
+    "直接回答教授的問題並清楚表態",
+    "公平地回應兩位同學，再提出新的做法",
+    "用具體的例子支持看法",
+    "句型多樣，文法與用字正確"
+  ],
+  "model": {
+    "en": [
+      "Kenji is right that internships give students experience that classes cannot provide, but I agree with Sofia that making them required could be unfair. Many internships pay little or nothing, so students who must support themselves would be forced to choose between rent and graduation.",
+      "In my view, universities should strongly encourage internships rather than require them. They could also offer other options that count toward graduation, such as paid campus jobs related to a student's major or community projects with local businesses. For example, my roommate built a website for a small bakery as part of a course, and she learned as much as her friends who did summer internships."
+    ],
+    "zh": [
+      "Kenji 說得對，實習能給學生課堂上無法提供的經驗，但我同意 Sofia 的看法，把實習列為必修可能不公平。很多實習薪水很少，甚至沒有薪水，所以必須自己賺生活費的學生，會被迫在付房租和畢業之間二選一。",
+      "我認為大學應該大力鼓勵實習，而不是強制規定。學校也可以提供其他能算進畢業條件的選項，例如和主修相關的有薪校內工作，或和在地商家合作的社區專案。例如，我的室友在一門課裡替一家小麵包店架設網站，她學到的東西和那些去暑期實習的朋友一樣多。"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "… is right that …, but I agree with … that …",
+      "zh": "同時回應兩位同學：肯定一方，再站在另一方",
+      "example": "Kenji is right that internships give students experience that classes cannot provide, but I agree with Sofia that making them required could be unfair.",
+      "keys": ["is right that", "but i agree with"]
+    },
+    {
+      "pattern": "… would be forced to choose between … and …",
+      "zh": "說明政策會造成的兩難",
+      "example": "Many internships pay little or nothing, so students who must support themselves would be forced to choose between rent and graduation.",
+      "keys": ["forced to choose between", "and"]
+    },
+    {
+      "pattern": "In my view, … rather than …",
+      "zh": "提出自己的立場與替代做法",
+      "example": "In my view, universities should strongly encourage internships rather than require them.",
+      "keys": ["in my view", "rather than"]
+    },
+    {
+      "pattern": "… learned as much as …",
+      "zh": "用同等比較說明替代方案一樣有效",
+      "example": "For example, my roommate built a website for a small bakery as part of a course, and she learned as much as her friends who did summer internships.",
+      "keys": ["for example", "as much as"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": [
+        "Many internships pay little.",
+        "Students who must support themselves cannot afford them."
+      ],
+      "answer": "Many internships pay little, so students who must support themselves cannot afford them."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "Universities should strongly encourage internships rather than require them.",
+      "answers": [
+        "Universities should promote internships but not make them compulsory.",
+        "Internships should be recommended, not required."
+      ]
+    },
+    {
+      "sentence": "Internships give students experience that classes cannot provide.",
+      "answers": [
+        "Students gain experience from internships that they cannot get in class.",
+        "Internships teach students things that courses cannot."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

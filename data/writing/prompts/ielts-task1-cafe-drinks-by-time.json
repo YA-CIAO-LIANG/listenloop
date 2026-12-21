@@ -1,0 +1,112 @@
+{
+  "id": "ielts-task1-cafe-drinks-by-time",
+  "type": "ielts-task1",
+  "level": "intermediate",
+  "title": {
+    "en": "Café Sales Throughout the Day",
+    "zh": "咖啡館一天各時段的銷量"
+  },
+  "subtitle": "原創模擬題：比較平日與週末四個時段的飲料銷量（表格）",
+  "task": "The table below shows the average number of drinks sold per day at a café in a city centre at four times of day, on weekdays and at weekends, in 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+  "taskZh": "下表呈現 2025 年市中心一家咖啡館在平日與週末，一天四個時段平均每天賣出的飲料杯數（虛構資料）。請挑出並報告主要特徵，在適當的地方加以比較。至少寫 150 字。",
+  "chart": {
+    "title": "Average drinks sold per day at a city-centre café, 2025",
+    "columns": ["Time of day", "Weekdays", "Weekends"],
+    "rows": [
+      ["7–10 am", 420, 180],
+      ["10 am–1 pm", 260, 390],
+      ["1–4 pm", 310, 450],
+      ["4–7 pm", 230, 300]
+    ]
+  },
+  "words": {
+    "min": 150,
+    "max": 200
+  },
+  "minutes": 20,
+  "focus": [
+    "Task Achievement：先寫 Overview，點出平日與週末各自的高峰時段",
+    "Coherence and Cohesion：平日一段、週末一段，依時間順序描述",
+    "Lexical Resource：peak、climb、drop 等描述增減的字要有變化",
+    "Grammatical Range and Accuracy：比較句與分詞構句正確，只描述數據、不臆測原因"
+  ],
+  "model": {
+    "en": [
+      "The table compares the average number of drinks that a city-centre café sold per day at four different times, on weekdays and at weekends, in 2025.",
+      "Overall, the café was busiest early in the morning on weekdays, whereas at weekends most drinks were sold in the afternoon. Weekend sales were also higher than weekday sales in every period except the early morning.",
+      "On weekdays, sales peaked at 420 drinks between 7 and 10 am, the highest weekday figure. The number then fell to 260 in the late morning, rose slightly to 310 after lunch and dropped to its lowest point, 230, in the early evening.",
+      "The weekend pattern was quite different. Only 180 drinks were sold in the early morning, less than half the weekday figure. Sales then climbed steadily, reaching 390 in the late morning and a high of 450 between 1 and 4 pm. In the evening, the number fell back to 300, which was still higher than on weekdays."
+    ],
+    "zh": [
+      "這張表比較 2025 年市中心一家咖啡館在平日與週末，一天中四個不同時段平均每天賣出的飲料杯數。",
+      "整體而言，這家咖啡館平日以清晨最忙，週末則以下午賣出的飲料最多。除了清晨以外，週末每個時段的銷量也都高於平日。",
+      "平日的銷量在早上 7 點到 10 點達到高峰，共 420 杯，是平日最高的數字。之後在上午稍晚降到 260 杯，午餐後小幅回升到 310 杯，傍晚則跌到最低點 230 杯。",
+      "週末的模式則相當不同。清晨只賣出 180 杯，不到平日的一半。之後銷量穩定攀升，上午稍晚達到 390 杯，並在下午 1 點到 4 點達到最高的 450 杯。到了傍晚，數字回落到 300 杯，但仍高於平日。"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "Overall, …, whereas …",
+      "zh": "Overview：一句話對比兩組數據的主要特徵",
+      "example": "Overall, the café was busiest early in the morning on weekdays, whereas at weekends most drinks were sold in the afternoon.",
+      "keys": ["overall", "whereas"]
+    },
+    {
+      "pattern": "… in every period except …",
+      "zh": "除了……以外的每個時段（概括例外）",
+      "example": "Weekend sales were also higher than weekday sales in every period except the early morning.",
+      "keys": ["higher than", "in every period except"]
+    },
+    {
+      "pattern": "… peaked at … between … and …",
+      "zh": "描述最高點與時段",
+      "example": "On weekdays, sales peaked at 420 drinks between 7 and 10 am, the highest weekday figure.",
+      "keys": ["peaked at", "between"]
+    },
+    {
+      "pattern": "…, less than half the … figure",
+      "zh": "用倍數比較兩個數字",
+      "example": "Only 180 drinks were sold in the early morning, less than half the weekday figure.",
+      "keys": ["less than half"]
+    },
+    {
+      "pattern": "… climbed steadily, reaching … and a high of …",
+      "zh": "用分詞構句連續描述上升的過程",
+      "example": "Sales then climbed steadily, reaching 390 in the late morning and a high of 450 between 1 and 4 pm.",
+      "keys": ["climbed steadily", "reaching", "a high of"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": [
+        "Only 180 drinks were sold in the early morning.",
+        "This was less than half the weekday figure."
+      ],
+      "answer": "Only 180 drinks were sold in the early morning, less than half the weekday figure."
+    },
+    {
+      "parts": [
+        "In the evening, the number fell back to 300.",
+        "This was still higher than on weekdays."
+      ],
+      "answer": "In the evening, the number fell back to 300, which was still higher than on weekdays."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "The café was busiest early in the morning on weekdays.",
+      "answers": [
+        "Weekday mornings were the café's busiest time.",
+        "The café sold the most drinks early on weekday mornings."
+      ]
+    },
+    {
+      "sentence": "Sales then climbed steadily.",
+      "answers": [
+        "Sales then rose gradually.",
+        "After that, the number of drinks sold increased steadily."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

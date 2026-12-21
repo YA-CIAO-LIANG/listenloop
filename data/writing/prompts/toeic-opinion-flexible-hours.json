@@ -1,0 +1,104 @@
+{
+  "id": "toeic-opinion-flexible-hours",
+  "type": "toeic",
+  "level": "advanced",
+  "title": {
+    "en": "Do Flexible Working Hours Help Companies?",
+    "zh": "彈性工時對公司有利嗎？"
+  },
+  "subtitle": "原創模擬題（多益寫作風格）：意見論述題，談彈性上下班時間",
+  "task": "Directions: Read the question below. You have 30 minutes to plan, write and revise your essay. Typically, an effective response will contain a minimum of 300 words.\n\nSome companies allow employees to choose their own starting and finishing times. Do you think flexible working hours benefit companies? Why or why not? Give reasons or examples to support your opinion.",
+  "taskZh": "有些公司讓員工自己選擇上下班時間。你認為彈性工時對公司有利嗎？為什麼？請提出理由或例子支持你的意見。建議至少寫 300 字，30 分鐘內完成構思、寫作與修改。",
+  "words": {
+    "min": 280,
+    "max": 350
+  },
+  "minutes": 30,
+  "focus": [
+    "立場：開頭明確回答「是否有利」，全文一致",
+    "論點：每段一個理由，搭配具體例子或數字",
+    "組織：先寫理由、再回應可能的反對意見，最後總結",
+    "文法與用字：not only … but also、as long as 等句型正確"
+  ],
+  "model": {
+    "en": [
+      "More and more companies now allow employees to start and finish work at times that suit them. In my opinion, flexible working hours benefit not only workers but also the companies that employ them. I have two reasons for this view.",
+      "First, flexible hours help companies keep good employees. Many workers have responsibilities outside the office, such as taking children to school or caring for elderly parents. When they can adjust their schedules, they feel less stressed and are less likely to leave. For instance, my cousin works for a design company in Taichung that introduced flexible hours two years ago. Since then, only one of its thirty designers has resigned, while several had quit each year before the change.",
+      "Second, flexible schedules can increase productivity. People do their best work at different times of the day; some are sharpest early in the morning, while others focus better in the afternoon. Moreover, employees who avoid the rush hour spend less time in traffic and arrive at work with more energy. As a result, they can finish the same tasks in less time.",
+      "Of course, flexible hours can make it harder to arrange meetings or answer customers quickly. Managers may also worry that they cannot check whether staff are working. However, these problems can be solved by setting core hours, for example from 10 a.m. to 3 p.m., when everyone must be available. Clear goals and regular progress reports also make it easy to see results, no matter when the work is done.",
+      "In conclusion, I believe flexible working hours are a smart choice for most companies. As long as there are clear rules about availability, both employers and employees will gain from the arrangement. Workers will be happier, and companies will be more productive."
+    ],
+    "zh": [
+      "現在越來越多公司讓員工在適合自己的時間上下班。我認為彈性工時不只對員工有利，對雇用他們的公司也有好處。我這麼認為有兩個理由。",
+      "第一，彈性工時能幫公司留住好員工。很多上班族在工作之外還有責任，例如送孩子上學或照顧年邁的父母。當他們能調整自己的時間表，壓力就會減輕，也比較不會離職。例如，我表哥在台中一家設計公司上班，這家公司兩年前開始實施彈性工時。從那時起，公司的 30 位設計師只有 1 位離職，而在改變之前，每年都有好幾個人辭職。",
+      "第二，彈性的時間表能提高生產力。每個人工作效率最好的時段不同；有些人一大早頭腦最清楚，有些人則是下午比較專心。此外，避開尖峰時段的員工花在交通上的時間較少，到公司時也比較有精神。因此，他們能用更少的時間完成同樣的工作。",
+      "當然，彈性工時可能讓安排會議或快速回覆客戶變得比較困難。主管也可能擔心無法確認員工是否在工作。不過，這些問題可以靠設定核心時段來解決，例如早上 10 點到下午 3 點，這段時間每個人都必須在崗位上。清楚的目標和定期的進度報告也能讓人輕鬆看到成果，不論工作是在什麼時候完成的。",
+      "總之，我認為彈性工時對大多數公司來說是聰明的選擇。只要對「什麼時候要能聯絡得到」有清楚的規定，雇主和員工都能從這樣的安排中獲益。員工會更快樂，公司也會更有效率。"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "… benefit not only … but also …",
+      "zh": "不只……也……（同時點出兩方的好處）",
+      "example": "In my opinion, flexible working hours benefit not only workers but also the companies that employ them.",
+      "keys": ["in my opinion", "not only", "but also"]
+    },
+    {
+      "pattern": "… are less likely to …",
+      "zh": "比較不會……（描述可能性降低）",
+      "example": "When they can adjust their schedules, they feel less stressed and are less likely to leave.",
+      "keys": ["when they can", "less likely to"]
+    },
+    {
+      "pattern": "Since then, …, while …",
+      "zh": "用前後對比的數字當證據",
+      "example": "Since then, only one of its thirty designers has resigned, while several had quit each year before the change.",
+      "keys": ["since then", "while"]
+    },
+    {
+      "pattern": "As a result, …",
+      "zh": "因此（說明結果）",
+      "example": "As a result, they can finish the same tasks in less time.",
+      "keys": ["as a result"]
+    },
+    {
+      "pattern": "As long as …, …",
+      "zh": "只要……就……（提出條件）",
+      "example": "As long as there are clear rules about availability, both employers and employees will gain from the arrangement.",
+      "keys": ["as long as"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": [
+        "Some employees avoid the rush hour.",
+        "They arrive at work with more energy."
+      ],
+      "answer": "Employees who avoid the rush hour arrive at work with more energy."
+    },
+    {
+      "parts": [
+        "Some people are sharpest early in the morning.",
+        "Others focus better in the afternoon."
+      ],
+      "answer": "Some people are sharpest early in the morning, while others focus better in the afternoon."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "They are less likely to leave.",
+      "answers": [
+        "They are more likely to stay.",
+        "They probably will not quit."
+      ]
+    },
+    {
+      "sentence": "Flexible schedules can increase productivity.",
+      "answers": [
+        "Flexible schedules can make workers more productive.",
+        "People can get more done with flexible schedules."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

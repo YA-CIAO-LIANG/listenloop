@@ -142,6 +142,19 @@ import toeicEmailFitnessMembership from "./prompts/toeic-email-fitness-membershi
 import toeicEmailOfficeMove from "./prompts/toeic-email-office-move.json";
 import toeicOpinionOfficeDressCode from "./prompts/toeic-opinion-office-dress-code.json";
 import toeicOpinionSmallOrLargeCompany from "./prompts/toeic-opinion-small-or-large-company.json";
+import toeicEmailHotelGroupBooking from "./prompts/toeic-email-hotel-group-booking.json";
+import toeicEmailLateDelivery from "./prompts/toeic-email-late-delivery.json";
+import toeicOpinionMeetInPerson from "./prompts/toeic-opinion-meet-in-person.json";
+import toeicOpinionFlexibleHours from "./prompts/toeic-opinion-flexible-hours.json";
+import gsatChartSleepOnSchoolNights from "./prompts/gsat-chart-sleep-on-school-nights.json";
+import gsatChartAllowanceSpending from "./prompts/gsat-chart-allowance-spending.json";
+import gsatPicturePuppyInTheRain from "./prompts/gsat-picture-puppy-in-the-rain.json";
+import gsatEssayTeachingGrandmaTech from "./prompts/gsat-essay-teaching-grandma-tech.json";
+import toeflQuietOrSocialLibrary from "./prompts/toefl-quiet-or-social-library.json";
+import toeflRequiredInternships from "./prompts/toefl-required-internships.json";
+import toeflCarFreeCityCenters from "./prompts/toefl-car-free-city-centers.json";
+import ieltsTask1CafeDrinksByTime from "./prompts/ielts-task1-cafe-drinks-by-time.json";
+import ieltsTask1CampusThenAndNow from "./prompts/ielts-task1-campus-then-and-now.json";
 
 /**
  * Every official writing prompt (D187), in library order. Imported
@@ -220,6 +233,8 @@ const all = [
   ieltsTask1HouseholdWaterUse,
   ieltsTask1RainwaterCollection,
   ieltsTask1WeekendActivities,
+  ieltsTask1CafeDrinksByTime,
+  ieltsTask1CampusThenAndNow,
   ieltsTask2QuietPublicSpaces,
   ieltsTask2RepairOrReplace,
   ieltsTask2StreetFoodMarkets,
@@ -236,6 +251,9 @@ const all = [
   toeflFourDayWorkWeek,
   toeflLocalOrWorldHistory,
   toeflZoosAndConservation,
+  toeflQuietOrSocialLibrary,
+  toeflRequiredInternships,
+  toeflCarFreeCityCenters,
   toeflIntegratedBikeSharing,
   toeflIntegratedFourDaySchoolWeek,
   toeflIntegratedMammothRevival,
@@ -276,6 +294,10 @@ const all = [
   gsatEssayConvenienceStores,
   gsatEssayLearningFromFailure,
   gsatPictureWalletOnTheMrt,
+  gsatChartSleepOnSchoolNights,
+  gsatChartAllowanceSpending,
+  gsatPicturePuppyInTheRain,
+  gsatEssayTeachingGrandmaTech,
   toeicEmailCateringOrder,
   toeicEmailSoftwareTraining,
   toeicOpinionPromoteFromWithin,
@@ -284,6 +306,10 @@ const all = [
   toeicEmailOfficeMove,
   toeicOpinionOfficeDressCode,
   toeicOpinionSmallOrLargeCompany,
+  toeicEmailHotelGroupBooking,
+  toeicEmailLateDelivery,
+  toeicOpinionMeetInPerson,
+  toeicOpinionFlexibleHours,
   capAHelpfulClassmate,
   capCookingForMyFamily,
   capSummerVacationPlan,

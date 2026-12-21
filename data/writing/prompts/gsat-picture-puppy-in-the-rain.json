@@ -1,0 +1,98 @@
+{
+  "id": "gsat-picture-puppy-in-the-rain",
+  "type": "gsat",
+  "level": "intermediate",
+  "title": {
+    "en": "A Puppy in the Rain",
+    "zh": "雨中的小狗"
+  },
+  "subtitle": "原創模擬題（學測風格）：看圖寫作，寫出撿到小狗之後的發展",
+  "task": "Read the descriptions of the three pictures below. Picture 1: On a rainy evening, a high school girl is walking home from cram school with an umbrella when she hears a weak sound from under a parked scooter. Picture 2: She finds a small wet puppy in a cardboard box and holds it under her umbrella. Picture 3: At home, she dries the puppy with a towel while her mother watches in surprise. Write an English composition of at least 120 words in two paragraphs. In the first paragraph, describe what happens in the three pictures. In the second paragraph, describe what you think happens next and what the girl learns from the experience.",
+  "taskZh": "依照三張圖的文字描述寫一篇至少 120 字、兩段的英文作文。圖一：下雨的傍晚，一位高中女生撐著傘從補習班走路回家，聽到停在路邊的機車底下傳來微弱的聲音。圖二：她在一個紙箱裡發現一隻濕透的小狗，把牠抱到傘下。圖三：回到家，她用毛巾幫小狗擦乾，媽媽在一旁驚訝地看著。第一段描述三張圖的內容；第二段寫出你認為接下來發生的事，以及女生從這次經驗學到什麼。",
+  "words": {
+    "min": 120,
+    "max": 180
+  },
+  "minutes": 30,
+  "focus": [
+    "內容：涵蓋三張圖的情節，第二段結局合理、有啟示",
+    "組織：兩段分工清楚，時間順序連貫",
+    "文法句構：過去進行式與過去式搭配正確，句型有變化",
+    "字彙拼字：描寫動作與情緒的用字生動、拼字正確"
+  ],
+  "model": {
+    "en": [
+      "On a rainy Friday evening, Mia was walking home from cram school when she heard a weak cry from under a parked scooter. She bent down and found a cardboard box with a tiny wet puppy inside. The puppy was shaking with cold, so Mia picked it up and held it under her umbrella. Back home, she dried the puppy with a towel while her surprised mother watched.",
+      "At first, Mia's mother was worried because they had never kept a pet before. However, when she saw how weak the puppy was, she agreed to take it to a vet the next morning. The vet said the puppy was healthy but needed a family. After talking it over, Mia's family decided to adopt it and named it Lucky. Taking care of Lucky has taught Mia that being responsible for a life requires patience and love every day."
+    ],
+    "zh": [
+      "一個下雨的星期五傍晚，Mia 正從補習班走路回家，突然聽到停在路邊的一台機車底下傳來微弱的叫聲。她彎下腰，發現一個紙箱，裡面有一隻濕透的小狗。小狗冷得直發抖，所以 Mia 把牠抱起來，護在自己的傘下。回到家後，她用毛巾幫小狗擦乾，媽媽則在一旁驚訝地看著。",
+      "一開始，Mia 的媽媽很擔心，因為她們家從來沒養過寵物。然而，當她看到小狗那麼虛弱，就答應隔天早上帶牠去看獸醫。獸醫說小狗很健康，只是需要一個家。全家討論過後，決定收養牠，並替牠取名 Lucky。照顧 Lucky 讓 Mia 學到，對一個生命負責，每天都需要耐心和愛。"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "… was walking … when she heard …",
+      "zh": "過去進行式加 when：正在做某事時，突然發生另一件事",
+      "example": "On a rainy Friday evening, Mia was walking home from cram school when she heard a weak cry from under a parked scooter.",
+      "keys": ["was walking", "when she heard"]
+    },
+    {
+      "pattern": "… was shaking with cold, so …",
+      "zh": "描寫狀態，再用 so 帶出行動",
+      "example": "The puppy was shaking with cold, so Mia picked it up and held it under her umbrella.",
+      "keys": ["was shaking with cold", "so"]
+    },
+    {
+      "pattern": "However, when she saw how …, she agreed to …",
+      "zh": "寫出人物態度的轉變",
+      "example": "However, when she saw how weak the puppy was, she agreed to take it to a vet the next morning.",
+      "keys": ["however", "when she saw how", "agreed to"]
+    },
+    {
+      "pattern": "After talking it over, …",
+      "zh": "討論過後（帶出決定）",
+      "example": "After talking it over, Mia's family decided to adopt it and named it Lucky.",
+      "keys": ["after talking it over", "decided to"]
+    },
+    {
+      "pattern": "… has taught … that …",
+      "zh": "用現在完成式寫出經驗帶來的啟示",
+      "example": "Taking care of Lucky has taught Mia that being responsible for a life requires patience and love every day.",
+      "keys": ["has taught", "that"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": [
+        "She bent down.",
+        "She found a cardboard box with a tiny wet puppy inside."
+      ],
+      "answer": "She bent down and found a cardboard box with a tiny wet puppy inside."
+    },
+    {
+      "parts": [
+        "Mia's mother was worried.",
+        "They had never kept a pet before."
+      ],
+      "answer": "Mia's mother was worried because they had never kept a pet before."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "Mia's family decided to adopt it.",
+      "answers": [
+        "Mia's family chose to keep the puppy.",
+        "Mia's family made up their minds to give it a home."
+      ]
+    },
+    {
+      "sentence": "The puppy was shaking with cold.",
+      "answers": [
+        "The puppy was trembling because it was so cold.",
+        "The puppy was so cold that it kept shaking."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

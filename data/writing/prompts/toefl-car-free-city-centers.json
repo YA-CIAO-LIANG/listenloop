@@ -1,0 +1,85 @@
+{
+  "id": "toefl-car-free-city-centers",
+  "type": "toefl",
+  "level": "advanced",
+  "title": {
+    "en": "Car-Free City Centers?",
+    "zh": "市中心該禁止汽車嗎？"
+  },
+  "subtitle": "原創模擬題：學術討論題，談大城市是否該把市中心設為無車區",
+  "task": "Your professor is teaching a class on urban studies. Write a post responding to the professor's question. In your response, express and support your opinion, and make a contribution to the discussion.\n\nDr. Okafor: Several cities around the world have banned private cars from parts of their downtown areas. Supporters say this makes streets cleaner and safer, while critics say it hurts businesses and makes life harder for some residents. Do you think large cities should create car-free city centers? Why or why not?\n\nLeah: Definitely. Without cars, the air is cleaner, the streets are quieter and children can walk safely. Cities are for people, not for traffic.\n\nOmar: I'm not so sure. Older people and people with disabilities often depend on cars, and shops may lose customers who used to drive in.\n\nWrite at least 100 words.",
+  "taskZh": "都市研究課的教授提問：世界上有些城市禁止私人汽車進入市中心的部分地區。支持者說這讓街道更乾淨、更安全，批評者則說這會傷害商家，也讓部分居民生活更不便。你認為大城市應該設立無車的市中心嗎？為什麼？Leah 完全支持：沒有車，空氣更乾淨、街道更安靜，孩子也能安全走路；Omar 有疑慮：長者和身障者常依賴汽車，商店也可能失去開車來的顧客。請寫一則貼文表態、提出理由，並對討論有新的貢獻。至少寫 100 字。",
+  "words": {
+    "min": 100,
+    "max": 160
+  },
+  "minutes": 10,
+  "focus": [
+    "表態時兼顧兩位同學的觀點，不只重複他們的理由",
+    "提出新的論點（例如對商家的實際影響）與可行的做法",
+    "論點有條理，讓步與反駁清楚",
+    "用字精確、句型多樣（名詞子句、讓步、條件）"
+  ],
+  "model": {
+    "en": [
+      "Both Leah and Omar raise valid points, but I believe car-free city centers are worthwhile as long as they are introduced gradually. Omar's concern about older and disabled residents is real, yet it can be addressed with exceptions for accessible taxis and delivery vehicles rather than by keeping every car on the road.",
+      "What is often overlooked is the effect on local businesses. Contrary to the common fear, shops frequently gain customers when streets become pedestrian zones, because people who walk tend to stop and browse more than people who drive past. A city could begin by closing a few central streets on weekends, measure the impact on air quality and sales, and expand the zone only if the results are positive."
+    ],
+    "zh": [
+      "Leah 和 Omar 都提出了合理的觀點，但我認為只要循序漸進地推行，無車的市中心是值得的。Omar 對長者和身障居民的擔憂確實存在，不過這可以靠讓無障礙計程車和送貨車輛例外通行來解決，而不是讓所有汽車繼續上路。",
+      "常被忽略的是它對在地商家的影響。和一般人擔心的相反，街道改成行人徒步區後，商店往往會增加顧客，因為走路的人比開車經過的人更常停下來逛逛。城市可以先在週末封閉幾條市中心的街道，測量對空氣品質和營業額的影響，結果是正面的才擴大範圍。"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "Both … raise valid points, but I believe … as long as …",
+      "zh": "肯定兩方，再提出有條件的立場",
+      "example": "Both Leah and Omar raise valid points, but I believe car-free city centers are worthwhile as long as they are introduced gradually.",
+      "keys": ["raise valid points", "but i believe", "as long as"]
+    },
+    {
+      "pattern": "… is real, yet it can be addressed with … rather than …",
+      "zh": "承認顧慮，再提出解決方法",
+      "example": "Omar's concern about older and disabled residents is real, yet it can be addressed with exceptions for accessible taxis and delivery vehicles rather than by keeping every car on the road.",
+      "keys": ["is real", "yet it can be addressed", "rather than"]
+    },
+    {
+      "pattern": "What is often overlooked is …",
+      "zh": "帶出別人沒提到的新論點（對討論的貢獻）",
+      "example": "What is often overlooked is the effect on local businesses.",
+      "keys": ["what is often overlooked is"]
+    },
+    {
+      "pattern": "Contrary to the common fear, …",
+      "zh": "和一般人的擔心相反（反駁常見的誤解）",
+      "example": "Contrary to the common fear, shops frequently gain customers when streets become pedestrian zones, because people who walk tend to stop and browse more than people who drive past.",
+      "keys": ["contrary to the common fear", "because"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": [
+        "A city could close a few central streets on weekends.",
+        "It could measure the impact on air quality and sales."
+      ],
+      "answer": "A city could close a few central streets on weekends and measure the impact on air quality and sales."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "Shops frequently gain customers when streets become pedestrian zones.",
+      "answers": [
+        "Stores often attract more customers after streets are closed to cars.",
+        "Pedestrian streets often bring more shoppers to local stores."
+      ]
+    },
+    {
+      "sentence": "Car-free city centers are worthwhile.",
+      "answers": [
+        "City centers without cars are worth creating.",
+        "Banning cars from city centers is a good idea."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

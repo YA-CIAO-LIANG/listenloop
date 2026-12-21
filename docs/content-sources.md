@@ -154,6 +154,26 @@
 | To Bennu and Back: Journey's End（往返貝努：旅程的終點，`nasa-to-bennu-and-back`）                                             | advanced     | 0:00–2:32，19 句 | [O8R2hsoIgTc](https://www.youtube.com/watch?v=O8R2hsoIgTc)（NASA Goddard） | 美國聯邦政府著作（17 U.S.C. §105），[SVS 官方頁](https://science.nasa.gov/svs/to-bennu-and-back-journeys-end-2/)                             | [NASA 官方字幕 .srt](https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014400/a014406/BennuJourneysEnd_Captions-en_US.srt)                   |
 | Why Did NASA Choose Asteroid Bennu?（NASA 為什麼選小行星貝努？，`nasa-why-asteroid-bennu`）                                    | intermediate | 0:01–2:08，19 句 | [Q3qiPXP57SE](https://www.youtube.com/watch?v=Q3qiPXP57SE)（NASA Goddard） | 美國聯邦政府著作（17 U.S.C. §105），[SVS 官方頁](https://science.nasa.gov/svs/why-did-nasa-choose-asteroid-bennu/)                           | [NASA 官方字幕 .srt](https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014300/a014398/WhyChooseBennuCaptions-en_US.srt)                      |
 
+### 2026-12-17 第一批（D248，13 份，全部 ListenLoop 原創）
+
+| 題目 id                           | 題型／考試                | 程度         | 來源            | 授權依據 |
+| --------------------------------- | ------------------------- | ------------ | --------------- | -------- |
+| toeic-email-hotel-group-booking   | 多益寫作：回覆 email      | intermediate | ListenLoop 原創 | 原創     |
+| toeic-email-late-delivery         | 多益寫作：回覆 email      | advanced     | ListenLoop 原創 | 原創     |
+| toeic-opinion-meet-in-person      | 多益寫作：意見論述        | advanced     | ListenLoop 原創 | 原創     |
+| toeic-opinion-flexible-hours      | 多益寫作：意見論述        | advanced     | ListenLoop 原創 | 原創     |
+| gsat-chart-sleep-on-school-nights | 學測風格：圖表寫作        | advanced     | ListenLoop 原創 | 原創     |
+| gsat-chart-allowance-spending     | 學測風格：圖表寫作        | intermediate | ListenLoop 原創 | 原創     |
+| gsat-picture-puppy-in-the-rain    | 學測風格：看圖寫作        | intermediate | ListenLoop 原創 | 原創     |
+| gsat-essay-teaching-grandma-tech  | 學測風格：主題作文        | advanced     | ListenLoop 原創 | 原創     |
+| toefl-quiet-or-social-library     | 托福 Academic Discussion  | intermediate | ListenLoop 原創 | 原創     |
+| toefl-required-internships        | 托福 Academic Discussion  | intermediate | ListenLoop 原創 | 原創     |
+| toefl-car-free-city-centers       | 托福 Academic Discussion  | advanced     | ListenLoop 原創 | 原創     |
+| ielts-task1-cafe-drinks-by-time   | 雅思 Task 1：表格         | intermediate | ListenLoop 原創 | 原創     |
+| ielts-task1-campus-then-and-now   | 雅思 Task 1：地圖（表格） | intermediate | ListenLoop 原創 | 原創     |
+
+圖表與表格的數字都是虛構資料，題目中已標示；沒有使用任何官方題目、考古題、教科書課文或他人範文。
+
 ## 台灣考試試題（學測、分科測驗、國中會考）的查證
 
 - 著作權法第 9 條第 1 項第 5 款：「依法令舉行之各類考試試題及其備用試題」不得為著作權之標的。學測、分科測驗（大學入學考試中心依大學法及大學多元入學方案辦理）、國中教育會考（依國民教育法及高級中等教育法相關規定辦理）屬於依法令舉行的考試，試題本身原則上不受著作權保護。
