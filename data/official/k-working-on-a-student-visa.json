@@ -1,0 +1,376 @@
+{
+  "slug": "k-working-on-a-student-visa",
+  "series": "category",
+  "title": "Can I Work on a Student Visa?",
+  "titleZh": "拿學生簽證可以打工嗎？",
+  "subtitle": "留學生到國際學生辦公室問打工規定：校內可以，校外要先取得許可",
+  "format": "dialogue",
+  "accent": "us",
+  "meta": {
+    "category": "study-abroad",
+    "scenario": "international-office",
+    "level": "intermediate",
+    "exam": null,
+    "examTarget": null
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Hi, I'm an international student, and I'd like to find a part-time job.",
+      "zh": "嗨，我是國際學生，想找一份兼職工作。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "part-time",
+            "inSentence": "part-time",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "兼職的",
+            "ipa": "/ˌpɑrtˈtaɪm/",
+            "collocations": ["part-time job", "work part-time"],
+            "examples": [
+              {
+                "en": "She has a part-time job at a bookstore.",
+                "zh": "她在書店打工。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Am I allowed to work while I'm studying here?",
+      "zh": "我在這裡念書的時候可以工作嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "be allowed to",
+            "inSentence": "allowed to work",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "被允許做……",
+            "ipa": "/bi əˈlaʊd tu/",
+            "collocations": ["not allowed to smoke"],
+            "examples": [
+              {
+                "en": "We're not allowed to use phones in class.",
+                "zh": "上課不准用手機。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Yes, but there are some rules. On campus, you can work up to twenty hours a week while classes are in session.",
+      "zh": "可以，但有一些規定。在校內，學期中每週最多可以工作二十小時。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "up to twenty hours a week",
+            "note": "up to 表示上限「最多」。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "on campus",
+            "inSentence": "On campus",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "在校內",
+            "ipa": "/ɑn ˈkæmpəs/",
+            "collocations": ["live on campus", "on-campus job"],
+            "examples": [
+              {
+                "en": "Most first-year students live on campus.",
+                "zh": "大多數大一新生住在校內。"
+              }
+            ]
+          },
+          {
+            "term": "in session",
+            "inSentence": "in session",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "（學校）上課期間；（會議）進行中",
+            "ipa": "/ɪn ˈsɛʃən/",
+            "collocations": ["school is in session"],
+            "examples": [
+              {
+                "en": "The library is open late while classes are in session.",
+                "zh": "學期中圖書館開到很晚。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "During winter and summer breaks, you can work full-time.",
+      "zh": "寒暑假期間，你可以全職工作。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "full-time",
+            "inSentence": "full-time",
+            "kind": "word",
+            "pos": "adv.",
+            "zh": "全職地",
+            "ipa": "/ˌfʊlˈtaɪm/",
+            "collocations": ["work full-time", "full-time job"],
+            "examples": [
+              {
+                "en": "He works full-time at a bank.",
+                "zh": "他在銀行全職工作。"
+              }
+            ]
+          },
+          {
+            "term": "break",
+            "inSentence": "breaks",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "假期；休息",
+            "ipa": "/breɪk/",
+            "collocations": ["summer break", "take a break"],
+            "examples": [
+              {
+                "en": "I'm going home for winter break.",
+                "zh": "寒假我要回家。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "What about jobs off campus? A café near my apartment is hiring.",
+      "zh": "那校外的工作呢？我公寓附近有一家咖啡店在徵人。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "off campus",
+            "inSentence": "off campus",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "在校外",
+            "ipa": "/ɔf ˈkæmpəs/",
+            "collocations": ["live off campus"],
+            "examples": [
+              {
+                "en": "I moved off campus in my second year.",
+                "zh": "我大二搬到校外住。"
+              }
+            ]
+          },
+          {
+            "term": "hire",
+            "inSentence": "hiring",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "僱用；徵人",
+            "ipa": "/haɪr/",
+            "collocations": ["now hiring", "hire someone"],
+            "examples": [
+              {
+                "en": "The restaurant is hiring waiters.",
+                "zh": "那家餐廳在徵服務生。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "That's different. You'd need special permission first, and most students can't get it in their first year.",
+      "zh": "那就不一樣了。你得先取得特別許可，而且大多數學生在第一年拿不到。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "permission",
+            "inSentence": "permission",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "許可；准許",
+            "ipa": "/pərˈmɪʃən/",
+            "collocations": ["ask for permission", "without permission"],
+            "examples": [
+              {
+                "en": "You need permission to use this room.",
+                "zh": "使用這間教室需要許可。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [
+          {
+            "text": "That's different.",
+            "role": "main",
+            "zh": "那就不一樣了"
+          },
+          {
+            "text": "You'd need special permission first,",
+            "role": "main",
+            "zh": "你得先取得特別許可"
+          },
+          {
+            "text": "and most students can't get it in their first year.",
+            "role": "main",
+            "zh": "而且大多數學生第一年拿不到"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "If you work off campus without it, you could lose your student status.",
+      "zh": "如果沒有許可就在校外工作，你可能會失去學生身分。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "status",
+            "inSentence": "status",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "身分；地位",
+            "ipa": "/ˈsteɪtəs/",
+            "collocations": ["student status", "visa status"],
+            "examples": [
+              {
+                "en": "Check your visa status before you travel.",
+                "zh": "旅行前先確認你的簽證身分。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "could 表示可能的後果",
+            "quote": "you could lose your student status",
+            "explanation": "could + 原形動詞可以表示「可能會」，常用來提醒後果。",
+            "examples": [
+              {
+                "en": "If you don't hurry, you could miss the plane.",
+                "zh": "如果你不快點，可能會趕不上飛機。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Wow, I'm glad I asked. Where can I find on-campus jobs, then?",
+      "zh": "哇，還好我有先問。那我要去哪裡找校內工作？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "I'm glad I asked",
+            "inSentence": "I'm glad I asked",
+            "kind": "idiom",
+            "pos": "phr.",
+            "zh": "還好我有問",
+            "ipa": "/aɪm ɡlæd aɪ æskt/",
+            "collocations": ["I'm glad you came"],
+            "examples": [
+              {
+                "en": "I'm glad I asked before I signed.",
+                "zh": "還好我簽之前有先問。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Check the student jobs page, and come back to us before you accept any offer.",
+      "zh": "去看學生工作的網頁，接受任何工作之前先回來找我們。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "offer",
+            "inSentence": "offer",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "（工作的）錄取；提議",
+            "ipa": "/ˈɔfər/",
+            "collocations": ["job offer", "accept an offer"],
+            "examples": [
+              {
+                "en": "She got two job offers last week.",
+                "zh": "她上週拿到兩個工作錄取。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "come back to us",
+            "soundsLike": "kum-BAK-tuh-us",
+            "note": "to 弱讀成 tuh。"
+          }
+        ]
+      }
+    }
+  ]
+}

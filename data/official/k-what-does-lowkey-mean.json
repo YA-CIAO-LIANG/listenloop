@@ -1,0 +1,330 @@
+{
+  "slug": "k-what-does-lowkey-mean",
+  "series": "category",
+  "title": "What Does \"Lowkey\" Mean?",
+  "titleZh": "Lowkey 是什麼意思？",
+  "subtitle": "留學生聽不懂室友的年輕人用語：lowkey、no cap、it slaps 怎麼用？",
+  "format": "dialogue",
+  "accent": "us",
+  "meta": {
+    "category": "casual-american",
+    "scenario": "slang",
+    "level": "intermediate",
+    "exam": null,
+    "examTarget": null
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "This pizza is lowkey amazing. Want a slice?",
+      "zh": "這個披薩其實超好吃的。要來一片嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "lowkey",
+            "inSentence": "lowkey",
+            "kind": "word",
+            "pos": "adv.",
+            "zh": "（俚語）其實；有點；低調地",
+            "ipa": "/ˈloʊˌki/",
+            "collocations": ["lowkey tired", "lowkey love it"],
+            "examples": [
+              {
+                "en": "I'm lowkey nervous about the test.",
+                "zh": "我其實有點緊張考試。"
+              }
+            ]
+          },
+          {
+            "term": "slice",
+            "inSentence": "slice",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "一片",
+            "ipa": "/slaɪs/",
+            "collocations": ["a slice of pizza", "a slice of bread"],
+            "examples": [
+              {
+                "en": "Can I have another slice?",
+                "zh": "我可以再拿一片嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Sure, thanks. Wait, what does lowkey mean? I keep hearing it.",
+      "zh": "好啊，謝謝。等一下，lowkey 是什麼意思？我一直聽到。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "keep + V-ing",
+            "inSentence": "keep hearing",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "一直……；不斷……",
+            "ipa": "/kip/",
+            "collocations": ["keep trying", "keep talking"],
+            "examples": [
+              {
+                "en": "I keep forgetting his name.",
+                "zh": "我一直忘記他的名字。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "It means \"kind of\" or \"secretly.\" Like, I'm not shouting about it, but I really like it.",
+      "zh": "意思是「有點」或「偷偷地」。就是說，我沒有大聲嚷嚷，但我真的很喜歡。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "kind of",
+            "inSentence": "kind of",
+            "kind": "phrase",
+            "pos": "adv.",
+            "zh": "有點；有些",
+            "ipa": "/kaɪnd əv/",
+            "collocations": ["kind of tired", "kind of like"],
+            "examples": [
+              {
+                "en": "I'm kind of hungry.",
+                "zh": "我有點餓。"
+              }
+            ]
+          },
+          {
+            "term": "secretly",
+            "inSentence": "secretly",
+            "kind": "word",
+            "pos": "adv.",
+            "zh": "偷偷地；私下",
+            "ipa": "/ˈsikrətli/",
+            "collocations": ["secretly happy"],
+            "examples": [
+              {
+                "en": "She secretly took a photo.",
+                "zh": "她偷偷拍了一張照片。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "kind of",
+            "soundsLike": "KIND-uh",
+            "note": "kind of 口語常唸成 kinda。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Got it. And yesterday Jake said \"no cap.\" What was that about?",
+      "zh": "懂了。還有，昨天傑克說「no cap」，那是什麼意思？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "got it",
+            "inSentence": "Got it",
+            "kind": "idiom",
+            "pos": "phr.",
+            "zh": "懂了；知道了",
+            "ipa": "/ɡɑt ɪt/",
+            "collocations": ["I got it"],
+            "examples": [
+              {
+                "en": "Turn left at the bank? Got it.",
+                "zh": "在銀行左轉？知道了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "\"No cap\" means \"no lie.\" You say it when you're being totally serious.",
+      "zh": "「No cap」就是「不騙你」。你很認真的時候會這樣說。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "no cap",
+            "inSentence": "No cap",
+            "kind": "idiom",
+            "pos": "phr.",
+            "zh": "（俚語）不騙你；說真的",
+            "ipa": "/noʊ kæp/",
+            "collocations": ["that's the best burger, no cap"],
+            "examples": [
+              {
+                "en": "That was the best concert ever, no cap.",
+                "zh": "那是史上最棒的演唱會，不騙你。"
+              }
+            ]
+          },
+          {
+            "term": "serious",
+            "inSentence": "serious",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "認真的",
+            "ipa": "/ˈsɪriəs/",
+            "collocations": ["are you serious?"],
+            "examples": [
+              {
+                "en": "I'm serious, I'm not joking.",
+                "zh": "我是認真的，不是開玩笑。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "So if I say this pizza slaps, no cap, am I using it right?",
+      "zh": "所以如果我說這個披薩很讚，不騙你，我這樣用對嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "slap",
+            "inSentence": "slaps",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "（俚語）很讚；很棒",
+            "ipa": "/slæp/",
+            "collocations": ["this song slaps"],
+            "examples": [
+              {
+                "en": "This new song really slaps.",
+                "zh": "這首新歌超讚。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "am I using it right?",
+            "quote": "am I using it right",
+            "explanation": "用現在進行式問「我（現在這樣）用得對不對」，強調當下的用法。",
+            "examples": [
+              {
+                "en": "Am I saying it right?",
+                "zh": "我這樣唸對嗎？"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Perfect. Just don't use these words in your job interview.",
+      "zh": "完美。只是別在工作面試時用這些字。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "don't use these words in your job interview",
+            "note": "俚語只適合朋友之間，正式場合不用。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "job interview",
+            "inSentence": "job interview",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "工作面試",
+            "ipa": "/dʒɑb ˈɪntərˌvju/",
+            "collocations": ["have a job interview"],
+            "examples": [
+              {
+                "en": "I have a job interview on Monday.",
+                "zh": "我星期一有工作面試。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Ha, noted. Thanks for the lesson!",
+      "zh": "哈，記住了。謝謝你的教學！",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "noted",
+            "inSentence": "noted",
+            "kind": "word",
+            "pos": "interj.",
+            "zh": "記下了；知道了",
+            "ipa": "/ˈnoʊtɪd/",
+            "collocations": ["duly noted"],
+            "examples": [
+              {
+                "en": "Meeting at nine? Noted.",
+                "zh": "九點開會？記下了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

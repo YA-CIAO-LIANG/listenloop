@@ -1,0 +1,439 @@
+{
+  "slug": "k-how-much-sleep-teens-need",
+  "series": "category",
+  "title": "How Much Sleep Do Teens Need?",
+  "titleZh": "青少年需要睡多久？",
+  "subtitle": "健康新聞改寫自美國疾管署：青少年每天要睡 8 到 10 小時，以及六個好睡習慣",
+  "format": "monologue",
+  "accent": "us",
+  "meta": {
+    "category": "news",
+    "scenario": "news-health",
+    "level": "advanced",
+    "exam": null,
+    "examTarget": null
+  },
+  "source": {
+    "kind": "us-government",
+    "name": "Centers for Disease Control and Prevention (CDC)",
+    "title": "About Sleep",
+    "url": "https://www.cdc.gov/sleep/about/index.html",
+    "basis": "Work of the U.S. federal government (CDC), 17 U.S.C. §105; retold only from the CDC's own text on the page, not from third-party material.",
+    "adapted": true
+  },
+  "sentences": [
+    {
+      "en": "Health officials in the United States are reminding teenagers that sleep is not a luxury.",
+      "zh": "美國的衛生官員提醒青少年：睡眠不是奢侈品。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "official",
+            "inSentence": "officials",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "官員",
+            "ipa": "/əˈfɪʃəl/",
+            "collocations": ["health officials", "government officials"],
+            "examples": [
+              {
+                "en": "Officials said the road would reopen soon.",
+                "zh": "官員說道路很快會重新開放。"
+              }
+            ]
+          },
+          {
+            "term": "luxury",
+            "inSentence": "luxury",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "奢侈；奢侈品",
+            "ipa": "/ˈlʌkʃəri/",
+            "collocations": ["a luxury hotel", "not a luxury"],
+            "examples": [
+              {
+                "en": "For many people, a car is a luxury.",
+                "zh": "對很多人來說，汽車是奢侈品。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "According to the Centers for Disease Control and Prevention, teens between thirteen and seventeen need eight to ten hours of sleep every twenty-four hours.",
+      "zh": "根據美國疾病管制與預防中心，13 到 17 歲的青少年每 24 小時需要睡 8 到 10 個小時。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [
+          {
+            "text": "eight to ten hours",
+            "note": "新聞的關鍵數字：8 到 10 小時；成人則是 7 小時以上。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "according to",
+            "inSentence": "According to",
+            "kind": "phrase",
+            "pos": "prep.",
+            "zh": "根據",
+            "ipa": "/əˈkɔrdɪŋ tu/",
+            "collocations": ["according to the report"],
+            "examples": [
+              {
+                "en": "According to the news, it will snow.",
+                "zh": "根據新聞，會下雪。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [
+          {
+            "text": "According to the Centers for Disease Control and Prevention,",
+            "role": "modifier",
+            "zh": "根據美國疾病管制與預防中心"
+          },
+          {
+            "text": "teens between thirteen and seventeen",
+            "role": "main",
+            "zh": "13 到 17 歲的青少年"
+          },
+          {
+            "text": "need eight to ten hours of sleep",
+            "role": "main",
+            "zh": "需要睡 8 到 10 個小時"
+          },
+          {
+            "text": "every twenty-four hours.",
+            "role": "modifier",
+            "zh": "每 24 小時"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "Adults, by comparison, need seven hours or more.",
+      "zh": "相比之下，成人需要 7 小時以上。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "by comparison",
+            "inSentence": "by comparison",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "相比之下",
+            "ipa": "/baɪ kəmˈpærəsən/",
+            "collocations": ["in comparison"],
+            "examples": [
+              {
+                "en": "The old phone is slow by comparison.",
+                "zh": "相比之下，舊手機很慢。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Not getting enough sleep is linked to problems with health, mood, and how well people do at school or work.",
+      "zh": "睡眠不足和健康、情緒，以及在學校或工作上的表現問題有關。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "be linked to",
+            "inSentence": "is linked to",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "和……有關聯",
+            "ipa": "/bi lɪŋkt tu/",
+            "collocations": ["closely linked to"],
+            "examples": [
+              {
+                "en": "Smoking is linked to heart disease.",
+                "zh": "抽菸和心臟病有關。"
+              }
+            ]
+          },
+          {
+            "term": "mood",
+            "inSentence": "mood",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "情緒；心情",
+            "ipa": "/mud/",
+            "collocations": ["in a good mood", "mood swings"],
+            "examples": [
+              {
+                "en": "She's in a bad mood today.",
+                "zh": "她今天心情不好。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "動名詞片語當主詞",
+            "quote": "Not getting enough sleep is linked to",
+            "explanation": "Not getting enough sleep（睡眠不足這件事）是動名詞片語當主詞，否定詞 not 放在動名詞前面，動詞用單數 is。",
+            "examples": [
+              {
+                "en": "Not eating breakfast makes me tired.",
+                "zh": "不吃早餐讓我很累。"
+              }
+            ],
+            "pitfall": "否定動名詞是 not + V-ing，不是 don't getting。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The agency suggests a few simple habits.",
+      "zh": "該機構建議了幾個簡單的習慣。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "agency",
+            "inSentence": "agency",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "（政府）機構；代理機構",
+            "ipa": "/ˈeɪdʒənsi/",
+            "collocations": ["government agency", "travel agency"],
+            "examples": [
+              {
+                "en": "The agency published new rules.",
+                "zh": "該機構公布了新規定。"
+              }
+            ]
+          },
+          {
+            "term": "habit",
+            "inSentence": "habits",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "習慣",
+            "ipa": "/ˈhæbɪt/",
+            "collocations": ["good habits", "break a habit"],
+            "examples": [
+              {
+                "en": "Reading before bed is a good habit.",
+                "zh": "睡前閱讀是好習慣。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "First, go to bed and get up at the same time every day, including weekends.",
+      "zh": "第一，每天在同一時間上床和起床，週末也一樣。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "including",
+            "inSentence": "including",
+            "kind": "word",
+            "pos": "prep.",
+            "zh": "包括",
+            "ipa": "/ɪnˈkludɪŋ/",
+            "collocations": ["including tax", "including me"],
+            "examples": [
+              {
+                "en": "Everyone came, including the teacher.",
+                "zh": "大家都來了，包括老師。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Keep your bedroom quiet, relaxing, and cool, and turn off electronic devices at least thirty minutes before bedtime.",
+      "zh": "讓臥室保持安靜、放鬆、涼爽，並在睡前至少 30 分鐘關掉電子產品。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "electronic device",
+            "inSentence": "electronic devices",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "電子產品；電子裝置",
+            "ipa": "/ɪˌlɛkˈtrɑnɪk dɪˈvaɪs/",
+            "collocations": ["turn off electronic devices"],
+            "examples": [
+              {
+                "en": "Please turn off all electronic devices.",
+                "zh": "請關閉所有電子產品。"
+              }
+            ]
+          },
+          {
+            "term": "at least",
+            "inSentence": "at least",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "至少",
+            "ipa": "/æt list/",
+            "collocations": ["at least once"],
+            "examples": [
+              {
+                "en": "Drink at least two liters of water a day.",
+                "zh": "每天至少喝兩公升的水。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [
+          {
+            "text": "Keep your bedroom quiet, relaxing, and cool,",
+            "role": "main",
+            "zh": "讓臥室保持安靜、放鬆、涼爽"
+          },
+          {
+            "text": "and turn off electronic devices",
+            "role": "main",
+            "zh": "並關掉電子產品"
+          },
+          {
+            "text": "at least thirty minutes before bedtime.",
+            "role": "modifier",
+            "zh": "在睡前至少 30 分鐘"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "Avoid large meals before bed, and skip caffeine in the afternoon or evening.",
+      "zh": "睡前避免吃大餐，下午或晚上也別喝含咖啡因的飲料。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "caffeine",
+            "inSentence": "caffeine",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "咖啡因",
+            "ipa": "/kæˈfin/",
+            "collocations": ["too much caffeine", "caffeine-free"],
+            "examples": [
+              {
+                "en": "Tea has less caffeine than coffee.",
+                "zh": "茶的咖啡因比咖啡少。"
+              }
+            ]
+          },
+          {
+            "term": "skip",
+            "inSentence": "skip",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "略過；不做",
+            "ipa": "/skɪp/",
+            "collocations": ["skip breakfast", "skip class"],
+            "examples": [
+              {
+                "en": "Don't skip breakfast.",
+                "zh": "別不吃早餐。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Finally, regular exercise and a healthy diet can make it easier to fall asleep at night.",
+      "zh": "最後，規律運動和健康飲食能讓人晚上更容易入睡。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "fall asleep",
+            "inSentence": "fall asleep",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "睡著；入睡",
+            "ipa": "/fɔl əˈslip/",
+            "collocations": ["fall asleep quickly"],
+            "examples": [
+              {
+                "en": "I fell asleep during the movie.",
+                "zh": "我看電影看到睡著了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "make it + 形容詞 + to V（虛主詞 it）",
+            "quote": "make it easier to fall asleep",
+            "explanation": "it 代替後面的 to fall asleep，make it easier to … 表示「讓……變得更容易」。",
+            "examples": [
+              {
+                "en": "The map made it easy to find the hotel.",
+                "zh": "這張地圖讓我們很容易找到旅館。"
+              }
+            ],
+            "pitfall": "it 不能省略：make it easier to，不是 make easier to。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

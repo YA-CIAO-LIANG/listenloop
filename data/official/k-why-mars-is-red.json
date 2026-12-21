@@ -1,0 +1,358 @@
+{
+  "slug": "k-why-mars-is-red",
+  "series": "category",
+  "title": "Why Mars Is Red",
+  "titleZh": "火星為什麼是紅色的",
+  "subtitle": "一分鐘科普：火星的紅色其實是「生鏽」，而且火星的夕陽是藍色的",
+  "format": "monologue",
+  "accent": "in",
+  "meta": {
+    "category": "science",
+    "scenario": "space",
+    "level": "intermediate",
+    "exam": null,
+    "examTarget": null
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Mars is often called the Red Planet, but why is it red?",
+      "zh": "火星常被稱為「紅色行星」，但它為什麼是紅色的？",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "planet",
+            "inSentence": "Planet",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "行星",
+            "ipa": "/ˈplænɪt/",
+            "collocations": ["the Red Planet", "planet Earth"],
+            "examples": [
+              {
+                "en": "Jupiter is the largest planet.",
+                "zh": "木星是最大的行星。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The answer is something you've probably seen on an old bicycle: rust.",
+      "zh": "答案是你大概在舊腳踏車上看過的東西：鐵鏽。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "rust",
+            "note": "冒號後面才是答案，科普短講常用這種方式製造懸念。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "rust",
+            "inSentence": "rust",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "鐵鏽",
+            "ipa": "/rʌst/",
+            "collocations": ["covered in rust", "rust away"],
+            "examples": [
+              {
+                "en": "The old gate was covered in rust.",
+                "zh": "那扇舊門長滿了鐵鏽。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The rocks and dust on Mars contain a lot of iron.",
+      "zh": "火星上的岩石和塵土含有大量的鐵。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "iron",
+            "inSentence": "iron",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "鐵",
+            "ipa": "/ˈaɪən/",
+            "collocations": ["iron and steel", "rich in iron"],
+            "examples": [
+              {
+                "en": "Spinach is rich in iron.",
+                "zh": "菠菜富含鐵質。"
+              }
+            ]
+          },
+          {
+            "term": "contain",
+            "inSentence": "contain",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "含有",
+            "ipa": "/kənˈteɪn/",
+            "collocations": ["contain sugar"],
+            "examples": [
+              {
+                "en": "This drink contains no sugar.",
+                "zh": "這種飲料不含糖。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Over a very long time, that iron reacted with oxygen and turned into iron oxide.",
+      "zh": "經過非常長的時間，這些鐵和氧起了反應，變成了氧化鐵。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "react with",
+            "inSentence": "reacted with",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "和……起反應",
+            "ipa": "/riˈækt wɪð/",
+            "collocations": ["react with water"],
+            "examples": [
+              {
+                "en": "Some metals react with water.",
+                "zh": "有些金屬會和水起反應。"
+              }
+            ]
+          },
+          {
+            "term": "oxide",
+            "inSentence": "oxide",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "氧化物",
+            "ipa": "/ˈɒksaɪd/",
+            "collocations": ["iron oxide"],
+            "examples": [
+              {
+                "en": "Rust is a kind of iron oxide.",
+                "zh": "鐵鏽是一種氧化鐵。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Fine red dust covers the ground, and strong winds lift it into the air.",
+      "zh": "細細的紅色塵土覆蓋地面，強風把它吹到空中。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "lift",
+            "inSentence": "lift it into the air",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "抬起；揚起",
+            "ipa": "/lɪft/",
+            "collocations": ["lift a box", "lift into the air"],
+            "examples": [
+              {
+                "en": "The wind lifted the leaves into the air.",
+                "zh": "風把葉子吹到空中。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "lift it into",
+            "soundsLike": "lif-ti-TIN-to",
+            "note": "lift it into 連在一起唸，t 和後面的母音相連。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "That's why the Martian sky often looks pinkish or orange during the day.",
+      "zh": "這就是為什麼火星的天空白天常常看起來偏粉紅或橘色。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "Martian",
+            "inSentence": "Martian",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "火星的",
+            "ipa": "/ˈmɑːʃn/",
+            "collocations": ["Martian soil"],
+            "examples": [
+              {
+                "en": "Scientists study Martian rocks.",
+                "zh": "科學家研究火星的岩石。"
+              }
+            ]
+          },
+          {
+            "term": "pinkish",
+            "inSentence": "pinkish",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "帶粉紅色的",
+            "ipa": "/ˈpɪŋkɪʃ/",
+            "collocations": ["pinkish light"],
+            "examples": [
+              {
+                "en": "The sky turned pinkish at dawn.",
+                "zh": "天空在黎明時變得粉粉的。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "形容詞 + -ish",
+            "quote": "pinkish",
+            "explanation": "顏色加 -ish 表示「帶點……色的」，例如 reddish、greenish。",
+            "examples": [
+              {
+                "en": "She has reddish hair.",
+                "zh": "她的頭髮帶點紅色。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Here's the surprising part: sunsets on Mars look blue.",
+      "zh": "令人驚訝的是：火星上的夕陽看起來是藍色的。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "surprising",
+            "inSentence": "surprising",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "令人驚訝的",
+            "ipa": "/səˈpraɪzɪŋ/",
+            "collocations": ["surprising news"],
+            "examples": [
+              {
+                "en": "The result was surprising.",
+                "zh": "結果令人驚訝。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The dust lets blue light pass through near the sun, so the sky around it glows blue.",
+      "zh": "塵土讓藍光在太陽附近穿透，所以太陽周圍的天空會發出藍光。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "pass through",
+            "inSentence": "pass through",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "穿過；通過",
+            "ipa": "/pɑːs θruː/",
+            "collocations": ["pass through a tunnel"],
+            "examples": [
+              {
+                "en": "Light can pass through glass.",
+                "zh": "光可以穿過玻璃。"
+              }
+            ]
+          },
+          {
+            "term": "glow",
+            "inSentence": "glows",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "發光；發亮",
+            "ipa": "/ɡləʊ/",
+            "collocations": ["glow in the dark"],
+            "examples": [
+              {
+                "en": "The lamp glows softly at night.",
+                "zh": "這盞燈在夜裡發出柔和的光。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "let + 受詞 + 原形動詞",
+            "quote": "lets blue light pass through",
+            "explanation": "let 後面接受詞再接原形動詞，表示「讓……做……」。",
+            "examples": [
+              {
+                "en": "Let me help you.",
+                "zh": "讓我幫你。"
+              }
+            ],
+            "pitfall": "let 後面不接 to：lets light pass，不是 lets light to pass。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

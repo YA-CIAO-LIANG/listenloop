@@ -1,0 +1,440 @@
+{
+  "slug": "k-lost-in-kyoto-without-a-phone",
+  "series": "category",
+  "title": "Lost in Kyoto Without a Phone",
+  "titleZh": "手機沒電，在京都迷路",
+  "subtitle": "一個人的旅行故事：手機沒電、語言不通，一張手畫地圖把她帶回旅館",
+  "format": "monologue",
+  "accent": "gb",
+  "meta": {
+    "category": "talks-stories",
+    "scenario": "travel-story",
+    "level": "advanced",
+    "exam": null,
+    "examTarget": null
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "On my second night in Kyoto, my phone died just as I stepped out of a tiny ramen shop.",
+      "zh": "在京都的第二個晚上，我剛走出一間小拉麵店，手機就沒電了。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "die",
+            "inSentence": "died",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "（電器）沒電；壞掉",
+            "ipa": "/daɪ/",
+            "collocations": ["my battery died"],
+            "examples": [
+              {
+                "en": "My laptop died in the middle of the meeting.",
+                "zh": "我的筆電在開會到一半時沒電了。"
+              }
+            ]
+          },
+          {
+            "term": "step out of",
+            "inSentence": "stepped out of",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "走出",
+            "ipa": "/step aʊt əv/",
+            "collocations": ["step out of the car"],
+            "examples": [
+              {
+                "en": "She stepped out of the taxi.",
+                "zh": "她走下計程車。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "just as（正當……時）",
+            "quote": "just as I stepped out of",
+            "explanation": "just as 表示「就在……的那一刻」，強調兩件事幾乎同時發生。",
+            "examples": [
+              {
+                "en": "The phone rang just as I sat down.",
+                "zh": "我剛坐下電話就響了。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I had no map, no idea of the hotel's address, and only about ten words of Japanese.",
+      "zh": "我沒有地圖，不知道旅館的地址，日文也只會大約十個字。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "no idea of",
+            "inSentence": "no idea of",
+            "kind": "idiom",
+            "pos": "phr.",
+            "zh": "完全不知道",
+            "ipa": "/nəʊ aɪˈdɪə əv/",
+            "collocations": ["have no idea"],
+            "examples": [
+              {
+                "en": "I have no idea where he went.",
+                "zh": "我完全不知道他去哪了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "For a few minutes I simply stood there, feeling the panic rise in my chest.",
+      "zh": "有好幾分鐘，我就只是站在那裡，感覺恐慌在胸口升起。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "panic",
+            "inSentence": "panic",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "恐慌",
+            "ipa": "/ˈpænɪk/",
+            "collocations": ["in a panic", "feel panic"],
+            "examples": [
+              {
+                "en": "There was panic when the lights went out.",
+                "zh": "燈熄滅時一陣恐慌。"
+              }
+            ]
+          },
+          {
+            "term": "chest",
+            "inSentence": "chest",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "胸口",
+            "ipa": "/tʃest/",
+            "collocations": ["chest pain"],
+            "examples": [
+              {
+                "en": "I felt a pain in my chest.",
+                "zh": "我覺得胸口痛。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "分詞構句",
+            "quote": "feeling the panic rise in my chest",
+            "explanation": "feeling … 是分詞構句，補充說明「同時的感受」，主詞和前面的 I 相同。",
+            "examples": [
+              {
+                "en": "She sat by the window, watching the rain.",
+                "zh": "她坐在窗邊看著雨。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Then I remembered one detail: the hotel was next to a temple with a big red gate.",
+      "zh": "接著我想起一個細節：旅館就在一座有大紅門的寺廟旁邊。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "detail",
+            "inSentence": "detail",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "細節",
+            "ipa": "/ˈdiːteɪl/",
+            "collocations": ["in detail", "small details"],
+            "examples": [
+              {
+                "en": "She remembered every detail of the trip.",
+                "zh": "她記得那趟旅行的每一個細節。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I went back into the shop and, using gestures and a napkin, tried to draw it.",
+      "zh": "我走回店裡，用比手畫腳加上一張餐巾紙，試著把它畫出來。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "gesture",
+            "inSentence": "gestures",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "手勢",
+            "ipa": "/ˈdʒestʃə/",
+            "collocations": ["use gestures", "a kind gesture"],
+            "examples": [
+              {
+                "en": "He used gestures because he didn't speak French.",
+                "zh": "他不會法文，所以用手勢。"
+              }
+            ]
+          },
+          {
+            "term": "napkin",
+            "inSentence": "napkin",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "餐巾紙",
+            "ipa": "/ˈnæpkɪn/",
+            "collocations": ["paper napkin"],
+            "examples": [
+              {
+                "en": "Can I have another napkin?",
+                "zh": "可以再給我一張餐巾紙嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [
+          {
+            "text": "I went back into the shop",
+            "role": "main",
+            "zh": "我走回店裡"
+          },
+          {
+            "text": "and, using gestures and a napkin,",
+            "role": "modifier",
+            "zh": "用比手畫腳和一張餐巾紙"
+          },
+          {
+            "text": "tried to draw it.",
+            "role": "main",
+            "zh": "試著把它畫出來"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "The owner studied my terrible drawing, laughed, and then took out a pen of his own.",
+      "zh": "老闆仔細看了我畫得很糟的圖，笑了出來，然後拿出他自己的筆。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "study",
+            "inSentence": "studied",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "仔細看；端詳",
+            "ipa": "/ˈstʌdi/",
+            "collocations": ["study a map", "study someone's face"],
+            "examples": [
+              {
+                "en": "He studied the menu for a long time.",
+                "zh": "他把菜單看了很久。"
+              }
+            ]
+          },
+          {
+            "term": "of his own",
+            "inSentence": "of his own",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "他自己的",
+            "ipa": "/əv hɪz əʊn/",
+            "collocations": ["a room of my own"],
+            "examples": [
+              {
+                "en": "She wants a car of her own.",
+                "zh": "她想要一輛自己的車。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Within a minute, he had sketched the streets, the river, and even the vending machine on the corner.",
+      "zh": "不到一分鐘，他就畫好了街道、河流，甚至連轉角的自動販賣機都畫上去了。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "sketch",
+            "inSentence": "sketched",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "畫草圖；素描",
+            "ipa": "/sketʃ/",
+            "collocations": ["sketch a plan", "sketch quickly"],
+            "examples": [
+              {
+                "en": "The artist sketched my face in five minutes.",
+                "zh": "畫家五分鐘就畫好了我的臉。"
+              }
+            ]
+          },
+          {
+            "term": "vending machine",
+            "inSentence": "vending machine",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "自動販賣機",
+            "ipa": "/ˈvendɪŋ məˈʃiːn/",
+            "collocations": ["buy a drink from a vending machine"],
+            "examples": [
+              {
+                "en": "There's a vending machine on every street in Japan.",
+                "zh": "日本每條街都有自動販賣機。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "過去完成式 + within",
+            "quote": "Within a minute, he had sketched",
+            "explanation": "had + 過去分詞表示在過去某個時間點之前「已經完成」，within a minute 就是那個時間範圍。",
+            "examples": [
+              {
+                "en": "By noon, we had finished the work.",
+                "zh": "到中午時我們已經完成工作了。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Twenty minutes later, I was standing in front of that red gate, holding the napkin like a treasure.",
+      "zh": "二十分鐘後，我站在那座紅門前，手裡像捧著寶物一樣拿著那張餐巾紙。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "treasure",
+            "inSentence": "treasure",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "寶物；珍寶",
+            "ipa": "/ˈtreʒə/",
+            "collocations": ["a hidden treasure"],
+            "examples": [
+              {
+                "en": "This old photo is my greatest treasure.",
+                "zh": "這張老照片是我最珍貴的寶物。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "in front of",
+            "soundsLike": "in-FRUN-tuv",
+            "note": "front of 連在一起，of 弱讀成 uv。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "I still have it, and it reminds me that being lost is sometimes the start of a better story.",
+      "zh": "我到現在還留著它，它提醒我，迷路有時候是一個更好的故事的開始。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "remind",
+            "inSentence": "reminds me",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "提醒；使想起",
+            "ipa": "/rɪˈmaɪnd/",
+            "collocations": ["remind me to", "remind someone of"],
+            "examples": [
+              {
+                "en": "This song reminds me of summer.",
+                "zh": "這首歌讓我想起夏天。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "動名詞當主詞",
+            "quote": "being lost is",
+            "explanation": "being lost（迷路這件事）是動名詞片語，當 that 子句的主詞，動詞用單數 is。",
+            "examples": [
+              {
+                "en": "Being late is not an option.",
+                "zh": "遲到是不被允許的。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "slug": "k-booking-a-study-room",
+  "series": "category",
+  "title": "Booking a Study Room",
+  "titleZh": "預約討論室",
+  "subtitle": "到圖書館櫃台預約小組討論室：要幾個人、可以用多久、要帶什麼",
+  "format": "dialogue",
+  "accent": "in",
+  "meta": {
+    "category": "campus",
+    "scenario": "library",
+    "level": "beginner",
+    "exam": null,
+    "examTarget": null
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Hi, can I book a study room for tomorrow afternoon?",
+      "zh": "嗨，我可以預約明天下午的討論室嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "study room",
+            "inSentence": "study room",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "（圖書館的）討論室；自習室",
+            "ipa": "/ˈstʌdi ruːm/",
+            "collocations": ["book a study room"],
+            "examples": [
+              {
+                "en": "The study rooms are on the third floor.",
+                "zh": "討論室在三樓。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Sure. How many people will be in your group?",
+      "zh": "當然。你們小組有幾個人？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "group",
+            "inSentence": "group",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "小組；團體",
+            "ipa": "/ɡruːp/",
+            "collocations": ["group project", "in groups"],
+            "examples": [
+              {
+                "en": "We worked in groups of four.",
+                "zh": "我們四人一組。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "There are five of us.",
+      "zh": "我們有五個人。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "five of us",
+            "inSentence": "five of us",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "我們五個人",
+            "ipa": "/faɪv əv ʌs/",
+            "collocations": ["three of us", "all of us"],
+            "examples": [
+              {
+                "en": "There are four of us in the family.",
+                "zh": "我們家有四個人。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Room six is free from two to four. Is that okay?",
+      "zh": "六號室兩點到四點有空。可以嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "from two to four",
+            "note": "時間範圍 from … to …：兩點到四點。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "free",
+            "inSentence": "free",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "空著的；有空的",
+            "ipa": "/friː/",
+            "collocations": ["are you free", "a free seat"],
+            "examples": [
+              {
+                "en": "Is this seat free?",
+                "zh": "這個位子有人坐嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Perfect. Can we use the big screen in there?",
+      "zh": "太好了。我們可以用裡面的大螢幕嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "screen",
+            "inSentence": "screen",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "螢幕",
+            "ipa": "/skriːn/",
+            "collocations": ["big screen", "on the screen"],
+            "examples": [
+              {
+                "en": "Look at the picture on the screen.",
+                "zh": "看螢幕上的圖片。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Yes, just bring your own laptop cable.",
+      "zh": "可以，只要自己帶筆電的連接線。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "cable",
+            "inSentence": "cable",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "連接線；電纜",
+            "ipa": "/ˈkeɪbl/",
+            "collocations": ["charging cable", "HDMI cable"],
+            "examples": [
+              {
+                "en": "I forgot my phone cable.",
+                "zh": "我忘了帶手機充電線。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Great. Do I need my student card?",
+      "zh": "好。我需要帶學生證嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "student card",
+            "inSentence": "student card",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "學生證",
+            "ipa": "/ˈstjuːdnt kɑːd/",
+            "collocations": ["show your student card"],
+            "examples": [
+              {
+                "en": "Please show your student card at the door.",
+                "zh": "請在門口出示學生證。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Yes, please. And no food in the room, only water.",
+      "zh": "要，麻煩帶著。還有討論室裡不能吃東西，只能喝水。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "only water",
+            "note": "規定的細節：可以喝水，但不能吃東西。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "no food",
+            "inSentence": "no food",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "禁止飲食",
+            "ipa": "/nəʊ fuːd/",
+            "collocations": ["no food or drink"],
+            "examples": [
+              {
+                "en": "No food in the library, please.",
+                "zh": "圖書館內請勿飲食。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "No problem. Thanks for your help!",
+      "zh": "沒問題。謝謝你的幫忙！",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "no problem",
+            "inSentence": "No problem",
+            "kind": "idiom",
+            "pos": "phr.",
+            "zh": "沒問題",
+            "ipa": "/nəʊ ˈprɒbləm/",
+            "collocations": ["no problem at all"],
+            "examples": [
+              {
+                "en": "Can you wait? No problem.",
+                "zh": "你可以等一下嗎？沒問題。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

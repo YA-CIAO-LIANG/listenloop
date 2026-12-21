@@ -1,0 +1,412 @@
+{
+  "slug": "k-after-a-bad-exam-result",
+  "series": "category",
+  "title": "After a Bad Exam Result",
+  "titleZh": "考試考砸之後",
+  "subtitle": "朋友考試失利很沮喪：怎麼安慰、不說教，又能陪他想下一步",
+  "format": "dialogue",
+  "accent": "au",
+  "meta": {
+    "category": "relationships",
+    "scenario": "comforting-friend",
+    "level": "intermediate",
+    "exam": null,
+    "examTarget": null
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Hey, you've been really quiet today. Is everything okay?",
+      "zh": "嘿，你今天好安靜。還好嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "quiet",
+            "inSentence": "quiet",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "安靜的；話少的",
+            "ipa": "/ˈkwaɪət/",
+            "collocations": ["be quiet", "a quiet person"],
+            "examples": [
+              {
+                "en": "You're quiet tonight. Are you tired?",
+                "zh": "你今晚話好少，累了嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "Is everything okay",
+            "soundsLike": "iz-EV-ree-thing-oh-KAY",
+            "note": "everything 常唸成三個音節 ev-ree-thing。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Not really. I got my chemistry results back, and I failed.",
+      "zh": "不太好。化學成績發下來了，我沒過。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "fail",
+            "inSentence": "failed",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "不及格；失敗",
+            "ipa": "/feɪl/",
+            "collocations": ["fail a test", "fail to"],
+            "examples": [
+              {
+                "en": "He failed his driving test twice.",
+                "zh": "他的駕照考試考了兩次都沒過。"
+              }
+            ]
+          },
+          {
+            "term": "results",
+            "inSentence": "results",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "成績；結果",
+            "ipa": "/rɪˈzʌlts/",
+            "collocations": ["exam results", "get results back"],
+            "examples": [
+              {
+                "en": "We get our results next week.",
+                "zh": "我們下週拿到成績。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Oh no, I'm so sorry. I know how hard you studied for it.",
+      "zh": "噢不，真替你難過。我知道你為了它多努力念書。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "I'm so sorry",
+            "inSentence": "I'm so sorry",
+            "kind": "idiom",
+            "pos": "phr.",
+            "zh": "真替你難過；很抱歉",
+            "ipa": "/aɪm səʊ ˈsɒri/",
+            "collocations": ["I'm sorry to hear that"],
+            "examples": [
+              {
+                "en": "I'm so sorry about your grandma.",
+                "zh": "你奶奶的事我很難過。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "how + 形容詞／副詞 + 主詞 + 動詞",
+            "quote": "how hard you studied",
+            "explanation": "know 後面接 how hard you studied（你多努力念書），是名詞子句，用直述句語序。",
+            "examples": [
+              {
+                "en": "You don't know how much I missed you.",
+                "zh": "你不知道我有多想你。"
+              }
+            ],
+            "pitfall": "不要說 how hard did you study。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "That's what makes it worse. I feel like I'm just not smart enough.",
+      "zh": "這正是最難受的地方。我覺得自己就是不夠聰明。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "feel like",
+            "inSentence": "feel like",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "覺得；感覺像",
+            "ipa": "/fiːl laɪk/",
+            "collocations": ["I feel like crying"],
+            "examples": [
+              {
+                "en": "I feel like nobody understands me.",
+                "zh": "我覺得沒有人懂我。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "形容詞 + enough",
+            "quote": "not smart enough",
+            "explanation": "enough 放在形容詞後面，表示「足夠……」。",
+            "examples": [
+              {
+                "en": "The water isn't warm enough.",
+                "zh": "水不夠熱。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "One test doesn't decide how smart you are. Do you know which parts went wrong?",
+      "zh": "一次考試決定不了你有多聰明。你知道是哪些部分出錯嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "decide",
+            "inSentence": "decide",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "決定",
+            "ipa": "/dɪˈsaɪd/",
+            "collocations": ["decide to", "decide what"],
+            "examples": [
+              {
+                "en": "One mistake doesn't decide your future.",
+                "zh": "一個錯誤決定不了你的未來。"
+              }
+            ]
+          },
+          {
+            "term": "go wrong",
+            "inSentence": "went wrong",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "出錯",
+            "ipa": "/ɡəʊ rɒŋ/",
+            "collocations": ["something went wrong"],
+            "examples": [
+              {
+                "en": "Something went wrong with my computer.",
+                "zh": "我的電腦出了問題。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Mostly the long calculation questions. I kept running out of time.",
+      "zh": "主要是那些長的計算題。我一直來不及寫完。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "calculation",
+            "inSentence": "calculation",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "計算",
+            "ipa": "/ˌkælkjuˈleɪʃn/",
+            "collocations": ["make a calculation"],
+            "examples": [
+              {
+                "en": "Check your calculation again.",
+                "zh": "再檢查一次你的計算。"
+              }
+            ]
+          },
+          {
+            "term": "run out of",
+            "inSentence": "running out of time",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "用完；耗盡",
+            "ipa": "/rʌn aʊt əv/",
+            "collocations": ["run out of money", "run out of time"],
+            "examples": [
+              {
+                "en": "We ran out of milk.",
+                "zh": "我們的牛奶喝完了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Then maybe it's about speed, not understanding. We could do timed practice together this week.",
+      "zh": "那也許是速度問題，不是不懂。我們這週可以一起做限時練習。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "timed practice",
+            "inSentence": "timed practice",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "限時練習",
+            "ipa": "/taɪmd ˈpræktɪs/",
+            "collocations": ["do timed practice"],
+            "examples": [
+              {
+                "en": "Timed practice helps you get faster.",
+                "zh": "限時練習幫助你變快。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [
+          {
+            "text": "Then maybe it's about speed,",
+            "role": "main",
+            "zh": "那也許是速度的問題"
+          },
+          {
+            "text": "not understanding.",
+            "role": "modifier",
+            "zh": "而不是不懂"
+          },
+          {
+            "text": "We could do timed practice together this week.",
+            "role": "main",
+            "zh": "我們這週可以一起做限時練習"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "Really? That would help a lot. Thanks for not lecturing me.",
+      "zh": "真的嗎？那會很有幫助。謝謝你沒有對我說教。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "lecture",
+            "inSentence": "lecturing me",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "對（某人）說教",
+            "ipa": "/ˈlektʃə/",
+            "collocations": ["lecture someone about"],
+            "examples": [
+              {
+                "en": "My dad lectured me about money again.",
+                "zh": "我爸又為了錢的事對我說教。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "Thanks for + V-ing",
+            "quote": "Thanks for not lecturing me",
+            "explanation": "Thanks for 後面接動名詞；否定時把 not 放在動名詞前面。",
+            "examples": [
+              {
+                "en": "Thanks for not telling anyone.",
+                "zh": "謝謝你沒有告訴任何人。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "No worries. Let's grab some food first, then make a plan.",
+      "zh": "別客氣。我們先去吃點東西，再來訂計畫。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "no worries",
+            "inSentence": "No worries",
+            "kind": "idiom",
+            "pos": "phr.",
+            "zh": "別客氣；沒關係（澳洲常用）",
+            "ipa": "/nəʊ ˈwʌriz/",
+            "collocations": ["no worries, mate"],
+            "examples": [
+              {
+                "en": "Thanks for the lift! No worries.",
+                "zh": "謝謝你載我！不客氣。"
+              }
+            ]
+          },
+          {
+            "term": "grab",
+            "inSentence": "grab some food",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "（口語）隨便吃點；拿",
+            "ipa": "/ɡræb/",
+            "collocations": ["grab a coffee", "grab lunch"],
+            "examples": [
+              {
+                "en": "Let's grab a coffee after class.",
+                "zh": "下課後去喝杯咖啡吧。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}
