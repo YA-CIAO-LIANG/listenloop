@@ -1,0 +1,407 @@
+{
+  "slug": "k-cap-everyday-replies",
+  "series": "exam",
+  "title": "Everyday Questions and Answers",
+  "titleZh": "日常問答",
+  "subtitle": "國中會考風格基本問答：六組生活對話，練習聽懂問句的關鍵字再回應",
+  "format": "dialogue",
+  "accent": "us",
+  "meta": {
+    "category": "exam",
+    "scenario": "cap-response",
+    "level": "beginner",
+    "exam": "cap",
+    "examTarget": "cap-basic"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "What time do you usually get up?",
+      "zh": "你通常幾點起床？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "get up",
+            "inSentence": "get up",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "起床",
+            "ipa": "/ɡɛt ʌp/",
+            "collocations": ["get up early", "get up late"],
+            "examples": [
+              {
+                "en": "I get up at six every day.",
+                "zh": "我每天六點起床。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "At six thirty on school days.",
+      "zh": "上學的日子是六點半。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "At six thirty",
+            "note": "What time 問時間，答案要有時間。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "school day",
+            "inSentence": "school days",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "上學日",
+            "ipa": "/skul deɪ/",
+            "collocations": ["on school days"],
+            "examples": [
+              {
+                "en": "I don't watch TV on school days.",
+                "zh": "上學日我不看電視。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Whose bag is this on the floor?",
+      "zh": "地上這個書包是誰的？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "whose",
+            "inSentence": "Whose",
+            "kind": "word",
+            "pos": "pron.",
+            "zh": "誰的",
+            "ipa": "/huz/",
+            "collocations": ["whose book"],
+            "examples": [
+              {
+                "en": "Whose phone is ringing?",
+                "zh": "誰的手機在響？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "It's Tina's. She's in the restroom.",
+      "zh": "是蒂娜的。她在廁所。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "It's Tina's",
+            "note": "Whose 問「誰的」，答案用所有格：Tina's。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "restroom",
+            "inSentence": "restroom",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "廁所；洗手間",
+            "ipa": "/ˈrɛstrum/",
+            "collocations": ["go to the restroom"],
+            "examples": [
+              {
+                "en": "Where's the restroom, please?",
+                "zh": "請問洗手間在哪裡？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "How do you go to school?",
+      "zh": "你怎麼去上學？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "how",
+            "inSentence": "How",
+            "kind": "word",
+            "pos": "adv.",
+            "zh": "怎麼；如何",
+            "ipa": "/haʊ/",
+            "collocations": ["how do you"],
+            "examples": [
+              {
+                "en": "How do you spell your name?",
+                "zh": "你的名字怎麼拼？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "My dad drives me there.",
+      "zh": "我爸爸開車載我去。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "drive",
+            "inSentence": "drives me",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "開車載（某人）",
+            "ipa": "/draɪv/",
+            "collocations": ["drive someone home"],
+            "examples": [
+              {
+                "en": "Mom drives me to piano class.",
+                "zh": "媽媽開車載我去上鋼琴課。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Would you like some more rice?",
+      "zh": "你要再來一點飯嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "would you like",
+            "inSentence": "Would you like",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "你想要……嗎（客氣的問法）",
+            "ipa": "/wʊd ju laɪk/",
+            "collocations": ["would you like some tea"],
+            "examples": [
+              {
+                "en": "Would you like a drink?",
+                "zh": "你想喝點什麼嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "No, thanks. I'm full.",
+      "zh": "不用了，謝謝。我吃飽了。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "full",
+            "inSentence": "full",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "吃飽的；滿的",
+            "ipa": "/fʊl/",
+            "collocations": ["I'm full", "full of"],
+            "examples": [
+              {
+                "en": "I can't eat any more. I'm full.",
+                "zh": "我吃不下了，我飽了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Where did you put my glasses?",
+      "zh": "你把我的眼鏡放哪裡了？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "glasses",
+            "inSentence": "glasses",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "眼鏡",
+            "ipa": "/ˈɡlæsɪz/",
+            "collocations": ["wear glasses", "a pair of glasses"],
+            "examples": [
+              {
+                "en": "I need my glasses to read.",
+                "zh": "我要戴眼鏡才能看書。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "did you",
+            "soundsLike": "DID-juh",
+            "note": "did 的 d 和 you 連在一起，變成 dju 的音。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "They're on the table, next to the TV.",
+      "zh": "在桌上，電視旁邊。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "on the table, next to the TV",
+            "note": "Where 問地點，注意介系詞 on 和 next to。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "next to",
+            "inSentence": "next to",
+            "kind": "phrase",
+            "pos": "prep.",
+            "zh": "在……旁邊",
+            "ipa": "/nɛkst tu/",
+            "collocations": ["next to me", "sit next to"],
+            "examples": [
+              {
+                "en": "Sit next to me.",
+                "zh": "坐我旁邊。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Why are you so happy today?",
+      "zh": "你今天為什麼這麼開心？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "happy",
+            "inSentence": "happy",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "開心的",
+            "ipa": "/ˈhæpi/",
+            "collocations": ["so happy", "happy birthday"],
+            "examples": [
+              {
+                "en": "She looks happy today.",
+                "zh": "她今天看起來很開心。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Because I got a hundred on my English test!",
+      "zh": "因為我英文考了一百分！",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "Because",
+            "note": "Why 問原因，答案常用 Because 開頭。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "get a hundred",
+            "inSentence": "got a hundred",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "考一百分",
+            "ipa": "/ɡɛt ə ˈhʌndrəd/",
+            "collocations": ["get a hundred on a test"],
+            "examples": [
+              {
+                "en": "He got a hundred on his math test.",
+                "zh": "他數學考了一百分。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

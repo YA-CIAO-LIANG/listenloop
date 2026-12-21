@@ -55,7 +55,7 @@ export type WrittenOfficial = {
 };
 
 /** Spoken words in a material: 1–2 minutes at about 150 a minute. */
-export const WRITTEN_WORDS = { min: 120, max: 320 } as const;
+export const WRITTEN_WORDS = { min: 70, max: 320 } as const;
 
 export const writtenWords = (m: Pick<WrittenOfficial, "sentences">) =>
   m.sentences.reduce((n, s) => n + s.en.split(/\s+/).filter(Boolean).length, 0);

@@ -1,0 +1,468 @@
+{
+  "slug": "k-quick-answers-at-the-office",
+  "series": "exam",
+  "title": "Quick Answers at the Office",
+  "titleZh": "辦公室裡的快速應答",
+  "subtitle": "多益風格 Part 2 應答：六組辦公室問答，練習聽懂「間接」的回答",
+  "format": "dialogue",
+  "accent": "in",
+  "meta": {
+    "category": "exam",
+    "scenario": "toeic-responses",
+    "level": "intermediate",
+    "exam": "toeic",
+    "examTarget": "toeic-750"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "When does the training session start?",
+      "zh": "訓練課程什麼時候開始？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "training",
+            "inSentence": "training session",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "訓練；培訓",
+            "ipa": "/ˈtreɪnɪŋ/",
+            "collocations": ["training session", "job training"],
+            "examples": [
+              {
+                "en": "New staff need two weeks of training.",
+                "zh": "新員工需要兩週的訓練。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Right after lunch, in Room B.",
+      "zh": "午餐後馬上開始，在 B 會議室。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "Right after lunch",
+            "note": "When 問句的答案不一定是時鐘時間，也可能是「事件之後」。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "right after",
+            "inSentence": "Right after",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "緊接在……之後",
+            "ipa": "/raɪt ˈɑːftə/",
+            "collocations": ["right after work", "right after class"],
+            "examples": [
+              {
+                "en": "Call me right after the meeting.",
+                "zh": "會議一結束就打給我。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Who's going to pick up the clients from the airport?",
+      "zh": "誰要去機場接客戶？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "pick up",
+            "inSentence": "pick up",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "接（人）",
+            "ipa": "/pɪk ʌp/",
+            "collocations": ["pick someone up", "pick up the kids"],
+            "examples": [
+              {
+                "en": "I'll pick you up at seven.",
+                "zh": "我七點去接你。"
+              }
+            ]
+          },
+          {
+            "term": "client",
+            "inSentence": "clients",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "客戶",
+            "ipa": "/ˈklaɪənt/",
+            "collocations": ["meet a client", "new clients"],
+            "examples": [
+              {
+                "en": "We have a meeting with a new client.",
+                "zh": "我們和新客戶有個會議。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Mr. Rao said he would do it.",
+      "zh": "饒先生說他會去。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "Mr. Rao said he would do it",
+            "note": "Who 問句可以用「某人說他會做」間接回答。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "would",
+            "inSentence": "would do it",
+            "kind": "word",
+            "pos": "aux.",
+            "zh": "（轉述時）將會",
+            "ipa": "/wʊd/",
+            "collocations": ["said he would come"],
+            "examples": [
+              {
+                "en": "She said she would help.",
+                "zh": "她說她會幫忙。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Haven't you sent the invoice yet?",
+      "zh": "你還沒寄出發票嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "invoice",
+            "inSentence": "invoice",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "發票；請款單",
+            "ipa": "/ˈɪnvɔɪs/",
+            "collocations": ["send an invoice", "pay an invoice"],
+            "examples": [
+              {
+                "en": "Please pay the invoice within thirty days.",
+                "zh": "請在三十天內支付這張請款單。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "否定疑問句",
+            "quote": "Haven't you sent",
+            "explanation": "否定疑問句常表示驚訝或確認。回答時照事實：寄了就說 Yes，沒寄就說 No。",
+            "examples": [
+              {
+                "en": "Didn't you get my email?",
+                "zh": "你沒收到我的電子郵件嗎？"
+              }
+            ],
+            "pitfall": "中文會說「對，還沒寄」，英文要說 No, not yet。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I'm waiting for the final numbers from accounting.",
+      "zh": "我在等會計部最後的數字。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "I'm waiting for the final numbers",
+            "note": "沒有直接說 Yes 或 No，而是說明原因，這是多益 Part 2 常見的正確答案。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "accounting",
+            "inSentence": "accounting",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "會計（部門）",
+            "ipa": "/əˈkaʊntɪŋ/",
+            "collocations": ["the accounting department"],
+            "examples": [
+              {
+                "en": "Ask accounting about your travel costs.",
+                "zh": "差旅費的事去問會計部。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Should we print the report or just email it?",
+      "zh": "報告要印出來，還是用電子郵件寄就好？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "print",
+            "inSentence": "print",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "列印",
+            "ipa": "/prɪnt/",
+            "collocations": ["print a copy", "print out"],
+            "examples": [
+              {
+                "en": "Can you print two copies for me?",
+                "zh": "你可以幫我印兩份嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "print the report",
+            "soundsLike": "prin-the-ri-PORT",
+            "note": "print 的 t 在 the 前面幾乎不發音。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Email is fine, since it's only for the team.",
+      "zh": "用電子郵件就好，因為只是給團隊看。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "Email is fine",
+            "note": "選擇疑問句（A or B?）不能用 Yes / No 回答，要選一個。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "since",
+            "inSentence": "since",
+            "kind": "word",
+            "pos": "conj.",
+            "zh": "因為；既然",
+            "ipa": "/sɪns/",
+            "collocations": ["since you're here"],
+            "examples": [
+              {
+                "en": "Since it's late, let's go home.",
+                "zh": "既然很晚了，我們回家吧。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Where can I find the new price list?",
+      "zh": "新的價目表在哪裡可以找到？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "price list",
+            "inSentence": "price list",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "價目表",
+            "ipa": "/praɪs lɪst/",
+            "collocations": ["update the price list"],
+            "examples": [
+              {
+                "en": "The price list changes every year.",
+                "zh": "價目表每年都會更新。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "It's on the shared drive, in the sales folder.",
+      "zh": "在共用雲端硬碟的業務資料夾裡。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "shared drive",
+            "inSentence": "shared drive",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "共用雲端硬碟",
+            "ipa": "/ʃeəd draɪv/",
+            "collocations": ["save it on the shared drive"],
+            "examples": [
+              {
+                "en": "Put the file on the shared drive.",
+                "zh": "把檔案放到共用雲端硬碟。"
+              }
+            ]
+          },
+          {
+            "term": "folder",
+            "inSentence": "folder",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "資料夾",
+            "ipa": "/ˈfəʊldə/",
+            "collocations": ["open a folder", "a new folder"],
+            "examples": [
+              {
+                "en": "I made a folder for the photos.",
+                "zh": "我為這些照片建了一個資料夾。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Would you like me to book the meeting room for Thursday?",
+      "zh": "要我幫你訂星期四的會議室嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "book",
+            "inSentence": "book",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "預訂",
+            "ipa": "/bʊk/",
+            "collocations": ["book a table", "book a room"],
+            "examples": [
+              {
+                "en": "I booked a table for two.",
+                "zh": "我訂了兩人的位子。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "Would you like me to …?",
+            "quote": "Would you like me to book",
+            "explanation": "Would you like me to + 原形動詞，是主動提出幫忙的禮貌問法：「要我幫你……嗎？」",
+            "examples": [
+              {
+                "en": "Would you like me to open the window?",
+                "zh": "要我幫你開窗嗎？"
+              }
+            ],
+            "pitfall": "me 不能省略；Would you like to … 是問對方自己要不要做。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Thanks, but I've already reserved it.",
+      "zh": "謝謝，不過我已經訂好了。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "I've already reserved it",
+            "note": "Part 2 常用同義字換說法：問句用 book，答句用 reserve。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "reserve",
+            "inSentence": "reserved",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "預約；保留",
+            "ipa": "/rɪˈzɜːv/",
+            "collocations": ["reserve a seat", "reserve a room"],
+            "examples": [
+              {
+                "en": "I've reserved two seats for us.",
+                "zh": "我已經幫我們保留了兩個位子。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

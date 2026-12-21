@@ -1,0 +1,322 @@
+{
+  "slug": "k-lost-and-found-week",
+  "series": "exam",
+  "title": "Lost and Found Week",
+  "titleZh": "失物招領週",
+  "subtitle": "國中會考風格言談理解：學務處廣播，失物招領的時間、地點和沒人領的東西去哪裡",
+  "format": "monologue",
+  "accent": "us",
+  "meta": {
+    "category": "exam",
+    "scenario": "cap-discourse-talk",
+    "level": "intermediate",
+    "exam": "cap",
+    "examTarget": "cap-proficient"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Good morning, students. This is a message from the student affairs office.",
+      "zh": "各位同學早安。這是學務處的廣播。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "student affairs office",
+            "inSentence": "student affairs office",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "學務處",
+            "ipa": "/ˈstudənt əˈfɛrz ˈɔfɪs/",
+            "collocations": ["go to the student affairs office"],
+            "examples": [
+              {
+                "en": "Take the lost wallet to the student affairs office.",
+                "zh": "把撿到的錢包送到學務處。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Our lost and found box is full again.",
+      "zh": "我們的失物招領箱又滿了。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "lost and found",
+            "inSentence": "lost and found",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "失物招領（處）",
+            "ipa": "/lɔst ən faʊnd/",
+            "collocations": ["lost and found box", "check the lost and found"],
+            "examples": [
+              {
+                "en": "I found my umbrella at the lost and found.",
+                "zh": "我在失物招領處找到我的傘。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "We have jackets, water bottles, pencil cases, and even a pair of soccer shoes.",
+      "zh": "裡面有外套、水壺、鉛筆盒，甚至還有一雙足球鞋。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "pencil case",
+            "inSentence": "pencil cases",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "鉛筆盒",
+            "ipa": "/ˈpɛnsəl keɪs/",
+            "collocations": ["a blue pencil case"],
+            "examples": [
+              {
+                "en": "My pencil case is under the desk.",
+                "zh": "我的鉛筆盒在桌子底下。"
+              }
+            ]
+          },
+          {
+            "term": "a pair of",
+            "inSentence": "a pair of soccer shoes",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "一雙；一副",
+            "ipa": "/ə pɛr əv/",
+            "collocations": ["a pair of shoes", "a pair of glasses"],
+            "examples": [
+              {
+                "en": "I bought a pair of jeans.",
+                "zh": "我買了一條牛仔褲。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "From Monday to Wednesday next week, everything will be on tables outside the library.",
+      "zh": "下週一到週三，所有東西都會擺在圖書館外面的桌子上。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "From Monday to Wednesday",
+            "note": "會考常問時間和地點：週一到週三，在圖書館外面。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "outside",
+            "inSentence": "outside",
+            "kind": "word",
+            "pos": "prep.",
+            "zh": "在……外面",
+            "ipa": "/ˌaʊtˈsaɪd/",
+            "collocations": ["outside the door", "wait outside"],
+            "examples": [
+              {
+                "en": "Let's meet outside the school gate.",
+                "zh": "我們在校門外見。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "You can come and look during lunch break or after school.",
+      "zh": "你們可以在午休或放學後過來找。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "lunch break",
+            "inSentence": "lunch break",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "午休時間",
+            "ipa": "/lʌntʃ breɪk/",
+            "collocations": ["during lunch break"],
+            "examples": [
+              {
+                "en": "I read comics during lunch break.",
+                "zh": "我午休時看漫畫。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "If you find something that belongs to you, please write your name and class on the list.",
+      "zh": "如果找到屬於你的東西，請在名單上寫下你的姓名和班級。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "belong to",
+            "inSentence": "belongs to",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "屬於",
+            "ipa": "/bɪˈlɔŋ tu/",
+            "collocations": ["belong to me", "belong to a club"],
+            "examples": [
+              {
+                "en": "This book belongs to the library.",
+                "zh": "這本書是圖書館的。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "that 關係子句",
+            "quote": "something that belongs to you",
+            "explanation": "that belongs to you 修飾 something，說明是「什麼樣的東西」。",
+            "examples": [
+              {
+                "en": "I lost the pen that you gave me.",
+                "zh": "我把你送我的筆弄丟了。"
+              }
+            ],
+            "pitfall": "something 是單數，所以動詞用 belongs。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "After Wednesday, anything left will be given to a charity shop.",
+      "zh": "週三之後，剩下的東西會捐給二手公益商店。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "charity",
+            "inSentence": "charity shop",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "慈善；公益團體",
+            "ipa": "/ˈtʃɛrəti/",
+            "collocations": ["give to charity", "charity shop"],
+            "examples": [
+              {
+                "en": "She gives money to charity every year.",
+                "zh": "她每年都捐錢給慈善團體。"
+              }
+            ]
+          },
+          {
+            "term": "left",
+            "inSentence": "left",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "剩下的",
+            "ipa": "/lɛft/",
+            "collocations": ["anything left", "time left"],
+            "examples": [
+              {
+                "en": "Is there any cake left?",
+                "zh": "還有剩下的蛋糕嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "未來被動式",
+            "quote": "will be given",
+            "explanation": "will be + 過去分詞，表示「將會被……」。東西是被捐出去的，所以用被動。",
+            "examples": [
+              {
+                "en": "The winners will be announced tomorrow.",
+                "zh": "得獎者明天會公布。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "So please don't wait. Come and take your things home!",
+      "zh": "所以請不要拖。快來把你的東西帶回家！",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "wait",
+            "inSentence": "wait",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "等待；拖延",
+            "ipa": "/weɪt/",
+            "collocations": ["don't wait", "wait for"],
+            "examples": [
+              {
+                "en": "Don't wait until the last minute.",
+                "zh": "不要拖到最後一刻。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

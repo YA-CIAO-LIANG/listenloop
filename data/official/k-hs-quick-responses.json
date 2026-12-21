@@ -1,0 +1,420 @@
+{
+  "slug": "k-hs-quick-responses",
+  "series": "exam",
+  "title": "What Would You Say Next?",
+  "titleZh": "下一句該怎麼回？",
+  "subtitle": "高中英聽風格對答：六組校園生活的一問一答，聽懂問題再選最自然的回應",
+  "format": "dialogue",
+  "accent": "us",
+  "meta": {
+    "category": "exam",
+    "scenario": "hs-response",
+    "level": "beginner",
+    "exam": "hs-listening",
+    "examTarget": "hs-c"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Can I borrow your eraser for a second?",
+      "zh": "我可以借一下你的橡皮擦嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "borrow",
+            "inSentence": "borrow",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "借（入）",
+            "ipa": "/ˈbɑroʊ/",
+            "collocations": ["borrow a pen", "borrow money"],
+            "examples": [
+              {
+                "en": "Can I borrow your umbrella?",
+                "zh": "我可以借你的傘嗎？"
+              }
+            ]
+          },
+          {
+            "term": "for a second",
+            "inSentence": "for a second",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "一下下",
+            "ipa": "/fər ə ˈsɛkənd/",
+            "collocations": ["wait for a second"],
+            "examples": [
+              {
+                "en": "Hold this for a second.",
+                "zh": "幫我拿一下。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Sure, here you go.",
+      "zh": "當然，給你。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "here you go",
+            "inSentence": "here you go",
+            "kind": "idiom",
+            "pos": "phr.",
+            "zh": "給你（遞東西時說）",
+            "ipa": "/hɪr ju ɡoʊ/",
+            "collocations": ["here you are"],
+            "examples": [
+              {
+                "en": "Here you go, one hot coffee.",
+                "zh": "給你，一杯熱咖啡。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "How was the math test this morning?",
+      "zh": "今天早上的數學考試考得怎樣？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "test",
+            "inSentence": "test",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "考試；測驗",
+            "ipa": "/tɛst/",
+            "collocations": ["take a test", "pass a test"],
+            "examples": [
+              {
+                "en": "I have a test tomorrow.",
+                "zh": "我明天有考試。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Harder than I expected, but I finished it.",
+      "zh": "比我預期的難，不過我寫完了。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "expect",
+            "inSentence": "expected",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "預期",
+            "ipa": "/ɪkˈspɛkt/",
+            "collocations": ["than I expected", "expect a lot"],
+            "examples": [
+              {
+                "en": "The movie was better than I expected.",
+                "zh": "這部電影比我預期的好看。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "比較級 + than I expected",
+            "quote": "Harder than I expected",
+            "explanation": "比較級 + than + 主詞 + expected / thought，表示「比……預想的更……」。",
+            "examples": [
+              {
+                "en": "The trip was longer than we thought.",
+                "zh": "這趟旅程比我們想的還長。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Do you want to join our basketball team?",
+      "zh": "你想加入我們的籃球隊嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "join",
+            "inSentence": "join",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "加入",
+            "ipa": "/dʒɔɪn/",
+            "collocations": ["join a club", "join us"],
+            "examples": [
+              {
+                "en": "Do you want to join us for lunch?",
+                "zh": "你要和我們一起吃午餐嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I'd love to, but I'm not very tall.",
+      "zh": "我很想，可是我不太高。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "I'd love to, but",
+            "note": "I'd love to 後面接 but，常表示委婉拒絕或有顧慮。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "I'd love to",
+            "inSentence": "I'd love to",
+            "kind": "idiom",
+            "pos": "phr.",
+            "zh": "我很樂意；我很想",
+            "ipa": "/aɪd lʌv tu/",
+            "collocations": ["I'd love to come"],
+            "examples": [
+              {
+                "en": "I'd love to, but I'm busy tonight.",
+                "zh": "我很想去，但我今晚很忙。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Why are you wearing a jacket? It's so hot today.",
+      "zh": "你為什麼穿外套？今天好熱。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "wear",
+            "inSentence": "wearing",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "穿著；戴著",
+            "ipa": "/wɛr/",
+            "collocations": ["wear a hat", "wear glasses"],
+            "examples": [
+              {
+                "en": "She is wearing a red dress.",
+                "zh": "她穿著一件紅洋裝。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The air conditioner in our classroom is really cold.",
+      "zh": "我們教室的冷氣真的很冷。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "air conditioner",
+            "inSentence": "air conditioner",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "冷氣機",
+            "ipa": "/ɛr kənˈdɪʃənər/",
+            "collocations": ["turn on the air conditioner"],
+            "examples": [
+              {
+                "en": "Can you turn off the air conditioner?",
+                "zh": "你可以把冷氣關掉嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Have you finished your science report?",
+      "zh": "你的自然科報告寫完了嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "report",
+            "inSentence": "report",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "報告",
+            "ipa": "/rɪˈpɔrt/",
+            "collocations": ["write a report", "a science report"],
+            "examples": [
+              {
+                "en": "Our report is due on Friday.",
+                "zh": "我們的報告星期五要交。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Almost. I just need to add some pictures.",
+      "zh": "差不多了。我只需要再加幾張圖片。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "almost",
+            "inSentence": "Almost",
+            "kind": "word",
+            "pos": "adv.",
+            "zh": "幾乎；差不多",
+            "ipa": "/ˈɔlmoʊst/",
+            "collocations": ["almost done", "almost every day"],
+            "examples": [
+              {
+                "en": "I'm almost ready.",
+                "zh": "我快準備好了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Let's take a picture together before we go home.",
+      "zh": "我們回家前一起拍張照吧。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "take a picture",
+            "inSentence": "take a picture",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "拍照",
+            "ipa": "/teɪk ə ˈpɪktʃər/",
+            "collocations": ["take a picture of"],
+            "examples": [
+              {
+                "en": "Can you take a picture of us?",
+                "zh": "你可以幫我們拍張照嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Good idea. Let me fix my hair first.",
+      "zh": "好主意。我先整理一下頭髮。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "fix",
+            "inSentence": "fix my hair",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "整理（頭髮）；修理",
+            "ipa": "/fɪks/",
+            "collocations": ["fix my hair", "fix a bike"],
+            "examples": [
+              {
+                "en": "Give me a minute to fix my hair.",
+                "zh": "給我一分鐘整理頭髮。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "Let me",
+            "soundsLike": "LEM-mee",
+            "note": "let 的 t 和 me 連在一起，聽起來像 lemme。"
+          }
+        ]
+      }
+    }
+  ]
+}

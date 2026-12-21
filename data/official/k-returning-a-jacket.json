@@ -1,0 +1,311 @@
+{
+  "slug": "k-returning-a-jacket",
+  "series": "exam",
+  "title": "Returning a Jacket",
+  "titleZh": "退換一件外套",
+  "subtitle": "全民英檢中級風格對話：外套太小想換貨，但收據不見了怎麼辦？",
+  "format": "dialogue",
+  "accent": "us",
+  "meta": {
+    "category": "exam",
+    "scenario": "gept-conversation",
+    "level": "intermediate",
+    "exam": "gept",
+    "examTarget": "gept-intermediate"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Hi, I bought this jacket here last week, but it's too small.",
+      "zh": "嗨，我上週在這裡買了這件外套，可是太小了。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "jacket",
+            "inSentence": "jacket",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "外套；夾克",
+            "ipa": "/ˈdʒækɪt/",
+            "collocations": ["a warm jacket", "put on a jacket"],
+            "examples": [
+              {
+                "en": "Take a jacket, it's cold outside.",
+                "zh": "帶件外套，外面很冷。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "but it's",
+            "soundsLike": "buh-dits",
+            "note": "but 的 t 在母音前變成輕輕的 d 音。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Can I change it for a larger size?",
+      "zh": "我可以換大一號的嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "change … for",
+            "inSentence": "change it for",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "把……換成",
+            "ipa": "/tʃeɪndʒ fɔr/",
+            "collocations": ["change it for a new one"],
+            "examples": [
+              {
+                "en": "Can I change these shoes for a bigger pair?",
+                "zh": "我可以把這雙鞋換成大一點的嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Sure. Do you have your receipt?",
+      "zh": "當然。您有帶收據嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "receipt",
+            "note": "receipt 的 p 不發音，唸作 /rɪˈsit/。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "receipt",
+            "inSentence": "receipt",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "收據",
+            "ipa": "/rɪˈsit/",
+            "collocations": ["keep the receipt", "ask for a receipt"],
+            "examples": [
+              {
+                "en": "Always keep your receipt.",
+                "zh": "一定要保留收據。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I think I threw it away. I paid with my credit card, though.",
+      "zh": "我好像把它丟了。不過我是刷信用卡付的。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "throw away",
+            "inSentence": "threw it away",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "丟掉",
+            "ipa": "/θroʊ əˈweɪ/",
+            "collocations": ["throw away trash", "don't throw it away"],
+            "examples": [
+              {
+                "en": "Don't throw away that box.",
+                "zh": "別把那個盒子丟掉。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "though 放句尾",
+            "quote": "I paid with my credit card, though",
+            "explanation": "though 放在句尾當副詞，意思是「不過」，用來補充一個相反或讓步的資訊。",
+            "examples": [
+              {
+                "en": "It's expensive. It's really nice, though.",
+                "zh": "它很貴，不過真的很好看。"
+              }
+            ],
+            "pitfall": "句尾的 though 前面通常有逗號。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "That's fine. I can look up the purchase with your card.",
+      "zh": "沒關係。我可以用您的卡查到這筆消費。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "look up",
+            "inSentence": "look up",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "查詢",
+            "ipa": "/lʊk ʌp/",
+            "collocations": ["look up a word", "look up the address"],
+            "examples": [
+              {
+                "en": "I'll look up the train times.",
+                "zh": "我來查火車時刻。"
+              }
+            ]
+          },
+          {
+            "term": "purchase",
+            "inSentence": "purchase",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "購買的東西；消費紀錄",
+            "ipa": "/ˈpɝtʃəs/",
+            "collocations": ["make a purchase", "your recent purchase"],
+            "examples": [
+              {
+                "en": "Thank you for your purchase.",
+                "zh": "謝謝您的購買。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "We have a large in blue, but only a medium in black.",
+      "zh": "藍色有大號，但黑色只剩中號。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "a large in blue, but only a medium in black",
+            "note": "全民英檢常考細節：顏色和尺寸的組合要一起記。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "medium",
+            "inSentence": "medium",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "中號（尺寸）",
+            "ipa": "/ˈmidiəm/",
+            "collocations": ["a medium in red", "small, medium, or large"],
+            "examples": [
+              {
+                "en": "Do you have this shirt in a medium?",
+                "zh": "這件襯衫有中號嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Blue is fine. Can I try it on first?",
+      "zh": "藍色就可以。我可以先試穿嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "try on",
+            "inSentence": "try it on",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "試穿",
+            "ipa": "/traɪ ɑn/",
+            "collocations": ["try on a dress", "try it on"],
+            "examples": [
+              {
+                "en": "Can I try these jeans on?",
+                "zh": "我可以試穿這條牛仔褲嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "try it on",
+            "soundsLike": "try-ih-DON",
+            "note": "it 的 t 和 on 連在一起，變成輕輕的 d 音。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Of course. The fitting room is next to the shoe section.",
+      "zh": "當然。試衣間在鞋區旁邊。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "fitting room",
+            "inSentence": "fitting room",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "試衣間",
+            "ipa": "/ˈfɪtɪŋ rum/",
+            "collocations": ["use the fitting room"],
+            "examples": [
+              {
+                "en": "The fitting rooms are at the back.",
+                "zh": "試衣間在後面。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "slug": "k-class-trip-sun-moon-lake",
+  "series": "exam",
+  "title": "Cycling Around Sun Moon Lake",
+  "titleZh": "環日月潭騎單車",
+  "subtitle": "高中英聽風格對話：畢業旅行要不要環湖騎車？兩位同學討論距離、天氣與備案",
+  "format": "dialogue",
+  "accent": "gb",
+  "meta": {
+    "category": "exam",
+    "scenario": "hs-discourse-dialogue",
+    "level": "intermediate",
+    "exam": "hs-listening",
+    "examTarget": "hs-b"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Have you seen the plan for our graduation trip? We're going to Sun Moon Lake.",
+      "zh": "你看過我們畢業旅行的計畫了嗎？我們要去日月潭。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "graduation trip",
+            "inSentence": "graduation trip",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "畢業旅行",
+            "ipa": "/ˌɡrædʒuˈeɪʃn trɪp/",
+            "collocations": ["go on a graduation trip"],
+            "examples": [
+              {
+                "en": "Our graduation trip is in May.",
+                "zh": "我們的畢業旅行在五月。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Yes, and on the second day we're supposed to cycle all the way round the lake.",
+      "zh": "看過了，第二天我們應該要騎單車繞湖一整圈。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "be supposed to",
+            "inSentence": "we're supposed to",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "應該要；照理要",
+            "ipa": "/bi səˈpəʊzd tə/",
+            "collocations": ["be supposed to arrive"],
+            "examples": [
+              {
+                "en": "We're supposed to be there at nine.",
+                "zh": "我們應該九點到那裡。"
+              }
+            ]
+          },
+          {
+            "term": "all the way round",
+            "inSentence": "all the way round the lake",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "繞完一整圈",
+            "ipa": "/ɔːl ðə weɪ raʊnd/",
+            "collocations": ["all the way home"],
+            "examples": [
+              {
+                "en": "We walked all the way round the park.",
+                "zh": "我們繞著公園走了一整圈。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I heard it's about thirty kilometres. I'm not sure I can manage that.",
+      "zh": "我聽說大約三十公里。我不確定我騎不騎得完。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "about thirty kilometres",
+            "note": "數字細節常考：thirty（30）。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "manage",
+            "inSentence": "manage",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "設法做到；應付得來",
+            "ipa": "/ˈmænɪdʒ/",
+            "collocations": ["manage to finish", "can you manage?"],
+            "examples": [
+              {
+                "en": "Can you manage those bags alone?",
+                "zh": "那些袋子你一個人拿得動嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Don't worry. Most of the route is flat, and we can stop as often as we like.",
+      "zh": "別擔心。路線大多是平的，而且我們想停幾次都可以。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "route",
+            "inSentence": "route",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "路線",
+            "ipa": "/ruːt/",
+            "collocations": ["bus route", "the best route"],
+            "examples": [
+              {
+                "en": "This route is shorter.",
+                "zh": "這條路線比較短。"
+              }
+            ]
+          },
+          {
+            "term": "flat",
+            "inSentence": "flat",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "平坦的",
+            "ipa": "/flæt/",
+            "collocations": ["flat land", "a flat road"],
+            "examples": [
+              {
+                "en": "The road is flat and easy.",
+                "zh": "這條路平坦好騎。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "as often as we like",
+            "quote": "as often as we like",
+            "explanation": "as + 副詞 + as + 主詞 + like，表示「想……多少就……多少」。",
+            "examples": [
+              {
+                "en": "Take as many as you like.",
+                "zh": "你想拿幾個就拿幾個。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Also, the school is renting electric bikes for anyone who wants one.",
+      "zh": "而且，學校會幫想騎的人租電動腳踏車。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "electric bike",
+            "inSentence": "electric bikes",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "電動腳踏車",
+            "ipa": "/ɪˈlektrɪk baɪk/",
+            "collocations": ["ride an electric bike"],
+            "examples": [
+              {
+                "en": "Electric bikes are easy on hills.",
+                "zh": "電動腳踏車爬坡很輕鬆。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Really? Then I'll ask for one. What if it rains, though?",
+      "zh": "真的嗎？那我要申請一台。不過，萬一下雨怎麼辦？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "what if",
+            "inSentence": "What if",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "萬一……怎麼辦",
+            "ipa": "/wɒt ɪf/",
+            "collocations": ["what if we're late?"],
+            "examples": [
+              {
+                "en": "What if the bus doesn't come?",
+                "zh": "萬一公車沒來怎麼辦？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Then we'll take the boat across the lake and visit the temple instead.",
+      "zh": "那我們就改搭船遊湖，去參觀廟宇。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "take the boat across the lake",
+            "note": "高中英聽常問「備案是什麼」：下雨就搭船、參觀廟宇。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "instead",
+            "inSentence": "instead",
+            "kind": "word",
+            "pos": "adv.",
+            "zh": "改為；作為替代",
+            "ipa": "/ɪnˈsted/",
+            "collocations": ["instead of", "do something instead"],
+            "examples": [
+              {
+                "en": "There was no tea, so I had coffee instead.",
+                "zh": "沒有茶，所以我改喝咖啡。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "That sounds fun too. I just hope we get good weather.",
+      "zh": "那聽起來也很好玩。我只希望天氣好。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "hope",
+            "inSentence": "hope",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "希望",
+            "ipa": "/həʊp/",
+            "collocations": ["I hope so", "hope for the best"],
+            "examples": [
+              {
+                "en": "I hope you feel better soon.",
+                "zh": "希望你早日康復。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "get good weather",
+            "soundsLike": "ge-good-WEH-ther",
+            "note": "get 的 t 在 good 前面幾乎不發音。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Me too. Remember to bring a hat and plenty of water either way.",
+      "zh": "我也是。不管怎樣，記得帶帽子和足夠的水。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "either way",
+            "inSentence": "either way",
+            "kind": "idiom",
+            "pos": "phr.",
+            "zh": "不管怎樣；兩種情況都",
+            "ipa": "/ˈaɪðər weɪ/",
+            "collocations": ["either way is fine"],
+            "examples": [
+              {
+                "en": "We can walk or drive. Either way, we'll be on time.",
+                "zh": "我們可以走路或開車，不管怎樣都會準時。"
+              }
+            ]
+          },
+          {
+            "term": "plenty of",
+            "inSentence": "plenty of water",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "大量的；充足的",
+            "ipa": "/ˈplenti əv/",
+            "collocations": ["plenty of time", "plenty of food"],
+            "examples": [
+              {
+                "en": "There's plenty of food for everyone.",
+                "zh": "食物夠大家吃。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

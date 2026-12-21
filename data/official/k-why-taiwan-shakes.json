@@ -1,0 +1,466 @@
+{
+  "slug": "k-why-taiwan-shakes",
+  "series": "exam",
+  "title": "Why Taiwan Shakes So Often",
+  "titleZh": "台灣為什麼這麼常地震",
+  "subtitle": "高中英聽風格短講：兩個板塊的碰撞、九二一的教訓，以及手機上的地震警報",
+  "format": "monologue",
+  "accent": "us",
+  "meta": {
+    "category": "exam",
+    "scenario": "hs-discourse-talk",
+    "level": "advanced",
+    "exam": "hs-listening",
+    "examTarget": "hs-a"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "If you grew up in Taiwan, you've probably felt the ground shake more times than you can count.",
+      "zh": "如果你在台灣長大，大概感受過數不清多少次的地面搖晃。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "more … than you can count",
+            "inSentence": "more times than you can count",
+            "kind": "idiom",
+            "pos": "phr.",
+            "zh": "多到數不清",
+            "ipa": "/mɔr ðən ju kæn kaʊnt/",
+            "collocations": ["more times than I can count"],
+            "examples": [
+              {
+                "en": "I've seen that movie more times than I can count.",
+                "zh": "那部電影我看過的次數多到數不清。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "感官動詞 + 受詞 + 原形",
+            "quote": "felt the ground shake",
+            "explanation": "feel / see / hear + 受詞 + 原形動詞，表示「感覺到（看到、聽到）某事整個發生」。",
+            "examples": [
+              {
+                "en": "I heard someone call my name.",
+                "zh": "我聽到有人叫我的名字。"
+              }
+            ],
+            "pitfall": "不要寫成 felt the ground to shake。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "That's because the island sits where two huge pieces of the Earth's surface meet.",
+      "zh": "那是因為這座島正好位在地球表面兩大板塊交會的地方。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "two huge pieces of the Earth's surface",
+            "note": "指的是板塊（plates），下一句會說出名字。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "sit",
+            "inSentence": "sits",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "坐落；位於",
+            "ipa": "/sɪt/",
+            "collocations": ["the house sits on a hill"],
+            "examples": [
+              {
+                "en": "The village sits at the foot of a mountain.",
+                "zh": "這座村莊位於山腳下。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "These are the Philippine Sea Plate and the Eurasian Plate.",
+      "zh": "也就是菲律賓海板塊和歐亞板塊。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "plate",
+            "inSentence": "Plate",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "（地殼的）板塊",
+            "ipa": "/pleɪt/",
+            "collocations": ["tectonic plates", "plate boundary"],
+            "examples": [
+              {
+                "en": "Earthquakes happen where plates meet.",
+                "zh": "地震發生在板塊交會處。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The Philippine Sea Plate keeps pushing toward the northwest by several centimeters every year, and that pressure has to go somewhere.",
+      "zh": "菲律賓海板塊每年持續往西北方推擠好幾公分，這股壓力總得有個出口。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "pressure",
+            "inSentence": "pressure",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "壓力",
+            "ipa": "/ˈprɛʃər/",
+            "collocations": ["build up pressure", "under pressure"],
+            "examples": [
+              {
+                "en": "The pressure inside the bottle made it explode.",
+                "zh": "瓶內的壓力讓它爆開了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "keep + V-ing",
+            "quote": "keeps pushing",
+            "explanation": "keep + 動名詞表示「持續、不斷地做某事」。",
+            "examples": [
+              {
+                "en": "The baby kept crying all night.",
+                "zh": "寶寶整晚一直哭。"
+              }
+            ],
+            "pitfall": "keep 後面不接 to + 原形動詞。"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "The Philippine Sea Plate keeps pushing toward the northwest",
+            "role": "main",
+            "zh": "菲律賓海板塊持續往西北方推擠"
+          },
+          {
+            "text": "by several centimeters every year,",
+            "role": "modifier",
+            "zh": "每年好幾公分"
+          },
+          {
+            "text": "and that pressure has to go somewhere.",
+            "role": "main",
+            "zh": "這股壓力總得有個出口"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "When it's suddenly released, we feel an earthquake.",
+      "zh": "當它突然釋放出來，我們就感受到地震。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "release",
+            "inSentence": "released",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "釋放",
+            "ipa": "/rɪˈlis/",
+            "collocations": ["release energy", "be released"],
+            "examples": [
+              {
+                "en": "The dam released water into the river.",
+                "zh": "水壩把水排放到河裡。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Most of these quakes are too small to notice, but a few have been terrible.",
+      "zh": "這些地震大多小到感覺不到，但有幾次非常可怕。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "quake",
+            "inSentence": "quakes",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "地震（earthquake 的簡稱）",
+            "ipa": "/kweɪk/",
+            "collocations": ["a strong quake"],
+            "examples": [
+              {
+                "en": "The quake woke everyone up.",
+                "zh": "地震把大家都搖醒了。"
+              }
+            ]
+          },
+          {
+            "term": "notice",
+            "inSentence": "notice",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "注意到；察覺",
+            "ipa": "/ˈnoʊtɪs/",
+            "collocations": ["hardly notice"],
+            "examples": [
+              {
+                "en": "Did you notice the new sign?",
+                "zh": "你有注意到新的招牌嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "too … to …",
+            "quote": "too small to notice",
+            "explanation": "too + 形容詞 + to + 原形動詞，表示「太……而不能……」。",
+            "examples": [
+              {
+                "en": "The box is too heavy to lift.",
+                "zh": "這個箱子太重，抬不起來。"
+              }
+            ],
+            "pitfall": "too … to 本身已經是否定意思，不要再加 not。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "In 1999, the Chi-Chi earthquake killed more than two thousand people and destroyed tens of thousands of buildings.",
+      "zh": "1999 年的集集大地震造成兩千多人死亡，數萬棟建築物倒塌。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "In 1999",
+            "note": "年份 1999 讀作 nineteen ninety-nine。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "destroy",
+            "inSentence": "destroyed",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "摧毀；破壞",
+            "ipa": "/dɪˈstrɔɪ/",
+            "collocations": ["destroy a building", "completely destroyed"],
+            "examples": [
+              {
+                "en": "The fire destroyed the old house.",
+                "zh": "大火燒毀了那棟老房子。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "After that disaster, Taiwan made its building rules much stricter.",
+      "zh": "那場災難之後，台灣把建築法規訂得嚴格許多。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "disaster",
+            "inSentence": "disaster",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "災難",
+            "ipa": "/dɪˈzæstər/",
+            "collocations": ["natural disaster"],
+            "examples": [
+              {
+                "en": "The flood was a disaster for farmers.",
+                "zh": "這場水災對農民來說是一場災難。"
+              }
+            ]
+          },
+          {
+            "term": "strict",
+            "inSentence": "stricter",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "嚴格的",
+            "ipa": "/strɪkt/",
+            "collocations": ["strict rules", "a strict teacher"],
+            "examples": [
+              {
+                "en": "Our school has strict rules about phones.",
+                "zh": "我們學校對手機有嚴格的規定。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "make + 受詞 + 比較級",
+            "quote": "made its building rules much stricter",
+            "explanation": "make + 受詞 + 形容詞（比較級）表示「使……變得更……」；much 用來加強比較級。",
+            "examples": [
+              {
+                "en": "The new lamp made the room much brighter.",
+                "zh": "新燈讓房間亮多了。"
+              }
+            ],
+            "pitfall": "加強比較級用 much，不用 very：much stricter。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Today, schools hold earthquake drills, and phones send an alarm seconds before strong shaking arrives.",
+      "zh": "現在學校會舉行地震演練，手機也會在強烈搖晃到來前幾秒發出警報。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "drill",
+            "inSentence": "drills",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "演練；演習",
+            "ipa": "/drɪl/",
+            "collocations": ["fire drill", "earthquake drill"],
+            "examples": [
+              {
+                "en": "We had a fire drill this morning.",
+                "zh": "我們今天早上有消防演練。"
+              }
+            ]
+          },
+          {
+            "term": "alarm",
+            "inSentence": "alarm",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "警報；鬧鐘",
+            "ipa": "/əˈlɑrm/",
+            "collocations": ["set an alarm", "fire alarm"],
+            "examples": [
+              {
+                "en": "The alarm went off at six.",
+                "zh": "鬧鐘六點響了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [
+          {
+            "text": "Today, schools hold earthquake drills,",
+            "role": "main",
+            "zh": "現在學校會舉行地震演練"
+          },
+          {
+            "text": "and phones send an alarm",
+            "role": "main",
+            "zh": "手機也會發出警報"
+          },
+          {
+            "text": "seconds before strong shaking arrives.",
+            "role": "modifier",
+            "zh": "在強烈搖晃到來前幾秒"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "Those few seconds may not sound like much, but they're enough to get under a desk.",
+      "zh": "那幾秒聽起來好像不多，但已經足夠讓人躲到桌子底下。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "sound like",
+            "inSentence": "sound like much",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "聽起來像",
+            "ipa": "/saʊnd laɪk/",
+            "collocations": ["sounds like fun", "doesn't sound like much"],
+            "examples": [
+              {
+                "en": "Ten dollars doesn't sound like much.",
+                "zh": "十美元聽起來不多。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "they're enough",
+            "soundsLike": "they-ruh-NUF",
+            "note": "they're 的 r 和 enough 連在一起，enough 的 e 很輕。"
+          }
+        ]
+      }
+    }
+  ]
+}

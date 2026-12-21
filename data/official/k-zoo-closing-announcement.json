@@ -1,0 +1,277 @@
+{
+  "slug": "k-zoo-closing-announcement",
+  "series": "exam",
+  "title": "An Announcement at the Zoo",
+  "titleZh": "動物園的廣播",
+  "subtitle": "全民英檢初級風格短講：動物園下午的廣播，熊貓館提早關、企鵝餵食改地點",
+  "format": "monologue",
+  "accent": "us",
+  "meta": {
+    "category": "exam",
+    "scenario": "gept-short-talk",
+    "level": "beginner",
+    "exam": "gept",
+    "examTarget": "gept-elementary"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Good afternoon, visitors, and thank you for coming to City Zoo today.",
+      "zh": "各位遊客午安，謝謝大家今天來到市立動物園。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "visitor",
+            "inSentence": "visitors",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "遊客；訪客",
+            "ipa": "/ˈvɪzɪtər/",
+            "collocations": ["visitors' center", "many visitors"],
+            "examples": [
+              {
+                "en": "The museum has many visitors in summer.",
+                "zh": "博物館夏天有很多遊客。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Please note that the Panda House will close early today, at three thirty.",
+      "zh": "請注意，熊貓館今天會提早在三點半關閉。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "at three thirty",
+            "note": "初級聽力常考時間：three thirty 是 3:30。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "note",
+            "inSentence": "note",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "注意",
+            "ipa": "/noʊt/",
+            "collocations": ["please note that"],
+            "examples": [
+              {
+                "en": "Please note that the shop is closed on Sunday.",
+                "zh": "請注意，這家店星期日不營業。"
+              }
+            ]
+          },
+          {
+            "term": "early",
+            "inSentence": "early",
+            "kind": "word",
+            "pos": "adv.",
+            "zh": "提早地",
+            "ipa": "/ˈɝli/",
+            "collocations": ["leave early", "close early"],
+            "examples": [
+              {
+                "en": "I want to go to bed early tonight.",
+                "zh": "我今晚想早點睡。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The pandas need some quiet time with their doctor.",
+      "zh": "熊貓需要和牠們的醫生有一段安靜的時間。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "quiet",
+            "inSentence": "quiet",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "安靜的",
+            "ipa": "/ˈkwaɪət/",
+            "collocations": ["keep quiet", "a quiet place"],
+            "examples": [
+              {
+                "en": "Please be quiet in the library.",
+                "zh": "在圖書館請保持安靜。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Also, the penguin feeding will not be at the pool today.",
+      "zh": "另外，今天的企鵝餵食不會在水池那邊進行。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "penguin",
+            "inSentence": "penguin",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "企鵝",
+            "ipa": "/ˈpɛŋɡwɪn/",
+            "collocations": ["baby penguin"],
+            "examples": [
+              {
+                "en": "Penguins can't fly, but they swim well.",
+                "zh": "企鵝不會飛，但很會游泳。"
+              }
+            ]
+          },
+          {
+            "term": "feeding",
+            "inSentence": "feeding",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "餵食",
+            "ipa": "/ˈfidɪŋ/",
+            "collocations": ["feeding time"],
+            "examples": [
+              {
+                "en": "Feeding time is at noon.",
+                "zh": "餵食時間是中午。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "It will be inside the Ocean Hall at four o'clock.",
+      "zh": "改在四點於海洋館裡面進行。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "inside the Ocean Hall",
+            "note": "地點改變是常考重點：不是 pool，而是 Ocean Hall。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "inside",
+            "inSentence": "inside",
+            "kind": "word",
+            "pos": "prep.",
+            "zh": "在……裡面",
+            "ipa": "/ɪnˈsaɪd/",
+            "collocations": ["inside the house", "go inside"],
+            "examples": [
+              {
+                "en": "Let's wait inside the station.",
+                "zh": "我們在車站裡面等吧。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The zoo closes at five, so please don't miss the last bus at five fifteen.",
+      "zh": "動物園五點關門，所以請不要錯過五點十五分的末班公車。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "miss",
+            "inSentence": "miss",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "錯過",
+            "ipa": "/mɪs/",
+            "collocations": ["miss the bus", "miss a chance"],
+            "examples": [
+              {
+                "en": "Hurry, or we'll miss the train.",
+                "zh": "快點，不然我們會錯過火車。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "don't miss",
+            "soundsLike": "don-MISS",
+            "note": "don't 的 t 在子音前通常不發音。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Thank you, and enjoy the rest of your day.",
+      "zh": "謝謝大家，祝各位接下來玩得愉快。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "the rest of",
+            "inSentence": "the rest of your day",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "剩下的……",
+            "ipa": "/ðə rɛst əv/",
+            "collocations": ["the rest of the week", "the rest of us"],
+            "examples": [
+              {
+                "en": "I'll finish the rest of the work tomorrow.",
+                "zh": "剩下的工作我明天做完。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

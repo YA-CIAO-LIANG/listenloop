@@ -1,0 +1,370 @@
+{
+  "slug": "k-a-gap-year-question",
+  "series": "exam",
+  "title": "A Gap Year Before University?",
+  "titleZh": "上大學前先休學一年？",
+  "subtitle": "高中英聽風格對話：想先打工度假一年再念大學，姊姊提出了哪些現實的問題？",
+  "format": "dialogue",
+  "accent": "au",
+  "meta": {
+    "category": "exam",
+    "scenario": "hs-discourse-dialogue",
+    "level": "advanced",
+    "exam": "hs-listening",
+    "examTarget": "hs-a"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "I've been thinking about taking a gap year before I start university.",
+      "zh": "我一直在考慮上大學前先休息一年（空檔年）。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "gap year",
+            "inSentence": "gap year",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "空檔年（升學前休息一年去工作、旅行等）",
+            "ipa": "/ɡæp jɪə/",
+            "collocations": ["take a gap year"],
+            "examples": [
+              {
+                "en": "She took a gap year to travel in Asia.",
+                "zh": "她休了一年空檔年去亞洲旅行。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "現在完成進行式",
+            "quote": "I've been thinking about",
+            "explanation": "have been + V-ing 表示從過去一直到現在持續在做的事，常用來說「最近一直在想」。",
+            "examples": [
+              {
+                "en": "I've been waiting for an hour.",
+                "zh": "我已經等了一個小時。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Really? What would you actually do for a whole year?",
+      "zh": "真的嗎？你一整年實際上要做什麼？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "actually",
+            "inSentence": "actually",
+            "kind": "word",
+            "pos": "adv.",
+            "zh": "實際上；究竟",
+            "ipa": "/ˈæktʃuəli/",
+            "collocations": ["what actually happened"],
+            "examples": [
+              {
+                "en": "What did he actually say?",
+                "zh": "他究竟說了什麼？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I'd like to go on a working holiday in New Zealand, pick fruit, and save some money.",
+      "zh": "我想去紐西蘭打工度假，採水果，存一點錢。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "working holiday",
+            "inSentence": "working holiday",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "打工度假",
+            "ipa": "/ˈwɜːkɪŋ ˈhɒlədeɪ/",
+            "collocations": ["working holiday visa"],
+            "examples": [
+              {
+                "en": "Many young people go on a working holiday in Australia.",
+                "zh": "很多年輕人去澳洲打工度假。"
+              }
+            ]
+          },
+          {
+            "term": "pick",
+            "inSentence": "pick fruit",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "採；摘",
+            "ipa": "/pɪk/",
+            "collocations": ["pick apples", "pick flowers"],
+            "examples": [
+              {
+                "en": "We picked strawberries on the farm.",
+                "zh": "我們在農場採草莓。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "It isn't only about money, though. I want to figure out what I really want to study.",
+      "zh": "不過不只是為了錢。我想弄清楚自己真正想念什麼。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "figure out what I really want to study",
+            "note": "說話者真正的理由：不只是賺錢，而是想清楚要念什麼。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "figure out",
+            "inSentence": "figure out",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "弄清楚；想出",
+            "ipa": "/ˈfɪɡə aʊt/",
+            "collocations": ["figure out a problem", "figure out how"],
+            "examples": [
+              {
+                "en": "I can't figure out this question.",
+                "zh": "我搞不懂這一題。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "That's a good reason. But have you checked whether the university will hold your place for a year?",
+      "zh": "這是個好理由。但你查過大學會不會幫你保留一年的入學資格嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "hold your place",
+            "inSentence": "hold your place",
+            "kind": "idiom",
+            "pos": "phr.",
+            "zh": "保留名額（入學資格）",
+            "ipa": "/həʊld jɔː pleɪs/",
+            "collocations": ["hold a place for someone"],
+            "examples": [
+              {
+                "en": "The school will hold your place until June.",
+                "zh": "學校會幫你保留名額到六月。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "whether 名詞子句",
+            "quote": "whether the university will hold your place",
+            "explanation": "whether 帶出「是否……」的名詞子句，當 checked 的受詞。",
+            "examples": [
+              {
+                "en": "I don't know whether he's coming.",
+                "zh": "我不知道他會不會來。"
+              }
+            ],
+            "pitfall": "whether 子句用直述句語序：whether the university will…。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Some departments let you defer, but others make you apply all over again.",
+      "zh": "有些科系可以讓你延後入學，但有些要你全部重新申請。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "defer",
+            "inSentence": "defer",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "延後；延期",
+            "ipa": "/dɪˈfɜː/",
+            "collocations": ["defer a payment", "defer your place"],
+            "examples": [
+              {
+                "en": "He deferred his studies for a year.",
+                "zh": "他延後一年入學。"
+              }
+            ]
+          },
+          {
+            "term": "all over again",
+            "inSentence": "all over again",
+            "kind": "idiom",
+            "pos": "phr.",
+            "zh": "從頭再來一次",
+            "ipa": "/ɔːl ˈəʊvər əˈɡen/",
+            "collocations": ["start all over again"],
+            "examples": [
+              {
+                "en": "I lost my file and had to write it all over again.",
+                "zh": "我檔案不見了，只好全部重寫。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [
+          {
+            "text": "Some departments let you defer,",
+            "role": "main",
+            "zh": "有些科系讓你延後入學"
+          },
+          {
+            "text": "but others make you apply",
+            "role": "main",
+            "zh": "但有些要你申請"
+          },
+          {
+            "text": "all over again.",
+            "role": "modifier",
+            "zh": "全部重新來過"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "I hadn't thought of that. I'll email the admissions office tomorrow.",
+      "zh": "我沒想到這一點。我明天會寫信給招生處。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "admissions office",
+            "inSentence": "admissions office",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "招生處",
+            "ipa": "/ədˈmɪʃənz ˈɒfɪs/",
+            "collocations": ["contact the admissions office"],
+            "examples": [
+              {
+                "en": "Call the admissions office for details.",
+                "zh": "詳細情形請打電話問招生處。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "過去完成式",
+            "quote": "I hadn't thought of that",
+            "explanation": "hadn't + 過去分詞，表示「在對方說之前，我沒有想過」，強調比「現在聽到」更早的時間。",
+            "examples": [
+              {
+                "en": "I hadn't met her before the party.",
+                "zh": "在那次派對前我沒見過她。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Good. And talk to Mum and Dad before you book anything, or they'll be really upset.",
+      "zh": "很好。還有，訂任何東西之前先跟爸媽談，不然他們會很不高興。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "upset",
+            "inSentence": "upset",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "不高興的；難過的",
+            "ipa": "/ʌpˈset/",
+            "collocations": ["get upset", "upset about"],
+            "examples": [
+              {
+                "en": "She was upset about the news.",
+                "zh": "她對這個消息很難過。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "祈使句 + or …",
+            "quote": "talk to Mum and Dad before you book anything, or they'll be really upset",
+            "explanation": "祈使句 + or + 子句，表示「做……，否則……」。",
+            "examples": [
+              {
+                "en": "Hurry up, or you'll miss the bus.",
+                "zh": "快點，否則你會錯過公車。"
+              }
+            ],
+            "pitfall": "or 在這裡是「否則」，不是「或者」。"
+          }
+        ],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "talk to Mum and Dad",
+            "soundsLike": "tor-kta-MUM-n-DAD",
+            "note": "and 弱讀成 n，聽起來像 Mum-n-Dad。"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,416 @@
+{
+  "slug": "k-the-spacing-effect",
+  "series": "exam",
+  "title": "Why Cramming Doesn't Work",
+  "titleZh": "為什麼臨時抱佛腳沒有用",
+  "subtitle": "托福風格心理學講課：同樣讀三小時，分開讀為什麼記得比較久？",
+  "format": "monologue",
+  "accent": "us",
+  "meta": {
+    "category": "exam",
+    "scenario": "toefl-lecture-psychology",
+    "level": "intermediate",
+    "exam": "toefl",
+    "examTarget": "toefl-80"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Let's say you have a test on Friday, and you need to study for three hours.",
+      "zh": "假設你星期五有考試，需要念三個小時的書。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "let's say",
+            "inSentence": "Let's say",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "假設；比方說",
+            "ipa": "/lɛts seɪ/",
+            "collocations": ["let's say it costs ten dollars"],
+            "examples": [
+              {
+                "en": "Let's say we leave at six.",
+                "zh": "假設我們六點出發。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "Let's say you",
+            "soundsLike": "lets-SAY-ya",
+            "note": "you 在句中弱讀成 ya。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "You could study all three hours on Thursday night.",
+      "zh": "你可以在星期四晚上一口氣念三個小時。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "could",
+            "inSentence": "could",
+            "kind": "word",
+            "pos": "aux.",
+            "zh": "可以（提出一種可能的做法）",
+            "ipa": "/kʊd/",
+            "collocations": ["you could try", "we could go"],
+            "examples": [
+              {
+                "en": "You could ask the teacher for help.",
+                "zh": "你可以請老師幫忙。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Or you could study for one hour on Monday, one on Wednesday, and one on Thursday.",
+      "zh": "或者你可以星期一念一小時、星期三一小時、星期四再一小時。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "one on Wednesday",
+            "note": "one 代替前面的 one hour，避免重複。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "or",
+            "inSentence": "Or",
+            "kind": "word",
+            "pos": "conj.",
+            "zh": "或者（提出另一個選擇）",
+            "ipa": "/ɔr/",
+            "collocations": ["either … or …"],
+            "examples": [
+              {
+                "en": "We can walk, or we can take a taxi.",
+                "zh": "我們可以走路，或搭計程車。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "It's the same amount of time, but psychologists have found that the second plan works much better.",
+      "zh": "時間一樣長，但心理學家發現，第二個計畫的效果好得多。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "psychologist",
+            "inSentence": "psychologists",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "心理學家",
+            "ipa": "/saɪˈkɑlədʒɪst/",
+            "collocations": ["a child psychologist"],
+            "examples": [
+              {
+                "en": "The psychologist studied how people learn.",
+                "zh": "那位心理學家研究人如何學習。"
+              }
+            ]
+          },
+          {
+            "term": "amount",
+            "inSentence": "amount of time",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "量；數量",
+            "ipa": "/əˈmaʊnt/",
+            "collocations": ["a large amount of", "the same amount"],
+            "examples": [
+              {
+                "en": "It takes a huge amount of work.",
+                "zh": "這需要大量的工作。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "It's the same amount",
+            "soundsLike": "its-the-SAME-uh-mount",
+            "note": "amount 的 a 很輕，聽起來像 uh-mount。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "This is called the spacing effect.",
+      "zh": "這叫做「間隔效應」。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "This is called",
+            "note": "講課中出現 This is called… 時，後面通常就是考題會問的專有名詞。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "spacing effect",
+            "inSentence": "spacing effect",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "間隔效應（分散學習記得較久）",
+            "ipa": "/ˈspeɪsɪŋ ɪˈfɛkt/",
+            "collocations": ["the spacing effect in learning"],
+            "examples": [
+              {
+                "en": "The spacing effect helps you remember new words.",
+                "zh": "間隔效應幫助你記住新單字。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "When you study in short sessions with breaks between them, you remember more, and you remember it longer.",
+      "zh": "如果你分成幾段短時間讀書，中間有休息，就會記得更多，也記得更久。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "session",
+            "inSentence": "sessions",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "一段時間（做某件事）",
+            "ipa": "/ˈsɛʃən/",
+            "collocations": ["a study session", "a training session"],
+            "examples": [
+              {
+                "en": "We had a two-hour practice session.",
+                "zh": "我們練習了兩個小時。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "比較級 more / longer",
+            "quote": "you remember more, and you remember it longer",
+            "explanation": "remember more（記得更多）和 remember it longer（記得更久）用比較級，和「一次念完」做比較，省略了 than …。",
+            "examples": [
+              {
+                "en": "If you sleep well, you work better.",
+                "zh": "睡得好，工作效率就更好。"
+              }
+            ],
+            "pitfall": "longer 在這裡是副詞，修飾 remember，不是形容詞。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "One reason is that a little forgetting actually helps.",
+      "zh": "其中一個原因是，忘掉一點點其實有幫助。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "forgetting",
+            "inSentence": "forgetting",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "遺忘",
+            "ipa": "/fərˈɡɛtɪŋ/",
+            "collocations": ["a little forgetting"],
+            "examples": [
+              {
+                "en": "Forgetting is a normal part of learning.",
+                "zh": "遺忘是學習的正常過程。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "One reason is that …",
+            "quote": "One reason is that",
+            "explanation": "說明原因的常用句型，that 子句當補語，說出原因的內容。",
+            "examples": [
+              {
+                "en": "One reason is that the bus was late.",
+                "zh": "其中一個原因是公車誤點。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "When you come back to the material after a break, your brain has to work harder to find it again.",
+      "zh": "休息過後再回到教材時，大腦得更努力才能把它找回來。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "material",
+            "inSentence": "material",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "（學習的）教材；資料",
+            "ipa": "/məˈtɪriəl/",
+            "collocations": ["study material", "reading material"],
+            "examples": [
+              {
+                "en": "Review the material before class.",
+                "zh": "上課前先複習教材。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "work harder",
+            "soundsLike": "wor-KAR-der",
+            "note": "work 的 k 和 harder 的 h 連在一起時，h 幾乎聽不到。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "That extra effort makes the memory stronger.",
+      "zh": "多花的那份力氣，會讓記憶更牢固。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "effort",
+            "inSentence": "effort",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "努力；力氣",
+            "ipa": "/ˈɛfərt/",
+            "collocations": ["make an effort", "extra effort"],
+            "examples": [
+              {
+                "en": "Thanks for your effort.",
+                "zh": "謝謝你的努力。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "make + 受詞 + 形容詞",
+            "quote": "makes the memory stronger",
+            "explanation": "make 後面接受詞再接形容詞，表示「使……變得……」。",
+            "examples": [
+              {
+                "en": "The news made her happy.",
+                "zh": "這消息讓她很開心。"
+              }
+            ],
+            "pitfall": "make 後面接形容詞，不接副詞：make it strong，不是 strongly。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "So, before your next exam, try spreading your study time out over several days.",
+      "zh": "所以，下一次考試前，試著把讀書時間分散到好幾天。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "spread out",
+            "inSentence": "spreading your study time out",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "分散；攤開",
+            "ipa": "/sprɛd aʊt/",
+            "collocations": ["spread out the work", "spread out over a week"],
+            "examples": [
+              {
+                "en": "We spread the payments out over a year.",
+                "zh": "我們把付款分散在一年內。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "try + V-ing",
+            "quote": "try spreading",
+            "explanation": "try + 動名詞是「試試看做某事（看效果如何）」；try to + 原形是「努力想做到某事」。",
+            "examples": [
+              {
+                "en": "Try drinking some warm water.",
+                "zh": "試試喝點溫水。"
+              }
+            ],
+            "pitfall": "這裡是建議一種方法，所以用 try spreading，不是 try to spread。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}
