@@ -297,8 +297,8 @@
       }
     },
     {
-      "en": "The dust lets blue light pass through near the sun, so the sky around it glows blue.",
-      "zh": "塵土讓藍光在太陽附近穿透，所以太陽周圍的天空會發出藍光。",
+      "en": "Tiny dust particles scatter blue light close to the sun, so the sky around it glows blue.",
+      "zh": "細小的塵粒會把藍光散射在太陽附近，所以太陽周圍的天空會發出藍光。",
       "speaker": null,
       "notes": {
         "v": 2,
@@ -306,17 +306,32 @@
         "highlights": [],
         "vocab": [
           {
-            "term": "pass through",
-            "inSentence": "pass through",
-            "kind": "phrase",
-            "pos": "phr. v.",
-            "zh": "穿過；通過",
-            "ipa": "/pɑːs θruː/",
-            "collocations": ["pass through a tunnel"],
+            "term": "particle",
+            "inSentence": "particles",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "微粒；粒子",
+            "ipa": "/ˈpɑːtɪkl/",
+            "collocations": ["dust particles", "tiny particles"],
             "examples": [
               {
-                "en": "Light can pass through glass.",
-                "zh": "光可以穿過玻璃。"
+                "en": "The air was full of dust particles.",
+                "zh": "空氣中充滿了塵粒。"
+              }
+            ]
+          },
+          {
+            "term": "scatter",
+            "inSentence": "scatter",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "散射；使分散",
+            "ipa": "/ˈskætə/",
+            "collocations": ["scatter light", "scatter seeds"],
+            "examples": [
+              {
+                "en": "Raindrops scatter sunlight into colours.",
+                "zh": "雨滴把陽光散射成各種顏色。"
               }
             ]
           },
@@ -338,16 +353,16 @@
         ],
         "grammar": [
           {
-            "point": "let + 受詞 + 原形動詞",
-            "quote": "lets blue light pass through",
-            "explanation": "let 後面接受詞再接原形動詞，表示「讓……做……」。",
+            "point": "so 表示結果",
+            "quote": "so the sky around it glows blue",
+            "explanation": "so 連接兩個子句，前面是原因，後面是結果：「所以……」。",
             "examples": [
               {
-                "en": "Let me help you.",
-                "zh": "讓我幫你。"
+                "en": "It was raining, so we stayed inside.",
+                "zh": "下著雨，所以我們待在室內。"
               }
             ],
-            "pitfall": "let 後面不接 to：lets light pass，不是 lets light to pass。"
+            "pitfall": "中文說「因為……所以……」，英文 because 和 so 只能用一個。"
           }
         ],
         "chunks": [],
