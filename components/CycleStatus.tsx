@@ -2,6 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useFormatter, useTranslations } from "next-intl";
+import { useState } from "react";
 import { isDevTestMode } from "@/lib/config";
 import {
   canStartNextWeek,
@@ -13,9 +14,18 @@ import {
   type CycleDay,
 } from "@/lib/cycle";
 import { toLocalDate } from "@/lib/dates";
+import {
+  canChangePlan,
+  dictationPlanOf,
+  withPlan,
+  type DictationPlan,
+} from "@/lib/dictation-plan";
+import type { Progress } from "@/lib/progress";
 import type { ProgressStore } from "@/lib/storage/progress-store";
 import { ButtonLink } from "./ButtonLink";
 import { DayTracker } from "./DayTracker";
+import { DictationPlanPicker } from "./DictationPlanPicker";
+import { usePreferredPlan } from "./useDictationPlan";
 import { StartNextWeekButton } from "./StartNextWeekButton";
 import { useVideoProgress } from "./useVideoProgress";
 
@@ -41,18 +51,59 @@ export function CycleStatus({ videoId, store }: CycleStatusProps) {
   const router = useRouter();
   const tWeek = useTranslations("week");
   const format = useFormatter();
-  const { progress, store: progressStore } = useVideoProgress(videoId, store);
+  const {
+    progress: loadedProgress,
+    loaded,
+    store: progressStore,
+  } = useVideoProgress(videoId, store);
+  // A plan change saved here, ahead of the next read (DPLAN).
+  const [saved, setSaved] = useState<Progress | null>(null);
+  const [planSaving, setPlanSaving] = useState(false);
+  const progress = saved ?? loadedProgress;
+  const [preferred, setPreferred] = usePreferredPlan();
+  const plan = dictationPlanOf(progress, preferred);
   const devMode = isDevTestMode();
   const today = toLocalDate(new Date());
   const statuses = dayStatuses(progress, today, { ignoreDates: devMode });
   const current = currentDay(statuses);
   const dayHref = (day: CycleDay) => `/videos/${videoId}/day/${day}`;
-  const task = (day: CycleDay) => tDay(`task.${taskForDay(day)}`);
+  const task = (day: CycleDay) => tDay(`task.${taskForDay(day, plan)}`);
+
+  // The plan is remembered for new practices, and saved to this one while
+  // its week hasn't finished a day yet.
+  async function changePlan(next: DictationPlan) {
+    if (progress) {
+      setPlanSaving(true);
+      try {
+        // The latest copy, so a rules change made meanwhile is kept.
+        const latest = (await progressStore.get(videoId)) ?? progress;
+        const updated = withPlan(latest, next);
+        if (updated !== latest) await progressStore.save(updated);
+        setSaved(updated);
+      } catch {
+        // Unsaved: the practice keeps its plan; the picker shows it again.
+      } finally {
+        setPlanSaving(false);
+      }
+    }
+    // Announced after saving, so others that re-read see the new plan.
+    setPreferred(next);
+  }
 
   const percent = (value: number) =>
     format.number(value, { style: "percent", maximumFractionDigits: 0 });
-  const day1Score = progress?.days[1]?.score ?? 0;
+  const day1Score = progress?.days[1]?.score;
   const day7Score = progress?.days[7]?.score ?? 0;
+  // The settled week's scores, as far as the plan dictated (DPLAN).
+  const weekSummary =
+    progress?.days[7]?.score === undefined
+      ? null
+      : day1Score !== undefined
+        ? tWeek("summary", {
+            day1: percent(day1Score),
+            day7: percent(day7Score),
+          })
+        : tWeek("summaryDay7", { day7: percent(day7Score) });
 
   const handout = isHandoutUnlocked(progress) ? (
     <div className="flex flex-wrap gap-3">
@@ -86,12 +137,9 @@ export function CycleStatus({ videoId, store }: CycleStatusProps) {
             <span aria-hidden="true">✓ </span>
             {t("passed")}
           </p>
-          <p className="text-supporting text-ink-muted">
-            {tWeek("summary", {
-              day1: percent(day1Score),
-              day7: percent(day7Score),
-            })}
-          </p>
+          {weekSummary && (
+            <p className="text-supporting text-ink-muted">{weekSummary}</p>
+          )}
         </div>
         {viewWeekResult}
       </>
@@ -159,7 +207,17 @@ export function CycleStatus({ videoId, store }: CycleStatusProps) {
       <DayTracker
         statuses={statuses}
         onSelect={(day) => router.push(dayHref(day))}
+        plan={plan}
       />
+      {/* Until progress loads the plan isn't known; nothing shifts after. */}
+      {loaded && (
+        <DictationPlanPicker
+          plan={plan}
+          editable={canChangePlan(progress)}
+          onChange={changePlan}
+          busy={planSaving}
+        />
+      )}
       <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
         {todayTask}
         {handout}

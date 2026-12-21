@@ -2,7 +2,7 @@ import { officialDates, type Activity } from "./activity";
 import { CYCLE_DAYS } from "./cycle";
 import type { LocalDate } from "./dates";
 import type { Progress } from "./progress";
-import { averageCoverage, isShadowingDay } from "./shadowing";
+import { averageCoverage } from "./shadowing";
 
 /**
  * Every reward number in one place (docs/aquarium.md → 點數與飼料).
@@ -44,7 +44,7 @@ function dayPoints(progress: Progress): Reward[] {
     if ((day === 1 || day === 7) && record.score !== undefined) {
       amount += Math.round(record.score * REWARDS.dictationBonus);
     }
-    if (isShadowingDay(day) && record.sentences) {
+    if (record.sentences) {
       const average = averageCoverage(record.sentences);
       if (average !== null && average >= REWARDS.shadowingBonusCoverage) {
         amount += REWARDS.shadowingBonus;

@@ -1,6 +1,11 @@
 import { settleWeek } from "./cycle";
 import { meetsDictationMin, passRulesOf } from "./pass-rules";
 import type { LocalDate } from "./dates";
+import {
+  dictationPlanOf,
+  isDictationDay,
+  type DictationPlan,
+} from "./dictation-plan";
 import { createProgress, pinVersion, withDay, type Progress } from "./progress";
 import { scoreDictation, totalAccuracy } from "./scoring/dictation";
 import { DEFAULT_SPEED, weightedAccuracy } from "./speed";
@@ -99,9 +104,11 @@ export function startDictation(
   today: LocalDate,
   /** A created practice's version, fixed for the week when it starts (D44). */
   materialVersion?: number,
+  /** The dictation plan a new practice starts with (DPLAN). */
+  dictation?: DictationPlan,
 ): Progress {
   const base = pinVersion(
-    progress ?? createProgress(videoId, today),
+    progress ?? createProgress(videoId, today, dictation),
     materialVersion,
   );
   const record = base.days[day];
@@ -165,9 +172,11 @@ export function submitAnswer(
     answers: [...next],
     speeds: [...speeds],
   });
-  return day === 7 && finished.days[1]?.score !== undefined
-    ? settleWeek(finished)
-    : finished;
+  // Day 1 must be scored when the plan dictates it (old weeks always do).
+  const day1Ready =
+    !isDictationDay(1, dictationPlanOf(finished)) ||
+    finished.days[1]?.score !== undefined;
+  return day === 7 && day1Ready ? settleWeek(finished) : finished;
 }
 
 /**

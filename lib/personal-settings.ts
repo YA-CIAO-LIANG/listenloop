@@ -1,5 +1,6 @@
 import { ACCENT_STORAGE_KEY, DEFAULT_ACCENT } from "./accents";
 import { BACKGROUND_STORAGE_KEY, DEFAULT_BACKGROUND } from "./background-ids";
+import { DICTATION_PLAN_KEY } from "./dictation-plan";
 import { HANDS_FREE_KEY } from "./hands-free";
 import { LEVEL_TEST_KEY } from "./level-test";
 import { MATERIALS_VIEW_KEY } from "./material-folders";
@@ -28,6 +29,8 @@ export const PERSONAL_SETTING_KEYS = [
   MATERIALS_VIEW_KEY,
   // How sentences play, everywhere (D220).
   PLAYBACK_KEY,
+  // Which days new practices dictate (DPLAN).
+  DICTATION_PLAN_KEY,
 ] as const;
 
 /** When this device's settings last changed (ms), to merge with the account's. */

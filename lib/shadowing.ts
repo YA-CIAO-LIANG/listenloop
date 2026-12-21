@@ -1,4 +1,6 @@
+import { settleWeek, type CycleDay } from "./cycle";
 import type { LocalDate } from "./dates";
+import type { DictationPlan } from "./dictation-plan";
 import {
   createProgress,
   pinVersion,
@@ -13,14 +15,11 @@ import {
   type PassRules,
 } from "./pass-rules";
 
-/** Shadowing happens on Days 2–6. */
-export type ShadowingDay = 2 | 3 | 4 | 5 | 6;
-
-export const SHADOWING_DAYS: readonly ShadowingDay[] = [2, 3, 4, 5, 6];
-
-export function isShadowingDay(day: number): day is ShadowingDay {
-  return SHADOWING_DAYS.includes(day as ShadowingDay);
-}
+/**
+ * Shadowing is always on Days 2–6, and on Day 1 or Day 7 when the
+ * practice's dictation plan leaves them without dictation (DPLAN).
+ */
+export type ShadowingDay = CycleDay;
 
 /**
  * One attempt at a sentence: a recognized coverage, "I said it" by hand,
@@ -95,9 +94,11 @@ export function startShadowing(
   today: LocalDate,
   /** A created practice's version, fixed for the week when it starts (D44). */
   materialVersion?: number,
+  /** The dictation plan a new practice starts with (DPLAN). */
+  dictation?: DictationPlan,
 ): Progress {
   const base = pinVersion(
-    progress ?? createProgress(videoId, today),
+    progress ?? createProgress(videoId, today, dictation),
     materialVersion,
   );
   const record = base.days[day];
@@ -127,9 +128,12 @@ export function submitShadowing(
   const next = recordAttempt(sentences, index, attempt, passRulesOf(progress));
   if (next === sentences) return progress;
   const done = nextUnfinished(next) === -1;
-  return withDay(progress, day, {
+  const updated = withDay(progress, day, {
     done,
     ...(done ? { date: today } : {}),
     sentences: [...next],
   });
+  // Without dictation (DPLAN), Day 7 is shadowing and finishing it closes
+  // the week.
+  return done && day === 7 ? settleWeek(updated) : updated;
 }

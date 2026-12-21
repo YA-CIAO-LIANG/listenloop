@@ -118,7 +118,8 @@
     "goDay": "Go to Day {day}",
     "backToVideo": "Back to video",
     "nextTomorrow": "Day {day} ({task}) opens tomorrow.",
-    "nextOpen": "Day {day} is open"
+    "nextOpen": "Day {day} is open",
+    "dayOnly": "Day {day}"
   },
   "calendar": {
     "loading": "Loading the listening calendar…",
@@ -209,7 +210,13 @@
         "limit": "Too many tries. Please try again later.",
         "failed": "It wasn't sent. Please try again later."
       }
-    }
+    },
+    "summaryDay7": "Day 7 {day7}",
+    "passedAllDays": "Passed! You finished all seven days of shadowing.",
+    "sentencesTitle": "Sentence by sentence",
+    "sentenceDay7": "Day 7 {day7}",
+    "historyRowDay7": "Week {week} · Day 7 {day7} · {result}",
+    "historyRowDone": "Week {week} · all seven days done · {result}"
   },
   "rewards": {
     "points": "Points",
@@ -546,7 +553,9 @@
     "notesLabel": "Notes on this sentence",
     "belowMinimum": "This attempt scored {score}, below this practice’s minimum of {min}, so it doesn’t count yet. Try the dictation again!",
     "dictateAgain": "Dictate again",
-    "changeRules": "Change the pass rules"
+    "changeRules": "Change the pass rules",
+    "titleLast": "Day 7: Dictation",
+    "introLast": "Listen to one sentence at a time and dictate the whole material, the week’s only dictation. Your first submission for each sentence is scored; finishing and meeting this practice’s pass rule (by default, finishing it) passes the week."
   },
   "redictation": {
     "title": "Day 7: Re-dictation",
@@ -634,7 +643,8 @@
       "retry": "Try again",
       "skip": "Skip this sentence and report it",
       "note": "A skipped sentence counts as done and doesn’t affect today’s task. The report includes only the coverage and the recognized text, never a recording."
-    }
+    },
+    "introLast": "The last day: listen to a sentence, then say it. Finish every sentence to pass the week. Chrome on a computer works best."
   },
   "account": {
     "signIn": "Sign in",
@@ -3061,7 +3071,12 @@
     "seePlans": "See plans",
     "startFirst": "You can change them once you’ve started Day 1.",
     "saved": "Saved.",
-    "failed": "Couldn’t save. Please try again later."
+    "failed": "Couldn’t save. Please try again later.",
+    "dictationMinLast": "Lowest dictation accuracy (Day 7)",
+    "shadowingMinLast": "Lowest shadowing coverage per sentence (Days 1–6)",
+    "shadowingMinNone": "Lowest shadowing coverage per sentence (Days 1–7)",
+    "finishDay7": "Finishing it passes",
+    "noDictation": "This practice has no dictation: finishing all seven days of shadowing passes, and the dictation rules don’t apply."
   },
   "score": {
     "title": "Score",
@@ -5311,5 +5326,21 @@
     "autoplay": "Play each sentence by itself",
     "kept": "Set once and kept: in your account when signed in, in this browser otherwise.",
     "now": "Now: {repeats} per sentence, {speed}×, {gap} s apart"
+  },
+  "dictationPlan": {
+    "legend": "Dictation days",
+    "plans": {
+      "last": "Last day only",
+      "both": "Day 1 and the last day",
+      "none": "No dictation"
+    },
+    "hints": {
+      "last": "Shadow on Days 1–6, then dictate once on Day 7 to check what you’ve learned.",
+      "both": "Dictate on Day 1 and again on Day 7, and see how much you’ve improved.",
+      "none": "Shadow all seven days; just finish each day. An easy way to start."
+    },
+    "recommended": "Recommended",
+    "note": "Days without dictation are shadowing. Once the first day is done, the choice can change from the next week.",
+    "current": "Dictation days: {plan} (can change before the next week)"
   }
 }

@@ -80,8 +80,9 @@ export function accuracyTrend(
     for (const week of progress.history) {
       for (const day of [1, 7] as const) {
         const date = dated.get(`${progress.videoId}:${week.week}:${day}`);
-        if (!date) continue;
         const raw = day === 1 ? week.day1Score : week.day7Score;
+        // Not dictated under the week's plan (DPLAN): nothing to chart.
+        if (!date || raw === undefined) continue;
         const weighted =
           (day === 1 ? week.day1Weighted : week.day7Weighted) ?? raw;
         points.push({ date, videoId: progress.videoId, day, raw, weighted });
@@ -121,13 +122,12 @@ export function dayOneVsSeven(
       });
       continue;
     }
+    // The latest week that dictated both days (DPLAN).
     const last = progress.history.at(-1);
-    if (last) {
-      out.push({
-        videoId: progress.videoId,
-        day1: last.day1Weighted ?? last.day1Score,
-        day7: last.day7Weighted ?? last.day7Score,
-      });
+    const lastDay1 = last?.day1Weighted ?? last?.day1Score;
+    const lastDay7 = last?.day7Weighted ?? last?.day7Score;
+    if (lastDay1 !== undefined && lastDay7 !== undefined) {
+      out.push({ videoId: progress.videoId, day1: lastDay1, day7: lastDay7 });
     }
   }
   return out;

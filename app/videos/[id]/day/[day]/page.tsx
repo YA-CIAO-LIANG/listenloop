@@ -6,8 +6,7 @@ import { DayGate } from "@/components/DayGate";
 import { DaySession } from "@/components/DaySession";
 import { VersionGate } from "@/components/VersionGate";
 import { VideoAttribution } from "@/components/VideoAttribution";
-import type { CycleDay } from "@/lib/cycle";
-import { isShadowingDay } from "@/lib/shadowing";
+import type { CycleDay, DayTask } from "@/lib/cycle";
 import { getPracticeState } from "@/auth/practice-material";
 import { PracticePreparing } from "@/components/PracticePreparing";
 import {
@@ -16,24 +15,41 @@ import {
   preparingMetadata,
 } from "@/lib/practice-material";
 
-// Day 1 is dictation, Days 2–6 are shadowing, Day 7 is re-dictation.
-// DayGate keeps days closed until they unlock.
+// Which task a day is depends on the practice's dictation plan (DPLAN),
+// read from progress in the browser: the page gives the title and intro of
+// each task, and DaySession picks one. DayGate keeps days closed until
+// they unlock.
 function parseDay(day: string): CycleDay | null {
   return /^[1-7]$/.test(day) ? (Number(day) as CycleDay) : null;
 }
 
-/** Message group for a day's intro and title. */
-function dayMessages(day: CycleDay) {
-  if (day === 1) return "dictation" as const;
-  if (day === 7) return "redictation" as const;
-  return "shadowing" as const;
+/** Each task's title and intro on `day` (tasks the day can't be are unused). */
+async function dayTexts(day: CycleDay) {
+  const dictation = await getTranslations("dictation");
+  const redictation = await getTranslations("redictation");
+  const shadowing = await getTranslations("shadowing");
+  const titles: Record<DayTask, string> = {
+    dictation: day === 7 ? dictation("titleLast") : dictation("title"),
+    redictation: redictation("title"),
+    shadowing: shadowing("title", { day }),
+  };
+  const intros: Record<DayTask, string> = {
+    dictation: day === 7 ? dictation("introLast") : dictation("intro"),
+    redictation: redictation("intro"),
+    shadowing: day === 7 ? shadowing("introLast") : shadowing("intro"),
+  };
+  return { titles, intros };
 }
 
+/**
+ * The tab title. Days 2–6 are always shadowing; Day 1 and Day 7 depend on
+ * the plan, which only the browser knows, so they say just the day.
+ */
 async function dayTitle(day: CycleDay) {
-  if (isShadowingDay(day)) {
-    return (await getTranslations("shadowing"))("title", { day });
+  if (day === 1 || day === 7) {
+    return (await getTranslations("cycle"))("dayOnly", { day });
   }
-  return (await getTranslations(dayMessages(day)))("title");
+  return (await getTranslations("shadowing"))("title", { day });
 }
 
 export async function generateMetadata({
@@ -78,22 +94,7 @@ export default async function DayPage({
   if (state?.status === "preview") redirect(`/videos/${id}`);
   if (!state || !n) notFound();
   const video = state.material;
-  const t = await getTranslations(dayMessages(n));
-  const title = await dayTitle(n);
-
-  // The practice area comes first so a whole sentence fits on one screen;
-  // the intro and credits sit below it.
-  const below = (
-    <div className="practice-column mt-12 space-y-12">
-      <p className="text-ink-muted">{t("intro")}</p>
-      {video.attribution && (
-        <VideoAttribution
-          attribution={video.attribution}
-          className="border-t border-line pt-6"
-        />
-      )}
-    </div>
-  );
+  const { titles, intros } = await dayTexts(n);
 
   return (
     <main className="w-full flex-1 px-4 py-6 split:px-6">
@@ -109,10 +110,16 @@ export default async function DayPage({
           <DaySession
             video={video}
             day={n}
-            title={title}
+            titles={titles}
+            intros={intros}
             startInRetry={startInRetry}
           >
-            {below}
+            {video.attribution && (
+              <VideoAttribution
+                attribution={video.attribution}
+                className="border-t border-line pt-6"
+              />
+            )}
           </DaySession>
         </DayGate>
       </VersionGate>

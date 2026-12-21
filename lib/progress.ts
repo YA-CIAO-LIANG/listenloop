@@ -1,5 +1,6 @@
 import type { CycleDay } from "./cycle";
 import { isLocalDate, type LocalDate } from "./dates";
+import { isDictationPlan, type DictationPlan } from "./dictation-plan";
 import { isPassRules, type PassRules } from "./pass-rules";
 
 /** Shape saved per video (see CLAUDE.md 資料格式 → 進度). */
@@ -42,12 +43,16 @@ export type DayKey = `${CycleDay}`;
 export type WeekSummary = {
   week: number;
   startedAt: LocalDate;
-  day1Score: number;
-  day7Score: number;
+  /** Day 1's dictation accuracy; missing when Day 1 wasn't dictation (DPLAN). */
+  day1Score?: number;
+  /** Day 7's dictation accuracy; missing when the week had no dictation. */
+  day7Score?: number;
   /** Speed-weighted scores (D73); missing on older weeks (same as raw). */
   day1Weighted?: number;
   day7Weighted?: number;
   passed: boolean;
+  /** The week's dictation plan (DPLAN); missing on older weeks ("both"). */
+  dictation?: DictationPlan;
 };
 
 export type Progress = {
@@ -72,9 +77,18 @@ export type Progress = {
    * finished and to the week's result.
    */
   rules?: PassRules;
+  /**
+   * Which days are dictation (DPLAN). Missing on progress from before plans
+   * existed, which keeps dictation on Day 1 and Day 7 (dictationPlanOf).
+   */
+  dictation?: DictationPlan;
 };
 
-export function createProgress(videoId: string, today: LocalDate): Progress {
+export function createProgress(
+  videoId: string,
+  today: LocalDate,
+  dictation?: DictationPlan,
+): Progress {
   return {
     videoId,
     week: 1,
@@ -82,6 +96,7 @@ export function createProgress(videoId: string, today: LocalDate): Progress {
     days: {},
     status: "in-progress",
     history: [],
+    ...(dictation && { dictation }),
   };
 }
 
@@ -152,11 +167,12 @@ function isWeekSummary(value: unknown): value is WeekSummary {
     isObject(value) &&
     isPositiveInteger(value.week) &&
     isLocalDate(value.startedAt) &&
-    isRatio(value.day1Score) &&
-    isRatio(value.day7Score) &&
+    (value.day1Score === undefined || isRatio(value.day1Score)) &&
+    (value.day7Score === undefined || isRatio(value.day7Score)) &&
     (value.day1Weighted === undefined || isRatio(value.day1Weighted)) &&
     (value.day7Weighted === undefined || isRatio(value.day7Weighted)) &&
-    typeof value.passed === "boolean"
+    typeof value.passed === "boolean" &&
+    (value.dictation === undefined || isDictationPlan(value.dictation))
   );
 }
 
@@ -184,6 +200,9 @@ export function parseProgress(data: unknown): Progress | null {
     return null;
   }
   if (data.rules !== undefined && !isPassRules(data.rules)) return null;
+  if (data.dictation !== undefined && !isDictationPlan(data.dictation)) {
+    return null;
+  }
   return data as Progress;
 }
 

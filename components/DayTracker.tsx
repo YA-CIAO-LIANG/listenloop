@@ -7,6 +7,7 @@ import {
   type CycleDay,
   type DayStatus,
 } from "@/lib/cycle";
+import type { DictationPlan } from "@/lib/dictation-plan";
 import { LockIcon } from "./icons";
 import { usePress } from "./usePress";
 
@@ -15,6 +16,8 @@ type DayTrackerProps = {
   statuses: readonly DayStatus[];
   /** Makes unlocked days buttons (e.g. open that day's practice). */
   onSelect?: (day: CycleDay) => void;
+  /** Which days are dictation (DPLAN), for each day's task name. */
+  plan: DictationPlan;
 };
 
 /**
@@ -22,7 +25,7 @@ type DayTrackerProps = {
  * lock when locked), and the task name on wider screens. Today gets an accent
  * underline. Each cell has a full screen-reader label.
  */
-export function DayTracker({ statuses, onSelect }: DayTrackerProps) {
+export function DayTracker({ statuses, onSelect, plan }: DayTrackerProps) {
   const t = useTranslations("practice.day");
 
   return (
@@ -34,7 +37,12 @@ export function DayTracker({ statuses, onSelect }: DayTrackerProps) {
         const day = (index + 1) as CycleDay;
         return (
           <li key={day} className="flex">
-            <DayCell day={day} status={status} onSelect={onSelect} />
+            <DayCell
+              day={day}
+              status={status}
+              onSelect={onSelect}
+              plan={plan}
+            />
           </li>
         );
       })}
@@ -46,14 +54,16 @@ function DayCell({
   day,
   status,
   onSelect,
+  plan,
 }: {
   day: CycleDay;
   status: DayStatus;
   onSelect?: (day: CycleDay) => void;
+  plan: DictationPlan;
 }) {
   const t = useTranslations("practice.day");
   const { pressProps, rippleLayer } = usePress<HTMLButtonElement>({});
-  const task = taskForDay(day);
+  const task = taskForDay(day, plan);
   const locked = status === "locked";
 
   const className = [
