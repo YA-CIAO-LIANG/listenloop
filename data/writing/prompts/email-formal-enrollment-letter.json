@@ -1,0 +1,89 @@
+{
+  "id": "email-formal-enrollment-letter",
+  "type": "email-formal",
+  "level": "intermediate",
+  "title": {
+    "en": "Requesting a Proof of Enrollment Letter",
+    "zh": "申請在學證明信"
+  },
+  "subtitle": "留學情境：寫信給學生服務處，申請開銀行帳戶用的在學證明",
+  "task": "You have just started a master's program at a university in the UK. To open a bank account, you need an official letter confirming that you are a student. Write an email to the Student Services office to request the letter. Explain why you need it, give the details they will need, and ask how and when you can get it.",
+  "taskZh": "你剛到英國的大學念碩士。開銀行帳戶需要學校開立的正式在學證明。寫一封 email 給學生服務處申請：說明你為什麼需要、提供他們需要的資料，並詢問什麼時候、用什麼方式可以拿到。",
+  "words": {
+    "min": 120,
+    "max": 180
+  },
+  "minutes": 20,
+  "focus": [
+    "開頭直接說明來信目的",
+    "資料完整且容易查找（姓名、學號、地址、課程日期）",
+    "詢問方式、時間時語氣禮貌，結尾道謝"
+  ],
+  "model": {
+    "en": [
+      "Dear Student Services Team,",
+      "I am writing to request an official letter confirming my enrollment at the university. I have recently started the MSc in Data Science, and I need the letter to open a bank account. The bank has told me that the letter must include my full name, my home address in the UK and the start and end dates of my course.",
+      "My details are as follows. My name is Yu-ting Chen, my student number is 2310487, and my address is Flat 4, 18 Mill Road, Leeds. My course runs from September 2026 to September 2027.",
+      "Could you please let me know how long it usually takes to prepare the letter? I would also like to know whether I can collect it in person or whether it will be sent by email. Thank you very much for your help.",
+      "Kind regards, Yu-ting Chen"
+    ],
+    "zh": [
+      "學生服務處您好：",
+      "我寫信是想申請一份正式的在學證明信。我剛開始就讀資料科學碩士，需要這封信來開銀行帳戶。銀行告訴我，信上必須包括我的全名、我在英國的住址，以及課程的開始與結束日期。",
+      "我的資料如下。我的名字是 Yu-ting Chen，學號是 2310487，住址是 Leeds 市 Mill Road 18 號 4 號公寓。我的課程從 2026 年 9 月到 2027 年 9 月。",
+      "可以請您告訴我準備這封信通常需要多久嗎？我也想知道，我可以親自去領取，還是會用 email 寄給我。非常感謝您的協助。",
+      "Yu-ting Chen 敬上"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "I am writing to request …",
+      "zh": "正式 email 的開頭：直接說明目的",
+      "example": "I am writing to request an official letter confirming my enrollment at the university.",
+      "keys": ["i am writing to request"]
+    },
+    {
+      "pattern": "… has told me that … must include …",
+      "zh": "轉述對方的要求",
+      "example": "The bank has told me that the letter must include my full name, my home address in the UK and the start and end dates of my course.",
+      "keys": ["has told me that", "must include"]
+    },
+    {
+      "pattern": "My details are as follows.",
+      "zh": "帶出一連串資料",
+      "example": "My details are as follows.",
+      "keys": ["as follows"]
+    },
+    {
+      "pattern": "Could you please let me know how long …?",
+      "zh": "禮貌地詢問所需時間",
+      "example": "Could you please let me know how long it usually takes to prepare the letter?",
+      "keys": ["could you please let me know", "how long"]
+    },
+    {
+      "pattern": "I would also like to know whether … or whether …",
+      "zh": "詢問兩種可能的做法",
+      "example": "I would also like to know whether I can collect it in person or whether it will be sent by email.",
+      "keys": ["i would also like to know whether", "or whether"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": [
+        "I have recently started the MSc in Data Science.",
+        "I need the letter to open a bank account."
+      ],
+      "answer": "I have recently started the MSc in Data Science, and I need the letter to open a bank account."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "Thank you very much for your help.",
+      "answers": [
+        "I really appreciate your help.",
+        "Many thanks for your assistance."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

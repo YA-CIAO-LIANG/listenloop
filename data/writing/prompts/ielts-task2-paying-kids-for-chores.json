@@ -1,0 +1,95 @@
+{
+  "id": "ielts-task2-paying-kids-for-chores",
+  "type": "ielts-task2",
+  "level": "intermediate",
+  "title": {
+    "en": "Should Children Be Paid for Chores?",
+    "zh": "做家事該給孩子零用錢嗎？"
+  },
+  "subtitle": "原創模擬題：討論雙方觀點並提出己見（Discuss both views）",
+  "task": "Some people think that parents should pay children for doing household chores such as washing dishes or cleaning their rooms. Others believe that children should help at home without being paid. Discuss both these views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+  "taskZh": "有些人認為父母應該在孩子做洗碗、打掃房間等家事時給錢；也有人認為孩子應該不拿報酬地幫忙家務。請討論這兩種看法，並提出你自己的意見。請說明理由並舉例。至少寫 250 字。",
+  "words": {
+    "min": 250,
+    "max": 320
+  },
+  "minutes": 40,
+  "focus": [
+    "Task Response：兩種看法都要討論，並清楚寫出自己的立場",
+    "Coherence and Cohesion：一段一個觀點，On the one hand、On the other hand 讓結構分明",
+    "Lexical Resource：家事、責任、獎勵相關用字精確，不重複題目原句",
+    "Grammatical Range and Accuracy：讓步句、條件句與被動語態正確"
+  ],
+  "model": {
+    "en": [
+      "Many families disagree about whether children should receive money for helping at home. While paying children for chores has some benefits, I believe that basic housework should be done without payment, because it is part of being a family member.",
+      "On the one hand, there are reasonable arguments for paying children. A small reward can motivate young children to complete tasks they find boring. Moreover, earning money teaches them its value at an early age. For example, a child who receives a little money for washing the car each week may learn to save it for something they really want, such as a bicycle or a book.",
+      "On the other hand, I agree with those who think chores should be unpaid. Cooking, cleaning and doing laundry are tasks that everyone in a household benefits from, so everyone should share them. If children are paid for every small job, they may start to believe that helping others is only worth doing when there is a reward. In my own family, my brother and I were never paid for washing dishes, but we learned that keeping our home tidy was a shared responsibility.",
+      "In my view, the best approach is a balance between the two. Everyday chores should be expected from every child, while extra jobs, such as helping a neighbor or washing the family car, could be rewarded. Parents should also explain clearly which tasks are part of family life and which ones are extra. In this way, children learn both responsibility and the value of money."
+    ],
+    "zh": [
+      "很多家庭對於孩子幫忙家務該不該拿錢意見分歧。雖然付錢給孩子做家事有一些好處，但我認為基本的家務應該不拿報酬，因為這是身為家庭一分子的一部分。",
+      "一方面，付錢給孩子有其合理的論點。小小的獎勵能激勵年幼的孩子完成他們覺得無聊的工作。此外，賺錢能讓孩子從小了解金錢的價值。例如，每週洗車能拿到一點錢的孩子，可能會學著把錢存下來，買自己真正想要的東西，例如一台腳踏車或一本書。",
+      "另一方面，我同意家事不該拿錢的看法。煮飯、打掃和洗衣服是家中每個人都受益的工作，所以每個人都應該分擔。如果孩子做每件小事都拿錢，他們可能會開始認為，只有在有報酬時幫助別人才值得。在我家，我和哥哥洗碗從來沒拿過錢，但我們學到了維持家裡整潔是大家共同的責任。",
+      "我認為最好的做法是在兩者之間取得平衡。每個孩子都應該做日常的家事，而額外的工作，例如幫鄰居的忙或洗家裡的車，則可以給予獎勵。父母也應該清楚說明哪些工作是家庭生活的一部分，哪些是額外的。如此一來，孩子既能學到責任感，也能了解金錢的價值。"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "While …, I believe that …, because …",
+      "zh": "引言：先讓步，再表明立場與理由",
+      "example": "While paying children for chores has some benefits, I believe that basic housework should be done without payment, because it is part of being a family member.",
+      "keys": ["while", "i believe that", "because"]
+    },
+    {
+      "pattern": "On the one hand, …",
+      "zh": "討論第一種看法的開頭",
+      "example": "On the one hand, there are reasonable arguments for paying children.",
+      "keys": ["on the one hand"]
+    },
+    {
+      "pattern": "Moreover, … at an early age.",
+      "zh": "此外（補充第二個理由）",
+      "example": "Moreover, earning money teaches them its value at an early age.",
+      "keys": ["moreover", "at an early age"]
+    },
+    {
+      "pattern": "If …, they may start to believe that …",
+      "zh": "用條件句說明可能的負面影響",
+      "example": "If children are paid for every small job, they may start to believe that helping others is only worth doing when there is a reward.",
+      "keys": ["if", "may start to believe that"]
+    },
+    {
+      "pattern": "… should be expected …, while … could be rewarded.",
+      "zh": "用 while 對比兩種做法，提出折衷方案",
+      "example": "Everyday chores should be expected from every child, while extra jobs, such as helping a neighbor or washing the family car, could be rewarded.",
+      "keys": ["should be expected", "while", "could be rewarded"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": [
+        "Cooking, cleaning and doing laundry benefit everyone in a household.",
+        "Everyone should share them."
+      ],
+      "answer": "Cooking, cleaning and doing laundry benefit everyone in a household, so everyone should share them."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "Earning money teaches them its value at an early age.",
+      "answers": [
+        "Making money helps children understand its value when they are young.",
+        "Children learn what money is worth by earning it early."
+      ]
+    },
+    {
+      "sentence": "The best approach is a balance between the two.",
+      "answers": [
+        "The best solution combines both ideas.",
+        "A mix of the two views works best."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

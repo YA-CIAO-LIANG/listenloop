@@ -1,0 +1,74 @@
+{
+  "id": "cap-a-gift-i-will-never-forget",
+  "type": "cap",
+  "level": "beginner",
+  "title": {
+    "en": "A Gift I Will Never Forget",
+    "zh": "一份我永遠忘不了的禮物"
+  },
+  "subtitle": "國中程度引導式短文：回答三個問題，介紹一份難忘的禮物",
+  "task": "Write a short passage of 60–100 words about a gift you will never forget. Your passage should answer these questions: (1) What was the gift, and who gave it to you? (2) What did it look like? (3) Why is it special to you?",
+  "taskZh": "寫一篇 60–100 字的英文短文，介紹一份你永遠忘不了的禮物。短文要回答這三個問題：(1) 是什麼禮物？誰送給你的？(2) 它是什麼樣子？(3) 為什麼它對你很特別？",
+  "words": {
+    "min": 60,
+    "max": 100
+  },
+  "minutes": 15,
+  "focus": [
+    "內容：三個問題都要回答到",
+    "文法：描述過去的事用過去式，描述現在的習慣用現在式",
+    "連接詞：用 but、whenever、and 讓句子連貫",
+    "拼字與標點：句首大寫、句尾加句點"
+  ],
+  "model": {
+    "en": [
+      "The gift I will never forget is a handmade card from my little sister. She gave it to me on my thirteenth birthday last year.",
+      "On the card, she drew a picture of the two of us flying a kite at the beach. She also wrote in big letters that I was the best brother in the world. It was not expensive, but it made me very happy.",
+      "I keep the card in my desk drawer. Whenever I feel sad, I take it out and look at it, and it always makes me smile."
+    ],
+    "zh": [
+      "我永遠忘不了的禮物，是妹妹親手做的一張卡片。她在去年我十三歲生日時送給我。",
+      "卡片上，她畫了我們兩個在海邊放風箏的樣子。她還用大大的字寫著，我是全世界最好的哥哥。這張卡片並不貴，但它讓我非常開心。",
+      "我把卡片收在書桌的抽屜裡。每當我難過時，我就把它拿出來看一看，它總是讓我露出笑容。"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "The gift I will never forget is …",
+      "zh": "點出主題（我永遠忘不了的……是……）",
+      "example": "The gift I will never forget is a handmade card from my little sister.",
+      "keys": ["will never forget"]
+    },
+    {
+      "pattern": "It was not …, but it …",
+      "zh": "雖然不……，但是……（對比）",
+      "example": "It was not expensive, but it made me very happy.",
+      "keys": ["was not expensive", "but"]
+    },
+    {
+      "pattern": "Whenever I …, I …",
+      "zh": "每當……就……",
+      "example": "Whenever I feel sad, I take it out and look at it, and it always makes me smile.",
+      "keys": ["whenever", "makes me smile"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": [
+        "She drew a picture of the two of us.",
+        "We were flying a kite at the beach."
+      ],
+      "answer": "She drew a picture of the two of us flying a kite at the beach."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "It made me very happy.",
+      "answers": [
+        "It made me feel very happy.",
+        "I was really happy to get it."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

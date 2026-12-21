@@ -1,0 +1,77 @@
+{
+  "id": "cap-favorite-place-at-school",
+  "type": "cap",
+  "level": "beginner",
+  "title": {
+    "en": "My Favorite Place at School",
+    "zh": "我在學校最喜歡的地方"
+  },
+  "subtitle": "國中程度引導式短文：回答三個問題，介紹學校裡你最喜歡的地方",
+  "task": "Write a short passage of 60–100 words about your favorite place at school. Your passage should answer these questions: (1) What is the place, and what is it like? (2) What do you usually do there? (3) Why do you like it?",
+  "taskZh": "寫一篇 60–100 字的英文短文，介紹你在學校最喜歡的地方。短文要回答這三個問題：(1) 是什麼地方？它是什麼樣子？(2) 你通常在那裡做什麼？(3) 你為什麼喜歡那裡？",
+  "words": {
+    "min": 60,
+    "max": 100
+  },
+  "minutes": 15,
+  "focus": [
+    "內容：三個問題都要回答到",
+    "文法：there is／there are、現在式與過去式正確",
+    "連接詞：用 and、sometimes、because 讓句子連貫",
+    "拼字與標點：句首大寫、句尾加句點"
+  ],
+  "model": {
+    "en": [
+      "My favorite place at school is the library on the third floor. It is quiet and bright, and there are many interesting books and magazines.",
+      "I usually go there during lunch break. Sometimes I read comic books, and sometimes I do my homework there. Last week, I found a book about sea animals, and I could not stop reading it.",
+      "I like the library because it helps me relax after class. It is also a good place to learn new things on my own."
+    ],
+    "zh": [
+      "我在學校最喜歡的地方是三樓的圖書館。那裡安靜又明亮，還有很多有趣的書和雜誌。",
+      "我通常在午休時間去那裡。有時候我看漫畫，有時候我在那裡寫功課。上星期，我找到一本關於海洋動物的書，一讀就停不下來。",
+      "我喜歡圖書館，因為它幫助我在下課後放鬆。它也是自己學習新事物的好地方。"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "My favorite place … is …",
+      "zh": "點出主題（我最喜歡的地方是……）",
+      "example": "My favorite place at school is the library on the third floor.",
+      "keys": ["my favorite place"]
+    },
+    {
+      "pattern": "Sometimes I …, and sometimes I …",
+      "zh": "有時候……，有時候……（列出不同的活動）",
+      "example": "Sometimes I read comic books, and sometimes I do my homework there.",
+      "keys": ["sometimes i", "and sometimes i"]
+    },
+    {
+      "pattern": "… could not stop …",
+      "zh": "停不下來（描寫很投入）",
+      "example": "Last week, I found a book about sea animals, and I could not stop reading it.",
+      "keys": ["could not stop"]
+    },
+    {
+      "pattern": "I like … because it helps me …",
+      "zh": "說明喜歡的原因",
+      "example": "I like the library because it helps me relax after class.",
+      "keys": ["because it helps me"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": ["It is quiet.", "It is bright."],
+      "answer": "It is quiet and bright."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "I usually go there during lunch break.",
+      "answers": [
+        "I often go there at lunchtime.",
+        "I usually spend my lunch break there."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

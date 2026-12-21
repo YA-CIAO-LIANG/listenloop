@@ -174,6 +174,26 @@
 
 圖表與表格的數字都是虛構資料，題目中已標示；沒有使用任何官方題目、考古題、教科書課文或他人範文。
 
+### 2026-12-21 第二批（D249，13 份，全部 ListenLoop 原創）
+
+| 題目 id                            | 題型／考試                      | 程度         | 來源            | 授權依據 |
+| ---------------------------------- | ------------------------------- | ------------ | --------------- | -------- |
+| ielts-task2-paying-kids-for-chores | 雅思 Task 2：Discuss both views | intermediate | ListenLoop 原創 | 原創     |
+| ielts-task2-free-university        | 雅思 Task 2：優缺點             | intermediate | ListenLoop 原創 | 原創     |
+| gept-pic-birthday-surprise         | 全民英檢初級風格：看圖寫作      | beginner     | ListenLoop 原創 | 原創     |
+| gept-essay-how-i-relax             | 全民英檢中級風格：短文          | intermediate | ListenLoop 原創 | 原創     |
+| gept-hi-essay-online-reviews       | 全民英檢中高級風格：短文        | advanced     | ListenLoop 原創 | 原創     |
+| cap-my-best-friend                 | 國中程度引導式短文              | beginner     | ListenLoop 原創 | 原創     |
+| cap-favorite-place-at-school       | 國中程度引導式短文              | beginner     | ListenLoop 原創 | 原創     |
+| cap-a-gift-i-will-never-forget     | 國中程度引導式短文              | beginner     | ListenLoop 原創 | 原創     |
+| diary-homesick-night-abroad        | 日記（留學）                    | advanced     | ListenLoop 原創 | 原創     |
+| diary-lost-in-a-new-city           | 日記                            | intermediate | ListenLoop 原創 | 原創     |
+| daily-neighborhood-garden          | 日常短文                        | advanced     | ListenLoop 原創 | 原創     |
+| email-formal-enrollment-letter     | 正式 email（留學）              | intermediate | ListenLoop 原創 | 原創     |
+| campus-professor-group-member      | 問教授問題（留學）              | intermediate | ListenLoop 原創 | 原創     |
+
+國中程度的題目不宣稱是會考題（會考英語沒有寫作，D213）；沒有使用任何官方題目、考古題、教科書課文或他人範文。
+
 ## 台灣考試試題（學測、分科測驗、國中會考）的查證
 
 - 著作權法第 9 條第 1 項第 5 款：「依法令舉行之各類考試試題及其備用試題」不得為著作權之標的。學測、分科測驗（大學入學考試中心依大學法及大學多元入學方案辦理）、國中教育會考（依國民教育法及高級中等教育法相關規定辦理）屬於依法令舉行的考試，試題本身原則上不受著作權保護。

@@ -1,0 +1,97 @@
+{
+  "id": "ielts-task2-free-university",
+  "type": "ielts-task2",
+  "level": "intermediate",
+  "title": {
+    "en": "Should University Be Free?",
+    "zh": "大學該免學費嗎？"
+  },
+  "subtitle": "原創模擬題：優點是否大於缺點（Advantages and disadvantages）",
+  "task": "In some countries, university education is free for all students. Do the advantages of this policy outweigh the disadvantages? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+  "taskZh": "在一些國家，所有學生都可以免費上大學。這個政策的優點是否大於缺點？請說明理由並舉例。至少寫 250 字。",
+  "words": {
+    "min": 250,
+    "max": 320
+  },
+  "minutes": 40,
+  "focus": [
+    "Task Response：明確回答「優點是否大於缺點」，結論前後一致",
+    "Coherence and Cohesion：缺點一段、優點一段、回應缺點一段，層次清楚",
+    "Lexical Resource：教育、經濟、公平相關用字精確",
+    "Grammatical Range and Accuracy：關係子句、which means、rather than 等句型正確"
+  ],
+  "model": {
+    "en": [
+      "In several European countries, such as Germany, students at public universities pay little or no tuition. In my opinion, although free university education is expensive for governments, its advantages clearly outweigh its disadvantages.",
+      "The main disadvantage is the cost. Governments must spend a large amount of tax money on universities, and this money could otherwise be used for hospitals, schools or public transport. Some critics also argue that when education is free, a few students take it less seriously and stay at university longer than necessary.",
+      "However, the benefits are more significant. First, free tuition gives talented students from poor families the same chances as wealthier students. In Taiwan, many students take on part-time jobs or loans to pay their fees, which leaves them less time to study. Without fees, a young person's future depends on their ability and effort rather than on their parents' income. Second, a society with more university graduates usually has a stronger economy. Graduates tend to earn higher salaries, which means they pay more tax over their lifetime and can return much of the money that was spent on their education.",
+      "The problem of students staying too long can also be solved. For example, universities could limit the number of years that a student may study for free. Such rules would control costs while keeping higher education open to everyone.",
+      "In conclusion, although free university education requires large public investment, I believe it is worth it, because it creates fairer opportunities and benefits the whole society in the long term."
+    ],
+    "zh": [
+      "在幾個歐洲國家，例如德國，公立大學的學生只需付很少的學費，甚至不用付。我認為，雖然免費的大學教育對政府來說花費很高，但它的優點明顯大於缺點。",
+      "主要的缺點是成本。政府必須把大量稅金花在大學上，而這筆錢原本可以用在醫院、學校或大眾運輸。有些批評者也認為，教育免費時，少數學生會比較不認真，在大學待得比需要的時間更久。",
+      "然而，優點更加重要。第一，免學費讓出身貧困家庭的優秀學生，和家境較好的學生擁有同樣的機會。在台灣，很多學生靠打工或貸款付學費，因此能讀書的時間變少了。沒有學費，年輕人的未來就取決於自己的能力和努力，而不是父母的收入。第二，大學畢業生較多的社會，經濟通常也比較強。畢業生的薪水往往較高，這代表他們一生中繳的稅也較多，可以把花在他們教育上的錢大部分還回來。",
+      "學生待太久的問題也可以解決。例如，大學可以限制學生免費就讀的年數。這樣的規定既能控制成本，也能讓高等教育對每個人開放。",
+      "總之，雖然免費的大學教育需要大量的公共投資，但我認為這是值得的，因為它創造了更公平的機會，長遠來看也對整個社會有益。"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "although …, its advantages clearly outweigh its disadvantages",
+      "zh": "引言中直接回答「優點是否大於缺點」",
+      "example": "In my opinion, although free university education is expensive for governments, its advantages clearly outweigh its disadvantages.",
+      "keys": ["although", "clearly outweigh"]
+    },
+    {
+      "pattern": "… could otherwise be used for …",
+      "zh": "說明機會成本（這筆錢原本可以用在……）",
+      "example": "Governments must spend a large amount of tax money on universities, and this money could otherwise be used for hospitals, schools or public transport.",
+      "keys": ["could otherwise be used for"]
+    },
+    {
+      "pattern": "… depends on … rather than on …",
+      "zh": "取決於……而不是……",
+      "example": "Without fees, a young person's future depends on their ability and effort rather than on their parents' income.",
+      "keys": ["depends on", "rather than on"]
+    },
+    {
+      "pattern": "…, which means …",
+      "zh": "用 which means 帶出推論的結果",
+      "example": "Graduates tend to earn higher salaries, which means they pay more tax over their lifetime and can return much of the money that was spent on their education.",
+      "keys": ["tend to", "which means"]
+    },
+    {
+      "pattern": "Such rules would … while …",
+      "zh": "說明解決方法同時兼顧兩個目標",
+      "example": "Such rules would control costs while keeping higher education open to everyone.",
+      "keys": ["such rules would", "while keeping"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": [
+        "Graduates tend to earn higher salaries.",
+        "They pay more tax over their lifetime."
+      ],
+      "answer": "Graduates tend to earn higher salaries, which means they pay more tax over their lifetime."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "The benefits are more significant.",
+      "answers": [
+        "The advantages are more important.",
+        "The positive effects matter more."
+      ]
+    },
+    {
+      "sentence": "Universities could limit the number of years that a student may study for free.",
+      "answers": [
+        "Universities could set a maximum number of free years for each student.",
+        "Students could be allowed to study for free for only a fixed number of years."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

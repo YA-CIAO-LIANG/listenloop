@@ -190,7 +190,7 @@ test("the library filters by kind, level, and minutes, and keeps a default", asy
   await kinds.getByRole("button", { name: "考試英文" }).click();
   await expect(page).toHaveURL(/g=exam/);
   // Exams only (IELTS, TOEFL, GEPT, GSAT, TOEIC, junior high), no everyday prompts (D189, D213).
-  await expect(page.getByText("93 個題目")).toBeVisible();
+  await expect(page.getByText("101 個題目")).toBeVisible();
   await expect(
     page.getByRole("link", { name: /My Perfect Weekend/ }),
   ).toHaveCount(0);
@@ -201,7 +201,7 @@ test("the library filters by kind, level, and minutes, and keeps a default", asy
     .click();
   await expect(page.getByText("18 個題目")).toBeVisible();
   await page.getByRole("button", { name: "清除篩選" }).click();
-  await expect(page.getByText("155 個題目")).toBeVisible();
+  await expect(page.getByText("168 個題目")).toBeVisible();
   await page
     .getByRole("group", { name: "我今天有幾分鐘" })
     .getByRole("button", { name: "15 分鐘內" })
