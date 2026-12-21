@@ -185,6 +185,12 @@ test("the pricing page: three lines, all-in-one and yearly first, numbers from t
   // The overview lists all nine plans; the comparison follows the line.
   const overview = page.getByRole("table", { name: "三條方案線的額度一覽" });
   await expect(overview.getByRole("row")).toHaveCount(10);
+  // A listening plan keeps free's writing trial: its numbers, not a dash
+  // (D235).
+  const listeningRow = overview.getByRole("row", { name: /Plus・聽力/ });
+  await expect(listeningRow).toContainText("每週 7 組");
+  await expect(listeningRow).toContainText("每週 10 則");
+  await expect(listeningRow).not.toContainText("—");
   await expect(
     page.getByRole("table", { name: "方案比較：聽力" }),
   ).toBeVisible();

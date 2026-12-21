@@ -123,6 +123,13 @@ type CreatePracticeFormProps = {
    * practice will use; null words: unlimited. Absent for official ones.
    */
   allowance?: { leftWords: number | null; period: "week" | "month" } | null;
+  /**
+   * The most characters of text this account's plan takes per practice
+   * (lib/plans.ts charsPerPractice, D235); null: only the technical cap.
+   * The counter shows it, so a free account isn't told 10,000 and then
+   * stopped at 2,000 after pressing the button.
+   */
+  planChars?: number | null;
 };
 
 type FormError =
@@ -168,6 +175,7 @@ export function CreatePracticeForm({
   sitePace = null,
   recordTime = recordGenerationTime,
   allowance = null,
+  planChars = null,
 }: CreatePracticeFormProps) {
   const tPlans = useTranslations("plans");
   const tSpeakers = useTranslations("speakers");
@@ -251,7 +259,11 @@ export function CreatePracticeForm({
   const chars = countChars([text]);
   // Sentences with speakers make a two-voice dialogue (D57).
   const dialogue = rows?.some((row) => row.speaker !== undefined) ?? false;
-  const tooLong = chars > PRACTICE_LIMITS.textChars;
+  const maxChars = Math.min(
+    planChars ?? PRACTICE_LIMITS.textChars,
+    PRACTICE_LIMITS.textChars,
+  );
+  const tooLong = chars > maxChars;
 
   function changeText(value: string) {
     setText(value);
@@ -469,7 +481,7 @@ export function CreatePracticeForm({
             "max" in error && error.max !== undefined
               ? error.max
               : error.key === "too-long"
-                ? PRACTICE_LIMITS.textChars
+                ? maxChars
                 : error.key === "too-many"
                   ? PRACTICE_LIMITS.sentences
                   : error.key === "title"
@@ -1028,7 +1040,7 @@ export function CreatePracticeForm({
             <p
               className={`text-metadata tabular-nums ${tooLong ? "text-error" : "text-ink-muted"}`}
             >
-              {t("charCount", { count: chars, max: PRACTICE_LIMITS.textChars })}
+              {t("charCount", { count: chars, max: maxChars })}
             </p>
           </div>
           <div className="space-y-2">

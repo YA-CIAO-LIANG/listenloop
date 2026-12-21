@@ -51,6 +51,19 @@ test("admins create without limits", async ({ page }) => {
   await page.goto("/materials/new");
   await expect(page.getByRole("heading", { name: "付費方案" })).toHaveCount(0);
   await expect(page.getByTestId("week-allowance")).toHaveCount(0);
+  // Only the technical cap on the text (D235).
+  await expect(page.getByText("0 / 10,000 字元")).toBeVisible();
+});
+
+test("the text counter shows the plan's own limit, and stops there (D235)", async ({
+  page,
+}) => {
+  await signInAsLearner(page);
+  await page.goto("/materials/new");
+  await expect(page.getByText("0 / 2,000 字元")).toBeVisible();
+  await page.getByLabel("文字內容").fill("word ".repeat(401).trim());
+  await expect(page.getByText("2,004 / 2,000 字元")).toBeVisible();
+  await expect(page.getByRole("button", { name: /斷句/ })).toBeDisabled();
 });
 
 test("a free learner sees the week's minutes left and when they reset (D143)", async ({

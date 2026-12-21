@@ -541,16 +541,26 @@ export function PricingPlans({
                           )}
                     </td>
                     <td className="px-2 py-2">
+                      {/* A listening plan keeps free's writing trial (D210,
+                          D235): its allowance, not a dash. */}
                       {writing
                         ? t("setsPerWeek", { n: limits.backChecksPerWeek ?? 0 })
-                        : free("—")}
+                        : free(
+                            t("setsPerWeek", {
+                              n: PLANS.free.backChecksPerWeek ?? 0,
+                            }),
+                          )}
                     </td>
                     <td className="px-2 py-2">
                       {writing
                         ? t("messagesPerWeek", {
                             n: limits.chatMessagesPerWeek ?? 0,
                           })
-                        : free("—")}
+                        : free(
+                            t("messagesPerWeek", {
+                              n: PLANS.free.chatMessagesPerWeek ?? 0,
+                            }),
+                          )}
                     </td>
                   </tr>
                 );

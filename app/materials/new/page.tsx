@@ -148,6 +148,7 @@ export default async function NewMaterialPage({
             official={official}
             sitePace={await getGenerationPace()}
             allowance={official ? null : allowanceLeft}
+            planChars={official ? null : limits.charsPerPractice}
             // Speech to text set up (D130); the plan is checked inside.
             upload={
               !official &&
