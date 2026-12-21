@@ -4362,3 +4362,13 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **做法**：`per cent`（英式拼法）兩個字合併成 `percent`，所以 `10%` = `ten percent` = `ten per cent`；單獨的 `per`、`cent` 不受影響。`ok` → `okay`、`mr` → `mister`，放在既有縮寫展開的同一張表，和 D126 的數字寫法共用同一套正規化。螢光筆仍標在使用者寫的原字上。
 - **只收沒有歧義的寫法**：`Mrs.`、`Dr.` 不展開（`Dr.` 也可能是 Drive）。前面沒有數字的 `point five` 不當成小數，因為 "at this point one…" 會被誤讀（列為嚴重度 1，不處理）。
 - **要改時看**：`lib/scoring/normalize.ts`；測試 `tests/scoring/normalize.test.ts`、`tests/scoring/word-diff.test.ts`。
+
+## D234 登出時清掉寫作的所有個人資料，登出前送出的同步不會把資料寫回來（2026-12-17，全站檢查代理人 C；接手 2026-12-03 的 #295）
+
+- **問題**（Nielsen 嚴重度 4，跨帳號資料外洩）：登出（`clearPersonalData`，D138）只清掉聽力的資料與寫作的作文、草稿、筆記本，沒清掉寫作設定、自訂題目（日記）、聊天、寫作日曆紀錄（`ll-writing-settings:v1`、`ll-writing-custom:v1`、`ll-writing-chats:v1`、`ll-writing-log:v1`）。登出也移除了 `ll-account:v1`，`WritingProvider` 認不出這些資料是誰的，同一台電腦換人登入後，下一個人會看到前一個人的日記和聊天，寫作同步還會把它們合併上傳到新帳號。
+- **D224 之後多一個**：「已移除的寫作進度」（`ll-writing-removed:v1`）也是帳號的資料。留到下一個帳號，它第一次同步就會把這份清單併進自己的雲端，刪掉自己同一個題目的進度（資料遺失）。一起清掉。
+- **不清的**：題庫的「我的預設篩選」（`ll-writing-filter:v1`）、問卷「已回答」標記（`ll-week-survey:v1`、`ll-price-survey:v1`）、公告關閉紀錄、裝置 id 與測得的產生速度，算這台裝置的偏好或技術資料，不含個人內容，保留（嚴重度 1，列在全站檢查報告）。
+- **避免以後漏掉**：`lib/writing/store.ts` 匯出 `WRITING_DOCUMENT_KEYS`，`isWritingStorageKey` 用它判斷；單元測試逐一檢查清單裡每個 key 登出時都被清掉，新增寫作 key 沒加進登出清單時測試會失敗。
+- **競態**：登出前已經送出的寫作同步，回應在登出之後才回來時整批丟掉。`clearPersonalData` 每執行一次就把計數加 1（`personalDataClears()`），`syncWriting` 的 `stillCurrent` 在請求回來時比對，值變了本機和雲端都不寫。這是處理過期非同步結果的常見做法（generation counter，和 AbortController 同一個概念）。
+- **測試**：`tests/personal-settings.test.ts`、`tests/writing-sync-signout.test.ts`；E2E `e2e/account-switch.spec.ts`（登出後除了篩選以外沒有任何 `ll-writing*`；換人登入後 `/writing`、`/writing/progress`、`/writing/mine` 都看不到前一個人的日記）。
+- **要改時看**：`lib/personal-settings.ts`、`lib/writing/store.ts`、`components/writing/WritingProvider.tsx`。
