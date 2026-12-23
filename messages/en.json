@@ -21,7 +21,7 @@
   },
   "metadata": {
     "title": "ListenLoop",
-    "description": "English listening practice: master one clip a week. Dictate on Day 1, shadow on Days 2–6, and see your progress on Day 7. Official lessons are free.",
+    "description": "English listening practice: master one clip a week. Shadow it each day and dictate it on Day 7 to see how much you can hear. Official lessons are free.",
     "siteName": "ListenLoop",
     "homeTitle": "ListenLoop | English listening practice: dictation and shadowing in a 7-day loop"
   },
@@ -31,22 +31,22 @@
       "title": "How it works: a seven-day loop",
       "steps": {
         "day1": {
-          "title": "Day 1 Dictation",
-          "body": "Listen sentence by sentence and type what you hear; see your mistakes right away, then read the handout."
+          "title": "Day 1 Shadowing",
+          "body": "Listen sentence by sentence and say it back; speech recognition marks the words you missed, then read the handout."
         },
         "days2to6": {
           "title": "Days 2–6 Shadowing",
-          "body": "Say every sentence after the audio each day; speech recognition shows the words you missed."
+          "body": "Say every sentence after the audio each day, a little smoother each time."
         },
         "day7": {
-          "title": "Day 7 Dictation again",
-          "body": "Take the same dictation again and compare it with Day 1 to see your progress."
+          "title": "Day 7 Dictation",
+          "body": "Dictate the whole thing once to check what you can hear now. To see your progress, choose to dictate on Day 1 too."
         }
       },
       "noAccount": "You can practice without an account; sign in for the calendar, today's tasks, and your stats.",
       "levelTest": "Not sure where to start? Take the 2-minute level test"
     },
-    "audience": "For students and professionals who want solid English listening: dictate on Day 1, shadow on Days 2–6, dictate again on Day 7, and see the difference. Every official lesson is free.",
+    "audience": "For students and professionals who want solid English listening: shadow each day, dictate on Day 7, and hear every word. Every official lesson is free.",
     "quickStart": {
       "start": "Try your first sentence free",
       "levelTest": "Take the 2-minute level test",
@@ -465,7 +465,7 @@
     "backToExplore": "Shared materials",
     "rewrittenFrom": "Rewritten from {source}'s release “<link>{title}</link>”: ListenLoop retold its facts in its own words for learners.",
     "classicSource": "From {source}, “<link>{title}</link>”, a public-domain or U.S. government work. ListenLoop excerpted it or retold it for learners, and added the translation and notes.",
-    "seoDescription": "{title}: free English listening practice in {count, plural, one {# sentence} other {# sentences}}. Dictate on Day 1, shadow on Days 2–6, dictate again on Day 7, with a bilingual handout, vocabulary, and grammar notes.",
+    "seoDescription": "{title}: free English listening practice in {count, plural, one {# sentence} other {# sentences}}. Shadow it each day and dictate it on Day 7 (or on Day 1 too), with a bilingual handout, vocabulary, and grammar notes.",
     "officialMaterial": "Official lesson",
     "backToLibrary": "Official library"
   },
@@ -576,7 +576,7 @@
     "print": "Save as PDF",
     "printHint": "In the print dialog, set the destination to “Save as PDF”.",
     "generated": "ListenLoop · {date}",
-    "locked": "Finish Day 1 dictation to unlock the handout. Listening first, then checking the handout, shows the most progress.",
+    "locked": "Finish Day 1 to unlock the handout. Listening first, then checking the handout, shows the most progress.",
     "goDay1": "Go to Day 1",
     "lockedShort": "Handout: unlocks after Day 1",
     "open": "Bilingual handout",
@@ -2773,18 +2773,18 @@
     "steps": {
       "day1": {
         "label": "Day 1",
-        "title": "Dictation",
-        "body": "Hear each sentence, type it, see it compared word by word, then read the bilingual handout."
+        "title": "Shadowing",
+        "body": "Hear a sentence, say it back, and see which words you missed; then read the bilingual handout."
       },
       "days2to6": {
         "label": "Days 2–6",
-        "title": "Shadowing",
-        "body": "Hear a sentence, say it back, and see which words you missed. Finish every sentence each day."
+        "title": "Shadow each day",
+        "body": "Shadow every sentence each day; it gets smoother each time."
       },
       "day7": {
         "label": "Day 7",
-        "title": "Dictation again",
-        "body": "Compare with Day 1 and see your progress. Beat Day 1 to pass."
+        "title": "Dictation",
+        "body": "Dictate the whole thing once to pass. To see your progress, choose “Day 1 and the last day” on the material's page."
       }
     },
     "note": "One session a day, about 10–20 minutes. You're signed in, so your progress syncs to your other devices.",
@@ -2872,7 +2872,7 @@
     "minutesColumn": "Minutes",
     "trendTitle": "Accuracy over time",
     "trendSummary": "{count} dictations; weighted accuracy went from {first} to {last}.",
-    "trendEmpty": "Finish a Day 1 or Day 7 dictation to see your accuracy here.",
+    "trendEmpty": "Finish a dictation (Day 7, or Day 1 if you chose it) to see your accuracy here.",
     "material": "Material",
     "dayColumn": "Day",
     "weighted": "Weighted accuracy",
@@ -2904,7 +2904,7 @@
     "quizAverage": "Average accuracy",
     "quizMastered": "Words mastered",
     "quizMasteredNote": "Both steps right last time, no hint",
-    "quizEmpty": "No vocabulary quizzes yet. Take one after Day 1's or Day 7's dictation.",
+    "quizEmpty": "No vocabulary quizzes yet. Take one after a week's Day 7.",
     "quizTrendTitle": "Vocabulary quiz accuracy",
     "quizTrendSummary": "{count, plural, one {# quiz} other {# quizzes}}, from {first} to {last}.",
     "quizAccuracy": "Accuracy",
@@ -3495,7 +3495,7 @@
     "intro": "Words you mishear in dictation land here and come back in today's tasks the next day, then 3 days later, then 7: a short review each time. Three right answers in a row and it's learned.",
     "loading": "Loading…",
     "todayTitle": "Today's review",
-    "emptyList": "No misheard words yet. After a Day 1 or Day 7 dictation, the words you missed show up here.",
+    "emptyList": "No misheard words yet. After a dictation or shadowing, the words you missed show up here.",
     "noneToday": "Nothing to review today.",
     "count": "{n} of {total}",
     "listen": "Play the sentence",
@@ -3604,7 +3604,7 @@
   },
   "learn": {
     "indexTitle": "English listening practice by topic",
-    "indexIntro": "Choose a topic. Every material follows the 7-day loop: dictation on Day 1, shadowing on Days 2–6, dictation again on Day 7 to see your progress. Official materials are free.",
+    "indexIntro": "Choose a topic. Every material follows the 7-day loop: shadow it each day and dictate it on Day 7 to see how much you can hear. Official materials are free.",
     "pageTitle": "English listening practice: {name}",
     "count": "{count, plural, one {# material} other {# materials}}",
     "back": "All topics",
@@ -3634,16 +3634,16 @@
     "howTitle": "How it works: a 7-day loop",
     "steps": {
       "day1": {
-        "title": "Dictation",
-        "body": "Day 1: listen sentence by sentence and type what you hear; every word is checked."
+        "title": "Shadowing",
+        "body": "Day 1: listen sentence by sentence and say it back; see which words you can't catch yet."
       },
       "days2to6": {
         "title": "Shadowing",
         "body": "Days 2–6: repeat each sentence; speech recognition shows which words you said."
       },
       "day7": {
-        "title": "Dictation again",
-        "body": "Day 7: dictate it again and compare with Day 1."
+        "title": "Dictation",
+        "body": "Day 7: dictate it once; if you chose Day 1 dictation too, compare with Day 1."
       }
     },
     "materialsTitle": "{name} materials ({count})",
@@ -3848,9 +3848,9 @@
         {
           "title": "What to do each day",
           "items": [
-            "Day 1: take the 2-minute level test, pick a recommended material, write down every sentence you hear, then read the notes and handout.",
+            "Day 1: take the 2-minute level test, pick a recommended material, shadow every sentence, then read the notes and handout (to see your progress, choose Day 1 dictation on the material's page).",
             "Days 2 to 6: shadow the same material each day.",
-            "Day 7: take the dictation again and see how far you've come since Day 1.",
+            "Day 7: take the dictation and see how much you can hear now.",
             "If you have time: pick a prompt under Writing and try its 7-day cycle (a first draft on Day 1, with AI feedback).",
             "Each day unlocks on a new calendar day, so the 7 days can't be done at once."
           ]
@@ -3889,8 +3889,8 @@
     "intro": "No test, just listening: the whole text plays through, with the subtitles you choose. Try the three-pass method: first with nothing, then with the English, then with both languages.",
     "open": "Listening mode",
     "loading": "Loading your progress…",
-    "locked": "Once you've done Day 1's dictation, listening mode lets you play the whole text again and again. Dictate it yourself first, so you know what you couldn't hear.",
-    "goDay1": "Go to Day 1's dictation",
+    "locked": "Once you've done Day 1, listening mode lets you play the whole text again and again. Practice it yourself first, so you know what you couldn't hear.",
+    "goDay1": "Go to Day 1",
     "play": "Play",
     "pause": "Pause",
     "previous": "Previous sentence",
@@ -4086,7 +4086,7 @@
     "upgrade": "Need more? See the paid plans",
     "referral": {
       "title": "Invite friends",
-      "intro": "Send your link to friends. When a friend signs up through it and finishes Day 1's dictation, you each get {words, number} extra words for making your own materials, usable for {days} days on top of your plan's weekly or monthly words.",
+      "intro": "Send your link to friends. When a friend signs up through it and finishes Day 1, you each get {words, number} extra words for making your own materials, usable for {days} days on top of your plan's weekly or monthly words.",
       "copy": "Copy link",
       "copied": "Copied",
       "people": "{n, plural, one {# person} other {# people}}",
@@ -4127,7 +4127,7 @@
     "items": {
       "what": {
         "question": "What is ListenLoop?",
-        "answer": "ListenLoop is an English listening practice site. You practice one 1–3 minute recording for seven days: dictation on Day 1, shadowing on Days 2–6, and dictation again on Day 7, compared with Day 1 so you can see your progress. The goal isn't the gist; it's hearing every word."
+        "answer": "ListenLoop is an English listening practice site. You practice one 1–3 minute recording for seven days: shadowing each day and dictation on Day 7 to see how much you can hear; you can also dictate on Day 1 and compare Day 7 with it. The goal isn't the gist; it's hearing every word."
       },
       "who": {
         "question": "Who is it for?",
@@ -4143,7 +4143,7 @@
       },
       "loop": {
         "question": "How does the 7-day loop work?",
-        "answer": "Day 1 is dictation: each sentence plays, you type what you hear, and every word is checked; the bilingual handout opens after you finish. Days 2–6 are shadowing: you repeat each sentence, and the browser's speech recognition marks the words you said and missed. On Day 7 you dictate the same recording again and compare it with Day 1, sentence by sentence."
+        "answer": "By default Days 1–6 are shadowing: you repeat each sentence, and the browser's speech recognition marks the words you said and missed; the bilingual handout opens after Day 1. Day 7 is dictation: each sentence plays, you type what you hear, and every word is checked. On the material's page you can choose “Day 1 and the last day” (recommended; Day 7 is compared with Day 1 sentence by sentence) or “No dictation” (shadowing all seven days)."
       },
       "unlock": {
         "question": "Why can't I do all seven days at once?",
@@ -4254,12 +4254,12 @@
   },
   "writing": {
     "metaTitle": "Writing: a seven-day English writing loop",
-    "metaDescription": "One prompt for a week: write first on Day 1, write back 5–8 sentences a day for five days, and rewrite on Day 7 to see your progress.",
+    "metaDescription": "One prompt for a week: write first on Day 1, practice your own sentences a different way each day on Days 2–6 (listen and read, gaps, hints, Chinese to English, a paragraph), and rewrite on Day 7 to see your progress.",
     "title": "Writing",
     "intro": "One prompt for a week. Write your own version first, practice what you need most, then on Day 7 write it again without looking anything up and see how far you've come.",
     "steps": {
       "day1": "Day 1: write first; the model essay comes after",
-      "middle": "Days 2–6: write back 5–8 sentences a day, about 10 minutes",
+      "middle": "Days 2–6: practice your sentences a new way each day, a little harder each time, about 10 minutes",
       "day7": "Day 7: rewrite the same prompt and compare"
     },
     "status": {
@@ -4378,7 +4378,7 @@
       "submitting": "Reviewing…",
       "submitSelf": "Submit and score it myself",
       "selfInstead": "Score it myself with the rubric",
-      "nextDays": "From tomorrow: back-translation, 5–8 sentences a day, about 10 minutes, from your sentences and the model's key ones.",
+      "nextDays": "From tomorrow: memory practice. Day 2 you listen to and read the corrected sentences; then a new way each day (gaps, hints, Chinese to English, a paragraph), about 10 minutes.",
       "toOverview": "Back to this week",
       "errors": {
         "signIn": "Sign in for AI feedback.",
@@ -4969,7 +4969,7 @@
   },
   "writingReport": {
     "heading": "Writing",
-    "line": "{essays, plural, one {# essay} other {# essays}}, {drills, plural, one {# day} other {# days}} of back-translation",
+    "line": "{essays, plural, one {# essay} other {# essays}}, {drills, plural, one {# day} other {# days}} of memory practice",
     "improvement": "Prompts finished this week improved by {n} points on average",
     "none": "No writing practice last week."
   },
@@ -5060,7 +5060,7 @@
     "deleteConfirm": "What should happen to this prompt?",
     "metaTitle": "My prompt",
     "newTitle": "Write my own",
-    "newIntro": "Your own topic, a diary, or free writing, in the same seven-day loop: write on Day 1, back-translate your own sentences on days 2–6, rewrite on Day 7.",
+    "newIntro": "Your own topic, a diary, or free writing, in the same seven-day loop: write on Day 1, practice your own sentences a different way on days 2–6, rewrite on Day 7.",
     "kind": "What to write",
     "title": "Title (optional)",
     "titleHint": "Left empty, it’s named by kind and date.",
@@ -5257,7 +5257,7 @@
       "extra": "Extra practice"
     },
     "none": "No writing practice this day.",
-    "taskLine": "{title}, day {day}: {kind, select, essay {an essay} rewrite {the rewrite} day30 {written again} other {back-translation}}",
+    "taskLine": "{title}, day {day}: {kind, select, essay {an essay} rewrite {the rewrite} day30 {written again} other {memory practice}}",
     "extraLine": "{title}, extra practice ({percent}% accuracy)",
     "chatLine": "Chat practice, {count, plural, one {# time} other {# times}}",
     "dayAccuracy": "Average accuracy that day: {percent}%",
