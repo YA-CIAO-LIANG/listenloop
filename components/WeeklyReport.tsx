@@ -37,7 +37,9 @@ function readDismissed(): string | null {
 }
 
 /**
- * Last week's learning report on the signed-in home page (D176): from
+ * Last week's learning report on the signed-in home page (D176), under the
+ * listening calendar: one line of numbers, the rest behind "details"
+ * (D261). From
  * Monday for a few days (lib/weekly-report.ts) until "got it", which this
  * device remembers for the week. Listening and writing each have their
  * own part with their own numbers, never added together (D214). Drawn in
@@ -145,44 +147,80 @@ function ReportCard({
     }
   }
 
+  // One line first (D261); the numbers, words, and suggestion on demand.
+  const summary = [
+    report
+      ? t("summaryListening", {
+          minutes: report.minutes,
+          days: report.days,
+          tasks: report.tasks,
+        }) +
+        (accuracy === null
+          ? ""
+          : t("summaryAccuracy", { accuracy: percent(accuracy) }))
+      : t("summaryListeningNone"),
+    ...(writing
+      ? [
+          t("summaryWriting", {
+            minutes: writing.minutes,
+            days: writing.days,
+            tasks: writing.tasks,
+          }),
+        ]
+      : []),
+  ];
+
   return (
     <Card
-      className="space-y-5"
+      className="space-y-2 max-split:p-4"
       role="region"
       aria-labelledby="weekly-report-title"
     >
-      <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <h2 id="weekly-report-title" className="font-display text-h3">
-          {t("title")}
+      <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
+        <h2 className="font-medium">
+          <span id="weekly-report-title">{t("title")}</span>
+          <span className="sr-only"> · </span>
+          <span className="ml-2 text-supporting font-normal text-ink-muted tabular-nums">
+            {t("range", { from: day(from), to: day(to) })}
+          </span>
         </h2>
-        <p className="text-supporting text-ink-muted tabular-nums">
-          {t("range", { from: day(from), to: day(to) })}
-        </p>
-      </div>
-      <div data-testid="weekly-report-listening" className="space-y-4">
-        <h3 className="font-medium">{t("listening")}</h3>
-        {report ? (
-          <ListeningWeek
-            report={report}
-            accuracy={accuracy}
-            change={change}
-            percent={percent}
-          />
-        ) : (
-          <p className="text-ink-muted">{t("listeningNone")}</p>
-        )}
-      </div>
-      <WritingWeek report={writing} />
-      <div className="flex flex-wrap gap-2">
-        {report?.suggestion === "review" && (
-          <ButtonLink href="/review" variant="primary" size="sm" arrow>
-            {tToday("reviewStart")}
-          </ButtonLink>
-        )}
-        <Button variant="secondary" size="sm" onClick={onDismiss}>
+        <Button variant="ghost" size="sm" onClick={onDismiss}>
           {t("dismiss")}
         </Button>
       </div>
+      <p className="text-supporting" data-testid="weekly-report-summary">
+        {summary.map((part, index) => (
+          <span key={index} className="inline-block pr-4">
+            {part}
+          </span>
+        ))}
+      </p>
+      <details className="group">
+        <summary className="tap cursor-pointer text-supporting text-accent-ink underline-offset-4 hover:underline">
+          {t("details")}
+        </summary>
+        <div className="mt-4 space-y-5">
+          <div data-testid="weekly-report-listening" className="space-y-4">
+            <h3 className="font-medium">{t("listening")}</h3>
+            {report ? (
+              <ListeningWeek
+                report={report}
+                accuracy={accuracy}
+                change={change}
+                percent={percent}
+              />
+            ) : (
+              <p className="text-ink-muted">{t("listeningNone")}</p>
+            )}
+          </div>
+          <WritingWeek report={writing} />
+        </div>
+      </details>
+      {report?.suggestion === "review" && (
+        <ButtonLink href="/review" variant="primary" size="sm" arrow>
+          {tToday("reviewStart")}
+        </ButtonLink>
+      )}
     </Card>
   );
 }

@@ -4228,7 +4228,12 @@
     },
     "dismiss": "Got it",
     "listening": "Listening",
-    "listeningNone": "No listening practice last week."
+    "listeningNone": "No listening practice last week.",
+    "summaryListening": "Listening {minutes} min · {days} days · {tasks} tasks",
+    "summaryAccuracy": " · dictation {accuracy}",
+    "summaryListeningNone": "Listening: no practice last week",
+    "summaryWriting": "Writing {minutes} min · {days} days · {tasks} tasks",
+    "details": "See details"
   },
   "priceSurvey": {
     "title": "What is Plus All-in-One worth? 4 questions",
