@@ -1,0 +1,295 @@
+{
+  "id": "nasa-moon-and-total-solar-eclipse",
+  "youtubeId": "zXaA5Pg0MrM",
+  "title": "The Moon and the 2024 Total Solar Eclipse",
+  "titleZh": "月亮與 2024 年日全食",
+  "subtitle": "日食和月食怎麼分？為什麼同一個地方要等好幾百年？",
+  "level": "intermediate",
+  "category": "science",
+  "collection": "nasa-science",
+  "accent": "us",
+  "source": "NASA",
+  "attribution": {
+    "credit": "NASA's Goddard Space Flight Center",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://science.nasa.gov/svs/the-moon-and-the-2024-total-solar-eclipse/",
+    "transcriptUrl": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014500/a014527/14527_Moonand2024TSE_CAPTIONS-en_US.srt",
+    "changes": "Excerpt (0:00–2:35) of NASA's official English captions, cues 1–48 (cues 1–2, 4–6, 7–8, 9–10, 11–13, 14–15, 16–17, 18–19, 20–21, 22–23, 25–26, 27–28, 30–31, 32–33, 34–36, 37–38, 39–40, 41–45, 47–48 joined into one sentence each); Chinese translation, vocabulary, and grammar notes added by ListenLoop"
+  },
+  "sentences": [
+    {
+      "i": 0,
+      "start": 0.9,
+      "end": 7.73,
+      "en": "On April 8th, 2024, portions of the United States will get to enjoy the sight of a total solar eclipse.",
+      "zh": "2024 年 4 月 8 日，美國部分地區將能欣賞到日全食的景象。"
+    },
+    {
+      "i": 1,
+      "start": 7.73,
+      "end": 11.63,
+      "en": "The last time this took place was back in August of 2017.",
+      "zh": "上一次發生日全食，是在 2017 年 8 月。"
+    },
+    {
+      "i": 2,
+      "start": 11.63,
+      "end": 19.73,
+      "en": "So, this is a good time to refresh our memory as to what's going to happen, why it occurs, and let you know where you can watch the show in the sky.",
+      "zh": "所以現在正是複習一下的好時機：會發生什麼事、為什麼會發生，也告訴你可以在哪裡觀賞這場天空中的表演。"
+    },
+    {
+      "i": 3,
+      "start": 19.73,
+      "end": 26.57,
+      "en": "A solar eclipse occurs when the Moon moves between the Earth and the Sun, blocks the Sun's light and casts a shadow on the Earth.",
+      "zh": "日食發生在月亮移動到地球和太陽之間、擋住太陽光，並把影子投在地球上的時候。"
+    },
+    {
+      "i": 4,
+      "start": 26.57,
+      "end": 31.8,
+      "en": "When the Moon completely covers the bright disk of the Sun, that's a total solar eclipse.",
+      "zh": "當月亮完全遮住太陽明亮的圓面，那就是日全食。"
+    },
+    {
+      "i": 5,
+      "start": 31.8,
+      "end": 41.1,
+      "en": "This differs from a lunar eclipse, where the Moon moves behind the Earth, so it's now the Earth blocking the Sun's light on the Moon, creating a shadow on it with a red tint.",
+      "zh": "這和月食不一樣：月食是月亮移到地球後面，變成地球擋住照向月亮的太陽光，在月亮上投下帶點紅色的影子。"
+    },
+    {
+      "i": 6,
+      "start": 41.1,
+      "end": 44.73,
+      "en": "To remember the difference, just remember what object gets darker.",
+      "zh": "要記住兩者的差別，只要記得是哪個天體變暗就好。"
+    },
+    {
+      "i": 7,
+      "start": 44.73,
+      "end": 49.57,
+      "en": "With a solar eclipse, it's the Sun, and during a lunar eclipse, it's the Moon.",
+      "zh": "日食時變暗的是太陽，月食時變暗的是月亮。"
+    },
+    {
+      "i": 8,
+      "start": 49.57,
+      "end": 55.2,
+      "en": "Because the Moon's shadow is relatively small, a total solar eclipse is a pretty rare event to see.",
+      "zh": "因為月亮的影子相對比較小，所以日全食是相當少見的景象。"
+    },
+    {
+      "i": 9,
+      "start": 55.2,
+      "end": 60.8,
+      "en": "In order to do so, you have to be on the sunny side of the planet and within the path of the Moon's shadow.",
+      "zh": "要看到日全食，你必須在地球有陽光的那一面，而且在月亮影子經過的路徑上。"
+    },
+    {
+      "i": 10,
+      "start": 60.8,
+      "end": 67.33,
+      "en": "And that path is affected by the Earth's rotation, Moon's orbit and where they are in their orbit around the Sun.",
+      "zh": "而這條路徑會受到地球自轉、月球軌道，以及它們在繞太陽軌道上的位置影響。"
+    },
+    {
+      "i": 11,
+      "start": 67.33,
+      "end": 71.7,
+      "en": "There are a lot of moving parts that go into creating this incredible sight.",
+      "zh": "要創造出這個驚人的景象，有很多環節同時在運作。"
+    },
+    {
+      "i": 12,
+      "start": 71.7,
+      "end": 80.03,
+      "en": "And speaking of parts, during a solar eclipse, the Moon is actually casting a shadow consisting of two parts: The umbra and penumbra.",
+      "zh": "說到「部分」，日食時月亮投下的影子其實分成兩個部分：本影和半影。"
+    },
+    {
+      "i": 13,
+      "start": 80.03,
+      "end": 85.03,
+      "en": "The Moon's umbra is the part of the Moon's shadow where the entire sun is blocked by the Moon.",
+      "zh": "月亮的本影是月影中太陽完全被月亮擋住的那一部分。"
+    },
+    {
+      "i": 14,
+      "start": 85.03,
+      "end": 90.17,
+      "en": "In space, it's a cone extending about 232,000 miles behind the Moon.",
+      "zh": "在太空中，它是一個圓錐，在月亮後方延伸大約 23 萬 2 千英里。"
+    },
+    {
+      "i": 15,
+      "start": 90.17,
+      "end": 95.67,
+      "en": "It's when the small end of this cone hits the Earth that a total solar eclipse can be seen.",
+      "zh": "要等到這個圓錐的尖端碰到地球時，才能看到日全食。"
+    },
+    {
+      "i": 16,
+      "start": 95.67,
+      "end": 100.8,
+      "en": "Those factors are why only a limited number of locations on Earth get to actually see it.",
+      "zh": "就是因為這些因素，地球上只有有限的地點能真正看到日全食。"
+    },
+    {
+      "i": 17,
+      "start": 100.8,
+      "end": 113.37,
+      "en": "So, if you find your area in the path of totality this year, treasure the sight - because on average, that same spot on Earth won't see another total solar eclipse for 375 years.",
+      "zh": "所以如果今年你住的地方在全食帶上，就好好珍惜這個景象吧，因為平均來說，地球上同一個地點要再等 375 年才會看到下一次日全食。"
+    },
+    {
+      "i": 18,
+      "start": 113.37,
+      "end": 122.17,
+      "en": "The area around Carbondale, Illinois, however, has hit the cosmic jackpot - getting to experience this year's eclipse, as well as the one from 2017.",
+      "zh": "不過伊利諾州卡本代爾一帶中了宇宙大獎：今年的日食和 2017 年那一次都看得到。"
+    },
+    {
+      "i": 19,
+      "start": 122.17,
+      "end": 129.73,
+      "en": "But their next view of a total solar eclipse won't happen until the year 2343.",
+      "zh": "但他們下一次看到日全食，要等到 2343 年。"
+    },
+    {
+      "i": 20,
+      "start": 129.73,
+      "end": 143.33,
+      "en": "When you check out an eclipse map that depicts the path of totality, keep this in mind: While many maps will show a circle representing the Moon's shadow, the true shape of the umbra is more like an irregular polygon with slightly curved edges.",
+      "zh": "當你查看畫出全食帶的日食地圖時，要記住一件事：雖然很多地圖會用一個圓圈代表月亮的影子，但本影真正的形狀比較像邊緣略微彎曲的不規則多邊形。"
+    },
+    {
+      "i": 21,
+      "start": 143.33,
+      "end": 146.7,
+      "en": "This is due to the fact that the Moon isn't a smooth sphere.",
+      "zh": "這是因為月亮不是一個光滑的球體。"
+    },
+    {
+      "i": 22,
+      "start": 146.7,
+      "end": 154.53,
+      "en": "It has mountains, valleys and craters on its surface - all of which affect the passing sunlight and shape of the resulting shadow.",
+      "zh": "它的表面有山、山谷和隕石坑，這些都會影響經過的陽光，以及最後形成的影子形狀。"
+    }
+  ],
+  "vocab": [
+    {
+      "sentence": 0,
+      "word": "portion",
+      "pos": "n.",
+      "zh": "部分",
+      "example": "A large portion of the money went to charity."
+    },
+    {
+      "sentence": 3,
+      "word": "cast a shadow",
+      "pos": "phr.",
+      "zh": "投下影子",
+      "example": "The tall building casts a shadow over the park."
+    },
+    {
+      "sentence": 5,
+      "word": "tint",
+      "pos": "n.",
+      "zh": "（淡淡的）色調",
+      "example": "The sky had a pink tint at sunset."
+    },
+    {
+      "sentence": 8,
+      "word": "relatively",
+      "pos": "adv.",
+      "zh": "相對地",
+      "example": "The test was relatively easy."
+    },
+    {
+      "sentence": 10,
+      "word": "rotation",
+      "pos": "n.",
+      "zh": "自轉、旋轉",
+      "example": "The Earth's rotation gives us day and night."
+    },
+    {
+      "sentence": 14,
+      "word": "extend",
+      "pos": "v.",
+      "zh": "延伸",
+      "example": "The road extends for 20 kilometers."
+    },
+    {
+      "sentence": 17,
+      "word": "treasure",
+      "pos": "v.",
+      "zh": "珍惜",
+      "example": "I treasure the time I spend with my family."
+    },
+    {
+      "sentence": 18,
+      "word": "hit the jackpot",
+      "pos": "idiom",
+      "zh": "中大獎、運氣超好",
+      "example": "We hit the jackpot when we found this cheap apartment."
+    },
+    {
+      "sentence": 20,
+      "word": "depict",
+      "pos": "v.",
+      "zh": "描繪、呈現",
+      "example": "The painting depicts a busy market."
+    },
+    {
+      "sentence": 20,
+      "word": "irregular",
+      "pos": "adj.",
+      "zh": "不規則的",
+      "example": "The rock has an irregular shape."
+    },
+    {
+      "sentence": 21,
+      "word": "sphere",
+      "pos": "n.",
+      "zh": "球體",
+      "example": "A basketball is a sphere."
+    },
+    {
+      "sentence": 22,
+      "word": "crater",
+      "pos": "n.",
+      "zh": "隕石坑、火山口",
+      "example": "The Moon is covered with craters."
+    }
+  ],
+  "grammar": [
+    {
+      "sentence": 2,
+      "point": "as to + 名詞子句",
+      "explanation": "「關於……」，as to what's going to happen ＝關於將會發生什麼事。",
+      "example": "There are no rules as to what you can wear."
+    },
+    {
+      "sentence": 9,
+      "point": "in order to do so",
+      "explanation": "「為了這麼做」，do so 代替前面提過的動作（看到日全食）。",
+      "example": "He wants to win, and in order to do so, he trains every day."
+    },
+    {
+      "sentence": 15,
+      "point": "It is … that …（強調句）",
+      "explanation": "It's when the small end … hits the Earth that …：強調「正是在……的時候」。",
+      "example": "It was in Taipei that I first met her."
+    },
+    {
+      "sentence": 22,
+      "point": "all of which",
+      "explanation": "關係代名詞片語，代替前面提到的多個東西，引導補充說明。",
+      "example": "She bought three books, all of which were about history."
+    }
+  ]
+}

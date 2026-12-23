@@ -1,0 +1,260 @@
+{
+  "id": "nasa-guide-to-a-gamma-ray-burst",
+  "youtubeId": "rktZWV1h24E",
+  "title": "NASA's Guide to Visiting a Gamma-Ray Burst",
+  "titleZh": "NASA 伽瑪射線暴旅遊指南",
+  "subtitle": "外星旅客想去看宇宙最壯觀的煙火？先搞懂這幾件事",
+  "level": "advanced",
+  "category": "science",
+  "collection": "nasa-science",
+  "accent": "us",
+  "source": "NASA",
+  "attribution": {
+    "credit": "NASA's Goddard Space Flight Center",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://science.nasa.gov/svs/nasas-guide-to-visiting-a-gamma-ray-burst/",
+    "transcriptUrl": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014300/a014355/14355_Traveler_GRB_Captions_SRT-en_US.srt",
+    "changes": "Excerpt (0:24–2:15) of NASA's official English captions, cues 6–33 (cues 8–10, 18–21, 24–25, 26–27, 32–33 joined into one sentence each; sound description \"[Audible sigh]\" removed; sentence breaks and capitals tidied in cues 12, 21, 24, 29, and 32); Chinese translation, vocabulary, and grammar notes added by ListenLoop"
+  },
+  "sentences": [
+    {
+      "i": 0,
+      "start": 24.08,
+      "end": 29.58,
+      "en": "So you're really going to go?",
+      "zh": "所以你真的要去？"
+    },
+    {
+      "i": 1,
+      "start": 29.58,
+      "end": 33.5,
+      "en": "Then you need to know a few things first.",
+      "zh": "那你得先知道幾件事。"
+    },
+    {
+      "i": 2,
+      "start": 33.5,
+      "end": 47.67,
+      "en": "A gamma-ray burst is a ... giant ... burst ... of ... gamma rays, the highest-energy form of light. They mostly come from either two neutron stars crashing together ...",
+      "zh": "伽瑪射線暴就是……一次……巨大的……伽瑪射線……爆發，伽瑪射線是能量最高的光。它們大多來自兩顆中子星互相撞擊……"
+    },
+    {
+      "i": 3,
+      "start": 47.67,
+      "end": 51.17,
+      "en": "... or a massive star collapsing in on itself.",
+      "zh": "……或是一顆大質量恆星向內塌縮。"
+    },
+    {
+      "i": 4,
+      "start": 51.25,
+      "end": 57.58,
+      "en": "Both likely form black holes that blast out a pair of cones of superfast, superhot material.",
+      "zh": "這兩種情況都可能形成黑洞，噴出一對圓錐狀、速度極快又極熱的物質。"
+    },
+    {
+      "i": 5,
+      "start": 57.58,
+      "end": 62.42,
+      "en": "These jets emit the gamma rays that give gamma-ray bursts their name.",
+      "zh": "這些噴流放出伽瑪射線，伽瑪射線暴就是因此得名。"
+    },
+    {
+      "i": 6,
+      "start": 63.17,
+      "end": 68.67,
+      "en": "If you're in the path of that cone — even very, very far away — you see a gamma-ray burst!",
+      "zh": "如果你在那個圓錐的路徑上，就算離得非常、非常遠，你也會看到伽瑪射線暴！"
+    },
+    {
+      "i": 7,
+      "start": 68.67,
+      "end": 70.67,
+      "en": "Not in the cone?",
+      "zh": "不在圓錐裡？"
+    },
+    {
+      "i": 8,
+      "start": 70.67,
+      "end": 72.67,
+      "en": "No gamma-ray burst.",
+      "zh": "那就看不到伽瑪射線暴。"
+    },
+    {
+      "i": 9,
+      "start": 72.83,
+      "end": 75.33,
+      "en": "But the show isn't over yet!",
+      "zh": "不過表演還沒結束！"
+    },
+    {
+      "i": 10,
+      "start": 75.58,
+      "end": 89.25,
+      "en": "As that cone rams into the stuff around it, there's another display across the whole range of light, from radio waves to gamma rays. Well, and there's other possible light shows too ...",
+      "zh": "當那個圓錐撞上周圍的物質，會出現另一場橫跨所有波段的光之表演，從無線電波到伽瑪射線都有。嗯，還有其他可能的光之秀……"
+    },
+    {
+      "i": 11,
+      "start": 89.42,
+      "end": 94.5,
+      "en": "The supernova from the collapsing star, or a kilonova from the merger ...",
+      "zh": "像是塌縮恆星產生的超新星，或是中子星合併產生的千新星……"
+    },
+    {
+      "i": 12,
+      "start": 94.58,
+      "end": 97.5,
+      "en": "but you get the idea, it's a brilliant display.",
+      "zh": "不過你懂我的意思，總之是場燦爛的表演。"
+    },
+    {
+      "i": 13,
+      "start": 97.67,
+      "end": 105.08,
+      "en": "Now, gamma-ray bursts may be the brightest show in town, but knowing when and where to look can be tricky.",
+      "zh": "伽瑪射線暴也許是城裡最亮的表演，但要知道什麼時候、往哪裡看，可能很不容易。"
+    },
+    {
+      "i": 14,
+      "start": 105.08,
+      "end": 110.83,
+      "en": "Over at Earth, er, also known as Glerbax-29 d ...",
+      "zh": "在地球那邊，呃，也就是「葛勒巴克斯 29 d」……"
+    },
+    {
+      "i": 15,
+      "start": 110.92,
+      "end": 112.67,
+      "en": "Depending on where you're from ...",
+      "zh": "看你是從哪裡來的……"
+    },
+    {
+      "i": 16,
+      "start": 112.75,
+      "end": 117.25,
+      "en": "gamma-ray detectors monitor the whole sky to find these unpredictable events.",
+      "zh": "伽瑪射線偵測器會監測整片天空，尋找這些無法預測的事件。"
+    },
+    {
+      "i": 17,
+      "start": 117.5,
+      "end": 123.08,
+      "en": "But if you want to visit one, you'll need to find it before that blast of gamma rays.",
+      "zh": "但如果你想親自去看一次，就必須在伽瑪射線爆發之前找到它。"
+    },
+    {
+      "i": 18,
+      "start": 123.08,
+      "end": 126.25,
+      "en": "First you need to decide which type you want to see.",
+      "zh": "首先你要決定想看哪一種。"
+    },
+    {
+      "i": 19,
+      "start": 126.25,
+      "end": 135,
+      "en": "The initial burst from the crashing stars lasts just a couple seconds or less, while the collapsing star can have a burst lasting minutes.",
+      "zh": "恆星相撞產生的最初爆發只持續短短幾秒或更短，而恆星塌縮產生的爆發可以持續好幾分鐘。"
+    }
+  ],
+  "vocab": [
+    {
+      "sentence": 2,
+      "word": "burst",
+      "pos": "n.",
+      "zh": "爆發、迸發",
+      "example": "There was a sudden burst of laughter."
+    },
+    {
+      "sentence": 2,
+      "word": "neutron star",
+      "pos": "n.",
+      "zh": "中子星",
+      "example": "A neutron star is smaller than a city but very heavy."
+    },
+    {
+      "sentence": 3,
+      "word": "collapse",
+      "pos": "v.",
+      "zh": "倒塌、塌縮",
+      "example": "The old bridge collapsed in the storm."
+    },
+    {
+      "sentence": 4,
+      "word": "blast out",
+      "pos": "phr. v.",
+      "zh": "猛烈噴出、大聲放出",
+      "example": "The speakers blasted out music all night."
+    },
+    {
+      "sentence": 5,
+      "word": "emit",
+      "pos": "v.",
+      "zh": "發出、放射",
+      "example": "The lamp emits a soft light."
+    },
+    {
+      "sentence": 10,
+      "word": "ram into",
+      "pos": "phr. v.",
+      "zh": "猛撞",
+      "example": "The car rammed into a wall."
+    },
+    {
+      "sentence": 11,
+      "word": "merger",
+      "pos": "n.",
+      "zh": "合併",
+      "example": "The merger of the two companies created a giant."
+    },
+    {
+      "sentence": 12,
+      "word": "brilliant",
+      "pos": "adj.",
+      "zh": "燦爛的、耀眼的",
+      "example": "The fireworks were brilliant."
+    },
+    {
+      "sentence": 13,
+      "word": "tricky",
+      "pos": "adj.",
+      "zh": "棘手的、不容易的",
+      "example": "This math problem is a bit tricky."
+    },
+    {
+      "sentence": 16,
+      "word": "unpredictable",
+      "pos": "adj.",
+      "zh": "無法預測的",
+      "example": "The weather in the mountains is unpredictable."
+    }
+  ],
+  "grammar": [
+    {
+      "sentence": 2,
+      "point": "either … or …",
+      "explanation": "「不是……就是……」，連接兩個選項；本句 either 後接 two neutron stars，or 後接 a massive star。",
+      "example": "You can either call me or send me a message."
+    },
+    {
+      "sentence": 5,
+      "point": "give + 受詞 + their name",
+      "explanation": "「讓……得名」：the jets give gamma-ray bursts their name ＝伽瑪射線暴因噴流而得名。",
+      "example": "The red rocks give the canyon its name."
+    },
+    {
+      "sentence": 13,
+      "point": "knowing when and where to look（動名詞主詞）",
+      "explanation": "動名詞片語當主詞，動詞用單數（can be）。",
+      "example": "Knowing what to say is not easy."
+    },
+    {
+      "sentence": 19,
+      "point": "while（對比）",
+      "explanation": "while 連接兩個對比的情況：「……，而……」。",
+      "example": "My brother likes coffee, while I prefer tea."
+    }
+  ]
+}

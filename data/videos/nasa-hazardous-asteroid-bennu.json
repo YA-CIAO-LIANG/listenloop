@@ -1,0 +1,260 @@
+{
+  "id": "nasa-hazardous-asteroid-bennu",
+  "youtubeId": "Cb9IL8AqrGA",
+  "title": "OSIRIS-REx Sheds Light on Hazardous Asteroid Bennu",
+  "titleZh": "OSIRIS-REx 揭開危險小行星貝努的軌道之謎",
+  "subtitle": "2135 年貝努會掠過地球：為什麼它的路徑這麼難預測？",
+  "level": "advanced",
+  "category": "science",
+  "collection": "nasa-science",
+  "accent": "us",
+  "source": "NASA",
+  "attribution": {
+    "credit": "NASA's Goddard Space Flight Center",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://science.nasa.gov/svs/osiris-rex-sheds-light-on-hazardous-asteroid-bennu/",
+    "transcriptUrl": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a013800/a013896/13896_Bennu_Impact_Hazard_Captions-en_US.srt",
+    "changes": "Excerpt (0:00–2:16) of NASA's official English captions, cues 1–47 (cues 2–3, 4–6, 8–10, 11–12, 14–15, 16–17, 18–19, 20–22, 23–24, 25–26, 27–30, 31–32, 33–34, 35–37, 38–41, 42–43, 44–46 joined into one sentence each; left out: cues 1, 47 (sound descriptions only)); Chinese translation, vocabulary, and grammar notes added by ListenLoop"
+  },
+  "sentences": [
+    {
+      "i": 0,
+      "start": 0.85,
+      "end": 7.07,
+      "en": "In 2135, a potentially hazardous asteroid called Bennu will make a close flyby of Earth.",
+      "zh": "2135 年，一顆名叫貝努、具有潛在危險的小行星，會近距離掠過地球。"
+    },
+    {
+      "i": 1,
+      "start": 7.07,
+      "end": 17.53,
+      "en": "During this encounter, our planet’s gravity will tweak Bennu’s path, making it a challenge to calculate its future trajectory and the odds of a potential impact late in the 22nd century.",
+      "zh": "在這次接近時，地球的重力會稍微改變貝努的路徑，讓計算它未來的軌跡，以及它在 22 世紀後期可能撞擊地球的機率，變得很困難。"
+    },
+    {
+      "i": 2,
+      "start": 17.53,
+      "end": 19.37,
+      "en": "Why is this hard to determine?",
+      "zh": "為什麼這很難判斷？"
+    },
+    {
+      "i": 3,
+      "start": 19.37,
+      "end": 26.66,
+      "en": "Well, we know how gravity works… but there are still uncertainties in Bennu’s trajectory that will be magnified by the close encounter.",
+      "zh": "嗯，我們知道重力是怎麼運作的……但貝努的軌跡仍有一些不確定性，而這次近距離接觸會把這些不確定性放大。"
+    },
+    {
+      "i": 4,
+      "start": 26.66,
+      "end": 33.25,
+      "en": "In addition to gravity, asteroids can be pushed around by non-gravitational forces like the Yarkovsky effect.",
+      "zh": "除了重力之外，小行星也會被非重力的力量推動，例如亞爾科夫斯基效應。"
+    },
+    {
+      "i": 5,
+      "start": 33.25,
+      "end": 37.3,
+      "en": "When sunlight strikes a rotating asteroid, the dayside heats up.",
+      "zh": "陽光照在自轉的小行星上時，白天的那一面會變熱。"
+    },
+    {
+      "i": 6,
+      "start": 37.3,
+      "end": 41.88,
+      "en": "As the asteroid turns, the night side cools down and releases the heat.",
+      "zh": "小行星轉動時，夜晚那一面會變冷，並把熱釋放出去。"
+    },
+    {
+      "i": 7,
+      "start": 41.88,
+      "end": 46.98,
+      "en": "This exerts a small thrust on the asteroid, which can change its direction over time.",
+      "zh": "這會對小行星施加一個很小的推力，隨著時間可能改變它的方向。"
+    },
+    {
+      "i": 8,
+      "start": 46.98,
+      "end": 53.24,
+      "en": "The Yarkovsky effect is challenging to model, but it can make a big difference in determining where asteroids end up.",
+      "zh": "亞爾科夫斯基效應很難建立模型，但它對判斷小行星最後會到哪裡，可能有很大的影響。"
+    },
+    {
+      "i": 9,
+      "start": 53.24,
+      "end": 62.71,
+      "en": "Because we don’t know exactly how the Yarkovsky effect will perturb Bennu’s orbit, we have limited knowledge of where Bennu will be as it approaches Earth in 2135.",
+      "zh": "因為我們不知道亞爾科夫斯基效應究竟會怎麼擾動貝努的軌道，所以我們對貝努在 2135 年接近地球時會在哪裡，所知有限。"
+    },
+    {
+      "i": 10,
+      "start": 62.71,
+      "end": 70.6,
+      "en": "Scientists thus have to consider a range of possible trajectories, depending on how strongly the Yarkovsky effect is pushing on Bennu.",
+      "zh": "因此科學家必須考慮一系列可能的軌跡，取決於亞爾科夫斯基效應推動貝努的力道有多強。"
+    },
+    {
+      "i": 11,
+      "start": 70.6,
+      "end": 76.49,
+      "en": "A few of these trajectories line up with regions of space called gravitational keyholes.",
+      "zh": "其中幾條軌跡會對上太空中被稱為「重力鑰匙孔」的區域。"
+    },
+    {
+      "i": 12,
+      "start": 76.49,
+      "end": 86.55,
+      "en": "If Bennu were to pass through a keyhole, Earth’s gravity would bend its path in just the right way to cause an impact on a subsequent orbit, late in the 22nd century.",
+      "zh": "如果貝努穿過了某個鑰匙孔，地球的重力就會以剛好的方式彎曲它的路徑，讓它在之後的某一圈軌道撞上地球，時間在 22 世紀後期。"
+    },
+    {
+      "i": 13,
+      "start": 86.55,
+      "end": 92.39,
+      "en": "The odds of this actually happening are quite low, but scientists want to know as much as possible.",
+      "zh": "這件事真的發生的機率相當低，但科學家希望盡可能了解更多。"
+    },
+    {
+      "i": 14,
+      "start": 92.39,
+      "end": 99.37,
+      "en": "That’s one reason why NASA sent the OSIRIS-REx spacecraft to study Bennu from 2018 to 2021.",
+      "zh": "這就是 NASA 在 2018 到 2021 年派 OSIRIS-REx 太空船去研究貝努的原因之一。"
+    },
+    {
+      "i": 15,
+      "start": 99.37,
+      "end": 109.21,
+      "en": "OSIRIS-REx greatly improved our knowledge of Bennu’s position, density, thermal inertia, and other properties that can influence how its orbit will evolve over time.",
+      "zh": "OSIRIS-REx 大大增進了我們對貝努的位置、密度、熱慣性，以及其他會影響它軌道如何隨時間演變的特性的了解。"
+    },
+    {
+      "i": 16,
+      "start": 109.21,
+      "end": 121.22,
+      "en": "The new data allowed scientists to significantly reduce uncertainties in Bennu’s predicted orbit, ruling out a number of keyholes for the 2135 flyby, and eliminating several future impact scenarios.",
+      "zh": "新的資料讓科學家大幅減少了貝努預測軌道的不確定性，排除了 2135 年那次飛掠的好幾個鑰匙孔，也排除了幾種未來撞擊的情境。"
+    },
+    {
+      "i": 17,
+      "start": 121.22,
+      "end": 128.36,
+      "en": "While Bennu remains a hazardous asteroid, we can now make better models of its orbital evolution thanks to OSIRIS-REx.",
+      "zh": "雖然貝努仍然是一顆危險的小行星，但多虧了 OSIRIS-REx，我們現在能更準確地建立它軌道演變的模型。"
+    },
+    {
+      "i": 18,
+      "start": 128.36,
+      "end": 135.03,
+      "en": "This will allow us – and our descendants – to better calculate Bennu’s risk in the decades and centuries to come.",
+      "zh": "這能讓我們，以及我們的後代，在未來幾十年、幾百年裡，更準確地計算貝努的風險。"
+    }
+  ],
+  "vocab": [
+    {
+      "sentence": 0,
+      "word": "potentially",
+      "pos": "adv.",
+      "zh": "潛在地、可能地",
+      "example": "This is a potentially dangerous situation."
+    },
+    {
+      "sentence": 0,
+      "word": "hazardous",
+      "pos": "adj.",
+      "zh": "危險的、有害的",
+      "example": "Smoking is hazardous to your health."
+    },
+    {
+      "sentence": 1,
+      "word": "tweak",
+      "pos": "v.",
+      "zh": "稍微調整",
+      "example": "I tweaked the recipe a little."
+    },
+    {
+      "sentence": 1,
+      "word": "odds",
+      "pos": "n.",
+      "zh": "機率、可能性",
+      "example": "The odds of winning the lottery are very low."
+    },
+    {
+      "sentence": 3,
+      "word": "magnify",
+      "pos": "v.",
+      "zh": "放大",
+      "example": "The glass magnifies small words."
+    },
+    {
+      "sentence": 7,
+      "word": "exert",
+      "pos": "v.",
+      "zh": "施加（力量、影響）",
+      "example": "The moon exerts a pull on the oceans."
+    },
+    {
+      "sentence": 7,
+      "word": "thrust",
+      "pos": "n.",
+      "zh": "推力",
+      "example": "The engine produces enough thrust to lift the plane."
+    },
+    {
+      "sentence": 9,
+      "word": "perturb",
+      "pos": "v.",
+      "zh": "擾動、使偏離",
+      "example": "Nearby planets can perturb a comet's orbit."
+    },
+    {
+      "sentence": 12,
+      "word": "subsequent",
+      "pos": "adj.",
+      "zh": "隨後的、之後的",
+      "example": "The problem was fixed in subsequent versions."
+    },
+    {
+      "sentence": 16,
+      "word": "rule out",
+      "pos": "phr. v.",
+      "zh": "排除（可能性）",
+      "example": "The doctor ruled out a broken bone."
+    },
+    {
+      "sentence": 18,
+      "word": "descendant",
+      "pos": "n.",
+      "zh": "後代、子孫",
+      "example": "He is a descendant of a famous writer."
+    }
+  ],
+  "grammar": [
+    {
+      "sentence": 1,
+      "point": "make it a challenge to + V",
+      "explanation": "it 是虛受詞：「使得……成為一個挑戰」。",
+      "example": "The noise made it hard to sleep."
+    },
+    {
+      "sentence": 4,
+      "point": "In addition to + 名詞",
+      "explanation": "「除了……之外（還有）」。",
+      "example": "In addition to English, she speaks French."
+    },
+    {
+      "sentence": 12,
+      "point": "If + 主詞 + were to + V, … would …",
+      "explanation": "假設未來不太可能發生的事：「萬一……，就會……」。",
+      "example": "If it were to rain tomorrow, we would stay home."
+    },
+    {
+      "sentence": 17,
+      "point": "thanks to",
+      "explanation": "「多虧了、由於」，後接名詞。",
+      "example": "Thanks to your help, I passed the test."
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "id": "nasa-lucy-driving-a-spacecraft",
+  "youtubeId": "21Xh24lnWds",
+  "title": "Lucy Goes to Space: Driving a Spacecraft",
+  "titleZh": "Lucy 上太空：怎麼駕駛太空船",
+  "subtitle": "從幾百萬英里外導航：追蹤軌跡、光速訊號和備案",
+  "level": "advanced",
+  "category": "science",
+  "collection": "nasa-science",
+  "accent": "us",
+  "source": "NASA",
+  "attribution": {
+    "credit": "NASA's Goddard Space Flight Center",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://science.nasa.gov/svs/driving-a-spacecraft-lucy-goes-to-space/",
+    "transcriptUrl": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a013900/a013949/13949_Caption-en_US.srt",
+    "changes": "Excerpt (0:19–2:28) of NASA's official English captions, cues 1–36 (cues 2–3, 4–5, 6–8, 9–11, 14–15, 17–18, 19–21, 22–23, 24–25, 28–29, 32–36 joined into one sentence each; left out: cue 1 (sound descriptions only); cue 12 punctuated as part of the next sentence (\"during our Earth gravity assists\")); Chinese translation, vocabulary, and grammar notes added by ListenLoop"
+  },
+  "sentences": [
+    {
+      "i": 0,
+      "start": 18.99,
+      "end": 24.69,
+      "en": "So to steer a spacecraft from millions of miles away, we have to first track its trajectory.",
+      "zh": "要從幾百萬英里外操控一艘太空船，我們得先追蹤它的飛行軌跡。"
+    },
+    {
+      "i": 1,
+      "start": 24.72,
+      "end": 32.93,
+      "en": "So we have to determine where in the Solar System the spacecraft is, predict where it's heading, and compare that to where we want it to go.",
+      "zh": "我們必須確定太空船在太陽系的哪個位置、預測它正往哪裡去，再和我們希望它去的地方做比較。"
+    },
+    {
+      "i": 2,
+      "start": 32.97,
+      "end": 45.45,
+      "en": "So the navigation team ensures Lucy's on the right trajectory by tracking Lucy's position and velocity in the solar system, predicting where it's headed and adjusting its course so that it aces the flyby.",
+      "zh": "所以導航團隊會追蹤 Lucy 在太陽系中的位置和速度、預測它要飛往哪裡，並調整它的航道，讓它完美完成飛掠，以確保 Lucy 走在正確的軌跡上。"
+    },
+    {
+      "i": 3,
+      "start": 46.71,
+      "end": 57.66,
+      "en": "So once Lucy starts approaching one of its asteroid targets, the navigation team utilizes the instruments, the cameras on board to take pictures of the asteroid and background stars.",
+      "zh": "當 Lucy 開始接近其中一個小行星目標時，導航團隊會利用船上的儀器和相機，拍攝小行星和背景恆星的照片。"
+    },
+    {
+      "i": 4,
+      "start": 57.79,
+      "end": 62.06,
+      "en": "And that helps us hone in on targeting this close flyby.",
+      "zh": "這能幫助我們精準瞄準這次近距離飛掠。"
+    },
+    {
+      "i": 5,
+      "start": 63.73,
+      "end": 66.1,
+      "en": "So commands travel at the speed of light.",
+      "zh": "指令是以光速傳送的。"
+    },
+    {
+      "i": 6,
+      "start": 66.3,
+      "end": 71.67,
+      "en": "And over the course of Lucy's trajectory, its position from Earth is varying substantially.",
+      "zh": "在 Lucy 的整段飛行過程中，它和地球的距離變化非常大。"
+    },
+    {
+      "i": 7,
+      "start": 71.97,
+      "end": 75.78,
+      "en": "When Lucy is near Earth, during our Earth gravity assists,",
+      "zh": "當 Lucy 在地球附近，也就是進行地球重力助推的時候，"
+    },
+    {
+      "i": 8,
+      "start": 76.04,
+      "end": 84.08,
+      "en": "It takes a mere seconds for the data or commands to be received by the spacecraft and for the spacecraft to send data back to us.",
+      "zh": "資料或指令只要短短幾秒就能傳到太空船，太空船也只要幾秒就能把資料傳回給我們。"
+    },
+    {
+      "i": 9,
+      "start": 84.08,
+      "end": 93.43,
+      "en": "But at the farthest extent of Lucy's trajectory and the farthest distance from Earth, it can take up to an hour for our commands to be received traveling at the speed of light.",
+      "zh": "但在 Lucy 軌跡的最遠處、離地球最遠的時候，就算以光速傳送，我們的指令也可能要花上一個小時才會被收到。"
+    },
+    {
+      "i": 10,
+      "start": 94.59,
+      "end": 99.53,
+      "en": "It's not only the data encoded in the signals, but it's the properties of the signal itself.",
+      "zh": "不只是訊號裡編碼的資料有用，訊號本身的特性也很重要。"
+    },
+    {
+      "i": 11,
+      "start": 100.03,
+      "end": 105.67,
+      "en": "We know what time the spacecraft sent the data and we know what time it was received on Earth.",
+      "zh": "我們知道太空船是幾點送出資料的，也知道地球是幾點收到的。"
+    },
+    {
+      "i": 12,
+      "start": 105.87,
+      "end": 110.28,
+      "en": "So we can calculate how long it took the signal to travel at the speed of light.",
+      "zh": "所以我們可以算出訊號以光速傳送花了多少時間。"
+    },
+    {
+      "i": 13,
+      "start": 110.44,
+      "end": 114.08,
+      "en": "And that gives us information about how far Lucy is from Earth.",
+      "zh": "這就讓我們知道 Lucy 離地球有多遠。"
+    },
+    {
+      "i": 14,
+      "start": 114.65,
+      "end": 121.92,
+      "en": "And then we also can get velocity information because the spacecraft is moving away from the Earth as it's sending those signals.",
+      "zh": "我們也能取得速度的資訊，因為太空船在送出訊號的同時，正在遠離地球。"
+    },
+    {
+      "i": 15,
+      "start": 121.92,
+      "end": 126.19,
+      "en": "And so there's a change in the frequency of this radio signal.",
+      "zh": "所以這個無線電訊號的頻率會產生變化。"
+    },
+    {
+      "i": 16,
+      "start": 126.33,
+      "end": 128.76,
+      "en": "And that gives us information about velocity.",
+      "zh": "這就提供了速度的資訊。"
+    },
+    {
+      "i": 17,
+      "start": 128.76,
+      "end": 147.88,
+      "en": "So like all NASA missions, Lucy is designed to be robust to anomalies or surprises. But in the event that something unexpected happens, there's either a contingency plan on the shelf or a group of relevant mission experts are brought in to come up with the best solution to solve the problem.",
+      "zh": "和所有 NASA 任務一樣，Lucy 的設計能承受異常狀況或意外。但萬一發生了預料之外的事，我們要嘛有現成的應變計畫，要嘛會找來相關的任務專家，想出解決問題的最佳辦法。"
+    }
+  ],
+  "vocab": [
+    {
+      "sentence": 0,
+      "word": "steer",
+      "pos": "v.",
+      "zh": "操控（方向）、駕駛",
+      "example": "He steered the boat toward the shore."
+    },
+    {
+      "sentence": 0,
+      "word": "track",
+      "pos": "v.",
+      "zh": "追蹤",
+      "example": "The app tracks how many steps you walk."
+    },
+    {
+      "sentence": 2,
+      "word": "velocity",
+      "pos": "n.",
+      "zh": "速度（物理上含方向）",
+      "example": "The ball hit the wall at high velocity."
+    },
+    {
+      "sentence": 2,
+      "word": "ace",
+      "pos": "v.",
+      "zh": "（口語）完美完成、拿高分",
+      "example": "She aced her math test."
+    },
+    {
+      "sentence": 3,
+      "word": "utilize",
+      "pos": "v.",
+      "zh": "利用、使用",
+      "example": "We should utilize every chance to practice."
+    },
+    {
+      "sentence": 6,
+      "word": "substantially",
+      "pos": "adv.",
+      "zh": "大幅地、相當多地",
+      "example": "Prices have increased substantially this year."
+    },
+    {
+      "sentence": 10,
+      "word": "encode",
+      "pos": "v.",
+      "zh": "編碼",
+      "example": "The message was encoded so no one else could read it."
+    },
+    {
+      "sentence": 15,
+      "word": "frequency",
+      "pos": "n.",
+      "zh": "頻率",
+      "example": "The radio station broadcasts on a different frequency."
+    },
+    {
+      "sentence": 17,
+      "word": "anomaly",
+      "pos": "n.",
+      "zh": "異常狀況",
+      "example": "The engineers noticed an anomaly in the data."
+    },
+    {
+      "sentence": 17,
+      "word": "contingency plan",
+      "pos": "n.",
+      "zh": "應變計畫、備案",
+      "example": "We have a contingency plan in case it rains."
+    }
+  ],
+  "grammar": [
+    {
+      "sentence": 1,
+      "point": "where + 主詞 + 動詞（間接問句）",
+      "explanation": "where in the Solar System the spacecraft is：問句放在句子裡當受詞時，用直述句語序。",
+      "example": "Can you tell me where the station is?"
+    },
+    {
+      "sentence": 9,
+      "point": "it takes + 時間 + for 人/物 + to V",
+      "explanation": "「某人/某物做某事要花多少時間」。",
+      "example": "It takes an hour for the bus to get there."
+    },
+    {
+      "sentence": 10,
+      "point": "not only … but (also) …",
+      "explanation": "「不只……而且……」，連接兩個對等的部分。",
+      "example": "She speaks not only English but also Japanese."
+    },
+    {
+      "sentence": 17,
+      "point": "in the event that …",
+      "explanation": "「萬一、如果發生……」，比 if 正式。",
+      "example": "In the event that the flight is cancelled, you will get a refund."
+    }
+  ]
+}

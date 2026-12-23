@@ -422,6 +422,10 @@
     "blender-open-movies": {
       "title": "Blender 開放電影",
       "intro": "Blender 基金會以 CC BY 授權釋出的動畫與短片。"
+    },
+    "nasa-science": {
+      "title": "NASA 科學",
+      "intro": "NASA 的科學解說影片，美國聯邦政府著作，屬於公有領域；句子取自 NASA 官方字幕。"
     }
   },
   "video": {
@@ -436,7 +440,8 @@
       "campus": "校園",
       "business": "職場",
       "interview": "訪談",
-      "story": "故事"
+      "story": "故事",
+      "science": "科學"
     },
     "excerpt": "練習片段：{count} 句",
     "attribution": {

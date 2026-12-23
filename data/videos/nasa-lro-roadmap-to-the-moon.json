@@ -1,0 +1,239 @@
+{
+  "id": "nasa-lro-roadmap-to-the-moon",
+  "youtubeId": "eigL8om7ulM",
+  "title": "Roadmap to the Moon: LRO to Artemis",
+  "titleZh": "前往月球的路線圖：從月球偵察軌道器到阿提米絲",
+  "subtitle": "雷射測高儀畫出月球南極的地形，幫太空人選降落點",
+  "level": "advanced",
+  "category": "science",
+  "collection": "nasa-science",
+  "accent": "us",
+  "source": "NASA",
+  "attribution": {
+    "credit": "NASA's Goddard Space Flight Center",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://science.nasa.gov/svs/roadmap-to-the-moon-lro-to-artemis/",
+    "transcriptUrl": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014500/a014595/14595_RoadmaptoTheMoon_Captions-en_US.srt",
+    "changes": "Excerpt (0:03–2:48) of NASA's official English captions, cues 1–41 (cues 1–4, 5–6, 7–9, 10–12, 14–15, 16–19, 20–21, 22–25, 26–27, 28–29, 30–32, 33–34, 35–36, 37–40 joined into one sentence each); Chinese translation, vocabulary, and grammar notes added by ListenLoop"
+  },
+  "sentences": [
+    {
+      "i": 0,
+      "start": 3.23,
+      "end": 17.33,
+      "en": "In 2009, NASA launched the Lunar Reconnaissance Orbiter, a bold mission to map our Moon in such detail that future crewed and robotic missions could not only land safely, but also go to scientifically important locations.",
+      "zh": "2009 年，NASA 發射了月球偵察軌道器，這是一項大膽的任務，要把月球的地圖畫得非常詳細，讓未來的載人和機器人任務不但能安全降落，還能前往具有科學價值的地點。"
+    },
+    {
+      "i": 1,
+      "start": 17.33,
+      "end": 23.97,
+      "en": "With the start of the Artemis missions, the future is now, as NASA prepares to send humans to the lunar South Pole.",
+      "zh": "隨著阿提米絲任務展開，未來就是現在，NASA 正準備把人類送到月球南極。"
+    },
+    {
+      "i": 2,
+      "start": 23.97,
+      "end": 37.03,
+      "en": "This region is of particular scientific interest because it features areas of extended sunlit illumination and permanent shadow, is known to contain resources like water and sits on the rim of the oldest impact crater in the Earth-Moon system.",
+      "zh": "這個區域特別受科學界關注，因為它有長時間受陽光照射的地區和永遠照不到光的陰影區，已知含有水之類的資源，而且位在地月系統最古老的撞擊坑邊緣。"
+    },
+    {
+      "i": 3,
+      "start": 37.93,
+      "end": 48.8,
+      "en": "Over the years, LRO’s suite of scientific instruments has delivered as promised, giving us incredible new views and data on this terrain - helping us build a road map for exploration.",
+      "zh": "多年來，LRO 的一系列科學儀器都不負所望，讓我們看到這片地形令人驚豔的新景象與資料，幫助我們建立探索的路線圖。"
+    },
+    {
+      "i": 4,
+      "start": 48.8,
+      "end": 54.5,
+      "en": "So follow this series as we take a look at how the LRO mission is laying the groundwork for Artemis science.",
+      "zh": "所以請跟著這個系列，看看 LRO 任務如何為阿提米絲的科學研究打好基礎。"
+    },
+    {
+      "i": 5,
+      "start": 60.1,
+      "end": 65.37,
+      "en": "One of the instruments on LRO is the Lunar Orbiter Laser Altimeter, or LOLA.",
+      "zh": "LRO 上的儀器之一是月球軌道器雷射測高儀，簡稱 LOLA。"
+    },
+    {
+      "i": 6,
+      "start": 65.37,
+      "end": 77.2,
+      "en": "It provides topographic data on the lunar surface - revealing slopes and surface roughness, helping us create models of lunar gravity and surface brightness, as well as high resolution 3D maps of the Moon.",
+      "zh": "它提供月球表面的地形資料，顯示坡度和表面粗糙度，幫助我們建立月球重力和表面亮度的模型，以及高解析度的月球 3D 地圖。"
+    },
+    {
+      "i": 7,
+      "start": 79.23,
+      "end": 87.73,
+      "en": "In this visualization, the colors correspond to different elevations found amongst the craters and mountains of the South Pole region.",
+      "zh": "在這段視覺化影像中，不同顏色對應南極地區撞擊坑和山脈之間的不同高度。"
+    },
+    {
+      "i": 8,
+      "start": 87.73,
+      "end": 99.93,
+      "en": "Having accurate elevation data is essential for landing site selection, surface navigation, identifying areas where resources can be found, and planning the design of future lunar infrastructure.",
+      "zh": "準確的高度資料，對選擇降落地點、在地表導航、找出有資源的地區，以及規劃設計未來的月球基礎建設都非常重要。"
+    },
+    {
+      "i": 9,
+      "start": 99.93,
+      "end": 109.7,
+      "en": "In addition, studying the elevation and topography of the Moon contributes to scientific research about its geological history, formation processes, and ongoing changes.",
+      "zh": "此外，研究月球的高度和地形，也有助於科學家研究它的地質歷史、形成過程和持續的變化。"
+    },
+    {
+      "i": 10,
+      "start": 109.7,
+      "end": 118.07,
+      "en": "By analyzing elevation data, scientists can learn more about the Moon's past volcanic activity, impact history, and tectonic processes.",
+      "zh": "透過分析高度資料，科學家能更了解月球過去的火山活動、撞擊歷史和構造作用。"
+    },
+    {
+      "i": 11,
+      "start": 120.3,
+      "end": 128.53,
+      "en": "The global terrain mapping by LOLA also makes it possible to simulate sunlight and shadow on the Moon at any date in the past or future.",
+      "zh": "LOLA 的全球地形測繪，也讓我們能模擬月球在過去或未來任何一天的陽光和陰影。"
+    },
+    {
+      "i": 12,
+      "start": 128.53,
+      "end": 136.87,
+      "en": "Here we see a visualization of the region in 2028, depicting the changes in shadowing in two hour intervals over the course of the year.",
+      "zh": "這裡我們看到這個地區在 2028 年的視覺化影像，呈現一整年中每兩小時陰影的變化。"
+    },
+    {
+      "i": 13,
+      "start": 136.87,
+      "end": 147.07,
+      "en": "This information is vital to Artemis for planning exploration endeavors, since the low sun angles and terrain of the South Pole produce a uniquely challenging lighting environment.",
+      "zh": "這些資訊對阿提米絲規劃探索工作非常重要，因為南極的太陽角度很低，加上地形的關係，光線環境格外具有挑戰性。"
+    },
+    {
+      "i": 14,
+      "start": 147.07,
+      "end": 162.23,
+      "en": "In the years since LRO’s launch, there have been over 60,000 orbits of the spacecraft and 10 billion laser shots at the lunar surface - making LOLA's data a vital resource for both human and robotic explorers that arrive at the South Pole in the coming years.",
+      "zh": "LRO 發射以來，太空船已經繞行超過 6 萬圈，對月球表面發射了 100 億次雷射，讓 LOLA 的資料成為未來幾年抵達南極的人類和機器人探索者的重要資源。"
+    },
+    {
+      "i": 15,
+      "start": 162.23,
+      "end": 167.63,
+      "en": "It's one piece in how LRO is helping NASA usher in a new generation of lunar science.",
+      "zh": "這是 LRO 幫助 NASA 開啟新一代月球科學的其中一環。"
+    }
+  ],
+  "vocab": [
+    {
+      "sentence": 0,
+      "word": "bold",
+      "pos": "adj.",
+      "zh": "大膽的",
+      "example": "It was a bold decision to quit his job."
+    },
+    {
+      "sentence": 0,
+      "word": "crewed",
+      "pos": "adj.",
+      "zh": "載人的",
+      "example": "The first crewed flight to the Moon was in 1969."
+    },
+    {
+      "sentence": 2,
+      "word": "illumination",
+      "pos": "n.",
+      "zh": "照明、光照",
+      "example": "The room had poor illumination."
+    },
+    {
+      "sentence": 2,
+      "word": "rim",
+      "pos": "n.",
+      "zh": "邊緣",
+      "example": "The cup has a gold rim."
+    },
+    {
+      "sentence": 3,
+      "word": "deliver",
+      "pos": "v.",
+      "zh": "實現（承諾）、交出（成果）",
+      "example": "The new phone delivers what it promised."
+    },
+    {
+      "sentence": 4,
+      "word": "lay the groundwork",
+      "pos": "idiom",
+      "zh": "打好基礎",
+      "example": "These talks laid the groundwork for peace."
+    },
+    {
+      "sentence": 6,
+      "word": "topographic",
+      "pos": "adj.",
+      "zh": "地形的",
+      "example": "We used a topographic map on our hike."
+    },
+    {
+      "sentence": 8,
+      "word": "elevation",
+      "pos": "n.",
+      "zh": "海拔、高度",
+      "example": "The village is at an elevation of 1,000 meters."
+    },
+    {
+      "sentence": 8,
+      "word": "infrastructure",
+      "pos": "n.",
+      "zh": "基礎建設",
+      "example": "The city needs better infrastructure."
+    },
+    {
+      "sentence": 13,
+      "word": "endeavor",
+      "pos": "n.",
+      "zh": "努力、事業",
+      "example": "Starting a company is a difficult endeavor."
+    },
+    {
+      "sentence": 15,
+      "word": "usher in",
+      "pos": "phr. v.",
+      "zh": "開創、迎來（新時代）",
+      "example": "The internet ushered in a new age."
+    }
+  ],
+  "grammar": [
+    {
+      "sentence": 0,
+      "point": "in such detail that …",
+      "explanation": "such + 名詞 + that：「如此……以致於……」。",
+      "example": "He explained it in such detail that everyone understood."
+    },
+    {
+      "sentence": 0,
+      "point": "not only … but also …",
+      "explanation": "「不但……而且……」。",
+      "example": "She is not only smart but also kind."
+    },
+    {
+      "sentence": 11,
+      "point": "make it possible to + V",
+      "explanation": "「使……成為可能」，it 是虛受詞，真正的受詞是 to 不定詞。",
+      "example": "The internet makes it possible to work from home."
+    },
+    {
+      "sentence": 14,
+      "point": "in the years since + 名詞",
+      "explanation": "「自……以來的這些年」，主要子句常用現在完成式。",
+      "example": "In the years since he moved, he has made many friends."
+    }
+  ]
+}

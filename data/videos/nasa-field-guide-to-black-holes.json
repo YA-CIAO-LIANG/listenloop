@@ -1,0 +1,204 @@
+{
+  "id": "nasa-field-guide-to-black-holes",
+  "youtubeId": "9G5hE_tJIpA",
+  "title": "NASA's Field Guide to Black Holes",
+  "titleZh": "NASA 黑洞觀察指南",
+  "subtitle": "幽默的賞鳥指南風格：怎麼找到最簡單的孤立黑洞",
+  "level": "intermediate",
+  "category": "science",
+  "collection": "nasa-science",
+  "accent": "us",
+  "source": "NASA",
+  "attribution": {
+    "credit": "NASA's Goddard Space Flight Center",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://science.nasa.gov/svs/nasas-field-guide-to-black-holes-3/",
+    "transcriptUrl": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a013800/a013834/field_guide_Ep1_prores-mov-en_US.srt",
+    "changes": "Excerpt (0:00–1:09) of NASA's official English captions, cues 1–18 (cues 4–5, 7–9, 12–13, 15–16 joined into one sentence each; left out: cue 18 (sound descriptions only); music note and speaker label \"NARRATOR:\" removed from cue 1); Chinese translation, vocabulary, and grammar notes added by ListenLoop"
+  },
+  "sentences": [
+    {
+      "i": 0,
+      "start": 0,
+      "end": 3.92,
+      "en": "So, you're looking to find – and watch – some black holes.",
+      "zh": "所以，你想找到——而且觀察——一些黑洞。"
+    },
+    {
+      "i": 1,
+      "start": 3.92,
+      "end": 7,
+      "en": "And there are quite a few of them, so you're in for a treat!",
+      "zh": "黑洞的數量還真不少，所以你有眼福了！"
+    },
+    {
+      "i": 2,
+      "start": 7,
+      "end": 11.83,
+      "en": "But, before you get to all the fancy ones, let's first take a look at some of the simplest ones.",
+      "zh": "不過，在看那些花俏的黑洞之前，我們先來看看幾種最簡單的。"
+    },
+    {
+      "i": 3,
+      "start": 11.83,
+      "end": 19.92,
+      "en": "After all, looking at the fancy ones first would be like trying to spot a Zordorgian Grandlebuss before you even know basic Grandlebuss anatomy, and that would just be silly.",
+      "zh": "畢竟，先去看花俏的，就像你連基本的「葛蘭朵巴斯」構造都還不懂，就想找出一隻「佐朵吉亞葛蘭朵巴斯」一樣，那就太傻了。"
+    },
+    {
+      "i": 4,
+      "start": 19.92,
+      "end": 25.58,
+      "en": "Anyway, your basic, solitary black hole is, well, basic ... er, relatively speaking.",
+      "zh": "總之，最基本、孤零零的黑洞很……基本……呃，相對來說啦。"
+    },
+    {
+      "i": 5,
+      "start": 25.58,
+      "end": 36,
+      "en": "It has a lot of mass, a bit of spin, a boundary inside of which everything, including light, can only fall inward, and beyond that, well, um, we actually have no idea.",
+      "zh": "它有很大的質量、有一點自轉、有一個邊界，邊界裡面的一切，包括光，都只能往裡面掉；至於邊界之外嘛……呃，我們其實完全不知道。"
+    },
+    {
+      "i": 6,
+      "start": 36,
+      "end": 40.58,
+      "en": "However, because solitary black holes are so simple, they're quite hard to spot.",
+      "zh": "不過，正因為孤立的黑洞這麼簡單，它們很難被發現。"
+    },
+    {
+      "i": 7,
+      "start": 40.58,
+      "end": 45.42,
+      "en": "But, if you have a keen eye, you might be able to catch a glimpse of them by looking at their surroundings.",
+      "zh": "但如果你眼力夠好，也許可以從它們的周遭環境瞥見它們。"
+    },
+    {
+      "i": 8,
+      "start": 45.42,
+      "end": 52.75,
+      "en": "For example, black holes bend the light traveling past them, and you can see this effect – called “lensing” – around the edge of the black hole.",
+      "zh": "例如，黑洞會讓經過的光線彎曲，你可以在黑洞邊緣看到這種效應，叫做「重力透鏡」。"
+    },
+    {
+      "i": 9,
+      "start": 52.75,
+      "end": 54.17,
+      "en": "There you are!",
+      "zh": "找到你了！"
+    },
+    {
+      "i": 10,
+      "start": 54.17,
+      "end": 62.5,
+      "en": "Also, because black holes tend to mess with their environments, you can sometimes find one by using other clues, such as a bunch of stuff orbiting what appears to be ... nothing.",
+      "zh": "還有，因為黑洞常常會擾亂周遭的環境，所以有時候你可以用其他線索找到它，像是一堆東西繞著看起來……什麼都沒有的地方轉。"
+    },
+    {
+      "i": 11,
+      "start": 62.5,
+      "end": 68.67,
+      "en": "Anyway, now that you know a bit more, grab your telescopes ... and enjoy!",
+      "zh": "總之，既然你已經多懂了一些，就拿起你的望遠鏡……好好享受吧！"
+    }
+  ],
+  "vocab": [
+    {
+      "sentence": 1,
+      "word": "be in for a treat",
+      "pos": "idiom",
+      "zh": "將會有好東西可以享受",
+      "example": "If you like spicy food, you're in for a treat."
+    },
+    {
+      "sentence": 2,
+      "word": "fancy",
+      "pos": "adj.",
+      "zh": "花俏的、高級的",
+      "example": "We had dinner at a fancy restaurant."
+    },
+    {
+      "sentence": 3,
+      "word": "spot",
+      "pos": "v.",
+      "zh": "發現、認出",
+      "example": "Can you spot the difference between the two pictures?"
+    },
+    {
+      "sentence": 3,
+      "word": "anatomy",
+      "pos": "n.",
+      "zh": "（生物的）構造、解剖學",
+      "example": "Doctors must study human anatomy."
+    },
+    {
+      "sentence": 4,
+      "word": "solitary",
+      "pos": "adj.",
+      "zh": "孤單的、單獨的",
+      "example": "The tiger is a solitary animal."
+    },
+    {
+      "sentence": 5,
+      "word": "mass",
+      "pos": "n.",
+      "zh": "質量",
+      "example": "The Sun has a huge mass."
+    },
+    {
+      "sentence": 5,
+      "word": "boundary",
+      "pos": "n.",
+      "zh": "邊界",
+      "example": "The river forms the boundary between the two towns."
+    },
+    {
+      "sentence": 7,
+      "word": "keen",
+      "pos": "adj.",
+      "zh": "敏銳的",
+      "example": "Birds have keen eyesight."
+    },
+    {
+      "sentence": 7,
+      "word": "catch a glimpse of",
+      "pos": "phr.",
+      "zh": "瞥見",
+      "example": "We caught a glimpse of the singer as she left."
+    },
+    {
+      "sentence": 10,
+      "word": "mess with",
+      "pos": "phr. v.",
+      "zh": "擾亂、亂動",
+      "example": "Don't mess with my computer settings."
+    }
+  ],
+  "grammar": [
+    {
+      "sentence": 3,
+      "point": "would be like + V-ing",
+      "explanation": "用假設語氣做比喻：「那就像是……」。",
+      "example": "Learning English without listening would be like learning to swim without water."
+    },
+    {
+      "sentence": 5,
+      "point": "inside of which",
+      "explanation": "介系詞 + which 引導關係子句：a boundary inside of which everything can only fall inward ＝在這個邊界裡面，一切都只能往內掉。",
+      "example": "This is the box inside of which I keep my letters."
+    },
+    {
+      "sentence": 10,
+      "point": "tend to + V",
+      "explanation": "「往往會、傾向於……」，描述常見的情況。",
+      "example": "People tend to sleep less during exams."
+    },
+    {
+      "sentence": 11,
+      "point": "now that + 子句",
+      "explanation": "「既然……」，說明現在的情況是後面動作的理由。",
+      "example": "Now that you're here, we can start the meeting."
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "id": "nasa-sungrazer-5000-comets",
+  "youtubeId": "K8yUa8_EAUc",
+  "title": "Volunteers Help Discover 5,000 Comets",
+  "titleZh": "志工幫忙發現 5,000 顆彗星",
+  "subtitle": "只要一台筆電，任何人都能從 SOHO 的影像裡找到新彗星",
+  "level": "intermediate",
+  "category": "science",
+  "collection": "nasa-science",
+  "accent": "us",
+  "source": "NASA",
+  "attribution": {
+    "credit": "NASA's Goddard Space Flight Center; SOHO is a joint ESA and NASA mission",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://science.nasa.gov/svs/volunteers-help-esa-and-nasa-mission-to-discover-5000-comets/",
+    "transcriptUrl": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014500/a014552/Sungrazer5000-en_US.srt",
+    "changes": "Excerpt (0:00–2:32) of NASA's official English captions, cues 1–41 (cues 3–4, 5–6, 7–8, 9–12, 15–16, 17–18, 19–20, 22–24, 25–26, 27–28, 29–30, 34–35, 36–37, 38–39 joined into one sentence each); Chinese translation, vocabulary, and grammar notes added by ListenLoop"
+  },
+  "sentences": [
+    {
+      "i": 0,
+      "start": 0.33,
+      "end": 4.47,
+      "en": "When I began with the Sungrazer Project, we had less than a thousand comets.",
+      "zh": "我剛加入「掠日彗星計畫」的時候，我們發現的彗星還不到一千顆。"
+    },
+    {
+      "i": 1,
+      "start": 4.47,
+      "end": 6.17,
+      "en": "That was over 20 years ago.",
+      "zh": "那已經是 20 多年前的事了。"
+    },
+    {
+      "i": 2,
+      "start": 6.17,
+      "end": 12.91,
+      "en": "So, the fact that we’ve finally reached this milestone – 5,000 comets – it’s just unbelievable to me.",
+      "zh": "所以我們終於達到 5,000 顆彗星這個里程碑，對我來說真是難以置信。"
+    },
+    {
+      "i": 3,
+      "start": 13.55,
+      "end": 21.82,
+      "en": "Sungrazer Project is a project that allows anyone anywhere in the world to sit down with a laptop and discover comets.",
+      "zh": "掠日彗星計畫讓世界上任何地方的任何人，只要坐下來打開筆電，就能發現彗星。"
+    },
+    {
+      "i": 4,
+      "start": 22.19,
+      "end": 28.26,
+      "en": "The clue to what a sungrazing comet is kind of in the name there: it's literally a comet that grazes by the Sun.",
+      "zh": "掠日彗星是什麼，名字裡就有線索了：它就是一顆從太陽旁邊擦過的彗星。"
+    },
+    {
+      "i": 5,
+      "start": 28.66,
+      "end": 44.21,
+      "en": "The Sungrazer Project relies exclusively on images of the Sun from spacecraft. And the images that we discover nearly all of our comets in come from the Solar and Heliospheric Observatory, or SOHO.",
+      "zh": "掠日彗星計畫完全靠太空船拍攝的太陽影像。而我們發現的彗星，幾乎全部都來自「太陽與太陽圈觀測站」，也就是 SOHO 的影像。"
+    },
+    {
+      "i": 6,
+      "start": 44.91,
+      "end": 47.61,
+      "en": "That is a satellite that was launched in 1995.",
+      "zh": "那是一顆在 1995 年發射的衛星。"
+    },
+    {
+      "i": 7,
+      "start": 47.61,
+      "end": 50.52,
+      "en": "So, it's been operating for a long time now.",
+      "zh": "所以它已經運作很長一段時間了。"
+    },
+    {
+      "i": 8,
+      "start": 50.52,
+      "end": 55.16,
+      "en": "3, 2, 1 – ignition and liftoff!",
+      "zh": "3、2、1——點火，升空！"
+    },
+    {
+      "i": 9,
+      "start": 55.16,
+      "end": 60.63,
+      "en": "Of SOHO and the Atlas vehicle on an international mission of solar physics.",
+      "zh": "SOHO 和擎天神火箭升空，展開一項國際太陽物理任務。"
+    },
+    {
+      "i": 10,
+      "start": 61.03,
+      "end": 67.5,
+      "en": "Our participants go to the SOHO website where we have all of our latest images from the spacecraft.",
+      "zh": "我們的參與者會到 SOHO 的網站，那裡有太空船拍到的所有最新影像。"
+    },
+    {
+      "i": 11,
+      "start": 67.5,
+      "end": 69.54,
+      "en": "And they download those images.",
+      "zh": "他們會下載那些影像。"
+    },
+    {
+      "i": 12,
+      "start": 69.54,
+      "end": 79.05,
+      "en": "And it's really as simple as looking through them, flicking through the images and looking for something tiny and faint and moving in a different direction to the stars.",
+      "zh": "其實就是這麼簡單：一張一張翻看影像，找一個很小、很暗、而且移動方向和恆星不一樣的東西。"
+    },
+    {
+      "i": 13,
+      "start": 81.25,
+      "end": 85.39,
+      "en": "Discovering a comet is a very unique feeling.",
+      "zh": "發現一顆彗星的感覺非常特別。"
+    },
+    {
+      "i": 14,
+      "start": 85.62,
+      "end": 93.06,
+      "en": "You have this realization that suddenly you've found a piece of the solar system, a piece of the universe that no one has ever seen before.",
+      "zh": "你會突然意識到，你找到了太陽系的一小部分、宇宙的一小部分，是以前從來沒有人看過的。"
+    },
+    {
+      "i": 15,
+      "start": 93.33,
+      "end": 103.14,
+      "en": "Prior to the launch of the SOHO mission and the Sungrazer Project, there were only a couple of dozen sungrazing comets on record.",
+      "zh": "在 SOHO 任務和掠日彗星計畫開始之前，有紀錄的掠日彗星只有二、三十顆。"
+    },
+    {
+      "i": 16,
+      "start": 103.14,
+      "end": 104.64,
+      "en": "That's all we knew existed.",
+      "zh": "那就是我們所知道存在的全部。"
+    },
+    {
+      "i": 17,
+      "start": 104.64,
+      "end": 108.41,
+      "en": "The 5,000-comet milestone is a huge achievement.",
+      "zh": "5,000 顆彗星的里程碑是一項巨大的成就。"
+    },
+    {
+      "i": 18,
+      "start": 108.41,
+      "end": 111.85,
+      "en": "It’s one that none of us dreamed we would even get to.",
+      "zh": "這是我們誰都沒想過能夠達到的。"
+    },
+    {
+      "i": 19,
+      "start": 112.08,
+      "end": 122.99,
+      "en": "So, simply the statistics of 5,000 comets and looking at their orbits and trajectories through space is a super unique dataset.",
+      "zh": "光是 5,000 顆彗星的統計資料，再加上它們在太空中的軌道和路徑，就是一組非常獨特的資料。"
+    },
+    {
+      "i": 20,
+      "start": 122.99,
+      "end": 132.76,
+      "en": "It's a really valuable science, and it is just a testament to the countless hours the project participants have put into this.",
+      "zh": "這是非常有價值的科學，也證明了計畫參與者投入了數不清的時間。"
+    },
+    {
+      "i": 21,
+      "start": 133.03,
+      "end": 140.31,
+      "en": "We absolutely would not under any circumstance be here if it wasn't for what our project volunteers have done.",
+      "zh": "要不是計畫志工的付出，我們絕對、無論如何都不可能走到今天。"
+    },
+    {
+      "i": 22,
+      "start": 140.44,
+      "end": 143.11,
+      "en": "That's really what 5,000 comets represents.",
+      "zh": "這才是 5,000 顆彗星真正代表的意義。"
+    },
+    {
+      "i": 23,
+      "start": 143.11,
+      "end": 151.08,
+      "en": "It's 20 or more years of invaluable discoveries from the project volunteers.",
+      "zh": "這是計畫志工 20 多年來非常寶貴的發現。"
+    }
+  ],
+  "vocab": [
+    {
+      "sentence": 2,
+      "word": "milestone",
+      "pos": "n.",
+      "zh": "里程碑",
+      "example": "Graduating from college is a big milestone."
+    },
+    {
+      "sentence": 4,
+      "word": "graze",
+      "pos": "v.",
+      "zh": "擦過、輕觸",
+      "example": "The ball grazed the top of the net."
+    },
+    {
+      "sentence": 5,
+      "word": "rely on",
+      "pos": "phr. v.",
+      "zh": "依靠、仰賴",
+      "example": "Many students rely on their phones to study."
+    },
+    {
+      "sentence": 5,
+      "word": "exclusively",
+      "pos": "adv.",
+      "zh": "完全地、專門地",
+      "example": "This parking lot is exclusively for staff."
+    },
+    {
+      "sentence": 8,
+      "word": "ignition",
+      "pos": "n.",
+      "zh": "點火",
+      "example": "Turn the key in the ignition to start the car."
+    },
+    {
+      "sentence": 12,
+      "word": "flick through",
+      "pos": "phr. v.",
+      "zh": "快速翻看",
+      "example": "She flicked through a magazine while waiting."
+    },
+    {
+      "sentence": 14,
+      "word": "realization",
+      "pos": "n.",
+      "zh": "領悟、意識到",
+      "example": "He came to the realization that he was wrong."
+    },
+    {
+      "sentence": 17,
+      "word": "achievement",
+      "pos": "n.",
+      "zh": "成就",
+      "example": "Winning the prize was a great achievement."
+    },
+    {
+      "sentence": 20,
+      "word": "testament",
+      "pos": "n.",
+      "zh": "證明、證據",
+      "example": "The full stadium is a testament to the team's popularity."
+    },
+    {
+      "sentence": 20,
+      "word": "countless",
+      "pos": "adj.",
+      "zh": "數不清的",
+      "example": "I've told you countless times to close the door."
+    },
+    {
+      "sentence": 23,
+      "word": "invaluable",
+      "pos": "adj.",
+      "zh": "非常寶貴的、無價的",
+      "example": "Your advice was invaluable to me."
+    }
+  ],
+  "grammar": [
+    {
+      "sentence": 2,
+      "point": "the fact that + 子句",
+      "explanation": "「……這個事實」，that 子句說明 fact 的內容。",
+      "example": "The fact that she called me made me happy."
+    },
+    {
+      "sentence": 3,
+      "point": "allow + 人 + to V",
+      "explanation": "「讓某人能夠……」。",
+      "example": "The app allows users to share photos."
+    },
+    {
+      "sentence": 18,
+      "point": "none of us + 動詞",
+      "explanation": "「我們之中沒有人……」。",
+      "example": "None of us knew the answer."
+    },
+    {
+      "sentence": 21,
+      "point": "if it wasn't for …（假設語氣）",
+      "explanation": "「要不是……」，would not 搭配 if it wasn't (weren't) for，表示與現在事實相反。",
+      "example": "If it wasn't for your help, I would not have finished on time."
+    }
+  ]
+}

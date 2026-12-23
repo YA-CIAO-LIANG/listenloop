@@ -1,0 +1,260 @@
+{
+  "id": "nasa-mysteries-of-venus",
+  "youtubeId": "MAwtM_aq-1U",
+  "title": "Mysteries of Venus",
+  "titleZh": "金星之謎",
+  "subtitle": "金星曾經像地球一樣有海洋嗎？NASA 想解開的謎題",
+  "level": "advanced",
+  "category": "science",
+  "collection": "nasa-science",
+  "accent": "us",
+  "source": "NASA",
+  "attribution": {
+    "credit": "NASA's Goddard Space Flight Center",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://science.nasa.gov/svs/ten-mysteries-of-venus/",
+    "transcriptUrl": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a013900/a013972/13972_venusmysteries_caption-en_US.srt",
+    "changes": "Excerpt (0:01–2:02) of NASA's official English captions, cues 1–33 (cues 1–3, 5–6, 13–14, 16–18, 20–22, 24–27, 29–31, 32–33 joined into one sentence each); Chinese translation, vocabulary, and grammar notes added by ListenLoop"
+  },
+  "sentences": [
+    {
+      "i": 0,
+      "start": 1.07,
+      "end": 13.91,
+      "en": "The surface of Venus is completely inhospitable for life, barren, dry, crushed under an atmosphere about 90 times the pressure of Earth's and roasted by temperatures two times hotter than an oven.",
+      "zh": "金星的表面完全不適合生命存在：荒蕪、乾燥，被大約是地球 90 倍氣壓的大氣壓著，還被比烤箱熱兩倍的高溫烘烤著。"
+    },
+    {
+      "i": 1,
+      "start": 14.18,
+      "end": 16.18,
+      "en": "But was it always that way?",
+      "zh": "但它一直都是這樣嗎？"
+    },
+    {
+      "i": 2,
+      "start": 16.18,
+      "end": 21.09,
+      "en": "Could Venus once have been a twin of Earth, a habitable world with liquid water oceans?",
+      "zh": "金星會不會曾經是地球的雙胞胎，一個有液態海洋、適合居住的世界？"
+    },
+    {
+      "i": 3,
+      "start": 22.02,
+      "end": 26.19,
+      "en": "Here are 10 mysteries of Venus that NASA's scientists are still grappling with.",
+      "zh": "以下是 NASA 科學家仍在努力解開的 10 個金星之謎。"
+    },
+    {
+      "i": 4,
+      "start": 31.06,
+      "end": 32.9,
+      "en": "Did Venus ever host life?",
+      "zh": "金星上曾經有生命嗎？"
+    },
+    {
+      "i": 5,
+      "start": 32.9,
+      "end": 37.37,
+      "en": "To answer this question, we first need to understand the past environment on Venus.",
+      "zh": "要回答這個問題，我們首先要了解金星過去的環境。"
+    },
+    {
+      "i": 6,
+      "start": 37.67,
+      "end": 41.37,
+      "en": "This involves studying the atmosphere, geology and history of the planet.",
+      "zh": "這需要研究這顆行星的大氣、地質和歷史。"
+    },
+    {
+      "i": 7,
+      "start": 41.64,
+      "end": 44.98,
+      "en": "Something NASA's DAVINCI mission plans on exploring in great detail.",
+      "zh": "這正是 NASA 的 DAVINCI 任務打算深入探索的。"
+    },
+    {
+      "i": 8,
+      "start": 46.05,
+      "end": 48.45,
+      "en": "Why did Venus evolve so differently than Earth?",
+      "zh": "為什麼金星的演變和地球差這麼多？"
+    },
+    {
+      "i": 9,
+      "start": 48.75,
+      "end": 53.52,
+      "en": "Venus and Earth are similar in size and density, and yet they are strikingly different.",
+      "zh": "金星和地球的大小和密度很相近，但兩者卻截然不同。"
+    },
+    {
+      "i": 10,
+      "start": 54.22,
+      "end": 57.62,
+      "en": "Air pressure at the surface of Venus is 90 times that of Earth.",
+      "zh": "金星表面的氣壓是地球的 90 倍。"
+    },
+    {
+      "i": 11,
+      "start": 57.89,
+      "end": 68.03,
+      "en": "Venus rotates on its axis backwards compared to the other planets in the solar system, and the surface of Venus is over 900 degrees Fahrenheit, making it the hottest planet in our solar system.",
+      "zh": "和太陽系其他行星相比，金星是反方向自轉的，而且金星表面超過華氏 900 度，是太陽系最熱的行星。"
+    },
+    {
+      "i": 12,
+      "start": 68.23,
+      "end": 69.37,
+      "en": "Hot enough to melt lead.",
+      "zh": "熱到可以把鉛熔化。"
+    },
+    {
+      "i": 13,
+      "start": 70.67,
+      "end": 79.38,
+      "en": "Venus's evolution through time may help us understand how habitability evolves over time and where we might find habitable planets beyond our solar system.",
+      "zh": "金星隨著時間的演變，也許能幫助我們了解適居性怎麼隨時間改變，以及我們可能在太陽系外的哪裡找到適合居住的行星。"
+    },
+    {
+      "i": 14,
+      "start": 80.71,
+      "end": 82.65,
+      "en": "How did Venus form?",
+      "zh": "金星是怎麼形成的？"
+    },
+    {
+      "i": 15,
+      "start": 82.65,
+      "end": 95.03,
+      "en": "It is still not known if Venus was bombarded by comets and asteroids rich in water the way Earth was. Understanding the delivery of water to Venus is important for evaluating its potential to host oceans in the past.",
+      "zh": "目前還不知道金星是否曾像地球一樣，被富含水的彗星和小行星撞擊。了解水是怎麼被帶到金星的，對評估它過去是否可能有海洋很重要。"
+    },
+    {
+      "i": 16,
+      "start": 97.46,
+      "end": 99.87,
+      "en": "What is the atmosphere composition at Venus?",
+      "zh": "金星的大氣成分是什麼？"
+    },
+    {
+      "i": 17,
+      "start": 100.63,
+      "end": 111.88,
+      "en": "One of the biggest mysteries of Venus's atmosphere lies in the lower most or deep atmosphere where carbon dioxide is heated and pressurized to the point where it acts more like a hot liquid than a gas.",
+      "zh": "金星大氣最大的謎團之一，在最底層也就是深層大氣，那裡的二氧化碳被加熱、加壓到表現得比較像熱液體，而不像氣體。"
+    },
+    {
+      "i": 18,
+      "start": 112.91,
+      "end": 121.86,
+      "en": "The DAVINCI probe will measure chemistry, pressure, temperature and dynamics at least every 200 meters as it descends through Venus's atmosphere to the surface.",
+      "zh": "DAVINCI 探測器在穿越金星大氣、往地表下降的過程中，至少每 200 公尺就會測量一次化學成分、氣壓、溫度和大氣運動。"
+    }
+  ],
+  "vocab": [
+    {
+      "sentence": 0,
+      "word": "inhospitable",
+      "pos": "adj.",
+      "zh": "不適合居住的、不友善的",
+      "example": "The desert is an inhospitable place."
+    },
+    {
+      "sentence": 0,
+      "word": "barren",
+      "pos": "adj.",
+      "zh": "荒蕪的、貧瘠的",
+      "example": "Nothing grows on this barren land."
+    },
+    {
+      "sentence": 2,
+      "word": "habitable",
+      "pos": "adj.",
+      "zh": "適合居住的",
+      "example": "Scientists are looking for habitable planets."
+    },
+    {
+      "sentence": 3,
+      "word": "grapple with",
+      "pos": "phr. v.",
+      "zh": "努力解決、努力對付（難題）",
+      "example": "The city is grappling with traffic problems."
+    },
+    {
+      "sentence": 8,
+      "word": "evolve",
+      "pos": "v.",
+      "zh": "演變、進化",
+      "example": "Languages evolve over time."
+    },
+    {
+      "sentence": 9,
+      "word": "density",
+      "pos": "n.",
+      "zh": "密度",
+      "example": "Water has a higher density than oil."
+    },
+    {
+      "sentence": 9,
+      "word": "strikingly",
+      "pos": "adv.",
+      "zh": "顯著地、驚人地",
+      "example": "The twins look strikingly similar."
+    },
+    {
+      "sentence": 12,
+      "word": "lead",
+      "pos": "n.",
+      "zh": "鉛（金屬）",
+      "example": "Old water pipes were sometimes made of lead."
+    },
+    {
+      "sentence": 15,
+      "word": "bombard",
+      "pos": "v.",
+      "zh": "轟炸、不斷撞擊",
+      "example": "The Earth is bombarded by small rocks from space."
+    },
+    {
+      "sentence": 17,
+      "word": "pressurize",
+      "pos": "v.",
+      "zh": "加壓",
+      "example": "The cabin of a plane is pressurized."
+    },
+    {
+      "sentence": 18,
+      "word": "descend",
+      "pos": "v.",
+      "zh": "下降",
+      "example": "The plane began to descend toward the airport."
+    }
+  ],
+  "grammar": [
+    {
+      "sentence": 0,
+      "point": "倍數 + the + 名詞 + of",
+      "explanation": "about 90 times the pressure of Earth's ＝大約是地球氣壓的 90 倍。",
+      "example": "This room is three times the size of mine."
+    },
+    {
+      "sentence": 2,
+      "point": "could have + 過去分詞",
+      "explanation": "推測過去的可能性：「會不會曾經……」。",
+      "example": "Could he have left already?"
+    },
+    {
+      "sentence": 9,
+      "point": "and yet",
+      "explanation": "「然而、但是」，強調前後對比令人意外。",
+      "example": "He studied hard, and yet he failed the test."
+    },
+    {
+      "sentence": 17,
+      "point": "to the point where …",
+      "explanation": "「到了……的程度」。",
+      "example": "She practiced to the point where she could play without looking."
+    }
+  ]
+}

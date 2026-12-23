@@ -1,0 +1,239 @@
+{
+  "id": "nasa-studying-bennu-samples",
+  "youtubeId": "WuL6_KO8OU4",
+  "title": "How NASA Will Study the Asteroid Bennu Samples",
+  "titleZh": "NASA 要怎麼研究小行星貝努的樣本",
+  "subtitle": "從猶他沙漠到休士頓無塵室：樣本回收的每一步",
+  "level": "advanced",
+  "category": "science",
+  "collection": "nasa-science",
+  "accent": "us",
+  "source": "NASA",
+  "attribution": {
+    "credit": "NASA's Goddard Space Flight Center",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://science.nasa.gov/svs/how-nasa-will-study-the-asteroid-bennu-samples/",
+    "transcriptUrl": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014400/a014412/OsirisRexScienceGoals_Captions-en_US.srt",
+    "changes": "Excerpt (0:47–2:46) of NASA's official English captions, cues 14–49 (cues 14–17, 18–21, 22–23, 25–26, 27–28, 29–31, 35–36, 37–40, 41–43, 44–45, 46–47, 48–49 joined into one sentence each; extra spaces tidied in cues 14 and 37); Chinese translation, vocabulary, and grammar notes added by ListenLoop"
+  },
+  "sentences": [
+    {
+      "i": 0,
+      "start": 47.55,
+      "end": 61.23,
+      "en": "The OSIRIS-REx spacecraft is currently on its way back to Earth right now. On September 24th, 2023, it will release the sample return capsule and that will land in the Utah desert.",
+      "zh": "OSIRIS-REx 太空船現在正在返回地球的路上。2023 年 9 月 24 日，它會釋放樣本返回艙，返回艙會降落在猶他州的沙漠。"
+    },
+    {
+      "i": 1,
+      "start": 61.58,
+      "end": 76.79,
+      "en": "We will go out into the field, get the sample, take some soil samples and air samples for contamination knowledge, and then bring the sample return capsule to a temporary cleanroom at the Utah Test and Training Range.",
+      "zh": "我們會到現場取回樣本，採集一些土壤和空氣樣本以了解汙染狀況，然後把樣本返回艙送到猶他測試與訓練場的臨時無塵室。"
+    },
+    {
+      "i": 2,
+      "start": 76.89,
+      "end": 81.03,
+      "en": "There, we will actually take off the heat shield and backshell and some other components for safety.",
+      "zh": "在那裡，為了安全，我們會拆下隔熱罩、後殼和其他一些零件。"
+    },
+    {
+      "i": 3,
+      "start": 81.03,
+      "end": 83.67,
+      "en": "And inside of that is what we call a sample canister.",
+      "zh": "裡面是我們所說的樣本容器。"
+    },
+    {
+      "i": 4,
+      "start": 83.82,
+      "end": 87.57,
+      "en": "Sample return capsule is kind of like a nesting doll, we have these multiple layers of protection.",
+      "zh": "樣本返回艙有點像俄羅斯娃娃，有好幾層保護。"
+    },
+    {
+      "i": 5,
+      "start": 88.64,
+      "end": 94.46,
+      "en": "And then that sample canister will have a nitrogen flow put on it, what we call a nitrogen purge.",
+      "zh": "接著我們會對樣本容器通入氮氣，這叫做「氮氣吹淨」。"
+    },
+    {
+      "i": 6,
+      "start": 94.73,
+      "end": 103.85,
+      "en": "And with that nitrogen purge, to protect the sample, to keep any incursion of terrestrial atmosphere coming into that canister, it will be flown from Utah here to Houston, Texas.",
+      "zh": "有了氮氣吹淨來保護樣本，防止地球大氣滲入容器，它就會從猶他州被空運到德州休士頓這裡。"
+    },
+    {
+      "i": 7,
+      "start": 104.3,
+      "end": 108.81,
+      "en": "The Astromaterials curators at NASA Johnson are the best in the world.",
+      "zh": "NASA 詹森太空中心的太空材料典藏人員是全世界最頂尖的。"
+    },
+    {
+      "i": 8,
+      "start": 108.84,
+      "end": 111.68,
+      "en": "They are fantastic at preserving material.",
+      "zh": "他們非常擅長保存材料。"
+    },
+    {
+      "i": 9,
+      "start": 111.9,
+      "end": 115.98,
+      "en": "The samples will be in a special custom-built cleanroom.",
+      "zh": "樣本會放在特別訂製的無塵室裡。"
+    },
+    {
+      "i": 10,
+      "start": 116.1,
+      "end": 124.31,
+      "en": "The samples themselves will be inside of a of a nitrogen filled glovebox, and then inside of that, they'll be stored in separate containers for allocation.",
+      "zh": "樣本本身會放在一個充滿氮氣的手套箱裡，然後在手套箱裡分裝到不同的容器，準備分配出去。"
+    },
+    {
+      "i": 11,
+      "start": 124.61,
+      "end": 136.17,
+      "en": "The first samples will come out for the science team to describe what we've seen and produce a catalog within six months so that researchers around the world can write their own proposals to request sample.",
+      "zh": "第一批樣本會先拿出來，讓科學團隊描述我們看到的東西，並在六個月內製作出目錄，讓世界各地的研究人員可以寫自己的研究計畫書來申請樣本。"
+    },
+    {
+      "i": 12,
+      "start": 138.47,
+      "end": 146.46,
+      "en": "Oh, I am going to be so excited to see that sample and see how much we actually brought back from asteroid Bennu.",
+      "zh": "噢，我會非常興奮能看到那份樣本，看看我們到底從小行星貝努帶回了多少東西。"
+    },
+    {
+      "i": 13,
+      "start": 146.48,
+      "end": 151.5,
+      "en": "It's been a really exciting journey from launch back to sample return.",
+      "zh": "從發射到樣本返回，這真的是一段非常令人興奮的旅程。"
+    },
+    {
+      "i": 14,
+      "start": 151.5,
+      "end": 159.18,
+      "en": "That's a seven year journey, seven year process, and at that time I will have been on the mission for about seven years.",
+      "zh": "那是一段七年的旅程、七年的過程，到那時候，我參與這個任務也將差不多七年了。"
+    },
+    {
+      "i": 15,
+      "start": 159.48,
+      "end": 165.35,
+      "en": "And so it's going to be a wonderful culmination to this adventure of OSIRIS-REx.",
+      "zh": "所以這會是 OSIRIS-REx 這場冒險一個美好的完美結局。"
+    }
+  ],
+  "vocab": [
+    {
+      "sentence": 0,
+      "word": "capsule",
+      "pos": "n.",
+      "zh": "（太空）艙、膠囊",
+      "example": "The capsule landed safely in the ocean."
+    },
+    {
+      "sentence": 1,
+      "word": "contamination",
+      "pos": "n.",
+      "zh": "汙染",
+      "example": "The water was tested for contamination."
+    },
+    {
+      "sentence": 1,
+      "word": "cleanroom",
+      "pos": "n.",
+      "zh": "無塵室",
+      "example": "Workers in the cleanroom wear special suits."
+    },
+    {
+      "sentence": 2,
+      "word": "component",
+      "pos": "n.",
+      "zh": "零件、組成部分",
+      "example": "The factory makes car components."
+    },
+    {
+      "sentence": 3,
+      "word": "canister",
+      "pos": "n.",
+      "zh": "（金屬）罐、容器",
+      "example": "Keep the tea in a metal canister."
+    },
+    {
+      "sentence": 4,
+      "word": "nesting doll",
+      "pos": "n.",
+      "zh": "俄羅斯娃娃、套娃",
+      "example": "She bought a set of nesting dolls in Moscow."
+    },
+    {
+      "sentence": 6,
+      "word": "terrestrial",
+      "pos": "adj.",
+      "zh": "地球的、陸地的",
+      "example": "Terrestrial animals live on land."
+    },
+    {
+      "sentence": 7,
+      "word": "curator",
+      "pos": "n.",
+      "zh": "（博物館等的）館長、典藏人員",
+      "example": "The curator explained the history of the painting."
+    },
+    {
+      "sentence": 10,
+      "word": "allocation",
+      "pos": "n.",
+      "zh": "分配",
+      "example": "The allocation of seats will be done by lottery."
+    },
+    {
+      "sentence": 11,
+      "word": "proposal",
+      "pos": "n.",
+      "zh": "計畫書、提案",
+      "example": "She wrote a proposal for a new club."
+    },
+    {
+      "sentence": 15,
+      "word": "culmination",
+      "pos": "n.",
+      "zh": "頂點、圓滿的結果",
+      "example": "The concert was the culmination of a year of practice."
+    }
+  ],
+  "grammar": [
+    {
+      "sentence": 4,
+      "point": "kind of like",
+      "explanation": "口語：「有點像……」。",
+      "example": "This soup tastes kind of like my grandma's."
+    },
+    {
+      "sentence": 11,
+      "point": "so that + 子句",
+      "explanation": "「以便、讓……能夠」，表示目的。",
+      "example": "Speak louder so that everyone can hear you."
+    },
+    {
+      "sentence": 12,
+      "point": "be going to be so + 形容詞 + to V",
+      "explanation": "預測自己未來的感受：「我會非常……能夠……」。",
+      "example": "I'm going to be so happy to see you again."
+    },
+    {
+      "sentence": 14,
+      "point": "未來完成式 will have been",
+      "explanation": "at that time I will have been on the mission for about seven years ＝到那時我將已經參與任務大約七年。",
+      "example": "By next June, I will have lived here for ten years."
+    }
+  ]
+}

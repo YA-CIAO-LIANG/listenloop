@@ -1,0 +1,225 @@
+{
+  "id": "nasa-lucy-lagrange-points",
+  "youtubeId": "gsY_RWphrXM",
+  "title": "Lucy Goes to Space: Lagrange Points",
+  "titleZh": "Lucy 上太空：拉格朗日點",
+  "subtitle": "引力互相抵消的特別位置，為什麼能保存太陽系最古老的天體",
+  "level": "advanced",
+  "category": "science",
+  "collection": "nasa-science",
+  "accent": "us",
+  "source": "NASA",
+  "attribution": {
+    "credit": "NASA's Goddard Space Flight Center",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://science.nasa.gov/svs/lagrange-points-lucy-goes-to-space/",
+    "transcriptUrl": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a013900/a013936/13936_caption-en_US.srt",
+    "changes": "Excerpt (0:19–2:15) of NASA's official English captions, cues 1–32 (cues 2–5, 6–7, 8–9, 10–13, 15–16, 18–19, 21–23, 24–25, 26–27, 29–31 joined into one sentence each; left out: cue 1 (sound descriptions only)); Chinese translation, vocabulary, and grammar notes added by ListenLoop"
+  },
+  "sentences": [
+    {
+      "i": 0,
+      "start": 18.55,
+      "end": 33.73,
+      "en": "The Trojan asteroids are found in Lagrange points, which are these special places that lead or follow a planet in its orbit by 60 degrees, and it's sort of where the gravitational force of the planet and the gravitational force of the Sun all cancel out.",
+      "zh": "特洛伊小行星位在拉格朗日點，這些特別的位置在行星軌道上領先或落後行星 60 度，大致上是行星引力和太陽引力互相抵消的地方。"
+    },
+    {
+      "i": 1,
+      "start": 33.77,
+      "end": 38.91,
+      "en": "So if you put an object there, it will stay there for a long period of time, basically forever.",
+      "zh": "所以如果你把一個物體放在那裡，它會在那裡待上很長一段時間，基本上就是永遠。"
+    },
+    {
+      "i": 2,
+      "start": 38.91,
+      "end": 45.95,
+      "en": "So when we see objects there, these are objects that we know were in place a very long time ago.",
+      "zh": "所以當我們在那裡看到天體，就知道它們是很久很久以前就已經在那裡的。"
+    },
+    {
+      "i": 3,
+      "start": 48.08,
+      "end": 58.29,
+      "en": "So if you just take a random asteroid and just put it in the outer Solar System, the gravitational force of the four outer planets will just clear them out in a very short period of time.",
+      "zh": "如果你隨便拿一顆小行星，把它放在外太陽系，四顆外行星的引力很快就會把它們清除掉。"
+    },
+    {
+      "i": 4,
+      "start": 58.93,
+      "end": 60.73,
+      "en": "So they'll basically be gone.",
+      "zh": "所以它們基本上就會消失。"
+    },
+    {
+      "i": 5,
+      "start": 60.73,
+      "end": 68.37,
+      "en": "So the only places it turns out in the outer Solar System where you can find stable regions are these Lagrange points.",
+      "zh": "結果發現，在外太陽系裡，唯一能找到穩定區域的地方就是這些拉格朗日點。"
+    },
+    {
+      "i": 6,
+      "start": 68.4,
+      "end": 73.17,
+      "en": "Lucy in particular, is going to go after the Jupiter Trojans.",
+      "zh": "Lucy 這次特別要去的是木星的特洛伊小行星。"
+    },
+    {
+      "i": 7,
+      "start": 73.47,
+      "end": 81.45,
+      "en": "We're trying to see a type of object that represents and constrains the formation of the outer planets.",
+      "zh": "我們想看到一種天體，它能代表外行星的形成過程，也能限定這個過程的可能性。"
+    },
+    {
+      "i": 8,
+      "start": 81.92,
+      "end": 86.82,
+      "en": "And you need to go to these Lagrange points in order to see that kind of thing.",
+      "zh": "要看到那種東西，你就必須到這些拉格朗日點去。"
+    },
+    {
+      "i": 9,
+      "start": 88.22,
+      "end": 99.4,
+      "en": "One of the really groovy aspects of our mission is its trajectory, because we're visiting a record number of objects like these Trojans.",
+      "zh": "我們任務非常酷的一點是它的飛行軌跡，因為我們要造訪的天體數量破了紀錄，像這些特洛伊小行星。"
+    },
+    {
+      "i": 10,
+      "start": 99.9,
+      "end": 109.64,
+      "en": "And we do that with this very complicated dance, particularly in the beginning, where we are using the earth actually as a gravitational slingshot.",
+      "zh": "我們靠的是一段非常複雜的「舞步」，特別是在一開始，我們其實是把地球當成重力彈弓。"
+    },
+    {
+      "i": 11,
+      "start": 109.88,
+      "end": 118.52,
+      "en": "So Lucy will start off in an orbit very similar to the Earth, and then gravitational encounters with the Earth will actually pump it up.",
+      "zh": "所以 Lucy 一開始的軌道和地球很相似，然後與地球的重力交會會把它「推」得更高。"
+    },
+    {
+      "i": 12,
+      "start": 118.52,
+      "end": 122.42,
+      "en": "So it gets out to the Lagrange points near Jupiter's orbit.",
+      "zh": "這樣它就能到達木星軌道附近的拉格朗日點。"
+    },
+    {
+      "i": 13,
+      "start": 123.32,
+      "end": 133.23,
+      "en": "So if you're going to understand how planets like the Earth formed, you have to understand how the bigger planets which sort of dominated the whole process came to be.",
+      "zh": "所以如果你想了解像地球這樣的行星是怎麼形成的，你就必須了解那些主導整個過程的大型行星是怎麼形成的。"
+    },
+    {
+      "i": 14,
+      "start": 133.23,
+      "end": 135.44,
+      "en": "And that's what Lucy is going to do.",
+      "zh": "而這正是 Lucy 要做的事。"
+    }
+  ],
+  "vocab": [
+    {
+      "sentence": 0,
+      "word": "gravitational force",
+      "pos": "n.",
+      "zh": "引力、重力",
+      "example": "The gravitational force of the Moon causes the tides."
+    },
+    {
+      "sentence": 0,
+      "word": "cancel out",
+      "pos": "phr. v.",
+      "zh": "互相抵消",
+      "example": "The two forces cancel each other out."
+    },
+    {
+      "sentence": 3,
+      "word": "random",
+      "pos": "adj.",
+      "zh": "隨便的、隨機的",
+      "example": "She picked a random book from the shelf."
+    },
+    {
+      "sentence": 3,
+      "word": "clear out",
+      "pos": "phr. v.",
+      "zh": "清除、清空",
+      "example": "We need to clear out the garage this weekend."
+    },
+    {
+      "sentence": 5,
+      "word": "stable",
+      "pos": "adj.",
+      "zh": "穩定的",
+      "example": "The patient is now in a stable condition."
+    },
+    {
+      "sentence": 7,
+      "word": "constrain",
+      "pos": "v.",
+      "zh": "限制、約束（科學上指縮小可能的範圍）",
+      "example": "New data can constrain the age of the universe."
+    },
+    {
+      "sentence": 9,
+      "word": "trajectory",
+      "pos": "n.",
+      "zh": "（飛行）軌跡",
+      "example": "The rocket followed a curved trajectory."
+    },
+    {
+      "sentence": 9,
+      "word": "groovy",
+      "pos": "adj.",
+      "zh": "（口語）很酷的、很棒的",
+      "example": "That's a groovy jacket you have."
+    },
+    {
+      "sentence": 10,
+      "word": "slingshot",
+      "pos": "n.",
+      "zh": "彈弓",
+      "example": "The boy used a slingshot to hit the can."
+    },
+    {
+      "sentence": 13,
+      "word": "dominate",
+      "pos": "v.",
+      "zh": "主導、支配",
+      "example": "One company dominates the phone market."
+    }
+  ],
+  "grammar": [
+    {
+      "sentence": 1,
+      "point": "if + 現在式, … will …",
+      "explanation": "第一類條件句：描述真實可能的情況與結果。",
+      "example": "If you heat ice, it will melt."
+    },
+    {
+      "sentence": 5,
+      "point": "it turns out (that)…",
+      "explanation": "「結果發現……」，說明調查或經驗後得到的事實；本句插在句子中間。",
+      "example": "It turns out that the shop was closed."
+    },
+    {
+      "sentence": 8,
+      "point": "in order to + 原形動詞",
+      "explanation": "「為了……」，表示目的，比單用 to 更正式。",
+      "example": "He got up early in order to catch the first train."
+    },
+    {
+      "sentence": 13,
+      "point": "how + 主詞 + 動詞（名詞子句）",
+      "explanation": "how planets like the Earth formed 當作 understand 的受詞，語序用直述句，不倒裝。",
+      "example": "I don't know how the machine works."
+    }
+  ]
+}
