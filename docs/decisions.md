@@ -4572,5 +4572,6 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
   - 這是骨架畫面（skeleton screen）的常見做法：預留和最終內容差不多的空間，而不是空白。
 - **寫作題目頁的「評分重點」用 `h3` 緊接在 `h1` 後**（Lighthouse heading-order，無障礙 98）：`PromptTask` 的小標改成 `h2`，樣式不變。`h2` 在任何位置都不會跳級。
 - **`/admin/official` 在 360～414px 變寬**：不是管理導覽列（它本來就可以橫向捲動），而是 `MaterialControls` 的考試題型選單依最長選項撐到 430px。選單加 `max-w-full`。
+- **QA 掃描靜音**：`qa/playwright.config.ts` 的 Chromium 加 `--mute-audio`（Joe 指定測試不准發出聲音）。
 - **測試**：`e2e/practice-layout.spec.ts` 四個頁面（聽寫第 1、2 天、寫作第 1、2 天）手機 CLS < 0.1；`e2e/official.spec.ts` 360px 不變寬；`e2e/a11y-structure.spec.ts` 加入寫作三頁。
 - **要改時**：`components/DayGate.tsx`、`components/DaySession.tsx`、`components/writing/WritingDay.tsx`、`components/writing/PromptTask.tsx`、`components/MaterialControls.tsx`、`app/videos/[id]/day/[day]/page.tsx`、`app/writing/[id]/day/[day]/page.tsx`。

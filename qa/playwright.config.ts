@@ -26,5 +26,14 @@ export default defineConfig({
   retries: 0,
   reporter: "line",
   use: { ...base.use, ...(live ? { baseURL: live } : {}) },
-  projects: [{ name: "sweep", use: { ...devices["Desktop Chrome"] } }],
+  projects: [
+    {
+      name: "sweep",
+      // Muted: a sweep never makes a sound (D239).
+      use: {
+        ...devices["Desktop Chrome"],
+        launchOptions: { args: ["--mute-audio"] },
+      },
+    },
+  ],
 });
