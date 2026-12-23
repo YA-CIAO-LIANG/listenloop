@@ -1550,7 +1550,7 @@
       "join": "加入等候名單",
       "joined": "已加入等候名單，付費方案開放時會通知你。",
       "failed": "加入失敗，請稍後再試。",
-      "longest": "每份最多約 {words, number} 字，可以上傳自己的音檔建立"
+      "longest": "每份最多約 {words, number} 字，可以上傳自己的音檔或貼 YouTube 連結建立"
     }
   },
   "admin": {

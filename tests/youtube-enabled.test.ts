@@ -1,27 +1,25 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import {
-  checkYouTubeConnection,
-  getYouTubeLookup,
-  youtubeEnabled,
-} from "@/auth/youtube";
+import { getYouTubeLookup, youtubeEnabled } from "@/auth/youtube";
 import { YOUTUBE_LINK_PRACTICES_ENABLED } from "@/lib/features";
 import { materialFromCustomPractice } from "@/lib/practice-material";
 
 afterEach(() => vi.unstubAllEnvs());
 
-describe("YouTube link practices are paused (D131)", () => {
-  it("is switched off", () => {
-    expect(YOUTUBE_LINK_PRACTICES_ENABLED).toBe(false);
+describe("YouTube link practices are back on (D131, D270)", () => {
+  it("is switched on", () => {
+    expect(YOUTUBE_LINK_PRACTICES_ENABLED).toBe(true);
   });
 
-  it("offers nothing even with a key or the fake", async () => {
+  it("is offered only with a key or the fake", () => {
+    vi.stubEnv("YOUTUBE_API_KEY", "");
+    vi.stubEnv("YOUTUBE_PROVIDER", "");
+    expect(youtubeEnabled()).toBe(false);
     vi.stubEnv("YOUTUBE_API_KEY", "key");
-    expect(youtubeEnabled()).toBe(false);
-    expect(getYouTubeLookup()).toBeNull();
-    expect(await checkYouTubeConnection()).toBeNull();
+    expect(youtubeEnabled()).toBe(true);
+    expect(getYouTubeLookup()).not.toBeNull();
+    vi.stubEnv("YOUTUBE_API_KEY", "");
     vi.stubEnv("YOUTUBE_PROVIDER", "fake");
-    expect(youtubeEnabled()).toBe(false);
-    expect(getYouTubeLookup()).toBeNull();
+    expect(youtubeEnabled()).toBe(true);
   });
 
   it("still plays a practice already made from a link", () => {

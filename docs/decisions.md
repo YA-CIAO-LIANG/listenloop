@@ -4575,3 +4575,11 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **QA 掃描靜音**：`qa/playwright.config.ts` 的 Chromium 加 `--mute-audio`（Joe 指定測試不准發出聲音）。
 - **測試**：`e2e/practice-layout.spec.ts` 四個頁面（聽寫第 1、2 天、寫作第 1、2 天）手機 CLS < 0.1；`e2e/official.spec.ts` 360px 不變寬；`e2e/a11y-structure.spec.ts` 加入寫作三頁。
 - **要改時**：`components/DayGate.tsx`、`components/DaySession.tsx`、`components/writing/WritingDay.tsx`、`components/writing/PromptTask.tsx`、`components/MaterialControls.tsx`、`app/videos/[id]/day/[day]/page.tsx`、`app/writing/[id]/day/[day]/page.tsx`。
+
+## D270 恢復「YouTube 貼連結建立練習」（2026-12-23，Joe 要求會員可以貼 YouTube 連結跟讀）
+
+- **決定**：`lib/features.ts` 的 `YOUTUBE_LINK_PRACTICES_ENABLED` 改回 `true`，D97、D129 的功能整個恢復：建立教材頁的「YouTube 連結」、定價頁比較表的「YouTube 建立練習」、後台付費意願的 `youtube` 來源、設定診斷與測試連線的 YouTube 一列、使用者手冊的說明。
+- **開放範圍不變**：照 D97 原本的設計，聽力付費方案與管理員可以建立（`lib/plans.ts` 的 `youtubePractices`）；免費方案看得到入口，點進去是說明與「看方案」。要不要也開給免費會員（長度算進每週自建額度）等 Joe 決定，改 `FREE_LISTENING.youtubePractices` 就好，不用改功能程式碼。
+- **練習**：建立後和其他教材一樣跑 7 天循環（聽寫安排依 D260），跟讀用語音辨識，YouTube 播放器照每句的起訖時間播放。不下載影片的聲音或字幕。
+- **還要 Joe 做**：正式站沒有 `YOUTUBE_API_KEY` 時一般使用者看不到這個選項（管理員看得到「尚未設定 YouTube API 金鑰」）。金鑰的設定步驟見 D129：Google Cloud 啟用 YouTube Data API v3 → 建立 API 金鑰 → 放進 Vercel Production 的 `YOUTUBE_API_KEY`。免費配額，不需要帳單。
+- **要改時**：`lib/features.ts`、`plans.paid.longest`（翻譯檔）、`docs/system/*/user.md`、`docs/system/*/system.md`、`tests/youtube-enabled.test.ts`、`e2e/generation.spec.ts`。

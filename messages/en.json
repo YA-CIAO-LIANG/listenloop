@@ -1550,7 +1550,7 @@
       "join": "Join the waitlist",
       "joined": "You're on the waitlist. We'll let you know when the paid plan opens.",
       "failed": "Couldn't join. Try again later.",
-      "longest": "Up to about {words, number} words each, and practices from your own recordings"
+      "longest": "Up to about {words, number} words each, and practices from your own recordings or YouTube links"
     }
   },
   "admin": {

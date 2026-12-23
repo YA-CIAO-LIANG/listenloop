@@ -17,6 +17,7 @@ export const AQUARIUM_ENABLED = false;
  * manual, the interest page's sources, and the setup check and
  * connection test, and the server actions refuse it. Practices already
  * made from a link still play, and built-in YouTube videos (the Blender
- * open movies) don't use this at all. Set to true to bring it back.
+ * open movies) don't use this at all. Back on 2026-12-23 (D270, Joe
+ * asked for it again); set to false to pause it.
  */
-export const YOUTUBE_LINK_PRACTICES_ENABLED = false;
+export const YOUTUBE_LINK_PRACTICES_ENABLED = true;
