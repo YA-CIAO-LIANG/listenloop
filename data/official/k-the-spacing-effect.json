@@ -317,13 +317,7 @@
         ],
         "grammar": [],
         "chunks": [],
-        "connected": [
-          {
-            "text": "work harder",
-            "soundsLike": "wor-KAR-der",
-            "note": "work 的 k 和 harder 的 h 連在一起時，h 幾乎聽不到。"
-          }
-        ]
+        "connected": []
       }
     },
     {

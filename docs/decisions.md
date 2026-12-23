@@ -4520,3 +4520,14 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
   - 留學情境 2 份：寫信申請在學證明（正式 email）、組員失聯寫信問教授（問教授問題）。
 - **檢查**：每份都通過 `lib/writing/validate.ts`；E2E 題目數更新為考試英文 101、全部 168（10 分鐘內仍是 18）。
 - **要改時**：同 D248。
+
+## D251 校對代理人 E 的聽力教材：新教材 5 份、已發布草稿 8 份修正並同步正式站（2026-12-23，代理人 H）
+
+- **範圍**：#312 的 24 份新教材（`data/official/k-*.json`）與 D244 校對後發布的 8 份 D99 草稿（只在資料庫），逐句檢查英文、中文、講解、事實、程度與來源。
+- **查證**：CDC〈About Sleep〉的時數與 6 個習慣和教材一致；水熊蟲（2007 年 FOTON-M3 太空實驗、Dsup 蛋白、活動中的水熊蟲怕高溫）、火星（氧化鐵、藍色夕陽）、台灣地震（菲律賓海板塊往西北推擠、九二一）、美國 F-1 打工規定（校內學期中每週 20 小時、寒暑假全職、校外要授權）、日月潭環湖約 30 公里都正確。
+- **新教材（5 份，`ONLY=… SYNC=1 npm run official:written` 同步）**：牙醫留言 Dr. Clarke is sick this Thursday（生病不會預先排定）→ is away；間隔效應的連音說明 work harder 的 h 會消失（重讀實詞的 h 不會脫落）刪除；雅思 Part 3 副標題「兩位學生」但只有一位學生說話；Mr. Rao 譯「饒先生」像華人姓氏 → 拉奧先生；動物園「和牠們的醫生有一段安靜的時間」→「安安靜靜地讓醫生檢查一下」。
+- **D99 草稿（8 份）**：講解由語言模型產生，問題比新教材多：大陸用語（從句、狀語從句、主語、賓語、外賣、網上）、文法名稱和句子不符（Can you 標成祈使句、came in 標成現在完成式、which we may grant 標成被動）、引用的字不在句子裡（reach、空白 quote）、連音說明錯誤（wanted to → wanna、packaging 重音、£40 寫成 forty quid）、中英夾雜。英文改 5 句並重新產生語音：spend on activities → spend more on、pad noodles → pad thai、invited me to join tomorrow → join them、damages → damage、knead it ten minutes → for ten minutes。用一次性的腳本直接更新這 8 份的 `practice_sentences`（en、zh、notes、audio_path）與 `practices.vocab`、`grammar`，寫入前檢查 `officialProblems` 全部通過、講解經過清理一項不少、引用的字都在句子裡。
+- **同步只動改過的教材**：`scripts/official-written.record.ts` 加上 `ONLY=slug,slug`；原本 `SYNC=1` 會對每一份已發布的教材都寫一次分類與講解（內容相同也寫），校對只該碰改過的幾份。
+- **語音**：Azure F0，最多 477 字元（草稿 429＋新教材 48；共用快取時更少）。
+- **沒有改的（嚴重度 1）**：美式口音的失物招領廣播用英式的 charity shop；預約討論室 Do I need my student card? 回 Yes, please（服務業口語可接受）；D99 草稿裡其他空泛但不算錯的講解（例如「and 弱讀成 /ən/」重複出現）。
+- **要改時**：新教材改 `data/official/*.json` 再 `ONLY=<slug> SYNC=1 OFFICIAL_WRITTEN_YES=1 npm run official:written`；D99 草稿在後台 `/admin/official` 改。

@@ -83,8 +83,8 @@
       }
     },
     {
-      "en": "I'm sorry, but Dr. Clarke is sick this Thursday.",
-      "zh": "很抱歉，克拉克醫師這週四生病了。",
+      "en": "I'm sorry, but Dr. Clarke is away this Thursday.",
+      "zh": "很抱歉，克拉克醫師這週四不在。",
       "speaker": null,
       "notes": {
         "v": 2,
@@ -92,17 +92,17 @@
         "highlights": [],
         "vocab": [
           {
-            "term": "sick",
-            "inSentence": "sick",
+            "term": "away",
+            "inSentence": "away",
             "kind": "word",
             "pos": "adj.",
-            "zh": "生病的",
-            "ipa": "/sɪk/",
-            "collocations": ["call in sick", "feel sick"],
+            "zh": "不在；外出",
+            "ipa": "/əˈweɪ/",
+            "collocations": ["be away", "away on holiday"],
             "examples": [
               {
-                "en": "She stayed home because she was sick.",
-                "zh": "她生病了，所以待在家。"
+                "en": "My boss is away until Monday.",
+                "zh": "我老闆星期一以前都不在。"
               }
             ]
           }
