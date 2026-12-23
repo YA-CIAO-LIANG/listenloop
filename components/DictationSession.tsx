@@ -529,7 +529,7 @@ export function DictationSession({
     // credit must always show wherever the video is used.
     return (
       <>
-        <div className="practice-column space-y-4">
+        <div className="practice-column min-h-svh space-y-4">
           {header}
           <p role="status" className="text-ink-muted">
             {t("loading")}

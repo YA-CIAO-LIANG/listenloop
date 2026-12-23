@@ -4,17 +4,37 @@ import dynamic from "next/dynamic";
 import type { ReactNode } from "react";
 import { taskForDay, type CycleDay, type DayTask } from "@/lib/cycle";
 import { DEFAULT_DICTATION_PLAN } from "@/lib/dictation-plan";
-import type { PracticeMaterial } from "@/lib/practice-material";
+import {
+  isCustomPracticeId,
+  type PracticeMaterial,
+} from "@/lib/practice-material";
+import { PracticeLoading } from "./DayGate";
 import { useDayPlan } from "./useDictationPlan";
 
 // A day is dictation or shadowing, never both: the page loads only the
-// one it shows (D120). Both still render on the server, so nothing shifts.
-const DictationSession = dynamic(() =>
-  import("./DictationSession").then((m) => m.DictationSession),
-);
-const ShadowingSession = dynamic(() =>
-  import("./ShadowingSession").then((m) => m.ShadowingSession),
-);
+// one it shows (D120). DayGate renders on the server instead of the session
+// (progress lives in the browser), so the session's code downloads after
+// hydration; until it arrives the page keeps DayGate's screen-tall
+// placeholder, or the intro and footer jump up and back down (CLS, D239).
+// One variant per placeholder shape (`loading` gets no props).
+const placeholder = (audio: boolean) =>
+  function Loading() {
+    return <PracticeLoading audio={audio} />;
+  };
+const importDictation = () =>
+  import("./DictationSession").then((m) => m.DictationSession);
+const importShadowing = () =>
+  import("./ShadowingSession").then((m) => m.ShadowingSession);
+const sessions = {
+  dictation: {
+    video: dynamic(importDictation, { loading: placeholder(false) }),
+    audio: dynamic(importDictation, { loading: placeholder(true) }),
+  },
+  shadowing: {
+    video: dynamic(importShadowing, { loading: placeholder(false) }),
+    audio: dynamic(importShadowing, { loading: placeholder(true) }),
+  },
+};
 
 /**
  * A practice day's session, by the practice's dictation plan (D260):
@@ -48,6 +68,10 @@ export function DaySession({
       {children}
     </div>
   );
+  // The same shape as DayGate's placeholder, so nothing moves between them.
+  const shape = isCustomPracticeId(video.id) ? "audio" : "video";
+  const DictationSession = sessions.dictation[shape];
+  const ShadowingSession = sessions.shadowing[shape];
   return task === "shadowing" ? (
     <ShadowingSession
       video={video}
