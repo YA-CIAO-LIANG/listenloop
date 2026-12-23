@@ -173,6 +173,7 @@ for (const device of ["desktop", "iPhone 15", "Pixel 7"] as const) {
       await setToday(page, "2026-11-13");
       await page.goto(`/writing/${PROMPT}/day/3`);
       const gaps = page.getByRole("textbox", { name: /^第 \d 個空格$/ });
+      await expect(gaps.first()).toBeEditable();
       for (const gap of await gaps.all()) await gap.fill("zzz");
       await page.getByRole("button", { name: "檢查", exact: true }).click();
       const result = page.getByTestId("writing-workspace").getByRole("status");
