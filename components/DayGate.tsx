@@ -11,6 +11,8 @@ import type { ProgressStore } from "@/lib/storage/progress-store";
 import { ButtonLink } from "./ButtonLink";
 import { PracticeSkeleton } from "./Skeleton";
 import { useVideoProgress } from "./useVideoProgress";
+import { DayPlanContext, usePreferredPlan } from "./useDictationPlan";
+import { dictationPlanOf } from "@/lib/dictation-plan";
 
 type DayGateProps = {
   videoId: string;
@@ -37,6 +39,7 @@ export function DayGate({
 }: DayGateProps) {
   const t = useTranslations("cycle");
   const { progress, loaded } = useVideoProgress(videoId, store);
+  const [preferred] = usePreferredPlan();
 
   if (!loaded) {
     // As tall as the practice to come, so nothing jumps (D62).
@@ -55,7 +58,15 @@ export function DayGate({
   const reason = lockReason(progress, day, toLocalDate(new Date()), {
     ignoreDates: isDevTestMode(),
   });
-  if (!reason) return children;
+  // The day's plan (D260): the practice's own, or the chosen one for a
+  // practice that starts here.
+  if (!reason) {
+    return (
+      <DayPlanContext value={dictationPlanOf(progress, preferred)}>
+        {children}
+      </DayPlanContext>
+    );
+  }
 
   const previous = day - 1;
   return (

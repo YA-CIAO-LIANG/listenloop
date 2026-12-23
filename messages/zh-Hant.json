@@ -118,7 +118,8 @@
     "goDay": "前往第 {day} 天",
     "backToVideo": "回影片頁",
     "nextTomorrow": "第 {day} 天（{task}）明天開放。",
-    "nextOpen": "第 {day} 天已開放"
+    "nextOpen": "第 {day} 天已開放",
+    "dayOnly": "第 {day} 天"
   },
   "calendar": {
     "loading": "聽力日曆載入中…",
@@ -209,7 +210,13 @@
         "limit": "送出太多次了，請稍後再試。",
         "failed": "沒有送出，請稍後再試。"
       }
-    }
+    },
+    "summaryDay7": "第 7 天 {day7}",
+    "passedAllDays": "通過！七天的跟讀都完成了。",
+    "sentencesTitle": "逐句結果",
+    "sentenceDay7": "第 7 天 {day7}",
+    "historyRowDay7": "第 {week} 週 · 第 7 天 {day7} · {result}",
+    "historyRowDone": "第 {week} 週 · 七天完成 · {result}"
   },
   "rewards": {
     "points": "點數",
@@ -546,7 +553,9 @@
     "notesLabel": "這句的講解",
     "belowMinimum": "這次正確率 {score}，低於這份練習設定的 {min}，這次不算完成。再聽寫一次吧！",
     "dictateAgain": "再聽寫一次",
-    "changeRules": "調整通關條件"
+    "changeRules": "調整通關條件",
+    "titleLast": "第 7 天：聽寫",
+    "introLast": "一次聽一句，把整份教材聽寫一次，這是這一週唯一的聽寫。每句第一次送出就算分；完成並達到這份練習的通關條件（預設：完成就通過）就通過這一週。"
   },
   "redictation": {
     "title": "第 7 天：重新聽寫",
@@ -634,7 +643,8 @@
       "retry": "再試一次",
       "skip": "跳過這句並回報",
       "note": "跳過的句子算完成，不影響今天的任務。回報只包含涵蓋率和辨識出的文字，不包含錄音。"
-    }
+    },
+    "introLast": "最後一天：聽一句，跟著念一句。每句都完成，就通過這一週。建議使用電腦版 Chrome。"
   },
   "account": {
     "signIn": "登入",
@@ -3059,7 +3069,12 @@
     "seePlans": "看方案",
     "startFirst": "開始第 1 天之後就可以調整。",
     "saved": "已儲存。",
-    "failed": "無法儲存，請稍後再試。"
+    "failed": "無法儲存，請稍後再試。",
+    "dictationMinLast": "聽寫最低正確率（第 7 天）",
+    "shadowingMinLast": "跟讀每句最低涵蓋率（第 1～6 天）",
+    "shadowingMinNone": "跟讀每句最低涵蓋率（第 1～7 天）",
+    "finishDay7": "完成就通過",
+    "noDictation": "這份練習不聽寫：7 天的跟讀都完成就通過，聽寫的條件不適用。"
   },
   "score": {
     "title": "分數",
@@ -5309,5 +5324,21 @@
     "autoplay": "每句自動播放",
     "kept": "設定一次就會一直沿用：登入時存在帳號，未登入存在這個瀏覽器。",
     "now": "目前：每句 {repeats} 次、{speed}×、間隔 {gap} 秒"
+  },
+  "dictationPlan": {
+    "legend": "聽寫安排",
+    "plans": {
+      "last": "只有最後一天聽寫",
+      "both": "第 1 天和最後一天都聽寫",
+      "none": "不聽寫"
+    },
+    "hints": {
+      "last": "第 1～6 天跟讀，第 7 天聽寫一次，檢查這週聽懂了多少。",
+      "both": "第 1 天先聽寫，第 7 天再聽寫一次，看得到自己進步多少。",
+      "none": "7 天都是跟讀，每天完成就好，適合想輕鬆開始的人。"
+    },
+    "recommended": "推薦",
+    "note": "沒有聽寫的天數改成跟讀。開始第一天之後，要等下一週才能更改。",
+    "current": "聽寫安排：{plan}（下一週開始前可以更改）"
   }
 }

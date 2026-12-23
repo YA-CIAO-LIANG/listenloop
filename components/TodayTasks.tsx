@@ -89,7 +89,7 @@ export function TodayTasks({ store }: TodayTasksProps) {
       : tCalendar.rich("taskLine", {
           title: task.title,
           day: task.day,
-          task: tDay(`task.${taskForDay(task.day)}`),
+          task: tDay(`task.${taskForDay(task.day, task.plan)}`),
           video,
         });
   };
@@ -98,7 +98,7 @@ export function TodayTasks({ store }: TodayTasksProps) {
     ("day" in task.tomorrow
       ? t("tomorrowDay", {
           day: task.tomorrow.day,
-          task: tDay(`task.${taskForDay(task.tomorrow.day)}`),
+          task: tDay(`task.${taskForDay(task.tomorrow.day, task.plan)}`),
         })
       : t("tomorrowWeek", { week: task.tomorrow.week }));
   // What's next for the "all done" note: day, task, and material.
@@ -110,7 +110,7 @@ export function TodayTasks({ store }: TodayTasksProps) {
     return "day" in task.tomorrow
       ? t.rich("allDoneTomorrowDay", {
           day: task.tomorrow.day,
-          task: tDay(`task.${taskForDay(task.tomorrow.day)}`),
+          task: tDay(`task.${taskForDay(task.tomorrow.day, task.plan)}`),
           title: task.title,
           video,
         })

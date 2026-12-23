@@ -172,7 +172,8 @@ const { data: rows } = await admin
   .order("i");
 const sentences = (rows ?? []).map((r) => r.en as string);
 mkdirSync(OUT, { recursive: true });
-const browser = await chromium.launch();
+// Never a sound on the machine running it (Joe, 2026-12-21).
+const browser = await chromium.launch({ args: ["--mute-audio"] });
 try {
   // The admin overview needs the admin role; the profile is made on sign-up.
   for (let k = 0; k < 10; k += 1) {

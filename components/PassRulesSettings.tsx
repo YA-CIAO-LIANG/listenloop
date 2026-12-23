@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useFormatter, useTranslations } from "next-intl";
-import { useId, useState } from "react";
+import { useEffect, useId, useState } from "react";
+import { dictationPlanOf, isDictationDay } from "@/lib/dictation-plan";
 import { can } from "@/lib/plans";
 import {
   DAY7_SCORE_OPTIONS,
@@ -17,6 +18,7 @@ import type { Progress } from "@/lib/progress";
 import type { ProgressStore } from "@/lib/storage/progress-store";
 import { usePlan } from "./PlanProvider";
 import { useVideoProgress } from "./useVideoProgress";
+import { usePreferredPlan } from "./useDictationPlan";
 import { UpsellToAll } from "@/components/UpsellToAll";
 
 // Full width of its column, so a long option never pushes past the screen.
@@ -51,6 +53,25 @@ export function PassRulesSettings({
   const id = useId();
   const current = saved ?? progress;
   const rules = passRulesOf(current);
+  // The plan decides which settings apply (D260). A plan chosen above is
+  // announced through the preferred plan; read the practice again then.
+  const [preferred] = usePreferredPlan();
+  useEffect(() => {
+    if (!loaded || preferred === null) return;
+    let cancelled = false;
+    progressStore
+      .get(videoId)
+      .then((latest) => {
+        if (!cancelled && latest) setSaved(latest);
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [preferred, loaded, progressStore, videoId]);
+  const dictationPlan = dictationPlanOf(current, preferred);
+  const day1Dictation = isDictationDay(1, dictationPlan);
+  const anyDictation = isDictationDay(7, dictationPlan);
   const allowed = can(plan, { kind: "custom-rules" }).ok;
   const editable = allowed && current !== null;
   const percent = (value: number) =>
@@ -58,7 +79,10 @@ export function PassRulesSettings({
 
   async function change(next: PassRules) {
     if (!current) return;
-    const { rules: _old, ...rest } = current;
+    // The latest copy, so a plan change made meanwhile is kept.
+    const latest =
+      (await progressStore.get(videoId).catch(() => null)) ?? current;
+    const { rules: _old, ...rest } = latest;
     void _old;
     const updated: Progress = sameRules(next, DEFAULT_PASS_RULES)
       ? rest
@@ -89,10 +113,12 @@ export function PassRulesSettings({
 
       <div className="grid gap-4 split:grid-cols-3">
         <label className="min-w-0 space-y-1">
-          <span className="block text-supporting">{t("dictationMin")}</span>
+          <span className="block text-supporting">
+            {day1Dictation ? t("dictationMin") : t("dictationMinLast")}
+          </span>
           <select
             className={selectClassName}
-            disabled={!editable}
+            disabled={!editable || !anyDictation}
             value={rules.dictationMin}
             onChange={(event) =>
               change({ ...rules, dictationMin: Number(event.target.value) })
@@ -107,7 +133,13 @@ export function PassRulesSettings({
         </label>
 
         <label className="min-w-0 space-y-1">
-          <span className="block text-supporting">{t("shadowingMin")}</span>
+          <span className="block text-supporting">
+            {day1Dictation
+              ? t("shadowingMin")
+              : anyDictation
+                ? t("shadowingMinLast")
+                : t("shadowingMinNone")}
+          </span>
           <select
             className={selectClassName}
             disabled={!editable}
@@ -128,7 +160,7 @@ export function PassRulesSettings({
           <span className="block text-supporting">{t("day7")}</span>
           <select
             className={selectClassName}
-            disabled={!editable}
+            disabled={!editable || !anyDictation}
             value={rules.day7.kind === "score" ? rules.day7.min : "improve"}
             onChange={(event) => {
               const value = event.target.value;
@@ -141,7 +173,10 @@ export function PassRulesSettings({
               });
             }}
           >
-            <option value="improve">{t("improve")}</option>
+            {/* With no Day 1 to beat, the default is finishing Day 7. */}
+            <option value="improve">
+              {day1Dictation ? t("improve") : t("finishDay7")}
+            </option>
             {DAY7_SCORE_OPTIONS.map((value) => (
               <option key={value} value={value}>
                 {t("reach", { score: percent(value) })}
@@ -151,6 +186,9 @@ export function PassRulesSettings({
         </label>
       </div>
 
+      {!anyDictation && (
+        <p className="text-supporting text-ink-muted">{t("noDictation")}</p>
+      )}
       {!allowed && <UpsellToAll need="listening" feature="custom-rules" />}
       <p role="status" className="text-supporting text-ink-muted">
         {!allowed ? (

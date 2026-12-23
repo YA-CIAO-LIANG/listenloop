@@ -71,6 +71,7 @@ import { useSentencePlayback } from "./useSentencePlayback";
 import { usePracticeTimer } from "./usePracticeTimer";
 import { useSentencePlayer } from "./useSentencePlayer";
 import { WeekResult } from "./WeekResult";
+import type { DictationPlan } from "@/lib/dictation-plan";
 import { WordDiffView } from "./WordDiffView";
 import { useStores } from "./StoresProvider";
 import { logClientEvent } from "./useEventLog";
@@ -88,6 +89,8 @@ type Mode = "official" | "retry";
 type DictationSessionProps = {
   video: PracticeMaterial;
   day: DictationDay;
+  /** The plan a new practice starts with (D260); saved progress keeps its own. */
+  dictationPlan?: DictationPlan;
   /** Page heading, e.g. "Day 1: Dictation". */
   title: string;
   /** Start a retry right away if the official run is already done (?retry=1). */
@@ -130,6 +133,7 @@ const isReplayShortcut = (event: globalThis.KeyboardEvent) =>
 export function DictationSession({
   video,
   day,
+  dictationPlan,
   title,
   startInRetry = false,
   children,
@@ -298,6 +302,7 @@ export function DictationSession({
         sentences.length,
         toLocalDate(new Date()),
         video.version,
+        dictationPlan,
       );
       setProgress(started);
       if (!saved) {

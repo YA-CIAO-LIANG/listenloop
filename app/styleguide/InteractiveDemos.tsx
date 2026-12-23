@@ -60,7 +60,7 @@ export function DayTrackerDemo() {
     return day === today + 1 ? "available" : "locked";
   });
 
-  return <DayTracker statuses={statuses} onSelect={setToday} />;
+  return <DayTracker statuses={statuses} onSelect={setToday} plan="both" />;
 }
 
 /** Step through progress to see the leading-dot hop and the final check. */

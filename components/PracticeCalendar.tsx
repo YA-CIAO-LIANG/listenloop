@@ -11,7 +11,13 @@ import {
 import type { PracticeTask } from "@/lib/activity";
 import { taskForDay, type CycleDay } from "@/lib/cycle";
 import { toLocalDate, type LocalDate } from "@/lib/dates";
+import type { Progress } from "@/lib/progress";
 import { heatLevel, tasksByDate } from "@/lib/practice-calendar";
+import {
+  LEGACY_DICTATION_PLAN,
+  weekPlanOf,
+  type DictationPlan,
+} from "@/lib/dictation-plan";
 import {
   hoursAndMinutes,
   PRACTICE_RINGS,
@@ -54,9 +60,12 @@ function monthCells(year: number, month: number): (LocalDate | null)[] {
 function TaskList({
   tasks,
   customTitles,
+  planOf,
 }: {
   tasks: PracticeTask[];
   customTitles: Record<string, string>;
+  /** The dictation plan of a task's week (D260), for its task name. */
+  planOf: (task: PracticeTask) => DictationPlan;
 }) {
   const t = useTranslations("calendar");
   const tDay = useTranslations("practice.day");
@@ -78,7 +87,9 @@ function TaskList({
                 ? t("customPractice")
                 : task.videoId),
             day: task.day,
-            task: tDay(`task.${taskForDay(task.day as CycleDay)}`),
+            task: tDay(
+              `task.${taskForDay(task.day as CycleDay, planOf(task))}`,
+            ),
             video: (chunks) => (
               <span lang={titleLang(task.videoId)}>{chunks}</span>
             ),
@@ -152,6 +163,10 @@ function CalendarMonth({
   const [tasks, setTasks] = useState<Map<LocalDate, PracticeTask[]> | null>(
     null,
   );
+  // Each practice's progress, for the plan a task's week had (D260).
+  const [progressById, setProgressById] = useState<Map<string, Progress>>(
+    new Map(),
+  );
   // Listening minutes per day (D181), as the stats page counts them;
   // writing's time stays on writing's calendar (D214).
   const [minutes, setMinutes] = useState<Map<LocalDate, number>>(new Map());
@@ -168,6 +183,7 @@ function CalendarMonth({
     Promise.all([stores.progress.list(), stores.rewards.getActivity()])
       .then(([progresses, activity]) => ({
         byDate: tasksByDate(activity, progresses),
+        byId: new Map(progresses.map((p) => [p.videoId, p])),
         time: new Map(
           Object.entries(activity.days).map(([date, day]) => [
             date,
@@ -177,11 +193,13 @@ function CalendarMonth({
       }))
       .catch(() => ({
         byDate: new Map<LocalDate, PracticeTask[]>(),
+        byId: new Map<string, Progress>(),
         time: new Map<LocalDate, number>(),
       }))
-      .then(({ byDate, time }) => {
+      .then(({ byDate, byId, time }) => {
         if (cancelled) return;
         setTasks(byDate);
+        setProgressById(byId);
         setMinutes(time);
       });
     return () => {
@@ -190,6 +208,10 @@ function CalendarMonth({
   }, [stores]);
 
   const tasksOn = (date: LocalDate) => tasks?.get(date) ?? [];
+  const planOf = (task: PracticeTask) => {
+    const progress = progressById.get(task.videoId);
+    return progress ? weekPlanOf(progress, task.week) : LEGACY_DICTATION_PLAN;
+  };
   const countOn = (date: LocalDate) => tasksOn(date).length;
   const minutesOn = (date: LocalDate) => minutes.get(date) ?? 0;
   /** "Practiced 1 hr 12 min", or "No practice time". */
@@ -370,6 +392,7 @@ function CalendarMonth({
                         <TaskList
                           tasks={tasksOn(date)}
                           customTitles={customTitles}
+                          planOf={planOf}
                         />
                       </div>
                     )}
@@ -443,7 +466,11 @@ function CalendarMonth({
         </h3>
         <p data-testid="calendar-day-time">{timeText(selected)}</p>
         <RingLevel minutes={minutesOn(selected)} />
-        <TaskList tasks={tasksOn(selected)} customTitles={customTitles} />
+        <TaskList
+          tasks={tasksOn(selected)}
+          customTitles={customTitles}
+          planOf={planOf}
+        />
       </section>
     </Card>
   );

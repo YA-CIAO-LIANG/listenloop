@@ -8,6 +8,7 @@ import {
   lockReason,
   settleWeek,
   startNextWeek,
+  CYCLE_DAYS,
   taskForDay,
   weekComparison,
   type CycleDay,
@@ -45,8 +46,21 @@ describe("taskForDay", () => {
     [4, "shadowing"],
     [6, "shadowing"],
     [7, "redictation"],
-  ])("day %s → %s", (day, task) => {
-    expect(taskForDay(day)).toBe(task);
+  ])("both: day %s → %s", (day, task) => {
+    expect(taskForDay(day, "both")).toBe(task);
+  });
+
+  it("last: Days 1–6 shadowing, Day 7 dictation", () => {
+    expect(CYCLE_DAYS.map((day) => taskForDay(day, "last"))).toEqual([
+      ...Array(6).fill("shadowing"),
+      "dictation",
+    ]);
+  });
+
+  it("none: every day is shadowing", () => {
+    expect(CYCLE_DAYS.map((day) => taskForDay(day, "none"))).toEqual(
+      Array(7).fill("shadowing"),
+    );
   });
 });
 

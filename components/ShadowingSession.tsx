@@ -39,6 +39,8 @@ import { ButtonLink } from "./ButtonLink";
 import { PracticeSkeleton } from "./Skeleton";
 import { Dialog } from "./Dialog";
 import { PerfectCelebration } from "./PerfectCelebration";
+import type { DictationPlan } from "@/lib/dictation-plan";
+import { WeekResult } from "./WeekResult";
 import { NextDayNote } from "./NextDayNote";
 import { ReportSentence } from "./ReportSentence";
 import { SentenceExplanation } from "./SentenceExplanation";
@@ -77,6 +79,8 @@ type LastResult = { heard: string; coverage: number; complete: boolean };
 type ShadowingSessionProps = {
   video: PracticeMaterial;
   day: ShadowingDay;
+  /** The plan a new practice starts with (D260); saved progress keeps its own. */
+  dictationPlan?: DictationPlan;
   title: string;
   /** Start a retry right away if today's run is already done (?retry=1). */
   startInRetry?: boolean;
@@ -94,7 +98,7 @@ const isReplayShortcut = (event: globalThis.KeyboardEvent) =>
   (event.key === "Enter" || event.key === " " || event.code === "Space");
 
 /**
- * Shadowing (Days 2–6): "Play and shadow" plays the sentence, then listens
+ * Shadowing (Days 2–6, and Day 1 or 7 without dictation, D260): "Play and shadow" plays the sentence, then listens
  * automatically and ends after a short pause. The practice's coverage
  * minimum (D92; 60% by default) or more completes
  * the sentence (missed words are underlined); otherwise try again, as often
@@ -105,6 +109,7 @@ const isReplayShortcut = (event: globalThis.KeyboardEvent) =>
 export function ShadowingSession({
   video,
   day,
+  dictationPlan,
   title,
   startInRetry = false,
   children,
@@ -236,8 +241,13 @@ export function ShadowingSession({
         sentences.length,
         toLocalDate(new Date()),
         video.version,
+        dictationPlan,
       );
       setProgress(started);
+      // Without Day 1 dictation (D260), a practice starts with shadowing.
+      if (!saved) {
+        logClientEvent({ type: "practice_start", videoId: video.id, day });
+      }
       if (startInRetry && started.days[day]?.done) beginRetry();
       else {
         setCurrent(
@@ -478,6 +488,23 @@ export function ShadowingSession({
           </p>
           <PracticeSkeleton audio={!!video.audioUrls} />
         </div>
+        {children}
+      </>
+    );
+  }
+
+  // Without dictation (D260), Day 7 is shadowing and its official
+  // completion is the week result (settled on finishing).
+  if (
+    !practicing &&
+    day === 7 &&
+    mode === "official" &&
+    progress.status !== "in-progress"
+  ) {
+    return (
+      <>
+        <div className="practice-column space-y-4">{header}</div>
+        <WeekResult video={video} progress={progress} store={progressStore} />
         {children}
       </>
     );

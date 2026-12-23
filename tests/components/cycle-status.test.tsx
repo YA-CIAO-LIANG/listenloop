@@ -60,6 +60,7 @@ beforeEach(() => {
 afterEach(() => {
   vi.useRealTimers();
   vi.unstubAllEnvs();
+  window.localStorage.clear();
 });
 
 async function renderStatus(progress: Progress | null) {
@@ -70,7 +71,8 @@ async function renderStatus(progress: Progress | null) {
 describe("CycleStatus (video page)", () => {
   it("starts with Day 1 and keeps the handout locked", async () => {
     await renderStatus(null);
-    expect(link("開始第 1 天：聽寫")).toBe("/videos/sintel/day/1");
+    // New practices dictate on Day 7 only (D260): Day 1 is shadowing.
+    expect(link("開始第 1 天：跟讀")).toBe("/videos/sintel/day/1");
     expect(screen.getByText("雙語講義：完成第 1 天後開放")).toBeDefined();
     expect(screen.getByText("第 2 天，跟讀，未解鎖")).toBeDefined();
   });
@@ -263,5 +265,67 @@ describe("NextDayNote (completion screens)", () => {
     renderNote(6, doneThrough(6, TODAY));
     expect(screen.getByText("第 7 天（重新聽寫）明天開放。")).toBeDefined();
     expect(renderNote(1, doneThrough(3, YESTERDAY)).textContent).toBe("");
+  });
+});
+
+describe("CycleStatus dictation plan (D260)", () => {
+  it("offers three plans before the week starts, Day 7 only by default", async () => {
+    await renderStatus(null);
+    const last = screen.getByRole("radio", { name: /只有最後一天聽寫/ });
+    expect((last as HTMLInputElement).checked).toBe(true);
+    expect(screen.getByText("推薦")).toBeDefined();
+    expect(screen.getByText("第 7 天，聽寫，未解鎖")).toBeDefined();
+  });
+
+  it("remembers the choice for a practice not started yet", async () => {
+    await renderStatus(null);
+    await act(async () => {
+      fireEvent.click(screen.getByRole("radio", { name: /^不聽寫/ }));
+    });
+    expect(window.localStorage.getItem("ll-dictation-plan:v1")).toBe("none");
+    expect(screen.getByText("第 7 天，跟讀，未解鎖")).toBeDefined();
+    expect(link("開始第 1 天：跟讀")).toBe("/videos/sintel/day/1");
+  });
+
+  it("saves the plan to a practice whose week hasn't finished a day", async () => {
+    const progress = createProgress("sintel", TODAY, "last");
+    const store = storeWith(progress);
+    renderWithIntl(<CycleStatus videoId="sintel" store={store} />);
+    await act(async () => {});
+    await act(async () => {
+      fireEvent.click(
+        screen.getByRole("radio", { name: /第 1 天和最後一天都聽寫/ }),
+      );
+    });
+    expect(store.save).toHaveBeenCalledWith(
+      expect.objectContaining({ dictation: "both", days: {} }),
+    );
+    expect(link("開始第 1 天：聽寫")).toBe("/videos/sintel/day/1");
+  });
+
+  it("only shows the plan once a day of the week is done", async () => {
+    await renderStatus(doneThrough(1, YESTERDAY));
+    expect(screen.queryByRole("radio")).toBeNull();
+    expect(
+      screen.getByText(
+        "聽寫安排：第 1 天和最後一天都聽寫（下一週開始前可以更改）",
+      ),
+    ).toBeDefined();
+  });
+
+  it("summarizes a passed week by what it dictated", async () => {
+    let progress = createProgress("sintel", "2026-10-01", "last");
+    for (let day = 1; day <= 6; day++) {
+      progress = withDay(progress, day as CycleDay, {
+        done: true,
+        date: `2026-10-${String(day + 10).padStart(2, "0")}`,
+        sentences: [{ done: true, coverage: 1 }],
+      });
+    }
+    progress = settleWeek(
+      withDay(progress, 7, { done: true, date: YESTERDAY, score: 0.5 }),
+    );
+    await renderStatus(progress);
+    expect(screen.getByText("第 7 天 50%")).toBeDefined();
   });
 });

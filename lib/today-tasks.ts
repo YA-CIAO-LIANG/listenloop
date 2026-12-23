@@ -6,6 +6,7 @@ import {
   type CycleDay,
 } from "./cycle";
 import type { LocalDate } from "./dates";
+import { dictationPlanOf, type DictationPlan } from "./dictation-plan";
 import type { Progress } from "./progress";
 
 /** One started practice's task for today, for the home page. */
@@ -21,6 +22,8 @@ export type TodayTask = {
   newWeek?: true;
   /** What opens tomorrow, once today's task is done. */
   tomorrow?: { day: CycleDay } | { week: number };
+  /** The practice's dictation plan (D260), for the task names. */
+  plan: DictationPlan;
 };
 
 type TodayTaskOptions = {
@@ -34,7 +37,7 @@ function taskFor(
   progress: Progress,
   today: LocalDate,
   ignoreDates: boolean,
-): Omit<TodayTask, "title"> | null {
+): Omit<TodayTask, "title" | "plan"> | null {
   const { videoId, week } = progress;
   if (progress.status === "passed") return null;
 
@@ -82,7 +85,9 @@ export function todayTasks(
     const title = titleOf(progress.videoId);
     if (!title) continue;
     const task = taskFor(progress, today, ignoreDates);
-    if (task) tasks.push({ ...task, title });
+    if (task) {
+      tasks.push({ ...task, title, plan: dictationPlanOf(progress) });
+    }
   }
   const order = { available: 0, done: 1 } as const;
   return tasks.sort(

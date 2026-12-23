@@ -1,4 +1,10 @@
 import { isLaterDay, type LocalDate } from "./dates";
+import {
+  comparesDays,
+  dictationPlanOf,
+  isDictationDay,
+  type DictationPlan,
+} from "./dictation-plan";
 import { passesWeek, passRulesOf } from "./pass-rules";
 import type { Progress } from "./progress";
 import { scoreDictation } from "./scoring/dictation";
@@ -25,11 +31,17 @@ export function officialScore(record: {
   return record.weightedScore ?? record.score;
 }
 
-/** Day 1 is dictation, Days 2–6 are shadowing, Day 7 is re-dictation. */
-export function taskForDay(day: CycleDay): DayTask {
-  if (day === 1) return "dictation";
-  if (day === DAYS_PER_CYCLE) return "redictation";
-  return "shadowing";
+/**
+ * A day's task under the practice's dictation plan (D260). With "both",
+ * Day 1 is dictation, Days 2–6 shadowing, Day 7 re-dictation; with "last",
+ * Days 1–6 are shadowing and Day 7 dictation; with "none", every day is
+ * shadowing.
+ */
+export function taskForDay(day: CycleDay, plan: DictationPlan): DayTask {
+  if (!isDictationDay(day, plan)) return "shadowing";
+  return day === DAYS_PER_CYCLE && comparesDays(plan)
+    ? "redictation"
+    : "dictation";
 }
 
 type StatusOptions = {
@@ -112,24 +124,34 @@ export function canOpenDay(
 }
 
 /**
- * Closes the week after Day 7 by the practice's pass rules (D92; by
- * default, Day 7 beats Day 1), otherwise "repeat". The week's scores are
- * appended to history.
+ * Closes the week once Day 7 is done, by the practice's dictation plan and
+ * pass rules (D92, D260): pass, otherwise "repeat". The week's scores (the
+ * dictation days it had) are appended to history.
  */
 export function settleWeek(progress: Progress): Progress {
   if (progress.status !== "in-progress") return progress;
 
-  const day1 = progress.days[1];
-  const day1Score = day1?.score;
+  const plan = dictationPlanOf(progress);
+  const day1 = isDictationDay(1, plan) ? progress.days[1] : undefined;
   const day7 = progress.days[7];
-  if (!day7?.done || day7.score === undefined || day1Score === undefined) {
-    throw new Error("Cannot settle a week before Day 1 and Day 7 are scored");
+  if (!day7?.done) {
+    throw new Error("Cannot settle a week before Day 7 is done");
+  }
+  if (isDictationDay(7, plan) && day7.score === undefined) {
+    throw new Error("Cannot settle a week before Day 7 is scored");
+  }
+  if (isDictationDay(1, plan) && day1?.score === undefined) {
+    throw new Error("Cannot settle a week before Day 1 is scored");
   }
 
   // The weighted scores pass or fail the week (D73).
+  const day1Weighted = day1 && officialScore(day1);
+  const day7Weighted = isDictationDay(7, plan)
+    ? officialScore(day7)
+    : undefined;
   const passed = passesWeek(
-    officialScore(day1!) ?? day1Score,
-    officialScore(day7) ?? day7.score,
+    day1Weighted ?? null,
+    day7Weighted ?? null,
     passRulesOf(progress),
   );
   return {
@@ -140,11 +162,16 @@ export function settleWeek(progress: Progress): Progress {
       {
         week: progress.week,
         startedAt: progress.startedAt,
-        day1Score,
-        day7Score: day7.score,
-        day1Weighted: officialScore(day1!) ?? day1Score,
-        day7Weighted: officialScore(day7) ?? day7.score,
+        ...(day1?.score !== undefined && {
+          day1Score: day1.score,
+          day1Weighted,
+        }),
+        ...(day7Weighted !== undefined && {
+          day7Score: day7.score,
+          day7Weighted,
+        }),
         passed,
+        ...(progress.dictation && { dictation: progress.dictation }),
       },
     ],
   };
@@ -188,11 +215,15 @@ export type WeekComparison = {
   sentences: { day1: number; day7: number }[];
 };
 
-/** Day 1 vs Day 7 accuracy, overall and per sentence; null until both are scored. */
+/**
+ * Day 1 vs Day 7 accuracy, overall and per sentence; null until both are
+ * scored, and always null when the plan doesn't dictate both (D260).
+ */
 export function weekComparison(
   sentences: readonly Sentence[],
   progress: Progress,
 ): WeekComparison | null {
+  if (!comparesDays(dictationPlanOf(progress))) return null;
   const day1 = progress.days[1];
   const day7 = progress.days[7];
   if (day1?.score === undefined || day7?.score === undefined) return null;

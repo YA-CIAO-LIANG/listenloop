@@ -8,7 +8,16 @@ import { test as base, type Page } from "@playwright/test";
 export const test = base.extend<{
   passPracticeChoice: boolean;
   classicWritingDays: boolean;
+  classicDictationPlan: boolean;
 }>({
+  /**
+   * New listening practices dictate on Day 7 only (D260). Most listening
+   * specs test Day 1 dictation and the Day 1 → Day 7 comparison, so they
+   * start with the classic plan (Day 1 and Day 7, a choice learners have
+   * too) unless a test turns this off to use the default. Set only when
+   * the browser has no plan chosen yet, so a test's own choice stays.
+   */
+  classicDictationPlan: [true, { option: true }],
   /**
    * Days 2–6 each have their own way since D219 (listen and read, cloze,
    * hints, Chinese → English, paragraph). Most writing specs test the
@@ -27,9 +36,23 @@ export const test = base.extend<{
    */
   passPracticeChoice: [true, { option: true }],
   page: async (
-    { page, context, passPracticeChoice, classicWritingDays },
+    {
+      page,
+      context,
+      passPracticeChoice,
+      classicWritingDays,
+      classicDictationPlan,
+    },
     provide,
   ) => {
+    if (classicDictationPlan) {
+      await page.addInitScript(() => {
+        const key = "ll-dictation-plan:v1";
+        if (localStorage.getItem(key) === null) {
+          localStorage.setItem(key, "both");
+        }
+      });
+    }
     if (classicWritingDays) {
       await page.addInitScript(() => {
         const key = "ll-writing-settings:v1";

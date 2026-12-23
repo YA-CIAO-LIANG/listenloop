@@ -74,13 +74,22 @@ export function meetsShadowingMin(coverage: number, rules: PassRules): boolean {
   return coverage + EPSILON >= rules.shadowingMin;
 }
 
-/** Whether the week passes, from Day 1's and Day 7's (weighted) accuracy. */
+/**
+ * Whether the week passes (D92, D260), from Day 1's and Day 7's (weighted)
+ * dictation accuracy; null where that day wasn't dictation.
+ * - No dictation at all: finishing the seven days passes.
+ * - Day 7 only: "reach a score" needs the score; "improve" has nothing to
+ *   beat, so finishing Day 7 passes.
+ * - Day 1 and Day 7: the practice's Day 7 rule.
+ */
 export function passesWeek(
-  day1: number,
-  day7: number,
+  day1: number | null,
+  day7: number | null,
   rules: PassRules,
 ): boolean {
+  if (day7 === null) return true;
   if (rules.day7.kind === "score") return day7 + EPSILON >= rules.day7.min;
+  if (day1 === null) return true;
   // Nothing beats 100%: matching a perfect Day 1 passes.
   if (day1 + EPSILON >= 1) return day7 + EPSILON >= 1;
   return day7 > day1 + EPSILON;

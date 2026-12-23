@@ -11,6 +11,7 @@ import {
 import { toLocalDate } from "@/lib/dates";
 import type { Progress } from "@/lib/progress";
 import type { ProgressStore } from "@/lib/storage/progress-store";
+import { dictationPlanOf } from "@/lib/dictation-plan";
 import { useVideoProgress } from "./useVideoProgress";
 
 type VideoProgressLabelProps = {
@@ -70,7 +71,10 @@ export function ProgressLabel({ progress }: { progress: Progress }) {
     <p className="mt-2 text-supporting text-ink">
       {week}
       {day ? (
-        t("dayTask", { day, task: tDay(`task.${taskForDay(day)}`) })
+        t("dayTask", {
+          day,
+          task: tDay(`task.${taskForDay(day, dictationPlanOf(progress))}`),
+        })
       ) : (
         <>
           <span aria-hidden="true" className="text-success">

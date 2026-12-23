@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { isDevTestMode } from "@/lib/config";
 import { lockReason, taskForDay, type CycleDay } from "@/lib/cycle";
+import { dictationPlanOf } from "@/lib/dictation-plan";
 import { toLocalDate } from "@/lib/dates";
 import type { Progress } from "@/lib/progress";
 
@@ -29,7 +30,7 @@ export function NextDayNote({ videoId, day, progress }: NextDayNoteProps) {
   const reason = lockReason(progress, next, toLocalDate(new Date()), {
     ignoreDates: isDevTestMode(),
   });
-  const task = tDay(`task.${taskForDay(next)}`);
+  const task = tDay(`task.${taskForDay(next, dictationPlanOf(progress))}`);
 
   if (reason === "tomorrow") {
     return (

@@ -25,6 +25,9 @@ export default defineConfig({
     locale: "zh-TW",
     timezoneId: "Asia/Taipei",
     trace: "retain-on-failure",
+    // Tests never make a sound on the machine running them (Joe,
+    // 2026-12-21): Chromium starts muted.
+    launchOptions: { args: ["--mute-audio"] },
   },
   projects: [
     {
