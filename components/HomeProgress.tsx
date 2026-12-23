@@ -16,15 +16,15 @@ const WeeklyReport = dynamic(() =>
 );
 
 /**
- * The home page's weekly report (Mondays, D176), listening calendar, and
- * today's listening tasks. Writing's calendar and streak are on /writing
+ * The home page's listening calendar, last week's report under it as one
+ * line (Mondays, D176, D261), and today's listening tasks. Writing's calendar and streak are on /writing
  * (D214); its today's tasks follow these on the home page.
  */
 export function HomeProgress() {
   return (
     <>
-      <WeeklyReport />
       <PracticeCalendar />
+      <WeeklyReport />
       <TodayTasks />
     </>
   );

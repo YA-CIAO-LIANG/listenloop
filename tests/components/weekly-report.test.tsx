@@ -60,3 +60,19 @@ describe("WeeklyReport", () => {
     );
   });
 });
+
+describe("WeeklyReport is one line (D261)", () => {
+  it("shows a one-line summary and keeps the rest behind details", async () => {
+    await renderOn(new Date(2026, 10, 23, 9));
+    const report = screen.getByRole("region", { name: "上週學習報告" });
+    expect(report.textContent).toContain("11/16–11/22");
+    expect(screen.getByTestId("weekly-report-summary").textContent).toContain(
+      "聽力 20 分鐘・2 天",
+    );
+    const details = report.querySelector("details");
+    expect(details?.open).toBe(false);
+    expect(details?.querySelector("summary")?.textContent).toBe("看細節");
+    // The tiles and suggestion are inside the closed details.
+    expect(details?.textContent).toContain("這週試著多練幾天");
+  });
+});

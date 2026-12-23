@@ -4410,6 +4410,13 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **順手確認**：聽寫評分、逐字標示（含講義、週結果的「沒寫對」）、跟讀涵蓋率都先轉小寫再比對，句首或專有名詞的大小寫不會算錯；加了回歸測試 `tests/scoring-case.test.ts`。
 - **要改時看**：`lib/dictation-plan.ts`、`lib/cycle.ts`（`taskForDay`、`settleWeek`）、`lib/pass-rules.ts`（`passesWeek`）、`components/CycleStatus.tsx`、`components/DictationPlanPicker.tsx`、`components/DaySession.tsx`、`components/WeekResult.tsx`、`components/PassRulesSettings.tsx`；文字在翻譯檔 `dictationPlan.*`。
 
+## D261 「上週學習報告」移到聽力日曆下方，改成一行摘要加「看細節」（2026-12-21，Joe 指定）
+
+- **問題**：每週一首頁最上方的學習報告是一整張大卡片（聽力、寫作各四個數字格、聽錯的字、建議），把聽力日曆和今日任務推到很下面，佔掉主要版面。
+- **做法**：首頁順序改成「聽力日曆 → 上週學習報告 → 今日任務」。報告卡片只剩一行標題（日期範圍在同一行、右邊是「知道了」）和一行摘要（例如「聽力 45 分鐘・5 天・8 個任務・聽寫 82%　寫作 20 分鐘・2 天・3 個任務」）；原本的數字格、聽錯的字、建議、寫作細節放在原生 `<details>`「看細節」裡，預設收合。建議是「複習錯字」時，「開始複習」按鈕仍留在外面，不用展開就能點。
+- **為什麼這樣做**：摘要在前、細節按需展開（progressive disclosure）是資訊密度高的儀表板常見做法；原生 `<details>` 不需要 JavaScript、鍵盤與螢幕閱讀器都能用，和圖表的「查看資料表」同一種元件。區域的無障礙名稱維持「上週學習報告」（不含日期）。
+- **要改時看**：`components/WeeklyReport.tsx`、`components/HomeProgress.tsx`；文字在翻譯檔 `weeklyReport.summary*`、`weeklyReport.details`。測試：`tests/components/weekly-report.test.tsx`、`e2e/streak-weekly-report.spec.ts`。
+
 ## D242 內容校對的後續：查證後修正英文、同步時連分類一起更新（2026-12-17，代理人 E）
 
 - **查證**：上一輪校對（PR #292）回報但沒改的項目，對照 NPS〈Old Faithful Geyser〉與 NASA〈Moon Facts〉原文：

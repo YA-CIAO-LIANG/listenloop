@@ -54,10 +54,23 @@ test("Monday's report sums up last week and can be dismissed", async ({
   const report = page.getByRole("region", { name: "上週學習報告" });
   await expect(report).toBeVisible();
   await expect(report).toContainText("11/16–11/22");
-  await expect(report).toContainText("20 分鐘");
+  // Under the listening calendar (D261), as one line.
+  const calendar = page.getByTestId("practice-calendar");
+  const [calendarBox, reportBox] = await Promise.all([
+    calendar.boundingBox(),
+    report.boundingBox(),
+  ]);
+  expect(reportBox!.y).toBeGreaterThan(calendarBox!.y + calendarBox!.height);
+  await expect(page.getByTestId("weekly-report-summary")).toHaveText(
+    /聽力 20 分鐘・2 天/,
+  );
+  expect(reportBox!.height).toBeLessThan(200);
+  // The rest behind "see details".
+  await expect(report.getByText("這週試著多練幾天")).toBeHidden();
+  await report.getByText("看細節").click();
   await expect(report).toContainText("2 / 7 天");
   await expect(report.locator('[lang="en"]')).toContainText("dragon");
-  await expect(report).toContainText("這週試著多練幾天");
+  await expect(report.getByText("這週試著多練幾天")).toBeVisible();
 
   await report.getByRole("button", { name: "知道了" }).click();
   await expect(report).toBeHidden();

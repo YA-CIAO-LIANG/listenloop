@@ -4226,7 +4226,12 @@
     },
     "dismiss": "知道了",
     "listening": "聽力",
-    "listeningNone": "上週沒有練習聽力。"
+    "listeningNone": "上週沒有練習聽力。",
+    "summaryListening": "聽力 {minutes} 分鐘・{days} 天・{tasks} 個任務",
+    "summaryAccuracy": "・聽寫 {accuracy}",
+    "summaryListeningNone": "聽力：上週沒有練習",
+    "summaryWriting": "寫作 {minutes} 分鐘・{days} 天・{tasks} 個任務",
+    "details": "看細節"
   },
   "priceSurvey": {
     "title": "Plus・聽寫全方位值多少錢？4 個問題",
