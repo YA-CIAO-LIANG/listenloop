@@ -1,7 +1,14 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Fragment, useState, type KeyboardEvent } from "react";
+import {
+  Fragment,
+  useEffect,
+  useRef,
+  useState,
+  type KeyboardEvent,
+} from "react";
+import { flushSync } from "react-dom";
 import { writingSentenceAudioUrl } from "@/app/writing/audio-actions";
 import { toLocalDate } from "@/lib/dates";
 import { wordDiff, type DisplayWord } from "@/lib/scoring/word-diff";
@@ -16,7 +23,11 @@ import { PlaybackControls } from "../PlaybackControls";
 import { ProgressBar } from "../ProgressBar";
 import { usePlayback } from "../usePlayback";
 import { useWordSound } from "../useWordSound";
-import { WritingWorkspace } from "./WritingWorkspace";
+import {
+  bringWorkspaceToTop,
+  showWorkspaceResult,
+  WritingWorkspace,
+} from "./WritingWorkspace";
 
 type RunProps = {
   promptId: string;
@@ -124,6 +135,35 @@ export function ListenReadRun({ promptId, run, onAnswer, onFinish }: RunProps) {
     item?.en ?? null,
     true,
   );
+  // Nothing to type here, so reading is the task (D230): when what the
+  // header left can't show both sentences (a phone on first load), the
+  // workspace comes to the top at once, after it has fit itself.
+  const readRef = useRef<HTMLDListElement>(null);
+  useEffect(() => {
+    // The column's height settles over the first frames (the workspace
+    // fits itself, the page below it loads): watch it for a moment.
+    const list = readRef.current;
+    const column = list?.parentElement;
+    if (!list || !column) return;
+    // Either scrolls: the list itself, or the answer column around it.
+    const hidden = (element: HTMLElement) =>
+      element.scrollHeight > element.clientHeight + 1;
+    const check = () => {
+      if (hidden(list) || hidden(column)) {
+        bringWorkspaceToTop(column);
+        stop();
+      }
+    };
+    const observer = new ResizeObserver(check);
+    const timer = window.setTimeout(() => stop(), 2000);
+    function stop() {
+      observer.disconnect();
+      window.clearTimeout(timer);
+    }
+    observer.observe(column);
+    observer.observe(list);
+    return stop;
+  }, [index]);
   if (!item) return null;
   const done = run.answers.filter(Boolean).length;
   const last = done >= total - 1;
@@ -165,6 +205,7 @@ export function ListenReadRun({ promptId, run, onAnswer, onFinish }: RunProps) {
       task={<p>{t("listen-read.intro")}</p>}
     >
       <dl
+        ref={readRef}
         data-testid="listen-read"
         className="flex flex-col gap-3 overflow-y-auto text-sentence"
       >
@@ -226,6 +267,14 @@ export function ClozeRun({ promptId, run, onAnswer, onFinish }: RunProps) {
     item?.en ?? null,
     !result,
   );
+  // The result shown (D230): on phones the keyboard goes and the whole
+  // workspace shows. Once per result.
+  const resultRef = useRef<HTMLDivElement>(null);
+  const gapsRef = useRef<HTMLParagraphElement>(null);
+  const shownResult = result ? `${index}:${result.date}` : null;
+  useEffect(() => {
+    if (shownResult) showWorkspaceResult(resultRef.current);
+  }, [shownResult]);
   if (!item) return null;
   const blanks = clozeBlanks(item);
   const words = item.en.split(/\s+/).filter(Boolean);
@@ -249,9 +298,15 @@ export function ClozeRun({ promptId, run, onAnswer, onFinish }: RunProps) {
     setAnswers([]);
   };
   const next = () => {
-    setChecked(null);
     setLoop(false);
-    if (allDone) onFinish();
+    if (allDone) {
+      setChecked(null);
+      onFinish();
+      return;
+    }
+    // The next sentence's first gap, in the same tap (D230).
+    flushSync(() => setChecked(null));
+    gapsRef.current?.querySelector("input")?.focus();
   };
   const keys = (e: KeyboardEvent<HTMLInputElement>) => {
     if (e.key !== "Enter" || e.nativeEvent.isComposing) return;
@@ -291,7 +346,12 @@ export function ClozeRun({ promptId, run, onAnswer, onFinish }: RunProps) {
       }
       task={<p>{t("cloze.intro")}</p>}
     >
-      <p lang="en" data-testid="cloze" className="text-sentence leading-loose">
+      <p
+        ref={gapsRef}
+        lang="en"
+        data-testid="cloze"
+        className="text-sentence leading-loose"
+      >
         {words.map((word, w) => {
           const k = blanks.indexOf(w);
           if (k === -1) {
@@ -337,7 +397,11 @@ export function ClozeRun({ promptId, run, onAnswer, onFinish }: RunProps) {
         })}
       </p>
       {result && marks && (
-        <div role="status" className="flex flex-col gap-2 text-supporting">
+        <div
+          ref={resultRef}
+          role="status"
+          className="flex flex-col gap-2 text-supporting"
+        >
           <ul className="flex flex-col gap-1">
             {blanks.map((b, k) => {
               const word = words[b].replace(/[^A-Za-z0-9'-]/g, "");

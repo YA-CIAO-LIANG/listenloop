@@ -6,6 +6,68 @@ import { useEffect, useRef, type ReactNode } from "react";
 /** The smallest the workspace gets (a short screen with the keyboard up). */
 const MIN_HEIGHT_PX = 160;
 
+/** Where the task and the answer sit side by side (`wide`, 64rem). */
+const WIDE_QUERY = "(min-width: 64rem)";
+
+/** Phones and tablets: the stacked layout (D230). */
+function narrowScreen() {
+  return !window.matchMedia(WIDE_QUERY).matches;
+}
+
+/** Where the learner types (where a phone's keyboard comes up). */
+function isTextField(element: EventTarget | null) {
+  return (
+    element instanceof HTMLTextAreaElement ||
+    (element instanceof HTMLInputElement &&
+      ["text", "search", ""].includes(element.type))
+  );
+}
+
+/**
+ * Brings a workspace's top to the top of what's visible (phones and
+ * tablets only, D230). It ends at the bottom of the screen, so at the top
+ * it gets the whole visible height instead of what the header and the
+ * title left on load (under 250px on an iPhone 15 with the consent
+ * notice), and the box, the result, and the button all have room.
+ * `element`: the workspace or anything in it.
+ */
+export function bringWorkspaceToTop(element: HTMLElement | null) {
+  const workspace = element?.closest<HTMLElement>(
+    '[data-testid="writing-workspace"]',
+  );
+  if (!workspace || !narrowScreen()) return;
+  const offset = window.visualViewport?.offsetTop ?? 0;
+  if (Math.abs(workspace.getBoundingClientRect().top - offset) > 1) {
+    workspace.scrollIntoView({ block: "start" });
+  }
+}
+
+/**
+ * A result just appeared in a workspace (a checked sentence, D230). On
+ * phones and tablets: the workspace to the top, and focus from the answer
+ * box to the main button (Next), so the keyboard goes away and the result
+ * has the room it freed; Enter or a tap on the button goes on. Then the
+ * result itself in view inside the answer column.
+ */
+export function showWorkspaceResult(result: HTMLElement | null) {
+  if (!result) return;
+  const workspace = result.closest<HTMLElement>(
+    '[data-testid="writing-workspace"]',
+  );
+  if (workspace && narrowScreen()) {
+    const active = document.activeElement;
+    if (isTextField(active) && workspace.contains(active as Node)) {
+      workspace
+        .querySelector<HTMLButtonElement>(
+          "[data-workspace-actions] button:not([disabled])",
+        )
+        ?.focus({ preventScroll: true });
+    }
+    bringWorkspaceToTop(workspace);
+  }
+  result.scrollIntoView({ block: "nearest" });
+}
+
 /**
  * Keeps an element's bottom at the bottom of what's visible: the visual
  * viewport's bottom (above a phone's keyboard, D193) minus the element's
@@ -78,7 +140,9 @@ export function useFitToViewport(
  *   task and scoring points), then the audio controls, then the answer
  *   box, which takes the rest. The whole block ends at the bottom of
  *   what's visible, so with the keyboard up the box, the word count, and
- *   the button stay above it.
+ *   the button stay above it. As soon as the learner works in it, or a
+ *   result shows, it comes to the top of the screen (D230): the whole
+ *   visible height, not what the header left.
  */
 export function WritingWorkspace({
   summary,
@@ -114,6 +178,14 @@ export function WritingWorkspace({
     <div
       ref={ref}
       data-testid="writing-workspace"
+      // Working in it brings it to the top on phones (D230): a text box
+      // focused, or a tap that's done (a click). Not on a button's focus:
+      // that comes with the press, and moving the page then would make
+      // the release miss the button.
+      onFocusCapture={(e) => {
+        if (isTextField(e.target)) bringWorkspaceToTop(e.currentTarget);
+      }}
+      onClickCapture={(e) => bringWorkspaceToTop(e.currentTarget)}
       className="flex h-dvh min-h-40 flex-col gap-3 wide:grid wide:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] wide:gap-8"
     >
       <details className="group shrink-0 rounded-base border border-line bg-surface wide:hidden">
@@ -147,7 +219,10 @@ export function WritingWorkspace({
           {children}
         </div>
         {actions && (
-          <div className="flex shrink-0 flex-wrap justify-end gap-2">
+          <div
+            data-workspace-actions
+            className="flex shrink-0 flex-wrap justify-end gap-2"
+          >
             {actions}
           </div>
         )}

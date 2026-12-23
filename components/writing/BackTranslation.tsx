@@ -2,7 +2,14 @@
 
 import Link from "next/link";
 import { useTranslations } from "next-intl";
-import { useState, type KeyboardEvent, type ReactNode } from "react";
+import {
+  useEffect,
+  useRef,
+  useState,
+  type KeyboardEvent,
+  type ReactNode,
+} from "react";
+import { flushSync } from "react-dom";
 import { writingSentenceAudioUrl } from "@/app/writing/audio-actions";
 import { toLocalDate } from "@/lib/dates";
 import { wordDiff } from "@/lib/scoring/word-diff";
@@ -24,7 +31,7 @@ import { WordDiffView } from "../WordDiffView";
 import { usePlayback } from "../usePlayback";
 import { PlaybackControls } from "../PlaybackControls";
 import type { DayFormat } from "@/lib/writing/day-formats";
-import { WritingWorkspace } from "./WritingWorkspace";
+import { showWorkspaceResult, WritingWorkspace } from "./WritingWorkspace";
 /** "Where it went wrong" is asked at most this often a set (D202). */
 export const SELF_EXPLAIN_PER_SET = 2;
 
@@ -129,6 +136,15 @@ export function BackTranslation({
     voice: playback.voice,
   });
 
+  // The result shown (D230): on phones the keyboard goes and the whole
+  // workspace shows. Once per result, not on every render.
+  const resultRef = useRef<HTMLDivElement>(null);
+  const shownResult =
+    result && explaining !== index ? `${index}:${result.date}` : null;
+  useEffect(() => {
+    if (shownResult) showWorkspaceResult(resultRef.current);
+  }, [shownResult]);
+
   if (!item) return null;
   const allDone = current >= total;
   // Fading hints (D202): never for the meaning in Chinese. "hints" (D219)
@@ -180,9 +196,20 @@ export function BackTranslation({
   };
   const next = () => {
     setLoop(false);
-    setOpened(null);
-    setChecked(null);
-    if (allDone) onFinish();
+    if (allDone) {
+      setOpened(null);
+      setChecked(null);
+      onFinish();
+      return;
+    }
+    // The next sentence's box, focused in the same tap (D230): a phone's
+    // keyboard opens only from the tap itself, and Enter-typing on a
+    // computer carries on without reaching for the mouse.
+    flushSync(() => {
+      setOpened(null);
+      setChecked(null);
+    });
+    document.getElementById("back-answer")?.focus();
   };
   const keys = (e: KeyboardEvent<HTMLTextAreaElement>) => {
     // Enter checks (or goes on); Shift+Enter is a new line.
@@ -469,10 +496,7 @@ export function BackTranslation({
       {result && explaining !== index && (
         <div
           role="status"
-          ref={(element) =>
-            // The result in view inside the answer column.
-            element?.scrollIntoView({ block: "nearest" })
-          }
+          ref={resultRef}
           className="flex shrink-0 flex-col gap-3"
         >
           <p className={result.right ? "text-success" : ""}>

@@ -4538,3 +4538,16 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **語音**：Azure F0，最多 477 字元（草稿 429＋新教材 48；共用快取時更少）。
 - **沒有改的（嚴重度 1）**：美式口音的失物招領廣播用英式的 charity shop；預約討論室 Do I need my student card? 回 Yes, please（服務業口語可接受）；D99 草稿裡其他空泛但不算錯的講解（例如「and 弱讀成 /ən/」重複出現）。
 - **要改時**：新教材改 `data/official/*.json` 再 `ONLY=<slug> SYNC=1 OFFICIAL_WRITTEN_YES=1 npm run official:written`；D99 草稿在後台 `/admin/official` 改。
+
+## D230 手機上的寫作作答區：操作時捲到頂端、檢查後收鍵盤（2026-12-17，全站檢查代理人 B）
+
+- **問題**（嚴重度 2，12/03 檢查回報、這次重現）：iPhone 15（659px 高）第一次進寫作第 2～6 天時，頁首三列、同意提示和標題佔掉約 425px，作答區只剩 234～267px。檢查後，作答框和結果所在的捲動區只剩 0～34px：只看得到「差一點」一行，正確答案和逐字比對要在很小的框裡捲。填空（第 3 天）一樣；「聽與看」（第 2 天）的「正確版本」被藏在捲動區下面。Pixel 7 結果區 177px，也要捲。
+- **做法**：
+  - 載入時維持 D193：作答框和按鈕都在畫面內，不捲動頁面。
+  - `wide` 以下，學習者在作答區裡操作（focus 或 click，capture 階段）時，作答區捲到畫面頂端（`bringWorkspaceToTop`）。作答區的高度本來就是「畫面底邊減去區塊頂端」，捲到頂端後就得到整個可見高度。真的手機上，鍵盤彈出時原本就會捲到頂端，這次只是不等鍵盤。
+  - 檢查結果出現時（`showWorkspaceResult`，每個結果一次，不在每次 render 執行）：作答區捲到頂端；手機上焦點如果在輸入框，就移到主要按鈕（「下一句」），讓鍵盤收起、結果有空間。iOS Safari 點按鈕時不會讓輸入框失焦，所以要主動移焦點。
+  - 按「下一句」時用 `flushSync` 先換到下一句，再在同一次點擊裡聚焦新的輸入框。iOS 只在使用者手勢裡開鍵盤；電腦上用 Enter 也能一路做下去（原本換句後焦點會掉到 body）。
+  - 「聽與看」沒有輸入框：進入時內容在剩下的高度放不下，就直接捲到頂端（`FormatRuns.tsx` 的 `ListenReadRun`）。
+- **為什麼是業界做法**：手機上的練習題（Duolingo、Quizlet 的學習模式）在作答時都佔滿畫面，檢查後收起鍵盤，把回饋和「繼續」按鈕放在同一個畫面；焦點移到下一步的主要按鈕，螢幕閱讀器和鍵盤使用者也知道下一步在哪（WCAG 2.4.3 焦點順序）。上一輪提的兩個方案，(a) 檢查後捲到頂端就是這個做法；(b) 把結果移出捲動區，會讓「下一句」離開固定位置（D199 要求同一個位置），所以沒有採用。
+- **測試**：E2E `e2e/writing-layout.spec.ts` 新增兩個測試（電腦、iPhone 15、Pixel 7）：檢查後結果、作答框、「下一句」都完整在畫面內，手機上「下一句」有焦點、按下後焦點回到輸入框；「聽與看」的正確版本進入時就看得到，填空的結果完整在畫面內。`e2e/writing-back.spec.ts` 的「檢查和下一句在同一個位置」改成等作答區捲到頂端、位置穩定後再量。
+- **要改時看哪裡**：`components/writing/WritingWorkspace.tsx`（`bringWorkspaceToTop`、`showWorkspaceResult`、`data-workspace-actions`）、`components/writing/BackTranslation.tsx`、`components/writing/FormatRuns.tsx`、`docs/design-system.md` 的「作答版面」。

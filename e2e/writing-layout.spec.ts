@@ -1,5 +1,11 @@
 import { devices, type Page } from "@playwright/test";
-import { expect, setToday, signInWithEmail, test } from "./fixtures";
+import {
+  checkBackAnswer,
+  expect,
+  setToday,
+  signInWithEmail,
+  test,
+} from "./fixtures";
 
 /**
  * The writing workspace (D193): the task, the sound controls, and the
@@ -34,6 +40,19 @@ async function taskInView(page: Page, phone: boolean) {
   }
 }
 
+/** Day 1 written and saved without a review (no AI). */
+async function dayOneSaved(page: Page) {
+  await setToday(page, "2026-11-11");
+  await page.goto(`/writing/${PROMPT}/day/1`);
+  await page
+    .getByRole("textbox", { name: "你的文章" })
+    .fill(
+      "My perfect weekend would start slowly at home. On Saturday I go to the park with my brother. We eat lunch and talk about school.",
+    );
+  await page.getByRole("button", { name: "送出並自己評分" }).click();
+  await page.getByRole("button", { name: "略過自評，直接儲存" }).click();
+}
+
 for (const device of ["desktop", "iPhone 15", "Pixel 7"] as const) {
   const phone = device !== "desktop";
   test.describe(device, () => {
@@ -50,11 +69,15 @@ for (const device of ["desktop", "iPhone 15", "Pixel 7"] as const) {
       await page.goto(`/writing/${PROMPT}/day/1`);
       const box = page.getByRole("textbox", { name: "你的文章" });
       await expect(box).toBeEnabled();
-      await taskInView(page, phone);
       await expect(box).toBeInViewport();
       const submit = page.getByRole("button", { name: /送出/ });
       await expect(submit).toBeInViewport();
       expect(await page.evaluate(() => window.scrollY)).toBe(0);
+      // Opening the task on a phone brings the workspace to the top
+      // (D230); the box and the button stay in view.
+      await taskInView(page, phone);
+      await expect(box).toBeInViewport();
+      await expect(submit).toBeInViewport();
 
       await box.click();
       await box.fill("My perfect weekend would start slowly.");
@@ -91,6 +114,70 @@ for (const device of ["desktop", "iPhone 15", "Pixel 7"] as const) {
       for (const element of [replay, box, check]) {
         await expect(element).toBeInViewport();
       }
+    });
+
+    test("a checked sentence's result has the room (D230)", async ({
+      page,
+    }) => {
+      await dayOneSaved(page);
+      await setToday(page, "2026-11-12");
+      await page.goto(`/writing/${PROMPT}/day/2`);
+      const box = page.locator("#back-answer");
+      await box.fill("something else entirely");
+      await checkBackAnswer(page);
+      const result = page
+        .getByTestId("writing-workspace")
+        .getByRole("status")
+        .filter({ hasText: /寫對了|差一點/ });
+      const next = page.getByRole("button", { name: "下一句" });
+      // The whole result, the box, and Next on screen together.
+      for (const element of [result, box, next]) {
+        await expect(element).toBeInViewport({ ratio: 1 });
+      }
+      if (phone) {
+        // The keyboard goes: Next has the focus (Enter goes on), and the
+        // next sentence's box gets it back in the same tap.
+        await expect(next).toBeFocused();
+        await next.click();
+        await expect(box).toBeFocused();
+      }
+    });
+
+    test("cloze and listen-and-read show what they ask (D230)", async ({
+      page,
+    }) => {
+      await page.addInitScript(() =>
+        localStorage.setItem(
+          "ll-writing-settings:v1",
+          JSON.stringify({ at: "2020-01-01T00:00:00.000Z" }),
+        ),
+      );
+      await dayOneSaved(page);
+      // Day 2, listen and read: both sentences readable on arrival.
+      await setToday(page, "2026-11-12");
+      await page.goto(`/writing/${PROMPT}/day/2`);
+      const read = page.getByTestId("listen-read");
+      await expect(read.getByText("正確版本")).toBeInViewport();
+      await expect(read.locator("dd").nth(1)).toBeInViewport({ ratio: 1 });
+      const seen = page.getByRole("button", { name: /^(下一句|看完了)$/ });
+      await expect(seen).toBeInViewport();
+      const done = page.getByRole("heading", { name: /今天的練習完成了/ });
+      while (!(await done.isVisible())) {
+        await seen.click();
+        await expect(seen.or(done).first()).toBeVisible();
+      }
+
+      // Day 3, cloze: the checked gaps and the sentence in view.
+      await setToday(page, "2026-11-13");
+      await page.goto(`/writing/${PROMPT}/day/3`);
+      const gaps = page.getByRole("textbox", { name: /^第 \d 個空格$/ });
+      for (const gap of await gaps.all()) await gap.fill("zzz");
+      await page.getByRole("button", { name: "檢查", exact: true }).click();
+      const result = page.getByTestId("writing-workspace").getByRole("status");
+      await expect(result).toBeInViewport({ ratio: 1 });
+      await expect(
+        page.getByRole("button", { name: "下一句" }),
+      ).toBeInViewport();
     });
 
     test("the chat room fills the screen when it starts (D198)", async ({
