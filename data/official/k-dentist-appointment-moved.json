@@ -1,0 +1,307 @@
+{
+  "slug": "k-dentist-appointment-moved",
+  "series": "exam",
+  "title": "Your Dental Appointment Has Moved",
+  "titleZh": "你的牙醫預約改時間了",
+  "subtitle": "多益風格語音留言：牙醫診所打來說預約要改期，請你回電確認",
+  "format": "monologue",
+  "accent": "au",
+  "meta": {
+    "category": "exam",
+    "scenario": "toeic-voicemail",
+    "level": "beginner",
+    "exam": "toeic",
+    "examTarget": "toeic-550"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Hello, this message is for Mr. Lin.",
+      "zh": "您好，這則留言是給林先生的。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "message",
+            "inSentence": "message",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "訊息；留言",
+            "ipa": "/ˈmesɪdʒ/",
+            "collocations": ["leave a message", "text message"],
+            "examples": [
+              {
+                "en": "Please leave a message after the beep.",
+                "zh": "請在嗶聲後留言。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "This is Amy calling from Bright Smile Dental.",
+      "zh": "我是明亮微笑牙醫診所的艾米。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "This is Amy calling from",
+            "note": "電話留言開頭的固定說法：This is ＋名字＋ calling from ＋公司。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "dental",
+            "inSentence": "Dental",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "牙齒的；牙科的",
+            "ipa": "/ˈdentl/",
+            "collocations": ["dental clinic", "dental check-up"],
+            "examples": [
+              {
+                "en": "I have a dental check-up next week.",
+                "zh": "我下週要做牙齒檢查。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I'm sorry, but Dr. Clarke is sick this Thursday.",
+      "zh": "很抱歉，克拉克醫師這週四生病了。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "sick",
+            "inSentence": "sick",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "生病的",
+            "ipa": "/sɪk/",
+            "collocations": ["call in sick", "feel sick"],
+            "examples": [
+              {
+                "en": "She stayed home because she was sick.",
+                "zh": "她生病了，所以待在家。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "So we need to move your appointment.",
+      "zh": "所以我們需要更改您的預約時間。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "appointment",
+            "inSentence": "appointment",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "預約；約診",
+            "ipa": "/əˈpɔɪntmənt/",
+            "collocations": ["make an appointment", "move an appointment"],
+            "examples": [
+              {
+                "en": "I'd like to make an appointment.",
+                "zh": "我想要預約。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "We can see you on Friday at ten, or next Monday at two thirty.",
+      "zh": "我們可以安排星期五十點，或下週一兩點半。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "two thirty",
+            "note": "two thirty 就是 2:30（兩點半）。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "see",
+            "inSentence": "see you",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "（醫生）看診",
+            "ipa": "/siː/",
+            "collocations": ["see a doctor", "the doctor will see you now"],
+            "examples": [
+              {
+                "en": "The doctor can see you at three.",
+                "zh": "醫生三點可以幫你看診。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Please call us back at five five five, two one eight nine.",
+      "zh": "請回電給我們：555-2189。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "call back",
+            "inSentence": "call us back",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "回電",
+            "ipa": "/kɔːl bæk/",
+            "collocations": ["call me back", "call back later"],
+            "examples": [
+              {
+                "en": "Can you call me back in ten minutes?",
+                "zh": "你可以十分鐘後回電給我嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "call us back",
+            "soundsLike": "caw-lus-BACK",
+            "note": "call 的 l 和 us 連起來，聽起來像 caw-lus。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Our office is open until five today.",
+      "zh": "我們今天營業到五點。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "until",
+            "inSentence": "until",
+            "kind": "word",
+            "pos": "prep.",
+            "zh": "直到",
+            "ipa": "/ənˈtɪl/",
+            "collocations": ["until five", "wait until tomorrow"],
+            "examples": [
+              {
+                "en": "The shop is open until nine.",
+                "zh": "這間店開到九點。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "We're very sorry about the change, and we hope to hear from you soon.",
+      "zh": "很抱歉更動時間，希望很快接到您的回電。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "hear from",
+            "inSentence": "hear from you",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "收到……的消息",
+            "ipa": "/hɪə frɒm/",
+            "collocations": ["hope to hear from you", "haven't heard from him"],
+            "examples": [
+              {
+                "en": "I haven't heard from her in weeks.",
+                "zh": "我好幾個星期沒有她的消息了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Thanks, and have a good day.",
+      "zh": "謝謝，祝您有美好的一天。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "have a good day",
+            "inSentence": "have a good day",
+            "kind": "idiom",
+            "pos": "phr.",
+            "zh": "祝你有美好的一天",
+            "ipa": "/hæv ə ɡʊd deɪ/",
+            "collocations": ["have a nice day"],
+            "examples": [
+              {
+                "en": "Thanks for coming, have a good day!",
+                "zh": "謝謝光臨，祝你有美好的一天！"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

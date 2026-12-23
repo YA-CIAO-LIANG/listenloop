@@ -1,0 +1,863 @@
+{
+  "slug": "k-how-tardigrades-survive",
+  "series": "exam",
+  "title": "How Tardigrades Survive Almost Anything",
+  "titleZh": "水熊蟲為什麼幾乎殺不死",
+  "subtitle": "托福風格生物學講課：一毫米不到的水熊蟲，如何把生命「暫停」撐過乾旱與太空",
+  "format": "monologue",
+  "accent": "us",
+  "meta": {
+    "category": "exam",
+    "scenario": "toefl-lecture-biology",
+    "level": "advanced",
+    "exam": "toefl",
+    "examTarget": "toefl-100"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Today I want to talk about an animal you've probably never seen, even though it may be living in the moss outside this building.",
+      "zh": "今天我想談一種你可能從來沒看過的動物，雖然牠也許就住在這棟大樓外面的青苔裡。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "moss",
+            "inSentence": "moss",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "青苔；苔蘚",
+            "ipa": "/mɔs/",
+            "collocations": ["moss on a rock", "green moss"],
+            "examples": [
+              {
+                "en": "The old wall was covered in moss.",
+                "zh": "那面老牆長滿了青苔。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "even though + 子句",
+            "quote": "even though it may be living",
+            "explanation": "even though 表示「雖然、即使」，後面接完整的子句，語氣比 although 更強，強調事實和前面的說法形成對比。",
+            "examples": [
+              {
+                "en": "I'm still hungry, even though I just ate.",
+                "zh": "雖然我才剛吃過，還是很餓。"
+              }
+            ],
+            "pitfall": "even though 後面不能直接接名詞，要接子句；接名詞要用 despite。"
+          }
+        ],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "you've probably",
+            "soundsLike": "you've PROB-lee",
+            "note": "probably 在口語中常被說成兩個音節 prob-ly，聽寫時別漏掉。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "It's called the tardigrade, and most of them are less than a millimeter long.",
+      "zh": "牠叫做緩步動物（水熊蟲），大部分都不到一毫米長。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "less than a millimeter long",
+            "note": "長度的說法：數字＋單位＋long，例如 two meters long。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "tardigrade",
+            "inSentence": "tardigrade",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "緩步動物；水熊蟲",
+            "ipa": "/ˈtɑrdɪˌɡreɪd/",
+            "collocations": ["a tiny tardigrade"],
+            "examples": [
+              {
+                "en": "A tardigrade can live in a drop of water.",
+                "zh": "一隻水熊蟲可以活在一滴水裡。"
+              }
+            ]
+          },
+          {
+            "term": "millimeter",
+            "inSentence": "millimeter",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "毫米；公釐",
+            "ipa": "/ˈmɪləˌmitər/",
+            "collocations": ["a few millimeters", "millimeter long"],
+            "examples": [
+              {
+                "en": "The crack is only two millimeters wide.",
+                "zh": "那道裂縫只有 2 毫米寬。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Under a microscope, they look a bit like tiny bears with eight stubby legs, which is why people call them water bears.",
+      "zh": "在顯微鏡下，牠們看起來有點像長著八隻短短粗腿的小熊，所以人們叫牠們「水熊」。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "microscope",
+            "inSentence": "microscope",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "顯微鏡",
+            "ipa": "/ˈmaɪkrəˌskoʊp/",
+            "collocations": ["under a microscope", "look through a microscope"],
+            "examples": [
+              {
+                "en": "We looked at the leaf under a microscope.",
+                "zh": "我們在顯微鏡下觀察葉子。"
+              }
+            ]
+          },
+          {
+            "term": "stubby",
+            "inSentence": "stubby",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "短而粗的",
+            "ipa": "/ˈstʌbi/",
+            "collocations": ["stubby fingers", "stubby legs"],
+            "examples": [
+              {
+                "en": "The puppy has stubby little legs.",
+                "zh": "那隻小狗有短短粗粗的腿。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "which is why …",
+            "quote": "which is why people call them",
+            "explanation": "which 指前面整句話的內容，which is why 意思是「這就是為什麼……」，用來帶出結果。",
+            "examples": [
+              {
+                "en": "It rained all day, which is why we stayed home.",
+                "zh": "下了一整天雨，所以我們待在家。"
+              }
+            ],
+            "pitfall": "which is why 前面要有逗號，指的是前面整件事，不是某一個名詞。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Now, what makes tardigrades famous is their ability to survive conditions that would kill almost anything else.",
+      "zh": "那麼，水熊蟲出名的原因，是牠們能在幾乎會殺死其他所有生物的環境中存活。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "survive",
+            "inSentence": "survive",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "存活；撐過",
+            "ipa": "/sərˈvaɪv/",
+            "collocations": ["survive a storm", "survive on little food"],
+            "examples": [
+              {
+                "en": "Few plants can survive in the desert.",
+                "zh": "很少植物能在沙漠裡存活。"
+              }
+            ]
+          },
+          {
+            "term": "condition",
+            "inSentence": "conditions",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "（生存的）環境；條件",
+            "ipa": "/kənˈdɪʃən/",
+            "collocations": ["harsh conditions", "weather conditions"],
+            "examples": [
+              {
+                "en": "The workers faced difficult conditions.",
+                "zh": "工人們面對艱困的環境。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "what 子句當主詞",
+            "quote": "what makes tardigrades famous is",
+            "explanation": "what makes … famous 是名詞子句，整個當句子的主詞，意思是「讓……出名的東西」，後面用單數動詞 is。",
+            "examples": [
+              {
+                "en": "What surprised me was the price.",
+                "zh": "讓我驚訝的是價格。"
+              }
+            ],
+            "pitfall": "what 子句當主詞時，動詞用單數：What I need is…，不是 are。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "When their surroundings dry out, they pull in their legs, lose nearly all the water in their bodies, and curl into a shape scientists call a tun.",
+      "zh": "當周遭環境變乾時，牠們會把腿縮進去，失去體內幾乎所有的水分，然後蜷成科學家稱為「桶狀體」的形狀。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "dry out",
+            "inSentence": "dry out",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "變乾；乾掉",
+            "ipa": "/draɪ aʊt/",
+            "collocations": ["dry out completely", "let something dry out"],
+            "examples": [
+              {
+                "en": "Don't let the soil dry out.",
+                "zh": "別讓土壤乾掉。"
+              }
+            ]
+          },
+          {
+            "term": "curl",
+            "inSentence": "curl into",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "蜷曲；捲起來",
+            "ipa": "/kɝl/",
+            "collocations": ["curl up", "curl into a ball"],
+            "examples": [
+              {
+                "en": "The cat curled into a ball on the sofa.",
+                "zh": "貓在沙發上蜷成一團。"
+              }
+            ]
+          },
+          {
+            "term": "tun",
+            "inSentence": "tun",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "（水熊蟲脫水後的）桶狀休眠體",
+            "ipa": "/tʌn/",
+            "collocations": ["form a tun"],
+            "examples": [
+              {
+                "en": "In the tun state, the animal barely moves.",
+                "zh": "在桶狀休眠狀態下，這種動物幾乎不動。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [
+          {
+            "text": "When their surroundings dry out,",
+            "role": "subordinate",
+            "zh": "當周遭環境變乾時"
+          },
+          {
+            "text": "they pull in their legs,",
+            "role": "main",
+            "zh": "牠們把腿縮進去"
+          },
+          {
+            "text": "lose nearly all the water in their bodies,",
+            "role": "main",
+            "zh": "失去體內幾乎所有的水分"
+          },
+          {
+            "text": "and curl into a shape",
+            "role": "main",
+            "zh": "然後蜷成一種形狀"
+          },
+          {
+            "text": "scientists call a tun.",
+            "role": "modifier",
+            "zh": "科學家稱為桶狀體"
+          }
+        ],
+        "connected": [
+          {
+            "text": "pull in their",
+            "soundsLike": "pull-in-their",
+            "note": "pull 的 l 和 in 連在一起，in their 的 th 很輕。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "In this state, their metabolism slows down so much that it's almost impossible to measure.",
+      "zh": "在這種狀態下，牠們的新陳代謝慢到幾乎無法測量。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "metabolism",
+            "inSentence": "metabolism",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "新陳代謝",
+            "ipa": "/məˈtæbəˌlɪzəm/",
+            "collocations": ["slow metabolism", "boost your metabolism"],
+            "examples": [
+              {
+                "en": "Exercise can speed up your metabolism.",
+                "zh": "運動可以加快新陳代謝。"
+              }
+            ]
+          },
+          {
+            "term": "measure",
+            "inSentence": "measure",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "測量",
+            "ipa": "/ˈmɛʒər/",
+            "collocations": ["measure the size", "hard to measure"],
+            "examples": [
+              {
+                "en": "We measured the room before buying a sofa.",
+                "zh": "買沙發前我們先量了房間。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "so … that …",
+            "quote": "slows down so much that it's almost impossible",
+            "explanation": "so + 副詞／形容詞 + that 子句，表示「太……以至於……」，後面說明結果。",
+            "examples": [
+              {
+                "en": "He spoke so fast that nobody understood him.",
+                "zh": "他講得太快，沒有人聽得懂。"
+              }
+            ],
+            "pitfall": "so 後面接形容詞或副詞；接名詞片語要用 such：such a fast speaker。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Then, when water returns, they can rehydrate and start moving again within a few hours.",
+      "zh": "之後等水回來了，牠們可以重新吸水，在幾個小時內又開始活動。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "rehydrate",
+            "inSentence": "rehydrate",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "重新補充水分",
+            "ipa": "/riˈhaɪˌdreɪt/",
+            "collocations": ["rehydrate quickly", "rehydrate the body"],
+            "examples": [
+              {
+                "en": "Drink water to rehydrate after running.",
+                "zh": "跑步後喝水補充水分。"
+              }
+            ]
+          },
+          {
+            "term": "within",
+            "inSentence": "within a few hours",
+            "kind": "word",
+            "pos": "prep.",
+            "zh": "在……之內",
+            "ipa": "/wɪˈðɪn/",
+            "collocations": ["within a week", "within minutes"],
+            "examples": [
+              {
+                "en": "Please reply within three days.",
+                "zh": "請在三天內回覆。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "So how do they protect their cells while they're dried out?",
+      "zh": "那麼，牠們在乾掉的時候，是怎麼保護自己的細胞的？",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "cell",
+            "inSentence": "cells",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "細胞",
+            "ipa": "/sɛl/",
+            "collocations": ["blood cells", "brain cells"],
+            "examples": [
+              {
+                "en": "Our bodies are made of trillions of cells.",
+                "zh": "我們的身體由數兆個細胞組成。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "while they're",
+            "soundsLike": "while-ther",
+            "note": "they're 弱讀時聽起來接近 ther，和 their 很像，要靠文法判斷。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "One part of the answer is a group of special proteins.",
+      "zh": "答案的一部分，是一群特殊的蛋白質。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "protein",
+            "inSentence": "proteins",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "蛋白質",
+            "ipa": "/ˈproʊˌtin/",
+            "collocations": ["high in protein", "plant protein"],
+            "examples": [
+              {
+                "en": "Eggs are a good source of protein.",
+                "zh": "蛋是很好的蛋白質來源。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "As a tardigrade dries, these proteins form a glass-like material that holds the cell's structures in place.",
+      "zh": "隨著水熊蟲變乾，這些蛋白質會形成一種像玻璃的物質，把細胞的結構固定在原位。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "glass-like",
+            "inSentence": "glass-like",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "像玻璃一樣的",
+            "ipa": "/ˈɡlæsˌlaɪk/",
+            "collocations": ["a glass-like surface"],
+            "examples": [
+              {
+                "en": "The lake had a glass-like surface.",
+                "zh": "湖面平得像玻璃一樣。"
+              }
+            ]
+          },
+          {
+            "term": "in place",
+            "inSentence": "in place",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "在原位；固定住",
+            "ipa": "/ɪn pleɪs/",
+            "collocations": ["hold something in place", "stay in place"],
+            "examples": [
+              {
+                "en": "Use tape to hold the poster in place.",
+                "zh": "用膠帶把海報固定住。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "as = 隨著",
+            "quote": "As a tardigrade dries",
+            "explanation": "as 放句首接子句，可以表示「隨著……（變化）」，說明兩件事同時一起改變。",
+            "examples": [
+              {
+                "en": "As it got darker, the air grew cold.",
+                "zh": "隨著天色變暗，空氣也變冷了。"
+              }
+            ],
+            "pitfall": "這裡的 as 不是「因為」，要看前後是不是兩個一起進行的變化。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Another protein seems to shield their DNA from damage, including damage from radiation.",
+      "zh": "另一種蛋白質似乎能保護牠們的 DNA 不受損傷，包括輻射造成的損傷。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "shield … from",
+            "inSentence": "shield their DNA from",
+            "kind": "phrase",
+            "pos": "v.",
+            "zh": "保護……免於",
+            "ipa": "/ʃild/",
+            "collocations": ["shield your eyes from the sun"],
+            "examples": [
+              {
+                "en": "Sunglasses shield your eyes from bright light.",
+                "zh": "太陽眼鏡保護你的眼睛不受強光傷害。"
+              }
+            ]
+          },
+          {
+            "term": "radiation",
+            "inSentence": "radiation",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "輻射",
+            "ipa": "/ˌreɪdiˈeɪʃən/",
+            "collocations": ["radiation levels", "exposure to radiation"],
+            "examples": [
+              {
+                "en": "The doctor checked the radiation levels.",
+                "zh": "醫生檢查了輻射量。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "In 2007, researchers even sent dried tardigrades into space, and some of them survived.",
+      "zh": "2007 年，研究人員甚至把乾燥的水熊蟲送上太空，其中有一些活了下來。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "In 2007",
+            "note": "年份 2007 讀作 two thousand seven，聽寫時用數字寫即可。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "researcher",
+            "inSentence": "researchers",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "研究人員",
+            "ipa": "/ˈrisɝtʃər/",
+            "collocations": ["a team of researchers"],
+            "examples": [
+              {
+                "en": "Researchers are testing a new vaccine.",
+                "zh": "研究人員正在測試一種新疫苗。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "But I don't want you to leave with the idea that they're indestructible.",
+      "zh": "不過我不希望你們離開時，以為牠們是無法摧毀的。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "indestructible",
+            "inSentence": "indestructible",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "無法摧毀的；打不壞的",
+            "ipa": "/ˌɪndɪˈstrʌktəbəl/",
+            "collocations": ["almost indestructible"],
+            "examples": [
+              {
+                "en": "This phone case is nearly indestructible.",
+                "zh": "這個手機殼幾乎打不壞。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "the idea that + 子句（同位語）",
+            "quote": "the idea that they're indestructible",
+            "explanation": "that 子句說明 the idea 的內容，叫做同位語子句；the idea, the fact, the news 後面常接這種 that 子句。",
+            "examples": [
+              {
+                "en": "I like the idea that anyone can learn.",
+                "zh": "我喜歡「任何人都能學」這個想法。"
+              }
+            ],
+            "pitfall": "同位語的 that 不能換成 which。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "An active, hydrated tardigrade is actually quite fragile, and long exposure to high temperatures will kill it.",
+      "zh": "一隻活動中、含有水分的水熊蟲其實相當脆弱，長時間暴露在高溫下會讓牠死亡。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "fragile",
+            "inSentence": "fragile",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "脆弱的；易碎的",
+            "ipa": "/ˈfrædʒəl/",
+            "collocations": ["fragile glass", "a fragile system"],
+            "examples": [
+              {
+                "en": "Be careful, the box is fragile.",
+                "zh": "小心，這個箱子是易碎品。"
+              }
+            ]
+          },
+          {
+            "term": "exposure",
+            "inSentence": "exposure to",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "暴露（於）",
+            "ipa": "/ɪkˈspoʊʒər/",
+            "collocations": ["exposure to the sun", "long exposure"],
+            "examples": [
+              {
+                "en": "Long exposure to noise can hurt your hearing.",
+                "zh": "長時間暴露在噪音中會傷害聽力。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "actually quite",
+            "soundsLike": "AK-chuh-lee-kwite",
+            "note": "actually 常唸成三個音節，quite 的 t 幾乎不發聲。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Their real talent isn't being tough all the time; it's knowing how to pause life until conditions improve.",
+      "zh": "牠們真正的本事不是一直都很強悍，而是懂得把生命暫停，等到環境變好。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "talent",
+            "inSentence": "talent",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "天分；本事",
+            "ipa": "/ˈtælənt/",
+            "collocations": ["a natural talent", "a talent for music"],
+            "examples": [
+              {
+                "en": "She has a real talent for drawing.",
+                "zh": "她很有畫畫的天分。"
+              }
+            ]
+          },
+          {
+            "term": "pause",
+            "inSentence": "pause",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "暫停",
+            "ipa": "/pɔz/",
+            "collocations": ["pause the video", "pause for a moment"],
+            "examples": [
+              {
+                "en": "Can you pause the movie for a second?",
+                "zh": "你可以把電影暫停一下嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "動名詞當補語",
+            "quote": "isn't being tough",
+            "explanation": "being tough 和 knowing how to … 是動名詞，放在 be 動詞後面當補語，說明「本事是什麼」。",
+            "examples": [
+              {
+                "en": "My hobby is collecting stamps.",
+                "zh": "我的嗜好是集郵。"
+              }
+            ],
+            "pitfall": "isn't being 不是進行式，而是 is not ＋ 動名詞 being。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "For next week, read the article on the course website and think about how this research might help us store vaccines without refrigeration.",
+      "zh": "下週之前，請讀課程網站上的那篇文章，並思考這項研究可能怎樣幫助我們在不冷藏的情況下保存疫苗。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [
+          {
+            "text": "For next week",
+            "note": "托福講課最後常交代作業，題目會問「教授要學生做什麼」。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "vaccine",
+            "inSentence": "vaccines",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "疫苗",
+            "ipa": "/vækˈsin/",
+            "collocations": ["get a vaccine", "flu vaccine"],
+            "examples": [
+              {
+                "en": "The vaccine must be kept cold.",
+                "zh": "這種疫苗必須冷藏。"
+              }
+            ]
+          },
+          {
+            "term": "refrigeration",
+            "inSentence": "refrigeration",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "冷藏",
+            "ipa": "/rɪˌfrɪdʒəˈreɪʃən/",
+            "collocations": ["without refrigeration", "needs refrigeration"],
+            "examples": [
+              {
+                "en": "Milk needs refrigeration after opening.",
+                "zh": "牛奶開封後需要冷藏。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [
+          {
+            "text": "For next week,",
+            "role": "modifier",
+            "zh": "下週之前"
+          },
+          {
+            "text": "read the article on the course website",
+            "role": "main",
+            "zh": "讀課程網站上的那篇文章"
+          },
+          {
+            "text": "and think about",
+            "role": "main",
+            "zh": "並思考"
+          },
+          {
+            "text": "how this research might help us store vaccines",
+            "role": "subordinate",
+            "zh": "這項研究可能怎樣幫助我們保存疫苗"
+          },
+          {
+            "text": "without refrigeration.",
+            "role": "modifier",
+            "zh": "不需冷藏"
+          }
+        ],
+        "connected": []
+      }
+    }
+  ]
+}

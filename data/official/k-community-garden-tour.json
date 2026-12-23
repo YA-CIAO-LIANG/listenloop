@@ -1,0 +1,507 @@
+{
+  "slug": "k-community-garden-tour",
+  "series": "exam",
+  "title": "A Tour of the Riverside Community Garden",
+  "titleZh": "河畔社區花園導覽",
+  "subtitle": "雅思風格 Part 2 獨白：志工介紹社區花園的配置、開放時間與報名方式",
+  "format": "monologue",
+  "accent": "gb",
+  "meta": {
+    "category": "exam",
+    "scenario": "ielts-part2",
+    "level": "intermediate",
+    "exam": "ielts",
+    "examTarget": "ielts-6.5"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Good morning, everyone, and welcome to the Riverside Community Garden.",
+      "zh": "大家早安，歡迎來到河畔社區花園。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "community garden",
+            "inSentence": "Community Garden",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "社區花園（居民一起種植的園地）",
+            "ipa": "/kəˈmjuːnəti ˈɡɑːdn/",
+            "collocations": ["join a community garden"],
+            "examples": [
+              {
+                "en": "Our community garden grows vegetables for local families.",
+                "zh": "我們的社區花園為當地家庭種菜。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "My name's Helen, and I've been a volunteer here for about six years.",
+      "zh": "我叫海倫，在這裡當志工大約六年了。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "volunteer",
+            "inSentence": "volunteer",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "志工",
+            "ipa": "/ˌvɒlənˈtɪə/",
+            "collocations": [
+              "a volunteer at the library",
+              "work as a volunteer"
+            ],
+            "examples": [
+              {
+                "en": "We need more volunteers this weekend.",
+                "zh": "這個週末我們需要更多志工。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "現在完成式 + for",
+            "quote": "I've been a volunteer here for about six years",
+            "explanation": "have been … for + 一段時間，表示從過去持續到現在的狀態。",
+            "examples": [
+              {
+                "en": "I've lived here for ten years.",
+                "zh": "我在這裡住了十年。"
+              }
+            ],
+            "pitfall": "不要說 I am a volunteer for six years，持續到現在要用完成式。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Before we start walking, let me give you a quick idea of how the garden is laid out.",
+      "zh": "開始走之前，我先簡單說明花園的配置。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "how the garden is laid out",
+            "note": "雅思地圖題的提示句：後面會依序說明各區位置，要準備對照地圖。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "lay out",
+            "inSentence": "laid out",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "規劃；布置（配置方式）",
+            "ipa": "/leɪ aʊt/",
+            "collocations": ["well laid out", "lay out a plan"],
+            "examples": [
+              {
+                "en": "The town is laid out in a grid.",
+                "zh": "這個小鎮規劃成棋盤狀。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Right in front of us is the herb section, where you'll find mint, basil and rosemary.",
+      "zh": "我們正前方是香草區，可以看到薄荷、羅勒和迷迭香。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "herb",
+            "inSentence": "herb",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "香草；藥草",
+            "ipa": "/hɜːb/",
+            "collocations": ["fresh herbs", "herb garden"],
+            "examples": [
+              {
+                "en": "Add some fresh herbs to the soup.",
+                "zh": "在湯裡加點新鮮香草。"
+              }
+            ]
+          },
+          {
+            "term": "section",
+            "inSentence": "section",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "區；部分",
+            "ipa": "/ˈsekʃn/",
+            "collocations": ["the children's section"],
+            "examples": [
+              {
+                "en": "The books are in the history section.",
+                "zh": "那些書在歷史區。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "倒裝句：地方副詞放句首",
+            "quote": "Right in front of us is the herb section",
+            "explanation": "介紹位置時，常把地方副詞放句首，主詞和動詞倒裝：Right in front of us is …。",
+            "examples": [
+              {
+                "en": "Next to the gate is a small shop.",
+                "zh": "大門旁邊是一間小商店。"
+              }
+            ],
+            "pitfall": "倒裝時動詞要和後面的真正主詞一致：is the herb section。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "To the left of the herbs, there are thirty small plots that local families can rent for a year.",
+      "zh": "香草區的左邊有三十塊小菜圃，當地家庭可以租一年。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "thirty",
+            "note": "thirty 和 thirteen 要分清楚：thirty 重音在前，thirteen 重音在後。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "plot",
+            "inSentence": "plots",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "一小塊地",
+            "ipa": "/plɒt/",
+            "collocations": ["a plot of land", "vegetable plot"],
+            "examples": [
+              {
+                "en": "They grow beans on their small plot.",
+                "zh": "他們在自己的小塊地上種豆子。"
+              }
+            ]
+          },
+          {
+            "term": "rent",
+            "inSentence": "rent",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "租用",
+            "ipa": "/rent/",
+            "collocations": ["rent a flat", "rent a car"],
+            "examples": [
+              {
+                "en": "You can rent a bike by the hour.",
+                "zh": "你可以按小時租腳踏車。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The rent is forty pounds, and that includes water and the use of all our tools.",
+      "zh": "租金是四十英鎊，包含用水和所有工具的使用。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "forty pounds",
+            "note": "雅思填空常考數字和單位：forty（40）不是 fourteen（14）。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "include",
+            "inSentence": "includes",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "包含",
+            "ipa": "/ɪnˈkluːd/",
+            "collocations": ["include tax", "breakfast included"],
+            "examples": [
+              {
+                "en": "The price includes delivery.",
+                "zh": "價格包含運費。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Behind the plots is the greenhouse, which is kept warm all year round.",
+      "zh": "菜圃後面是溫室，一年四季都保持溫暖。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "greenhouse",
+            "inSentence": "greenhouse",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "溫室",
+            "ipa": "/ˈɡriːnhaʊs/",
+            "collocations": ["greenhouse gases", "in the greenhouse"],
+            "examples": [
+              {
+                "en": "Tomatoes grow well in a greenhouse.",
+                "zh": "番茄在溫室裡長得很好。"
+              }
+            ]
+          },
+          {
+            "term": "all year round",
+            "inSentence": "all year round",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "一年到頭",
+            "ipa": "/ɔːl jɪə raʊnd/",
+            "collocations": ["open all year round"],
+            "examples": [
+              {
+                "en": "The pool is open all year round.",
+                "zh": "這座游泳池全年開放。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "We use it to grow seedlings in early spring, before it's warm enough to plant them outside.",
+      "zh": "我們在早春用它來育苗，因為那時候還不夠暖，不能種到外面。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "seedling",
+            "inSentence": "seedlings",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "幼苗",
+            "ipa": "/ˈsiːdlɪŋ/",
+            "collocations": ["grow seedlings", "tomato seedlings"],
+            "examples": [
+              {
+                "en": "Water the seedlings every morning.",
+                "zh": "每天早上幫幼苗澆水。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "形容詞 + enough + to V",
+            "quote": "warm enough to plant them outside",
+            "explanation": "enough 放在形容詞後面，表示「夠……可以去做……」。",
+            "examples": [
+              {
+                "en": "He's old enough to drive.",
+                "zh": "他已經到了可以開車的年紀。"
+              }
+            ],
+            "pitfall": "enough 要放在形容詞後面：warm enough，不是 enough warm。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The garden is open from eight in the morning until sunset, every day except Monday.",
+      "zh": "花園每天早上八點開放到日落，星期一除外。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "except Monday",
+            "note": "開放時間題要注意 except 後面的例外日。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "sunset",
+            "inSentence": "sunset",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "日落",
+            "ipa": "/ˈsʌnset/",
+            "collocations": ["at sunset", "watch the sunset"],
+            "examples": [
+              {
+                "en": "We walked on the beach at sunset.",
+                "zh": "我們在日落時分沿著海灘散步。"
+              }
+            ]
+          },
+          {
+            "term": "except",
+            "inSentence": "except",
+            "kind": "word",
+            "pos": "prep.",
+            "zh": "除了……之外",
+            "ipa": "/ɪkˈsept/",
+            "collocations": ["every day except Sunday"],
+            "examples": [
+              {
+                "en": "Everyone came except Tom.",
+                "zh": "除了湯姆，大家都來了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "If you'd like to rent a plot, please fill in a form at the shed and leave it in the blue box.",
+      "zh": "如果想租一塊菜圃，請在工具小屋填表，然後放進藍色的箱子裡。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "fill in",
+            "inSentence": "fill in a form",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "填寫（表格）",
+            "ipa": "/fɪl ɪn/",
+            "collocations": ["fill in a form", "fill in the blanks"],
+            "examples": [
+              {
+                "en": "Please fill in this form first.",
+                "zh": "請先填寫這張表格。"
+              }
+            ]
+          },
+          {
+            "term": "shed",
+            "inSentence": "shed",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "小屋；棚子（放工具用）",
+            "ipa": "/ʃed/",
+            "collocations": ["garden shed", "tool shed"],
+            "examples": [
+              {
+                "en": "The tools are kept in the shed.",
+                "zh": "工具放在小屋裡。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "fill in a",
+            "soundsLike": "fi-li-na",
+            "note": "fill in a 三個字連在一起，聽起來像 fi-li-na。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "The waiting list is quite long, so we'll contact you by email when a plot becomes free.",
+      "zh": "候補名單相當長，所以有空出來的菜圃時，我們會用電子郵件聯絡你。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "waiting list",
+            "inSentence": "waiting list",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "候補名單",
+            "ipa": "/ˈweɪtɪŋ lɪst/",
+            "collocations": ["on the waiting list", "join a waiting list"],
+            "examples": [
+              {
+                "en": "I'm on the waiting list for a flat.",
+                "zh": "我在等公寓的候補名單上。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "when 子句用現在式表未來",
+            "quote": "when a plot becomes free",
+            "explanation": "表示時間的 when 子句，即使說的是未來，也用現在式；主要子句才用 will。",
+            "examples": [
+              {
+                "en": "I'll call you when I get home.",
+                "zh": "我到家時會打電話給你。"
+              }
+            ],
+            "pitfall": "不要說 when a plot will become free。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

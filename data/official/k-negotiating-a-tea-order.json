@@ -1,0 +1,471 @@
+{
+  "slug": "k-negotiating-a-tea-order",
+  "series": "category",
+  "title": "Negotiating a Bulk Order of Tea",
+  "titleZh": "大量訂購茶葉的議價",
+  "subtitle": "台灣茶商和印度通路商談大量訂單：價格、交期、付款條件怎麼各退一步",
+  "format": "dialogue",
+  "accent": "in",
+  "meta": {
+    "category": "business",
+    "scenario": "negotiation",
+    "level": "advanced",
+    "exam": null,
+    "examTarget": null
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Thanks for sending the samples. Our customers in Mumbai really liked the oolong.",
+      "zh": "謝謝你寄來的樣品。我們在孟買的客戶很喜歡那款烏龍茶。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "sample",
+            "inSentence": "samples",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "樣品",
+            "ipa": "/ˈsɑːmpl/",
+            "collocations": ["free samples", "send a sample"],
+            "examples": [
+              {
+                "en": "Can you send us a few samples first?",
+                "zh": "可以先寄幾個樣品給我們嗎？"
+              }
+            ]
+          },
+          {
+            "term": "oolong",
+            "inSentence": "oolong",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "烏龍茶",
+            "ipa": "/ˈuːlɒŋ/",
+            "collocations": ["oolong tea"],
+            "examples": [
+              {
+                "en": "Taiwan is famous for its oolong.",
+                "zh": "台灣以烏龍茶聞名。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "That's great to hear. How large an order are you thinking of?",
+      "zh": "很高興聽到。你們考慮下多大的訂單？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "order",
+            "inSentence": "order",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "訂單",
+            "ipa": "/ˈɔːdə/",
+            "collocations": ["place an order", "a large order"],
+            "examples": [
+              {
+                "en": "We placed an order for two hundred chairs.",
+                "zh": "我們下了兩百張椅子的訂單。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "How + 形容詞 + a + 名詞",
+            "quote": "How large an order",
+            "explanation": "How large an order …? 是「多大的一筆訂單」，形容詞放在 a 前面，是正式的問法。",
+            "examples": [
+              {
+                "en": "How big a room do you need?",
+                "zh": "你需要多大的房間？"
+              }
+            ],
+            "pitfall": "不要說 How large order，a 不能省略，也要放在形容詞後面。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "About five hundred kilos to start, but only if the price works for us.",
+      "zh": "一開始大約五百公斤，但前提是價格對我們來說可行。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "five hundred kilos",
+            "note": "談判中先說出數量，再提出條件 only if…。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "only if",
+            "inSentence": "only if",
+            "kind": "phrase",
+            "pos": "conj.",
+            "zh": "只有在……的情況下",
+            "ipa": "/ˈəʊnli ɪf/",
+            "collocations": ["only if you agree"],
+            "examples": [
+              {
+                "en": "You can go only if you finish your homework.",
+                "zh": "你只有寫完作業才能去。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Your list price is twenty-two dollars a kilo. We were hoping for something closer to eighteen.",
+      "zh": "你們的定價是每公斤二十二美元。我們原本希望接近十八美元。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "list price",
+            "inSentence": "list price",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "定價；牌價",
+            "ipa": "/lɪst praɪs/",
+            "collocations": ["below list price"],
+            "examples": [
+              {
+                "en": "We never pay the full list price.",
+                "zh": "我們從來不付全額定價。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "were hoping for（委婉要求）",
+            "quote": "We were hoping for",
+            "explanation": "用過去進行式 were hoping 提出要求，比 We want 更委婉、留給對方討論的空間。",
+            "examples": [
+              {
+                "en": "I was hoping you could help me.",
+                "zh": "我原本希望你能幫我。"
+              }
+            ],
+            "pitfall": "這裡的過去式不是說過去的事，而是表示客氣。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Eighteen is below our cost, I'm afraid. With a five-hundred-kilo order, the best we can do is twenty.",
+      "zh": "恐怕十八美元低於我們的成本。五百公斤的訂單，我們最多只能給到二十美元。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "five-hundred-kilo order",
+            "note": "數字＋單位當形容詞時用連字號，單位用單數：a five-hundred-kilo order。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "I'm afraid",
+            "inSentence": "I'm afraid",
+            "kind": "idiom",
+            "pos": "phr.",
+            "zh": "恐怕（委婉表達壞消息）",
+            "ipa": "/aɪm əˈfreɪd/",
+            "collocations": ["I'm afraid not"],
+            "examples": [
+              {
+                "en": "I'm afraid the manager is out today.",
+                "zh": "恐怕經理今天不在。"
+              }
+            ]
+          },
+          {
+            "term": "the best we can do",
+            "inSentence": "the best we can do",
+            "kind": "idiom",
+            "pos": "phr.",
+            "zh": "我們能給的最好條件",
+            "ipa": "/ðə best wi kən duː/",
+            "collocations": ["that's the best I can do"],
+            "examples": [
+              {
+                "en": "Ten percent off is the best we can do.",
+                "zh": "九折是我們能給的最好條件。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "What if we committed to a second order in the spring? Would that change anything?",
+      "zh": "如果我們承諾春天再下第二筆訂單呢？這樣會有不同嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "commit to",
+            "inSentence": "committed to",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "承諾；保證會做",
+            "ipa": "/kəˈmɪt tuː/",
+            "collocations": ["commit to a plan", "commit to a deal"],
+            "examples": [
+              {
+                "en": "They committed to buying more next year.",
+                "zh": "他們承諾明年會再多買。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "What if + 過去式（假設提議）",
+            "quote": "What if we committed to",
+            "explanation": "What if + 過去式，用來提出一個假設性的方案，語氣比 What if we commit 更試探。",
+            "examples": [
+              {
+                "en": "What if we met halfway?",
+                "zh": "我們各退一步如何？"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "It might. If you can confirm both orders now, we could go down to nineteen fifty.",
+      "zh": "有可能。如果你們現在能確認兩筆訂單，我們可以降到十九塊五。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "nineteen fifty",
+            "note": "價錢的口語說法：nineteen fifty = 19.50。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "confirm",
+            "inSentence": "confirm",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "確認",
+            "ipa": "/kənˈfɜːm/",
+            "collocations": ["confirm an order", "confirm the date"],
+            "examples": [
+              {
+                "en": "Please confirm your booking by email.",
+                "zh": "請用電子郵件確認您的預訂。"
+              }
+            ]
+          },
+          {
+            "term": "go down to",
+            "inSentence": "go down to",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "降到",
+            "ipa": "/ɡəʊ daʊn tuː/",
+            "collocations": ["go down to ten dollars"],
+            "examples": [
+              {
+                "en": "The price went down to five hundred.",
+                "zh": "價格降到了五百。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Nineteen fifty works, as long as we can pay sixty days after delivery instead of thirty.",
+      "zh": "十九塊五可以，只要我們能在交貨後六十天付款，而不是三十天。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "as long as",
+            "inSentence": "as long as",
+            "kind": "phrase",
+            "pos": "conj.",
+            "zh": "只要",
+            "ipa": "/əz lɒŋ əz/",
+            "collocations": ["as long as you like"],
+            "examples": [
+              {
+                "en": "You can stay as long as you're quiet.",
+                "zh": "只要你保持安靜，就可以留下來。"
+              }
+            ]
+          },
+          {
+            "term": "delivery",
+            "inSentence": "delivery",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "交貨；送達",
+            "ipa": "/dɪˈlɪvəri/",
+            "collocations": ["free delivery", "on delivery"],
+            "examples": [
+              {
+                "en": "Payment is due on delivery.",
+                "zh": "貨到付款。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [
+          {
+            "text": "Nineteen fifty works,",
+            "role": "main",
+            "zh": "十九塊五可以"
+          },
+          {
+            "text": "as long as we can pay sixty days after delivery",
+            "role": "subordinate",
+            "zh": "只要我們能在交貨後六十天付款"
+          },
+          {
+            "text": "instead of thirty.",
+            "role": "modifier",
+            "zh": "而不是三十天"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "Let's meet in the middle at forty-five days, and I'll send you a draft contract this afternoon.",
+      "zh": "我們折衷改成四十五天吧，我今天下午會把合約草稿寄給你。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "meet in the middle",
+            "inSentence": "meet in the middle",
+            "kind": "idiom",
+            "pos": "phr.",
+            "zh": "折衷；各退一步",
+            "ipa": "/miːt ɪn ðə ˈmɪdl/",
+            "collocations": ["meet someone in the middle"],
+            "examples": [
+              {
+                "en": "He wanted ten, I wanted six, so we met in the middle at eight.",
+                "zh": "他要十個，我要六個，我們折衷成八個。"
+              }
+            ]
+          },
+          {
+            "term": "draft",
+            "inSentence": "draft contract",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "草稿；草案",
+            "ipa": "/drɑːft/",
+            "collocations": ["first draft", "draft contract"],
+            "examples": [
+              {
+                "en": "I'll email you the first draft tonight.",
+                "zh": "我今晚把初稿寄給你。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Deal. It's a pleasure doing business with you.",
+      "zh": "成交。很高興和你們合作。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "It's a pleasure doing business with you",
+            "note": "談成生意後常用的客套話。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "deal",
+            "inSentence": "Deal",
+            "kind": "word",
+            "pos": "interj.",
+            "zh": "成交；一言為定",
+            "ipa": "/diːl/",
+            "collocations": ["it's a deal"],
+            "examples": [
+              {
+                "en": "Ten dollars? Deal!",
+                "zh": "十塊？成交！"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

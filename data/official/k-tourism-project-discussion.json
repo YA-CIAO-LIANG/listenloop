@@ -1,0 +1,448 @@
+{
+  "slug": "k-tourism-project-discussion",
+  "series": "exam",
+  "title": "Does Tourism Help Small Towns?",
+  "titleZh": "觀光對小鎮是好事嗎？",
+  "subtitle": "雅思風格 Part 3 討論：兩位學生和指導老師討論報告，觀光帶來收入還是推高房租？",
+  "format": "dialogue",
+  "accent": "au",
+  "meta": {
+    "category": "exam",
+    "scenario": "ielts-part3",
+    "level": "advanced",
+    "exam": "ielts",
+    "examTarget": "ielts-7.5"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "So, Jack, you're arguing that tourism has been good for small coastal towns. What's your main evidence?",
+      "zh": "那麼，傑克，你的論點是觀光對海邊小鎮是好事。你主要的證據是什麼？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "argue",
+            "inSentence": "arguing",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "主張；論證",
+            "ipa": "/ˈɑːɡjuː/",
+            "collocations": ["argue that", "argue for"],
+            "examples": [
+              {
+                "en": "She argues that homework should be shorter.",
+                "zh": "她主張作業應該少一點。"
+              }
+            ]
+          },
+          {
+            "term": "evidence",
+            "inSentence": "evidence",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "證據",
+            "ipa": "/ˈevɪdəns/",
+            "collocations": ["strong evidence", "evidence of"],
+            "examples": [
+              {
+                "en": "There's no evidence that it works.",
+                "zh": "沒有證據顯示它有效。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Mainly the jobs. In the town we studied, the number of cafes and tour companies nearly doubled in ten years.",
+      "zh": "主要是工作機會。在我們研究的那個小鎮，咖啡店和旅遊公司的數量十年內幾乎翻倍。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "nearly doubled in ten years",
+            "note": "雅思常考「趨勢＋數字」：nearly 表示「接近但還沒到」。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "double",
+            "inSentence": "doubled",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "加倍；翻倍",
+            "ipa": "/ˈdʌbl/",
+            "collocations": ["double in size", "prices doubled"],
+            "examples": [
+              {
+                "en": "The price of rice has doubled.",
+                "zh": "米價翻倍了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "That's true, but I'd question whether those jobs are good ones. Most of them are seasonal and quite low-paid.",
+      "zh": "沒錯，但我會質疑那些是不是好工作。大部分都是季節性的，薪水也相當低。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "seasonal",
+            "inSentence": "seasonal",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "季節性的",
+            "ipa": "/ˈsiːzənl/",
+            "collocations": ["seasonal work", "seasonal fruit"],
+            "examples": [
+              {
+                "en": "Many farm jobs are seasonal.",
+                "zh": "很多農場工作都是季節性的。"
+              }
+            ]
+          },
+          {
+            "term": "low-paid",
+            "inSentence": "low-paid",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "低薪的",
+            "ipa": "/ˌləʊ ˈpeɪd/",
+            "collocations": ["low-paid workers", "a low-paid job"],
+            "examples": [
+              {
+                "en": "He left his low-paid job for a better one.",
+                "zh": "他離開低薪工作，去找更好的。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "I'd question whether …",
+            "quote": "I'd question whether those jobs are good ones",
+            "explanation": "I'd (= I would) question whether … 是客氣地表示懷疑的說法，比直接說 I disagree 委婉。",
+            "examples": [
+              {
+                "en": "I'd question whether that's really true.",
+                "zh": "我會懷疑那是不是真的。"
+              }
+            ],
+            "pitfall": "whether 後面接直述句語序：whether those jobs are，不是 whether are those jobs。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Fair point. We did find that many workers leave once summer is over.",
+      "zh": "說得對。我們確實發現，很多員工夏天一結束就離開了。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "fair point",
+            "inSentence": "Fair point",
+            "kind": "idiom",
+            "pos": "phr.",
+            "zh": "說得有道理",
+            "ipa": "/feə pɔɪnt/",
+            "collocations": ["that's a fair point"],
+            "examples": [
+              {
+                "en": "Fair point, I hadn't thought of that.",
+                "zh": "有道理，我沒想到這一點。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "did + 原形動詞（強調）",
+            "quote": "We did find",
+            "explanation": "在肯定句裡加 do / does / did，可以加強語氣，表示「確實」，常用在承認對方說法的一部分。",
+            "examples": [
+              {
+                "en": "I did call you, but you didn't answer.",
+                "zh": "我真的有打給你，但你沒接。"
+              }
+            ],
+            "pitfall": "did 後面的動詞要用原形：did find，不是 did found。"
+          }
+        ],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "once summer is over",
+            "soundsLike": "wun-SUM-er-iz-OH-ver",
+            "note": "is 弱讀成 z，和 summer 連在一起。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "And there's another issue we should mention: housing.",
+      "zh": "還有另一個我們應該提到的問題：住房。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "housing",
+            "inSentence": "housing",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "住房；房屋供給",
+            "ipa": "/ˈhaʊzɪŋ/",
+            "collocations": ["affordable housing", "housing prices"],
+            "examples": [
+              {
+                "en": "Housing is expensive in big cities.",
+                "zh": "大城市的住房很貴。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "A lot of homes have been turned into holiday rentals, so rents for local people have gone up sharply.",
+      "zh": "很多房子被改成度假出租屋，所以當地人的房租大幅上漲。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "holiday rental",
+            "inSentence": "holiday rentals",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "度假出租屋",
+            "ipa": "/ˈhɒlədeɪ ˈrentl/",
+            "collocations": ["book a holiday rental"],
+            "examples": [
+              {
+                "en": "We stayed in a holiday rental by the beach.",
+                "zh": "我們住在海邊的度假出租屋。"
+              }
+            ]
+          },
+          {
+            "term": "sharply",
+            "inSentence": "sharply",
+            "kind": "word",
+            "pos": "adv.",
+            "zh": "急劇地；大幅地",
+            "ipa": "/ˈʃɑːpli/",
+            "collocations": ["rise sharply", "fall sharply"],
+            "examples": [
+              {
+                "en": "Sales fell sharply last month.",
+                "zh": "上個月銷量大幅下滑。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "現在完成被動式",
+            "quote": "have been turned into",
+            "explanation": "have been + 過去分詞，表示到現在為止「已經被……」，強調結果還在。",
+            "examples": [
+              {
+                "en": "The old factory has been turned into a museum.",
+                "zh": "那間舊工廠已經被改成博物館。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Exactly. So rather than saying tourism is simply good or bad, your report could look at who actually benefits.",
+      "zh": "沒錯。所以與其說觀光單純是好是壞，你們的報告可以看看實際上是誰受益。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "rather than",
+            "inSentence": "rather than",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "與其……；而不是……",
+            "ipa": "/ˈrɑːðə ðæn/",
+            "collocations": ["rather than wait", "tea rather than coffee"],
+            "examples": [
+              {
+                "en": "Let's walk rather than take the bus.",
+                "zh": "我們走路吧，不要搭公車。"
+              }
+            ]
+          },
+          {
+            "term": "benefit",
+            "inSentence": "benefits",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "受益；得到好處",
+            "ipa": "/ˈbenɪfɪt/",
+            "collocations": ["benefit from", "who benefits"],
+            "examples": [
+              {
+                "en": "Everyone benefits from clean air.",
+                "zh": "每個人都受益於乾淨的空氣。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [
+          {
+            "text": "Exactly.",
+            "role": "connector",
+            "zh": "沒錯"
+          },
+          {
+            "text": "So rather than saying tourism is simply good or bad,",
+            "role": "subordinate",
+            "zh": "所以與其說觀光單純是好是壞"
+          },
+          {
+            "text": "your report could look at",
+            "role": "main",
+            "zh": "你們的報告可以看看"
+          },
+          {
+            "text": "who actually benefits.",
+            "role": "subordinate",
+            "zh": "實際上是誰受益"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "That makes sense. We could compare business owners, workers and long-term residents.",
+      "zh": "有道理。我們可以比較商家老闆、員工和長期居民。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "resident",
+            "inSentence": "residents",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "居民",
+            "ipa": "/ˈrezɪdənt/",
+            "collocations": ["local residents", "long-term residents"],
+            "examples": [
+              {
+                "en": "Residents complained about the noise.",
+                "zh": "居民抱怨噪音。"
+              }
+            ]
+          },
+          {
+            "term": "long-term",
+            "inSentence": "long-term",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "長期的",
+            "ipa": "/ˌlɒŋ ˈtɜːm/",
+            "collocations": ["long-term plan", "long-term effects"],
+            "examples": [
+              {
+                "en": "Exercise has long-term benefits.",
+                "zh": "運動有長期的好處。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "That makes sense",
+            "soundsLike": "tha-make-SENSE",
+            "note": "That 的 t 不送氣，makes 的 s 和 sense 合成一個 s。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Good. And try to include at least one interview with someone from the local council.",
+      "zh": "很好。也盡量至少訪問一位地方議會的人。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "at least one interview",
+            "note": "Part 3 的指示題常考老師最後提出的具體要求。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "council",
+            "inSentence": "council",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "（地方）議會；委員會",
+            "ipa": "/ˈkaʊnsl/",
+            "collocations": ["city council", "local council"],
+            "examples": [
+              {
+                "en": "The council voted to build a new park.",
+                "zh": "議會投票通過興建新公園。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

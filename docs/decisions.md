@@ -4396,3 +4396,27 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
   - 二手書交換：第 2 句「今年」和第 9 句「去年也辦」矛盾 → "So once again this year"。
 - **同步時連分類一起更新**：D215 把 3 份學測風格聽力在檔案裡改成高中英聽（`hs-listening`），但 `SYNC=1` 只更新內容，正式站那 3 份仍是 `gsat`，在「考試英文 → 高中英聽」篩選裡找不到。`scripts/official-written.record.ts` 的同步現在也更新 `category`、`scenario`、`level`、`exam`、`exam_target`（以檔案為準）。同步前用唯讀比對確認其他 60 份的分類和檔案一致，只有這 3 份不同。
 - **要改時**：同步邏輯在 `scripts/official-written.record.ts` 的 `SYNC` 區塊。
+
+## D243 補 24 份官方聽力教材：考試子分類與份數最少的類別、短篇 30 秒起（2026-12-21，代理人 E）
+
+- **內容**：照 D213 的做法由 Claude 直接撰寫 `data/official/k-*.json`（英文、中文、逐句講解），不呼叫語言模型；只有語音用 Azure Speech F0（免費額度）。
+- **考試（14 份）**：托福、雅思、多益、全民英檢各 +2；高中英聽 +4（「學測英聽」就是大考中心的高中英語聽力測驗，學測本身沒有聽力，所以學測風格的 2 份也放在 `hs-listening`，見 D215）；國中會考 `cap` +2（現有的 exam 值已支援，不需要改設定或 migration）。題型照 `lib/categories.ts` 的考試題型（例如托福講課、雅思 Part 2／3、多益 Part 2 應答與語音留言、會考基本問答）。全部原創，只模仿題型，沒有使用任何官方題目。
+- **類別（10 份）**：已發布份數只有 4 份的類別各補 1 份（商務、科普、演講與故事、留學生活、校園、學術寫作、日常美式、新聞、旅遊、家庭與人際）。科技、美食、理財、職涯由審過的草稿補上（見 D244）。新聞那份改寫自美國疾管署（CDC）〈About Sleep〉，屬於美國聯邦政府著作；其他都是原創。
+- **程度與口音**：初級 6、中級 10、高級 8（高級原本最少）；美 11、英 5、澳 4、印 4。
+- **短篇**：`lib/official-written.ts` 的 `WRITTEN_WORDS` 下限從 120 字降到 70 字（約 30 秒），讓初級與考試短題（多益 Part 2、會考基本問答、語音留言）有 75～120 字的短篇；上限 320 字不變。這次 11 份是短篇。
+- **語音**：24 份英文共約 1.5 萬字元，在代理人 E 這次的 F0 上限（12 萬字元）內。
+- **正式資料庫還沒套用 `20261205000000_exam_tracks.sql`**（2026-12-23 用 `supabase migration list` 查到；D215 的 migration 只在程式碼裡）：`practices.exam` 的檢查仍不允許 `hs-listening`、`cap`，所以高中英聽 4 份、會考 2 份存不進去，留到套用後再跑 `npm run official:written`；D242 要把 3 份學測風格改成 `hs-listening` 的同步也因此沒有生效。這個 migration 只放寬檢查，需要 Joe 執行 `npm run db:push`。
+- **要改時**：內容改 `data/official/k-*.json`，已發布的用 `SYNC=1 npm run official:written` 同步（見 D213、D242）；長度規則在 `lib/official-written.ts`；來源記在 `docs/content-sources.md`。
+
+## D244 審過 18 份未發布的官方草稿：校對後發布 8 份，10 份留在草稿（2026-12-23，代理人 E）
+
+- **背景**：2026-11-08 的批次（D99）用 AI 寫了 18 份文字草稿，每句都有語音，一直等審核。這次逐份讀英文與中文、跑發布前檢查（`lib/official-check.ts`）。
+- **發布 8 份**（只改中文與講解，英文和語音不動，所以不花語音額度）：Summer Internship Interview、Weekend Train Trip、Ordering with a Peanut Allergy、Questions About the Lease、First-Year Advice from a Mentor、How to Make Taiwanese Scallion Pancakes at Home、After a Fake Login Email、Small Surprises in My First Month。
+  - 修正：人名寫法統一（亞歷克斯・陳）、全形 ￡ 改半形 £、pad noodles 是泰式炒河粉不是炒米粉、glaze 是醬汁不是「釉料」、桿麵棍→擀麵棍、拌麵盆→調理盆、臺式→台式、幾句不通順的翻譯。
+  - 講解超過 1,100 字的句子（`longNotes`）依序刪掉第二個例句、多餘的搭配詞、最後一個連音或單字，直到符合上限。
+- **留在草稿 10 份**：
+  - 說話者分配錯誤或內容前後矛盾：Sorry, I Can't Make It Tonight（邀請人和被邀請人的台詞混在一起）、Room Mix-up at Check-In（和櫃台說話時又說「櫃台剛剛帶我去」）、Dish Talk（「週末的週五」、洗碗機有沒有前後矛盾、第 23 句翻譯錯）。
+  - 文化或事實不準：How We Celebrate Lunar New Year（「午夜開窗迎好運」「鞠躬拜年」不是台灣常見習俗）。
+  - 句子被切成不完整的片段、在美國診所報台灣手機號碼：Calling the Campus Clinic。
+  - 和已發布教材題材重複、品質也較弱：Signing Up for the Uni Gym、At the Pharmacy、How I Split My Monthly Budget、Booking a First Counselling Session（另有人名不一致）、Using AI Tools for Homework the Right Way。
+- **要改時**：在後台 `/admin/official` 修改或發布；這次的修改是一次性的資料庫更新（只動這 8 份的 `practice_sentences.zh`、`notes` 與 `practices.vocab`、`grammar`、發布狀態）。

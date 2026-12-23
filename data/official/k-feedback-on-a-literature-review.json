@@ -1,0 +1,359 @@
+{
+  "slug": "k-feedback-on-a-literature-review",
+  "series": "category",
+  "title": "Feedback on My Literature Review",
+  "titleZh": "文獻回顧的回饋",
+  "subtitle": "碩士生請同學看文獻回顧：別只是摘要每篇論文，要比較、找出研究缺口",
+  "format": "dialogue",
+  "accent": "gb",
+  "meta": {
+    "category": "academic-writing",
+    "scenario": "peer-review-feedback",
+    "level": "advanced",
+    "exam": null,
+    "examTarget": null
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Thanks for reading my literature review. Be honest, what did you think?",
+      "zh": "謝謝你幫我看文獻回顧。老實說，你覺得怎麼樣？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "literature review",
+            "inSentence": "literature review",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "文獻回顧",
+            "ipa": "/ˈlɪtrətʃə rɪˈvjuː/",
+            "collocations": ["write a literature review"],
+            "examples": [
+              {
+                "en": "My literature review covers thirty studies.",
+                "zh": "我的文獻回顧涵蓋三十篇研究。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "You've clearly read a lot, and the sources are all relevant.",
+      "zh": "看得出你讀了很多，來源也都很相關。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "source",
+            "inSentence": "sources",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "（資料）來源；出處",
+            "ipa": "/sɔːs/",
+            "collocations": ["reliable sources", "cite a source"],
+            "examples": [
+              {
+                "en": "Always check your sources.",
+                "zh": "一定要查證你的資料來源。"
+              }
+            ]
+          },
+          {
+            "term": "relevant",
+            "inSentence": "relevant",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "相關的；切題的",
+            "ipa": "/ˈreləvənt/",
+            "collocations": ["relevant to", "highly relevant"],
+            "examples": [
+              {
+                "en": "Is this question relevant to the topic?",
+                "zh": "這個問題和主題相關嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "But at the moment, it reads more like a list of summaries than a review.",
+      "zh": "但目前它讀起來比較像一串摘要，而不像一篇回顧。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "summary",
+            "inSentence": "summaries",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "摘要",
+            "ipa": "/ˈsʌməri/",
+            "collocations": ["write a summary", "in summary"],
+            "examples": [
+              {
+                "en": "Write a short summary of the article.",
+                "zh": "寫一篇這篇文章的短摘要。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "read + 副詞／like（讀起來）",
+            "quote": "it reads more like a list of summaries than a review",
+            "explanation": "read 在這裡是不及物動詞，表示「讀起來」；more like A than B 是「比較像 A 而不像 B」。",
+            "examples": [
+              {
+                "en": "The letter reads like a poem.",
+                "zh": "這封信讀起來像一首詩。"
+              }
+            ],
+            "pitfall": "這裡的 reads 不是「閱讀」，主詞是文章本身。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Each paragraph describes one study, and then you move on to the next.",
+      "zh": "每一段描述一篇研究，然後就跳到下一篇。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "move on to",
+            "inSentence": "move on to",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "接著進行（下一個）",
+            "ipa": "/muːv ɒn tuː/",
+            "collocations": ["move on to the next topic"],
+            "examples": [
+              {
+                "en": "Let's move on to question five.",
+                "zh": "我們接著看第五題。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I see what you mean. So how should I organise it instead?",
+      "zh": "我懂你的意思了。那我應該改成怎麼組織？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "organise",
+            "inSentence": "organise",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "組織；安排（英式拼法）",
+            "ipa": "/ˈɔːɡənaɪz/",
+            "collocations": ["organise your ideas", "well organised"],
+            "examples": [
+              {
+                "en": "Organise your notes by topic.",
+                "zh": "依主題整理你的筆記。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "I see what you mean",
+            "soundsLike": "I-SEE-wotcha-MEAN",
+            "note": "what you 連讀成 wotcha。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Try grouping the studies by theme, and show where they agree and where they disagree.",
+      "zh": "試著依主題把研究分組，並指出它們哪裡看法一致、哪裡不一致。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "theme",
+            "inSentence": "theme",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "主題",
+            "ipa": "/θiːm/",
+            "collocations": ["main theme", "by theme"],
+            "examples": [
+              {
+                "en": "Love is the main theme of the novel.",
+                "zh": "愛是這本小說的主題。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "try + V-ing",
+            "quote": "Try grouping",
+            "explanation": "try + 動名詞表示「試試看用這個方法」，常用來給建議。",
+            "examples": [
+              {
+                "en": "Try turning it off and on again.",
+                "zh": "試試看關掉再打開。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [
+          {
+            "text": "Try grouping the studies by theme,",
+            "role": "main",
+            "zh": "試著依主題把研究分組"
+          },
+          {
+            "text": "and show where they agree",
+            "role": "main",
+            "zh": "並指出它們哪裡一致"
+          },
+          {
+            "text": "and where they disagree.",
+            "role": "subordinate",
+            "zh": "以及哪裡不一致"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "Then the gap in the research becomes obvious, and your own question makes much more sense.",
+      "zh": "這樣研究上的缺口就會很明顯，你自己的研究問題也會更合理。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "the gap in the research",
+            "note": "文獻回顧的目的：說明還沒被研究清楚的地方，引出自己的研究問題。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "gap",
+            "inSentence": "gap in the research",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "缺口；空白（尚未研究的部分）",
+            "ipa": "/ɡæp/",
+            "collocations": ["research gap", "fill a gap"],
+            "examples": [
+              {
+                "en": "Our study fills a gap in the research.",
+                "zh": "我們的研究填補了一個研究缺口。"
+              }
+            ]
+          },
+          {
+            "term": "obvious",
+            "inSentence": "obvious",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "明顯的",
+            "ipa": "/ˈɒbviəs/",
+            "collocations": ["it's obvious that", "an obvious mistake"],
+            "examples": [
+              {
+                "en": "The answer seems obvious now.",
+                "zh": "答案現在看起來很明顯。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "That's really helpful. I'll restructure it this weekend and send you the new version.",
+      "zh": "這真的很有幫助。我這個週末會重新架構，再把新版本寄給你。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "restructure",
+            "inSentence": "restructure",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "重新架構；重組",
+            "ipa": "/ˌriːˈstrʌktʃə/",
+            "collocations": ["restructure an essay", "restructure a company"],
+            "examples": [
+              {
+                "en": "We need to restructure the whole chapter.",
+                "zh": "我們需要重組整個章節。"
+              }
+            ]
+          },
+          {
+            "term": "version",
+            "inSentence": "version",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "版本",
+            "ipa": "/ˈvɜːʃn/",
+            "collocations": ["new version", "the latest version"],
+            "examples": [
+              {
+                "en": "Is this the latest version of the file?",
+                "zh": "這是這個檔案的最新版本嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

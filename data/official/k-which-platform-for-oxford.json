@@ -1,0 +1,337 @@
+{
+  "slug": "k-which-platform-for-oxford",
+  "series": "category",
+  "title": "Which Platform for Oxford?",
+  "titleZh": "去牛津在幾號月台？",
+  "subtitle": "在倫敦火車站問月台、時間和來回票，初級旅遊短對話",
+  "format": "dialogue",
+  "accent": "gb",
+  "meta": {
+    "category": "travel",
+    "scenario": "train-station",
+    "level": "beginner",
+    "exam": null,
+    "examTarget": null
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Excuse me, which platform is the train to Oxford?",
+      "zh": "不好意思，往牛津的火車在幾號月台？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "platform",
+            "inSentence": "platform",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "月台",
+            "ipa": "/ˈplætfɔːm/",
+            "collocations": ["platform 3", "on the platform"],
+            "examples": [
+              {
+                "en": "The train leaves from platform two.",
+                "zh": "火車從二號月台出發。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The next one leaves from platform nine at ten fifteen.",
+      "zh": "下一班十點十五分從九號月台出發。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "platform nine at ten fifteen",
+            "note": "車站對話常考兩個數字：月台 9、時間 10:15。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "leave from",
+            "inSentence": "leaves from",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "從……出發",
+            "ipa": "/liːv frɒm/",
+            "collocations": ["leave from the station"],
+            "examples": [
+              {
+                "en": "The bus leaves from the main gate.",
+                "zh": "公車從大門出發。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Great. How long does it take?",
+      "zh": "太好了。要多久？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "take",
+            "inSentence": "take",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "花（時間）",
+            "ipa": "/teɪk/",
+            "collocations": ["it takes an hour"],
+            "examples": [
+              {
+                "en": "It takes ten minutes to walk there.",
+                "zh": "走路到那裡要十分鐘。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "About an hour. Do you have a ticket?",
+      "zh": "大約一個小時。你有票嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "ticket",
+            "inSentence": "ticket",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "票",
+            "ipa": "/ˈtɪkɪt/",
+            "collocations": ["buy a ticket", "train ticket"],
+            "examples": [
+              {
+                "en": "I bought a ticket online.",
+                "zh": "我在網路上買了票。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "About an hour",
+            "soundsLike": "a-bou-ta-NOUR",
+            "note": "about 的 t 和 an、hour 連在一起，hour 的 h 不發音。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Not yet. Can I buy one here?",
+      "zh": "還沒有。我可以在這裡買嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "not yet",
+            "inSentence": "Not yet",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "還沒有",
+            "ipa": "/nɒt jet/",
+            "collocations": ["not yet ready"],
+            "examples": [
+              {
+                "en": "Have you eaten? Not yet.",
+                "zh": "你吃了嗎？還沒。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Yes. A return ticket is twenty-eight pounds.",
+      "zh": "可以。來回票是二十八英鎊。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "return ticket",
+            "note": "英式英文 return 是來回票，美式說 round-trip。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "return ticket",
+            "inSentence": "return ticket",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "來回票（英式）",
+            "ipa": "/rɪˈtɜːn ˈtɪkɪt/",
+            "collocations": ["single ticket", "return ticket"],
+            "examples": [
+              {
+                "en": "A return ticket is cheaper than two singles.",
+                "zh": "來回票比兩張單程票便宜。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I'll take one, please. Can I pay by card?",
+      "zh": "請給我一張。可以刷卡嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "pay by card",
+            "inSentence": "pay by card",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "刷卡付款",
+            "ipa": "/peɪ baɪ kɑːd/",
+            "collocations": ["pay by cash"],
+            "examples": [
+              {
+                "en": "Can I pay by card here?",
+                "zh": "這裡可以刷卡嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Of course. Here's your ticket. Have a nice trip!",
+      "zh": "當然。這是你的票。旅途愉快！",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "trip",
+            "inSentence": "trip",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "旅行；行程",
+            "ipa": "/trɪp/",
+            "collocations": ["a short trip", "have a nice trip"],
+            "examples": [
+              {
+                "en": "We took a trip to the beach.",
+                "zh": "我們去海邊玩了一趟。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Thanks! Which way is platform nine?",
+      "zh": "謝謝！九號月台往哪邊走？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "which way",
+            "inSentence": "Which way",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "往哪個方向",
+            "ipa": "/wɪtʃ weɪ/",
+            "collocations": ["which way is the exit"],
+            "examples": [
+              {
+                "en": "Which way is the city centre?",
+                "zh": "市中心往哪邊走？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Go straight and turn left after the café.",
+      "zh": "直走，過了咖啡店左轉。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "turn left",
+            "inSentence": "turn left",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "左轉",
+            "ipa": "/tɜːn left/",
+            "collocations": ["turn right", "turn left at the corner"],
+            "examples": [
+              {
+                "en": "Turn left at the traffic lights.",
+                "zh": "在紅綠燈左轉。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}
