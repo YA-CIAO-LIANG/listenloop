@@ -1,5 +1,26 @@
+import { readdirSync, readFileSync } from "node:fs";
 import AxeBuilder from "@axe-core/playwright";
 import { expect, signInAsAuthor, test } from "./fixtures";
+
+/**
+ * The published built-in videos (data/videos, drafts left out): the
+ * library grows as content is added, so counts come from the data, not
+ * from a number fixed when Sintel was the only one (D246).
+ */
+const builtIn = readdirSync("data/videos")
+  .filter((file) => file.endsWith(".json"))
+  .map(
+    (file) =>
+      JSON.parse(readFileSync(`data/videos/${file}`, "utf8")) as {
+        level: string;
+        draft?: boolean;
+      },
+  )
+  .filter((video) => !video.draft);
+/** The mock server's two official practices (e2e/mock-supabase). */
+const ALL = builtIn.length + 2;
+/** Beginner: the official airport practice plus beginner videos. */
+const BEGINNER = 1 + builtIn.filter((v) => v.level === "beginner").length;
 
 /**
  * The library (D70): videos and official audio practices together, with
@@ -13,7 +34,7 @@ test("the library lists videos and official practices, filtered by the URL", asy
 }) => {
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto("/");
-  await expect(cards(page)).toHaveCount(3);
+  await expect(cards(page)).toHaveCount(ALL);
   const official = cards(page).filter({ hasText: "E2E official practice" });
   await expect(official).toContainText("音檔");
   await expect(official).toContainText("旅遊");
@@ -29,12 +50,12 @@ test("the library lists videos and official practices, filtered by the URL", asy
     .getByRole("button", { name: /影片/ })
     .click();
   await expect(page).toHaveURL(/\?type=video$/);
-  await expect(cards(page)).toHaveCount(1);
-  await expect(cards(page).first()).toContainText("Sintel");
+  await expect(cards(page)).toHaveCount(builtIn.length);
+  await expect(cards(page).filter({ hasText: "Sintel" })).toHaveCount(1);
 
   // A reload, or a shared link, keeps the filter.
   await page.reload();
-  await expect(cards(page)).toHaveCount(1);
+  await expect(cards(page)).toHaveCount(builtIn.length);
   await expect(
     sidebar
       .getByRole("group", { name: "類型" })
@@ -59,7 +80,7 @@ test("on a phone, the filters are open in the page, minutes first, and fold away
 }) => {
   await page.setViewportSize({ width: 375, height: 740 });
   await page.goto("/?level=beginner");
-  await expect(cards(page)).toHaveCount(1);
+  await expect(cards(page)).toHaveCount(BEGINNER);
   await expect(page.getByRole("complementary", { name: "篩選" })).toBeHidden();
 
   // Named with the count of filters on: 篩選（1）, then 篩選.
@@ -72,7 +93,7 @@ test("on a phone, the filters are open in the page, minutes first, and fold away
     .getByRole("group", { name: "程度" })
     .getByRole("button", { name: /初級/ })
     .press("Enter");
-  await expect(cards(page)).toHaveCount(3);
+  await expect(cards(page)).toHaveCount(ALL);
   await expect(page).not.toHaveURL(/level=/);
 
   const fold = page.getByRole("button", { name: "收合篩選" });
@@ -101,8 +122,10 @@ test("the minutes I have today keep the materials that fit, in the URL (D127)", 
     await expect(page).toHaveURL(/min=10/, { timeout: 2_000 });
   }).toPass();
   // Sintel (about 8 min a day) fits in 10; the official practice (14) doesn't.
-  await expect(cards(page)).toHaveCount(1);
-  await expect(cards(page).first()).toContainText("Sintel");
+  await expect(cards(page).filter({ hasText: "Sintel" })).toHaveCount(1);
+  await expect(
+    cards(page).filter({ hasText: "E2E official practice" }),
+  ).toHaveCount(0);
   await minutes.getByRole("button", { name: "不限" }).click();
   await expect(page).not.toHaveURL(/min=/);
 });
@@ -119,7 +142,7 @@ test("signed in, the home page goes calendar, today's tasks, then library (D79)"
   expect(at("聽力日曆")).toBeGreaterThanOrEqual(0);
   expect(at("聽力日曆")).toBeLessThan(at("今日任務"));
   expect(at("今日任務")).toBeLessThan(at("官方教材庫"));
-  await expect(cards(page)).toHaveCount(3);
+  await expect(cards(page)).toHaveCount(ALL);
 });
 
 test("signed out, the library and its filters are open to everyone", async ({
@@ -231,7 +254,10 @@ test("categories and audio length search the library as they change (D104)", asy
   await all.click();
   await expect(page).not.toHaveURL(/cat=/);
   await lengths.getByText("3 分鐘以下").click();
-  await expect(cards(page)).toHaveCount(1);
-  await expect(cards(page).first()).toContainText("Sintel");
+  await expect(page).toHaveURL(/len=under-3/);
+  await expect(cards(page).filter({ hasText: "Sintel" })).toHaveCount(1);
+  await expect(
+    cards(page).filter({ hasText: "E2E official practice" }),
+  ).toHaveCount(0);
   await expect(page.getByText("搜尋中…")).toHaveCount(0);
 });
