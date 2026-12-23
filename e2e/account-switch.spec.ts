@@ -15,6 +15,9 @@ import {
 test("after signing out, the next account sees none of the last one's things", async ({
   page,
 }) => {
+  // Two accounts and seven pages: more than the default 30 s on a busy
+  // machine.
+  test.slow();
   await setToday(page, "2026-11-01");
   await signInAsAuthor(page);
   await page.goto("/");

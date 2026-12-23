@@ -18,6 +18,9 @@ test("the footer reaches the terms, privacy policy, and feedback", async ({
   await expect(
     page.getByRole("heading", { name: "7. 付費方案與訂閱" }),
   ).toBeVisible();
+  // Writing is part of the service; every exam style is named (D236).
+  await expect(page.getByText(/英語聽力與英文寫作的 7 天循環/)).toBeVisible();
+  await expect(page.getByText(/學測、高中英聽、國中會考/)).toBeVisible();
   await footer.getByRole("link", { name: "退款政策" }).click();
   await expect(
     page.getByRole("heading", { level: 1, name: "退款政策" }),
@@ -28,6 +31,8 @@ test("the footer reaches the terms, privacy policy, and feedback", async ({
   ).toBeVisible();
   await expect(page.getByRole("heading", { name: "未成年人" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "付款資料" })).toBeVisible();
+  // Signing out clears this device (D138, D234), as the policy says.
+  await expect(page.getByText(/登出時，這台裝置上屬於這個帳號/)).toBeVisible();
   await footer.getByRole("link", { name: "意見回饋" }).click();
   await expect(
     page.getByRole("heading", { level: 1, name: "意見回饋" }),
