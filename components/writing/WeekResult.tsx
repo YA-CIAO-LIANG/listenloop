@@ -2,7 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { quoteInEssay } from "@/lib/writing/feedback";
-import { compareMetrics } from "@/lib/writing/metrics";
+import { compareMetrics, signedChange } from "@/lib/writing/metrics";
 import {
   startWritingWeek,
   weekVerdict,
@@ -33,6 +33,7 @@ export function WeekResult({
 }) {
   const t = useTranslations("writing.result");
   const tw = useTranslations("writing");
+  const tWeek = useTranslations("week");
   const { saveProgress } = useWritingData();
   const day1 = progress.days[1];
   const day7 = progress.days[7];
@@ -234,7 +235,7 @@ export function WeekResult({
           heading: byScore ? t("shareHeading") : t("shareHeadingMetrics"),
           day1: `${share1}`,
           day7: `${share7}`,
-          change: shareChange > 0 ? `+${shareChange}` : `${shareChange}`,
+          change: signedChange(shareChange, tWeek("same")),
           improved: shareChange > 0,
           title: prompt.title.en,
           titleZh: prompt.title.zh,

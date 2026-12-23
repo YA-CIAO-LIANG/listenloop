@@ -1672,3 +1672,340 @@ test("T35 guest: find the new classics, junior and senior high, and GSAT-style m
       .click();
   });
 });
+
+// ------------------------------------------------- seven-day journeys
+
+/**
+ * T36 (D253): each persona walks a whole listening week and a whole
+ * writing week with the defaults a new learner gets (Day 7 dictation
+ * only, D260; Days 2–6 each their own way, D219), a calendar day apart
+ * with page.clock, in their own time zone. Each persona is pinned to one
+ * device so the eight weeks cover the three devices and both time zones
+ * without running every week three times. The home page is shown on the
+ * mornings between days, to judge whether they'd come back.
+ */
+type Journey = {
+  code: string;
+  who: string;
+  device: "iphone15" | "pixel7" | "desktop";
+  zone: "Asia/Taipei" | "America/Chicago";
+  account: "guest" | "free" | "paid";
+  listen: { id: string; sentences: string[] };
+  plan?: "both" | "none";
+  mic: boolean;
+  keyboard?: boolean;
+  prompt: string;
+};
+const officialListen = {
+  id: `p-${official.id}`,
+  sentences: official.practice_sentences.map((s) => s.en),
+};
+const toeicListen = {
+  id: `p-${mock.examToeic.id}`,
+  sentences: mock.examToeic.practice_sentences.map((s) => s.en),
+};
+const journeys: Journey[] = [
+  {
+    code: "p3",
+    who: "P3 UIUC 留學生",
+    device: "desktop",
+    zone: "America/Chicago",
+    account: "free",
+    listen: officialListen,
+    mic: true,
+    prompt: "email-formal-internship-inquiry",
+  },
+  {
+    code: "p15",
+    who: "P15 多益大學生",
+    device: "pixel7",
+    zone: "Asia/Taipei",
+    account: "free",
+    listen: toeicListen,
+    mic: true,
+    prompt: "toeic-email-catering-order",
+  },
+  {
+    code: "p16",
+    who: "P16 雅思留學生",
+    device: "desktop",
+    zone: "America/Chicago",
+    account: "paid",
+    listen: officialListen,
+    plan: "both",
+    mic: true,
+    prompt: "ielts-task2-living-alone",
+  },
+  {
+    code: "p8",
+    who: "P8 學測高三生",
+    device: "iphone15",
+    zone: "Asia/Taipei",
+    account: "guest",
+    listen: officialListen,
+    plan: "both",
+    mic: true,
+    prompt: "gsat-essay-graduation-trip",
+  },
+  {
+    code: "p1",
+    who: "P1 會考國中生",
+    device: "pixel7",
+    zone: "Asia/Taipei",
+    account: "guest",
+    listen: officialListen,
+    mic: true,
+    prompt: "cap-my-favorite-season",
+  },
+  {
+    code: "p4",
+    who: "P4 時間零碎的上班族",
+    device: "iphone15",
+    zone: "Asia/Taipei",
+    account: "free",
+    listen: toeicListen,
+    mic: false,
+    prompt: "daily-morning-commute",
+  },
+  {
+    code: "p14",
+    who: "P14 英文初級成人",
+    device: "iphone15",
+    zone: "Asia/Taipei",
+    account: "guest",
+    listen: officialListen,
+    plan: "none",
+    mic: false,
+    prompt: "daily-my-desk",
+  },
+  {
+    code: "p6",
+    who: "P6 無障礙",
+    device: "desktop",
+    zone: "Asia/Taipei",
+    account: "guest",
+    listen: officialListen,
+    mic: false,
+    keyboard: true,
+    prompt: "diary-small-win-today",
+  },
+];
+
+/** Evening study time on day n, in the persona's own zone. */
+async function journeyDay(page: Page, zone: Journey["zone"], n: number) {
+  const date = `2026-12-${String(n).padStart(2, "0")}`;
+  const at =
+    zone === "Asia/Taipei"
+      ? `${date}T21:00:00+08:00`
+      : `${date}T20:00:00-06:00`;
+  await page.clock.setFixedTime(new Date(at));
+}
+
+const JOURNEY_ESSAY =
+  "I think this is a good idea for many people. First, it save time and money. Second, people can learn new things and meet friends. However, some people may feel tired because they have too much work. In conclusion, i believe the good points are more than the bad points.";
+const JOURNEY_ESSAY_7 =
+  "I believe this is a good idea for many people. First, it saves time and money, so people can do more things they enjoy. Second, people can learn new skills and meet new friends. However, some people may feel tired because they have too much work. In conclusion, I believe the advantages are greater than the disadvantages.";
+
+/** Clicks, taps, or (keyboard only) focuses and presses Enter. */
+async function act(
+  page: Page,
+  locator: ReturnType<Page["locator"]>,
+  keyboard?: boolean,
+) {
+  if (keyboard) {
+    await locator.focus();
+    await page.keyboard.press("Enter");
+  } else await press(page, locator);
+}
+
+/** Shadows every sentence of the day, with or without a microphone. */
+async function journeyShadow(page: Page, j: Journey) {
+  // Day 7 of a week without dictation ends on the week's result.
+  const done = page.getByText(/今天的跟讀完成了！|週結果/).first();
+  for (let i = 0; i < 40 && !(await done.isVisible()); i++) {
+    const start = page.getByRole("button", { name: "開始練習" });
+    const said = page.getByRole("button", { name: "我念完了" });
+    const next = page.getByRole("button", { name: /^(下一句|查看結果)$/ });
+    const play = page.getByRole("button", { name: "播放並跟讀" });
+    if (await start.isVisible()) await act(page, start, j.keyboard);
+    else if (await said.isVisible()) await act(page, said, j.keyboard);
+    else if (await next.isVisible()) await act(page, next, j.keyboard);
+    else if (await play.isVisible()) await act(page, play, j.keyboard);
+    else await page.waitForTimeout(500);
+  }
+  await expect(done).toBeVisible({ timeout: 20_000 });
+}
+
+/** Dictates every sentence, the last word of the first one missed. */
+async function journeyDictate(page: Page, j: Journey) {
+  const input = page.getByRole("textbox", { name: "你聽到的句子" });
+  for (const [i, en] of j.listen.sentences.entries()) {
+    await input.fill(i === 0 ? en.split(" ").slice(0, -1).join(" ") : en);
+    if (j.keyboard) await input.press("Enter");
+    else await page.getByRole("button", { name: "送出" }).click();
+    await act(
+      page,
+      page.getByRole("button", {
+        name: i === j.listen.sentences.length - 1 ? "查看結果" : "下一句",
+      }),
+      j.keyboard,
+    );
+  }
+}
+
+/** Answers whatever a writing day (2–6) asks until its result. */
+async function journeyDrills(page: Page) {
+  const done = page.getByRole("heading", { name: /今天的練習完成了/ });
+  for (let n = 0; n < 24 && !(await done.isVisible()); n++) {
+    const next = page.getByRole("button", {
+      name: /^(下一句|看完了|完成今天的練習)$/,
+    });
+    const gaps = page.getByRole("textbox", { name: /^第 \d+ 個空格$/ });
+    const answer = page.locator("#back-answer");
+    const choice = page.getByTestId("practice-choice");
+    if (await choice.isVisible()) {
+      // Which version to practice (D218): the AI's, else the model.
+      const start = choice.getByRole("button", { name: /^請 AI 修改我的文章/ });
+      const choose = choice.getByRole("button", { name: "選這個版本來練習" });
+      const model = choice.getByRole("button", { name: "改用範文練習" });
+      if (await start.isVisible()) await start.click();
+      if (await choose.isVisible()) await choose.click();
+      else if (await model.isVisible()) await model.click();
+      await choice.waitFor({ state: "detached" }).catch(() => {});
+      continue;
+    }
+    if (await page.getByTestId("listen-read").isVisible()) {
+      await next.click();
+    } else if ((await gaps.count()) > 0 && !(await gaps.first().isDisabled())) {
+      for (const gap of await gaps.all()) await gap.fill("the");
+      await page.getByRole("button", { name: "檢查", exact: true }).click();
+      await next.click();
+    } else if (await answer.isVisible()) {
+      await answer.fill("I think this is a good idea for many people.");
+      const sure = page.getByRole("button", { name: "檢查：有點確定" });
+      if (await sure.isVisible()) await sure.click();
+      else
+        await page.getByRole("button", { name: "檢查", exact: true }).click();
+      const skip = page.getByRole("button", { name: "略過", exact: true });
+      if (await skip.isVisible()) await skip.click();
+      await next.click();
+    } else if (await next.isVisible()) {
+      await next.click();
+    } else await page.waitForTimeout(500);
+  }
+  await expect(done).toBeVisible();
+}
+
+/** Writes an essay and finishes the day (AI feedback or self-scoring). */
+async function journeyEssay(page: Page, j: Journey, text: string) {
+  const box = page.getByRole("textbox", { name: "你的文章" });
+  await box.fill(text);
+  if (j.account === "guest") {
+    await page.getByRole("button", { name: "送出並自己評分" }).click();
+    await page.getByRole("button", { name: "完成評分" }).click();
+  } else {
+    await page.getByRole("button", { name: "送出，取得 AI 回饋" }).click();
+    await expect(page.getByRole("heading", { name: "整體分數" })).toBeVisible();
+  }
+}
+
+for (const j of journeys) {
+  test.describe(j.who, () => {
+    test.use({
+      timezoneId: j.zone,
+      classicDictationPlan: false,
+      classicWritingDays: false,
+      // The version to practice is chosen in journeyDrills, as seen.
+      passPracticeChoice: false,
+    });
+    test(`T36 ${j.who}: a whole listening week and a whole writing week (${j.device}, ${j.zone})`, async ({
+      page,
+    }) => {
+      test.skip(test.info().project.name !== j.device, "one device each");
+      test.setTimeout(600_000);
+      const t = `t36-${j.code}`;
+      if (j.account === "free") {
+        await signInWithEmail(
+          page,
+          `ux-week-${j.code}`,
+          `ux-week-${j.code}@example.com`,
+        );
+      }
+      if (j.account === "paid") await signInAsPaid(page);
+      if (!j.mic) {
+        await page.addInitScript(() => {
+          localStorage.setItem("usability-no-mic", "1");
+          localStorage.setItem("ll-hands-free:v1", "off");
+        });
+      }
+      await microphone(page);
+
+      // Day 1: the material page, the plan, then the first day.
+      await journeyDay(page, j.zone, 1);
+      await step(page, t, "l0-practice-page", async () => {
+        await page.goto(`/videos/${j.listen.id}`);
+        await dismissNotices(page);
+        if (j.plan) {
+          await act(
+            page,
+            page.getByTestId("dictation-plan").getByRole("radio", {
+              name: new RegExp(
+                j.plan === "both" ? "第 1 天和最後一天都聽寫" : "不聽寫",
+              ),
+            }),
+            j.keyboard,
+          );
+        }
+      });
+      for (let n = 1; n <= 7; n++) {
+        await journeyDay(page, j.zone, n);
+        if (n === 2 || n === 5) {
+          await step(page, t, `l${n}-home-before`, () => page.goto("/"));
+        }
+        const ok = await step(page, t, `l${n}-day`, async () => {
+          await page.goto(`/videos/${j.listen.id}/day/${n}`);
+          await dismissNotices(page);
+          const heading = page.getByRole("heading", {
+            name: new RegExp(`第 ${n} 天：.*(跟讀|聽寫)`),
+          });
+          await expect(heading).toBeVisible();
+          if (/跟讀/.test(await heading.innerText()))
+            await journeyShadow(page, j);
+          else await journeyDictate(page, j);
+        });
+        if (!ok) break;
+      }
+      await step(page, t, "l8-week-result", () =>
+        page.goto(`/videos/${j.listen.id}`),
+      );
+
+      // The writing week, starting the same days.
+      await journeyDay(page, j.zone, 1);
+      await step(page, t, "w0-prompt", async () => {
+        await page.goto(`/writing/${j.prompt}`);
+        await dismissNotices(page);
+      });
+      for (let n = 1; n <= 7; n++) {
+        await journeyDay(page, j.zone, n);
+        if (n === 3) {
+          await step(page, t, `w${n}-home-before`, () => page.goto("/"));
+        }
+        const ok = await step(page, t, `w${n}-day`, async () => {
+          await page.goto(`/writing/${j.prompt}/day/${n}`);
+          await dismissNotices(page);
+          if (n === 1) await journeyEssay(page, j, JOURNEY_ESSAY);
+          else if (n === 7) {
+            await journeyEssay(page, j, JOURNEY_ESSAY_7);
+            await expect(
+              page.getByRole("heading", { name: "這一週的成果" }),
+            ).toBeVisible();
+          } else await journeyDrills(page);
+        });
+        if (!ok) break;
+      }
+      await journeyDay(page, j.zone, 8);
+      await step(page, t, "w8-home-next-week", () => page.goto("/"));
+      await step(page, t, "w9-library", () => page.goto("/explore"));
+    });
+  });
+}

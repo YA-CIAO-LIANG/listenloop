@@ -97,3 +97,14 @@ export function compareMetrics(day1: string, day7: string): MetricsComparison {
   const improved = rows.filter((r) => r.better).length;
   return { rows, improved, passed: improved >= METRICS_TO_PASS };
 }
+
+/**
+ * A change between Day 1 and Day 7 for the share card: signed, or the
+ * given words when there's none, so the card never shows a lone "0"
+ * under the scores (D253).
+ */
+export function signedChange(change: number, same: string): string {
+  if (change > 0) return `+${change}`;
+  if (change < 0) return `${change}`;
+  return same;
+}

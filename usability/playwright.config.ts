@@ -30,7 +30,12 @@ export default defineConfig({
   retries: 0,
   reporter: "list",
   // A step that can't be done fails fast and is recorded, not waited on.
-  use: { ...base.use, actionTimeout: 10_000 },
+  // Silent: tests never play sound (Joe, 2026-12-21).
+  use: {
+    ...base.use,
+    actionTimeout: 10_000,
+    launchOptions: { args: ["--mute-audio"] },
+  },
   projects: [
     { name: "iphone15", use: { ...iphone, browserName: "chromium" } },
     { name: "pixel7", use: { ...pixel, browserName: "chromium" } },
