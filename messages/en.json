@@ -652,7 +652,7 @@
     "title": "Account",
     "signedInAs": "Signed in with Google as",
     "syncNote": "While you're signed in, your progress is saved to the cloud, so you can pick up on any device where you sign in with this account.",
-    "signedOut": "You're not signed in. Use “Sign in” at the top right with a Google account to manage your account here.",
+    "signedOut": "You’re not signed in. Use “Sign in” at the top right to manage your account here.",
     "deleted": "Your account and your progress in the cloud have been deleted, and the practice data on this device has been cleared.",
     "home": "Back to home",
     "privacy": "Privacy policy",
@@ -698,8 +698,8 @@
   },
   "privacy": {
     "title": "Privacy policy",
-    "updated": "Last updated: November 24, 2026",
-    "intro": "ListenLoop is an English listening practice site. This policy explains what data we collect, how we use it, where it's kept, and how you can delete it. Every practice feature works without signing in.",
+    "updated": "Last updated: December 23, 2026",
+    "intro": "ListenLoop is an English listening and writing practice site. This policy explains what data we collect, how we use it, where it’s kept, and how you can delete it. Every practice feature works without signing in.",
     "sections": [
       {
         "title": "What we collect",
@@ -798,7 +798,7 @@
         "title": "Your choices and rights",
         "paragraphs": [],
         "items": [
-          "You can sign out at any time; your practice data stays on this device.",
+          "You can sign out at any time. Signing out clears this account’s practice data and personal settings (listening and writing) from this device, so the next person on a shared computer can’t see them; the copy in your account stays and comes back the next time you sign in.",
           "On the Account page you can download your data (JSON): your account data, cloud progress, the practices you made, your activity, reports, and feedback.",
           "On the Account page you can permanently delete your account and cloud data, which also clears the practice data on this device.",
           "To see, correct, or delete your data, or with any other privacy question, contact us through “Feedback” at the bottom of the page."
@@ -2622,14 +2622,14 @@
   },
   "terms": {
     "title": "Terms of Service",
-    "updated": "Last updated: November 24, 2026",
-    "intro": "Welcome to ListenLoop (the “Service”), a seven-day loop for English listening practice. By using the Service you agree to these terms; if you don’t, please stop using it.",
+    "updated": "Last updated: December 23, 2026",
+    "intro": "Welcome to ListenLoop (the “Service”), seven-day loops for English listening and writing practice. By using the Service you agree to these terms; if you don’t, please stop using it.",
     "sections": [
       {
         "title": "1. What the Service is",
         "paragraphs": [
-          "The Service offers dictation, shadowing, and bilingual handouts, with built-in public-domain or Creative Commons material, ListenLoop’s official materials, and practices that users share publicly (shared materials). You can practice built-in and official materials without signing in; signing in syncs your progress across devices.",
-          "Some content (such as the English text, translations, vocabulary and grammar notes, and voices of official materials) is made by AI and may contain mistakes; treat it as a learning aid."
+          "The Service offers listening practice (dictation, shadowing, and bilingual handouts) and English writing practice (WritingLoop: writing prompts, AI reviews and feedback, extra practice, and chat practice in English), with built-in public-domain or Creative Commons material, ListenLoop’s official materials and writing prompts, and practices that users share publicly (shared materials). You can practice built-in and official materials and writing prompts without signing in; signing in syncs your progress across devices.",
+          "Some content (such as the English text, translations, vocabulary and grammar notes, and voices of official materials, and the AI reviews, corrected essays, and chat replies in writing practice) is made by AI and may contain mistakes; treat it as a learning aid."
         ]
       },
       {
@@ -2667,7 +2667,7 @@
       {
         "title": "6. Exam-style materials",
         "paragraphs": [
-          "Materials labeled “TOEFL-style,” “IELTS-style,” “TOEIC-style,” or “GEPT-style” imitate the format and difficulty only. Their content is original, not real test items, and the Service has no partnership with or license from the test makers."
+          "Listening materials and writing prompts labeled as in the style of an exam (TOEFL, IELTS, TOEIC, GEPT, GSAT, the high school English listening test, or the CAP) imitate the format and difficulty only. Their content is original, not real test items, except official test items that are clearly marked with their source. The Service has no partnership with or license from the test makers."
         ]
       },
       {
@@ -3783,6 +3783,7 @@
     "title": "The Beta is full",
     "openTitle": "The ListenLoop Beta",
     "inviteTitle": "This invite link doesn't work",
+    "closedTitle": "Sign-ups are paused",
     "open": "ListenLoop is in Beta, and you can make an account now.",
     "signIn": "Go to sign in →",
     "reasons": {
