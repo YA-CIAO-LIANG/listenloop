@@ -474,9 +474,14 @@ export function DictationSession({
 
   // Phones and narrow windows: keep video, input, and buttons together
   // (above the keyboard on phones).
+  // Two frames later: the input is focused as the practice first appears,
+  // and a scroll in that same frame counts, with the practice replacing
+  // its placeholder, as one big layout shift (CLS, D239).
   function onInputFocus() {
     if (window.matchMedia?.("(pointer: coarse)").matches || isNarrow()) {
-      scrollToTop(videoRef.current);
+      requestAnimationFrame(() =>
+        requestAnimationFrame(() => scrollToTop(videoRef.current)),
+      );
     }
   }
 
