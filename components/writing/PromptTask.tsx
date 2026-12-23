@@ -72,7 +72,8 @@ export function PromptTask({ prompt }: { prompt: WritingPrompt }) {
       </p>
       {prompt.focus.length > 0 && (
         <div>
-          <h3 className="text-supporting font-medium">{t("prompt.focus")}</h3>
+          {/* h2: it follows the page's h1 directly on the overview (D239). */}
+          <h2 className="text-supporting font-medium">{t("prompt.focus")}</h2>
           <ul className="mt-1 list-disc pl-5 text-supporting">
             {prompt.focus.map((point) => (
               <li key={point}>{point}</li>

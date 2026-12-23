@@ -97,7 +97,7 @@ export default async function DayPage({
   const { titles, intros } = await dayTexts(n);
 
   return (
-    <main className="w-full flex-1 px-4 py-6 split:px-6">
+    <main className="min-h-svh w-full flex-1 px-4 py-6 split:px-6">
       <VersionGate videoId={video.id} version={video.version}>
         <DayGate
           videoId={video.id}

@@ -24,6 +24,24 @@ test("admins manage official materials from the header", async ({ page }) => {
   ).toHaveAttribute("href", "/materials/new?official=1");
 });
 
+test("on a phone, the official page fits the screen (long option names)", async ({
+  page,
+}) => {
+  // The exam-format menu's longest option once made the page 446 px wide
+  // at 375 (D239).
+  await page.setViewportSize({ width: 360, height: 800 });
+  await signInAsAdmin(page);
+  await page.goto("/admin/official");
+  await expect(
+    page.getByRole("heading", { name: "官方教材", level: 1 }),
+  ).toBeVisible();
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth - window.innerWidth,
+    ),
+  ).toBeLessThanOrEqual(0);
+});
+
 test("the official page is for admins only, and not in the header for others", async ({
   page,
 }) => {
