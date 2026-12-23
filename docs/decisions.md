@@ -4405,6 +4405,7 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **程度與口音**：初級 6、中級 10、高級 8（高級原本最少）；美 11、英 5、澳 4、印 4。
 - **短篇**：`lib/official-written.ts` 的 `WRITTEN_WORDS` 下限從 120 字降到 70 字（約 30 秒），讓初級與考試短題（多益 Part 2、會考基本問答、語音留言）有 75～120 字的短篇；上限 320 字不變。這次 11 份是短篇。
 - **語音**：24 份英文共約 1.5 萬字元，在代理人 E 這次的 F0 上限（12 萬字元）內。
+- **正式資料庫還沒套用 `20261205000000_exam_tracks.sql`**（2026-12-23 用 `supabase migration list` 查到；D215 的 migration 只在程式碼裡）：`practices.exam` 的檢查仍不允許 `hs-listening`、`cap`，所以高中英聽 4 份、會考 2 份存不進去，留到套用後再跑 `npm run official:written`；D242 要把 3 份學測風格改成 `hs-listening` 的同步也因此沒有生效。這個 migration 只放寬檢查，需要 Joe 執行 `npm run db:push`。
 - **要改時**：內容改 `data/official/k-*.json`，已發布的用 `SYNC=1 npm run official:written` 同步（見 D213、D242）；長度規則在 `lib/official-written.ts`；來源記在 `docs/content-sources.md`。
 
 ## D244 審過 18 份未發布的官方草稿：校對後發布 8 份，10 份留在草稿（2026-12-23，代理人 E）
