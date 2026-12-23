@@ -41,6 +41,17 @@ test("a full Beta offers the waiting list, which takes an email and a purpose", 
   await expect(page.getByText(/已加入等候名單/)).toBeVisible();
 });
 
+test("paused sign-ups say paused, not full (D237)", async ({ page }) => {
+  await page.goto("/beta?reason=closed");
+  await expect(
+    page.getByRole("heading", { name: "目前暫停開放註冊", level: 1 }),
+  ).toBeVisible();
+  await expect(page.getByText("目前 Beta 名額已滿")).toHaveCount(0);
+  await expect(
+    page.getByRole("button", { name: "加入等候名單" }),
+  ).toBeVisible();
+});
+
 test("with places left, the Beta page says sign-ups are open", async ({
   page,
 }) => {
