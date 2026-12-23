@@ -185,7 +185,7 @@ Header "My materials" → "Create". Allowances count English words (about 150 a 
 
 ```mermaid
 flowchart LR
-  A["Source\npasted text / AI writing / audio upload"] --> B["Split and translate"]
+  A["Source\npasted text / AI writing / audio upload / YouTube link"] --> B["Split and translate"]
   B --> C["Review sentences\nedit, merge, split, revise by instruction"]
   C --> D["Choose voices → Create"]
   D --> E["Notes and audio finish\n(you can leave the page)"]
@@ -199,11 +199,12 @@ flowchart LR
    - With both the name and "What do you want to practice?" empty, AI picks an everyday topic itself.
    - You can still pick one of the categories and scenarios from the category menu.
 3. **Upload audio** (Listening and All-in-One plans): choose your own English MP3 or MP4 (Student and Plus: up to 100 MB and 5 minutes a file; Pro: 200 MB and 10 minutes). For a video, only the sound is taken out, in your browser; the picture is never uploaded. AI writes it down with each sentence's times; you can play each sentence, fix its words and times, join or remove sentences, then translate and create. Practicing plays your original recording. It starts private; to share it, you must confirm you own the recording or have permission.
-4. **Review sentences**: you see the sentence count and the estimated length (from the actual words, at about 150 words a minute). Edit English and Chinese, merge, split; or type an instruction like "use simpler words" and "Undo" if you don't like it.
-5. **Voices**: American, British, Australian, Indian; female and male; try each one.
-6. **After creating**: you see an estimate (calibrated from the site's recent real times); if it's over a minute you can leave and find it in My materials later. If it stopped, "Finish preparing".
-7. **Later**: edit (only changed sentences are redone), share publicly, delete. A week in progress keeps the version it started with.
-8. **Folders in My materials**: "My folders" can be created, renamed, and deleted (their materials go back to the top); "By category" sorts itself; a category of your own (when AI writes the text) becomes a folder of that name. Open a folder to see its materials (both titles, subtitle, length, progress); "My materials › folder" at the top goes back. Switch between grid and list. To move a material, drag its card onto a folder on a computer, or use its "Move to" (on phones too). Each card's "Manage" has edit, sharing, and delete.
+4. **YouTube link** (paid Listening plans): paste an English YouTube video's address, then the text copied from its "Show transcript" (with times). Nothing is downloaded; the YouTube player plays each sentence by its times, for dictation and shadowing. Only Creative Commons videos can be shared publicly; others are private to you.
+5. **Review sentences**: you see the sentence count and the estimated length (from the actual words, at about 150 words a minute). Edit English and Chinese, merge, split; or type an instruction like "use simpler words" and "Undo" if you don't like it.
+6. **Voices**: American, British, Australian, Indian; female and male; try each one.
+7. **After creating**: you see an estimate (calibrated from the site's recent real times); if it's over a minute you can leave and find it in My materials later. If it stopped, "Finish preparing".
+8. **Later**: edit (only changed sentences are redone), share publicly, delete. A week in progress keeps the version it started with.
+9. **Folders in My materials**: "My folders" can be created, renamed, and deleted (their materials go back to the top); "By category" sorts itself; a category of your own (when AI writes the text) becomes a folder of that name. Open a folder to see its materials (both titles, subtitle, length, progress); "My materials › folder" at the top goes back. Switch between grid and list. To move a material, drag its card onto a folder on a computer, or use its "Move to" (on phones too). Each card's "Manage" has edit, sharing, and delete.
 
 ---
 
