@@ -90,7 +90,7 @@ describe("ListenSession (D135)", () => {
   it("stays locked until Day 1 is done", async () => {
     localStorage.setItem(`ll-progress:v1:${material.id}`, progress(false));
     renderWithIntl(<ListenSession video={material} />);
-    expect(await screen.findByText(/完成第 1 天的聽寫後/)).toBeDefined();
+    expect(await screen.findByText(/完成第 1 天後/)).toBeDefined();
     expect(
       screen.getByRole("link", { name: /前往第 1 天/ }).getAttribute("href"),
     ).toBe(`/videos/${material.id}/day/1`);

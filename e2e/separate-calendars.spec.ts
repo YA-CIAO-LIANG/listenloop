@@ -172,7 +172,7 @@ test("writing only: listening's calendar and streak stay empty", async ({
   const tip = page.getByTestId("writing-calendar-tip");
   await expect(tip).toContainText("寫作練習 10 分");
   await expect(tip).toContainText("練習未滿 15 分鐘，沒有光暈");
-  await expect(tip).toContainText(/第 2 天 聽寫回譯/);
+  await expect(tip).toContainText(/第 2 天 記憶練習/);
   // Glow level 1 on the day before (15 min), said in words.
   await expect(
     homeWriting.getByRole("button", { name: /^11月17日：/ }),

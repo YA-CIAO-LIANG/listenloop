@@ -4583,3 +4583,25 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **練習**：建立後和其他教材一樣跑 7 天循環（聽寫安排依 D260），跟讀用語音辨識，YouTube 播放器照每句的起訖時間播放。不下載影片的聲音或字幕。
 - **還要 Joe 做**：正式站沒有 `YOUTUBE_API_KEY` 時一般使用者看不到這個選項（管理員看得到「尚未設定 YouTube API 金鑰」）。金鑰的設定步驟見 D129：Google Cloud 啟用 YouTube Data API v3 → 建立 API 金鑰 → 放進 Vercel Production 的 `YOUTUBE_API_KEY`。免費配額，不需要帳單。
 - **要改時**：`lib/features.ts`、`plans.paid.longest`（翻譯檔）、`docs/system/*/user.md`、`docs/system/*/system.md`、`tests/youtube-enabled.test.ts`、`e2e/generation.spec.ts`。
+
+## D253 AI 模擬使用者測試：8 個角色各走完聽力一週與寫作一週（T36），新增雅思留學生角色（2026-12-23，代理人 U）
+
+- **做法**：`usability/tasks.spec.ts` 新增 T36。8 個角色（P3 UIUC 留學生、P15 多益、P16 雅思留學生、P8 學測、P1 會考、P4 上班族、P14 初級成人、P6 無障礙）各自用**新使用者的預設**走完聽力 7 天（D260：預設只有第 7 天聽寫；P8、P16 選「第 1 天和最後一天」，P14 選「不聽寫」）和寫作 7 天（D219 的五種方式），`page.clock` 每天前進一個日曆日、晚上 9 點（美國中部晚上 8 點），第 2、5 天早上先看首頁。版本選擇（D218）由腳本照畫面自己選，不用 fixture 的自動處理，才看得到使用者看到的那一步。
+- **每個角色固定一台裝置與時區**（iPhone 15、Pixel 7、1280 px；台灣、美國中部），8 週合起來涵蓋三台裝置與兩個時區，而不是每週跑三次（跑一輪約 5 分鐘，而不是 15 分鐘以上）。要改分配看 `journeys` 陣列。
+- **測試靜音**：`usability/playwright.config.ts` 明確加上 `--mute-audio`；`usability/tasks.spec.ts` 的 `beforeEach` 把瀏覽器語音（`speechSynthesis`）每句音量設成 0，因為 macOS 的系統語音不受 `--mute-audio` 控制（Joe 指定，共同規則第 16 點）。usability 一律 1 個 worker。
+- **新角色 P16**（`docs/personas.md`）：準備雅思的留學生，人在美國中部；P3 在這次測試是 UIUC 的留學生。
+- **寫作分享卡分數不變時**：原本在分數下面顯示孤立的「0」，看起來像另一個分數；改成和聽力一樣寫「和第 1 天一樣」（`week.same`），邏輯在 `lib/writing/metrics.ts` 的 `signedChange`，測試 `tests/writing-share-change.test.ts`。
+- **要改時看**：`usability/tasks.spec.ts` 的 T36、`docs/usability-ai-test.md` 的 2026-12-23 一節。
+
+## D254 聽力循環的說明跟著 D260 的預設：每天跟讀、第 7 天聽寫（2026-12-23，代理人 U）
+
+- **問題**（AI 模擬使用者測試 T36，嚴重度 2）：首頁介紹與新手引導、/learn、FAQ、Beta 須知、SEO 說明、講義與聆聽模式的鎖定說明、推薦好友條件，都還寫「第 1 天聽寫、第 7 天和第 1 天比較」；D260 之後新練習預設是第 1～6 天跟讀、第 7 天聽寫。初級使用者看了說明再點進第 1 天，會以為點錯。
+- **做法**：只改翻譯檔的值（38 個 key 中的聽力部分，主代理人加入），說明預設，並提到可以在教材頁選「第 1 天和最後一天都聽寫」。只在有第 1 天聽寫時才會出現的文字（`redictation.intro`、`listen.marksNote`、`dictation.title`）不變。鎖定邏輯（`isHandoutUnlocked`：完成第 1 天，不論是哪種任務）和推薦好友的條件（完成第 1 天）本來就和安排無關，只是文字寫錯。
+- **為什麼**：說明要和使用者實際拿到的流程一致（Nielsen：一致性、系統與真實世界相符）；預設寫在最前面，選項放在後面。
+- **要改時看**：`messages/*.json` 的 `onboarding.steps`、`home.intro.steps`、`learn.steps`、`faq.items.what`／`loop`、`handout.locked`、`listen.locked`；測試 `tests/components/handout.test.tsx`、`tests/components/listen-session.test.tsx`、`e2e/listen.spec.ts`。
+
+## D255 寫作第 2～6 天的說明跟著 D219 的每日方式（2026-12-23，代理人 U）
+
+- **問題**（T36，嚴重度 2）：第 1 天結果卡寫「明天開始聽寫回譯：每天 5～8 句」，第 2 天打開卻是「記憶練習：聽與看」，不用打字；寫作首頁的步驟、meta 說明、自訂題目說明、寫作日曆的任務行與週報也都寫「聽寫回譯」。
+- **做法**：只改翻譯檔的值：說成「記憶練習，每天換一種方式（聽與看、填空、提示、看中文寫英文、默寫段落）」。「聽寫回譯」作為一種方式的名稱（設定頁、額外練習、舊的一週）仍正確，不改。
+- **要改時看**：`messages/*.json` 的 `writing.steps.middle`、`writing.essay.nextDays`、`writing.metaDescription`、`writingCustom.newIntro`、`writingCalendar.taskLine`、`writingReport.line`。

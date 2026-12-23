@@ -17,7 +17,7 @@ test("listening mode opens after Day 1, from today's tasks", async ({
   await signInAsAuthor(page);
 
   await page.goto(`/videos/${id}/listen`);
-  await expect(page.getByText(/完成第 1 天的聽寫後/)).toBeVisible();
+  await expect(page.getByText(/完成第 1 天後/)).toBeVisible();
 
   // Day 1, with one word misheard.
   await page.goto(`/videos/${id}/day/1`);
