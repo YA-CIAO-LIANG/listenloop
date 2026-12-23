@@ -62,6 +62,17 @@ async function answer(page: Page, text = "something else entirely") {
     "style",
     /height/,
   );
+  // On a phone, typing brings the workspace to the top, where it grows to
+  // the whole screen (D230): wait until it's settled.
+  let settled = -1;
+  await expect
+    .poll(async () => {
+      const y = (await check.boundingBox())?.y ?? 0;
+      const same = Math.abs(y - settled) < 1;
+      settled = y;
+      return same;
+    })
+    .toBe(true);
   const before = await check.boundingBox();
   await checkBackAnswer(page);
   // Next takes Check's place: the same spot every sentence.
