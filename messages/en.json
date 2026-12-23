@@ -422,6 +422,10 @@
     "blender-open-movies": {
       "title": "Blender Open Movies",
       "intro": "Animated and live-action shorts released by the Blender Foundation under CC BY."
+    },
+    "nasa-science": {
+      "title": "NASA Science",
+      "intro": "Science explainers from NASA, works of the U.S. federal government in the public domain; sentences from NASA’s official captions."
     }
   },
   "video": {
@@ -436,7 +440,8 @@
       "campus": "Campus",
       "business": "Work",
       "interview": "Interview",
-      "story": "Story"
+      "story": "Story",
+      "science": "Science"
     },
     "excerpt": "Practice excerpt: {count, plural, one {# sentence} other {# sentences}}",
     "attribution": {

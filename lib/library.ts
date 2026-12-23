@@ -81,6 +81,7 @@ export const VIDEO_CATEGORY_IN_LIBRARY: Readonly<
   business: "business",
   interview: "talks-stories",
   story: "talks-stories",
+  science: "science",
 };
 
 export type LibraryFilter = {

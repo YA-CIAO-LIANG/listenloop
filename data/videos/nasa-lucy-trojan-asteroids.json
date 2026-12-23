@@ -1,0 +1,330 @@
+{
+  "id": "nasa-lucy-trojan-asteroids",
+  "youtubeId": "ul5K74CladU",
+  "title": "Lucy Goes to Space: Exploring the Solar System",
+  "titleZh": "Lucy 上太空：探索太陽系",
+  "subtitle": "為什麼要去看和木星共用軌道的特洛伊小行星？",
+  "level": "intermediate",
+  "category": "science",
+  "collection": "nasa-science",
+  "accent": "us",
+  "source": "NASA",
+  "attribution": {
+    "credit": "NASA's Goddard Space Flight Center",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://science.nasa.gov/svs/exploring-the-solar-system-lucy-goes-to-space/",
+    "transcriptUrl": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a013900/a013930/episode1_caption-en_US.srt",
+    "changes": "Excerpt (0:19–2:38) of NASA's official English captions, cues 1–42 (cues 5–6, 11–12, 14–15, 21–22, 25–26, 27–28, 30–31, 32–33, 34–35, 37–38, 41–42 joined into one sentence each; left out: cue 1 (sound descriptions only)); Chinese translation, vocabulary, and grammar notes added by ListenLoop"
+  },
+  "sentences": [
+    {
+      "i": 0,
+      "start": 19.02,
+      "end": 22.92,
+      "en": "The Trojan asteroids are small bodies in our Solar System.",
+      "zh": "特洛伊小行星是太陽系裡的小天體。"
+    },
+    {
+      "i": 1,
+      "start": 22.96,
+      "end": 24.96,
+      "en": "They share an orbit with Jupiter.",
+      "zh": "它們和木星共用同一條軌道。"
+    },
+    {
+      "i": 2,
+      "start": 24.96,
+      "end": 27.23,
+      "en": "There's two swarms of them.",
+      "zh": "它們分成兩群。"
+    },
+    {
+      "i": 3,
+      "start": 27.23,
+      "end": 35.2,
+      "en": "One located 60 degrees ahead of Jupiter in its orbit, and the other swarm is located 60 degrees behind Jupiter in its orbit.",
+      "zh": "一群在木星軌道上、位於木星前方 60 度的地方，另一群則在木星軌道上、位於木星後方 60 度的地方。"
+    },
+    {
+      "i": 4,
+      "start": 35.2,
+      "end": 39.77,
+      "en": "And these Trojan asteroids are remnants from planetary formation.",
+      "zh": "這些特洛伊小行星是行星形成時留下來的殘餘物。"
+    },
+    {
+      "i": 5,
+      "start": 39.81,
+      "end": 43.68,
+      "en": "So sometimes we'll call them the fossils of Solar System formation.",
+      "zh": "所以我們有時候會叫它們「太陽系形成的化石」。"
+    },
+    {
+      "i": 6,
+      "start": 44.01,
+      "end": 48.18,
+      "en": "Their near neighbors might have gone into forming the giant planets.",
+      "zh": "它們當年的近鄰，可能已經變成了巨大行星的一部分。"
+    },
+    {
+      "i": 7,
+      "start": 48.18,
+      "end": 53.09,
+      "en": "And so these objects then became captured in their locations today.",
+      "zh": "所以這些天體後來就被困在它們今天所在的位置。"
+    },
+    {
+      "i": 8,
+      "start": 53.09,
+      "end": 59.26,
+      "en": "And so in that way, we can look and see what went into forming the planets in our Solar System.",
+      "zh": "這樣一來，我們就能觀察、了解太陽系的行星是由什麼形成的。"
+    },
+    {
+      "i": 9,
+      "start": 59.49,
+      "end": 63.66,
+      "en": "The main goal of the Lucy mission is to explore the Trojan asteroids.",
+      "zh": "Lucy 任務的主要目標是探索特洛伊小行星。"
+    },
+    {
+      "i": 10,
+      "start": 63.73,
+      "end": 69.9,
+      "en": "We want to understand where these asteroids came from and why they're so diverse.",
+      "zh": "我們想了解這些小行星從哪裡來，以及它們為什麼這麼多樣。"
+    },
+    {
+      "i": 11,
+      "start": 70.2,
+      "end": 74.11,
+      "en": "And this is going to be our first ever exploration of these objects.",
+      "zh": "而這將是我們第一次近距離探索這些天體。"
+    },
+    {
+      "i": 12,
+      "start": 74.41,
+      "end": 79.48,
+      "en": "From the Earth, we can see certain features on the Trojan asteroids.",
+      "zh": "從地球上，我們可以看到特洛伊小行星的某些特徵。"
+    },
+    {
+      "i": 13,
+      "start": 79.68,
+      "end": 82.98,
+      "en": "We can see where they're located. We can see their colors.",
+      "zh": "我們可以看到它們的位置，也可以看到它們的顏色。"
+    },
+    {
+      "i": 14,
+      "start": 83.25,
+      "end": 85.09,
+      "en": "And we can get spectra.",
+      "zh": "我們還可以取得光譜。"
+    },
+    {
+      "i": 15,
+      "start": 85.09,
+      "end": 88.76,
+      "en": "Spectra can tell you about the surface composition.",
+      "zh": "光譜可以告訴你表面的成分。"
+    },
+    {
+      "i": 16,
+      "start": 89.06,
+      "end": 94.33,
+      "en": "A spectrum is when you take light and spread it out into all its different wavelengths.",
+      "zh": "所謂光譜，就是把光分散開來，變成各種不同的波長。"
+    },
+    {
+      "i": 17,
+      "start": 94.33,
+      "end": 98.16,
+      "en": "And so you have the brightness of the light as a function of wavelength.",
+      "zh": "這樣你就能看到光的亮度隨著波長怎麼變化。"
+    },
+    {
+      "i": 18,
+      "start": 98.23,
+      "end": 100.47,
+      "en": "So think of it like a rainbow.",
+      "zh": "你可以把它想成一道彩虹。"
+    },
+    {
+      "i": 19,
+      "start": 100.57,
+      "end": 107.54,
+      "en": "But you're going to divide up the colors even more finely than just ROYGBIV.",
+      "zh": "不過你要把顏色分得比「紅橙黃綠藍靛紫」還要細得多。"
+    },
+    {
+      "i": 20,
+      "start": 107.57,
+      "end": 115.28,
+      "en": "From Earth, the Trojan asteroids are just a point of light, and you can't tell one part of the Trojan asteroid composition versus another part.",
+      "zh": "從地球上看，特洛伊小行星只是一個光點，你沒辦法分辨小行星某一部分和另一部分的成分有什麼不同。"
+    },
+    {
+      "i": 21,
+      "start": 115.52,
+      "end": 119.79,
+      "en": "And Lucy is going to be able to get that detail close up.",
+      "zh": "而 Lucy 能夠在近距離取得那些細節。"
+    },
+    {
+      "i": 22,
+      "start": 119.99,
+      "end": 125.69,
+      "en": "We'll be able to do that by taking this spacecraft and these instruments to the Trojan asteroids.",
+      "zh": "我們能做到這一點，是因為我們把這艘太空船和這些儀器帶到特洛伊小行星那裡。"
+    },
+    {
+      "i": 23,
+      "start": 125.69,
+      "end": 130.76,
+      "en": "And we'll be able to see how the surface composition varies across the Trojan asteroids.",
+      "zh": "我們就能看到特洛伊小行星表面的成分在不同地方有什麼變化。"
+    },
+    {
+      "i": 24,
+      "start": 131.16,
+      "end": 138.27,
+      "en": "Additionally, we have really large solar arrays because we are solar powered spacecraft.",
+      "zh": "另外，我們的太陽能板非常大，因為我們是靠太陽能運作的太空船。"
+    },
+    {
+      "i": 25,
+      "start": 138.4,
+      "end": 140.51,
+      "en": "The spacecraft gets its power from the Sun.",
+      "zh": "太空船的電力來自太陽。"
+    },
+    {
+      "i": 26,
+      "start": 140.74,
+      "end": 145.81,
+      "en": "At the Trojan asteroids we're more than five times further from the Sun than Earth is.",
+      "zh": "在特洛伊小行星那裡，我們和太陽的距離是地球的五倍以上。"
+    },
+    {
+      "i": 27,
+      "start": 145.81,
+      "end": 147.31,
+      "en": "So there's much less light.",
+      "zh": "所以光線少了很多。"
+    },
+    {
+      "i": 28,
+      "start": 147.31,
+      "end": 150.48,
+      "en": "We need large solar arrays to power our spacecraft.",
+      "zh": "我們需要很大的太陽能板，才能供電給太空船。"
+    },
+    {
+      "i": 29,
+      "start": 150.58,
+      "end": 158.12,
+      "en": "And in fact, we will be the furthest operating spacecraft powered by solar arrays during our mission.",
+      "zh": "事實上，在任務期間，我們會是距離最遠、仍在運作的太陽能太空船。"
+    }
+  ],
+  "vocab": [
+    {
+      "sentence": 0,
+      "word": "asteroid",
+      "pos": "n.",
+      "zh": "小行星",
+      "example": "Scientists are tracking a small asteroid near Earth."
+    },
+    {
+      "sentence": 1,
+      "word": "orbit",
+      "pos": "n.",
+      "zh": "軌道",
+      "example": "The Moon takes about 27 days to complete one orbit."
+    },
+    {
+      "sentence": 2,
+      "word": "swarm",
+      "pos": "n.",
+      "zh": "（一大）群",
+      "example": "A swarm of bees flew out of the tree."
+    },
+    {
+      "sentence": 4,
+      "word": "remnant",
+      "pos": "n.",
+      "zh": "殘餘物、遺留下來的部分",
+      "example": "These old walls are a remnant of the ancient city."
+    },
+    {
+      "sentence": 5,
+      "word": "fossil",
+      "pos": "n.",
+      "zh": "化石",
+      "example": "We found a fish fossil in the rock."
+    },
+    {
+      "sentence": 10,
+      "word": "diverse",
+      "pos": "adj.",
+      "zh": "多樣的",
+      "example": "Taiwan has a diverse range of food."
+    },
+    {
+      "sentence": 15,
+      "word": "composition",
+      "pos": "n.",
+      "zh": "成分、組成",
+      "example": "We studied the composition of the soil."
+    },
+    {
+      "sentence": 16,
+      "word": "wavelength",
+      "pos": "n.",
+      "zh": "波長",
+      "example": "Red light has a longer wavelength than blue light."
+    },
+    {
+      "sentence": 24,
+      "word": "solar array",
+      "pos": "n.",
+      "zh": "太陽能板（陣列）",
+      "example": "The satellite opened its solar arrays after launch."
+    },
+    {
+      "sentence": 25,
+      "word": "power",
+      "pos": "n.",
+      "zh": "電力、能源",
+      "example": "The storm cut off the power for two hours."
+    }
+  ],
+  "grammar": [
+    {
+      "sentence": 3,
+      "point": "one…, and the other…",
+      "explanation": "兩者中「一個……，另一個……」：只有兩個時，第二個用 the other。",
+      "example": "I have two sisters: one lives in Taipei, and the other lives in Tainan."
+    },
+    {
+      "sentence": 6,
+      "point": "might have + 過去分詞",
+      "explanation": "推測過去可能發生的事，「可能已經……」。",
+      "example": "She might have missed the bus."
+    },
+    {
+      "sentence": 17,
+      "point": "as a function of",
+      "explanation": "「隨著……而變化」，常用在科學描述兩個量的關係。",
+      "example": "The price changes as a function of demand."
+    },
+    {
+      "sentence": 26,
+      "point": "倍數 + further/more … than",
+      "explanation": "比較倍數：five times further from the Sun than Earth is ＝離太陽的距離是地球的五倍。",
+      "example": "This bag is three times heavier than mine."
+    }
+  ]
+}

@@ -8,13 +8,17 @@ export const videoLevels = ["beginner", "intermediate", "advanced"] as const;
  * Collections group the library, in display order. Names and intros live in
  * the translation files (collections.<id>.title / .intro).
  */
-export const videoCollections = ["blender-open-movies"] as const;
+export const videoCollections = [
+  "blender-open-movies",
+  "nasa-science",
+] as const;
 export const videoCategories = [
   "daily",
   "campus",
   "business",
   "interview",
   "story",
+  "science",
 ] as const;
 
 /**

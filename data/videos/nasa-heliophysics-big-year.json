@@ -1,0 +1,253 @@
+{
+  "id": "nasa-heliophysics-big-year",
+  "youtubeId": "G3BFbB5FyBc",
+  "title": "Introducing the Heliophysics Big Year",
+  "titleZh": "太陽物理大年：認識我們「平凡又不凡」的恆星",
+  "subtitle": "太陽影響農業、經濟到健康：NASA 邀大家一起研究太陽",
+  "level": "intermediate",
+  "category": "science",
+  "collection": "nasa-science",
+  "accent": "us",
+  "source": "NASA",
+  "attribution": {
+    "credit": "NASA's Goddard Space Flight Center",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://science.nasa.gov/svs/introducing-the-heliophysics-big-year/",
+    "transcriptUrl": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014300/a014392/14392HBYPromoCaptions-en_US.srt",
+    "changes": "Excerpt (0:00–2:32) of NASA's official English captions, cues 1–41 (cues 2–3, 4–5, 6–7, 9–10, 11–13, 15–16, 17–22, 23–25, 26–27, 28–30, 31–32, 33–36, 39–41 joined into one sentence each); Chinese translation, vocabulary, and grammar notes added by ListenLoop"
+  },
+  "sentences": [
+    {
+      "i": 0,
+      "start": 0.83,
+      "end": 3.44,
+      "en": "The Sun is a star.",
+      "zh": "太陽是一顆恆星。"
+    },
+    {
+      "i": 1,
+      "start": 3.87,
+      "end": 10.48,
+      "en": "It's a star that we often describe as average, run of the mill, just ordinary.",
+      "zh": "我們常說它是一顆普通、平凡無奇、再一般不過的恆星。"
+    },
+    {
+      "i": 2,
+      "start": 10.68,
+      "end": 16.82,
+      "en": "Yet this ordinary star is responsible for helping to sustain all life on Earth.",
+      "zh": "然而，就是這顆平凡的恆星，幫忙維持了地球上所有的生命。"
+    },
+    {
+      "i": 3,
+      "start": 17.08,
+      "end": 24.12,
+      "en": "No other star that we know of has that level of responsibility, and that's pretty extraordinary if you ask me.",
+      "zh": "就我們所知，沒有其他恆星肩負這麼重大的責任，如果你問我，這真的很了不起。"
+    },
+    {
+      "i": 4,
+      "start": 24.52,
+      "end": 27.43,
+      "en": "The Sun is a living, breathing star.",
+      "zh": "太陽是一顆活生生、會呼吸的恆星。"
+    },
+    {
+      "i": 5,
+      "start": 27.43,
+      "end": 32.07,
+      "en": "It is active, dynamic and ever-changing just like us.",
+      "zh": "它很活躍、充滿變化、一直在改變，就像我們一樣。"
+    },
+    {
+      "i": 6,
+      "start": 32.33,
+      "end": 45.08,
+      "en": "Its influence can be felt in every aspect of society from agriculture and economics, to arts and culture, as well as the physical, mental and emotional health of human beings.",
+      "zh": "社會的每個層面都感受得到它的影響，從農業、經濟，到藝術和文化，還有人類的身體、心理和情緒健康。"
+    },
+    {
+      "i": 7,
+      "start": 45.68,
+      "end": 48.68,
+      "en": "The Sun touches everything.",
+      "zh": "太陽影響著一切。"
+    },
+    {
+      "i": 8,
+      "start": 48.82,
+      "end": 57.69,
+      "en": "And to highlight the importance of our extraordinarily ordinary star, NASA is hosting the Heliophysics Big Year.",
+      "zh": "為了強調我們這顆「平凡得不凡」的恆星有多重要，NASA 舉辦了「太陽物理大年」。"
+    },
+    {
+      "i": 9,
+      "start": 57.89,
+      "end": 79.88,
+      "en": "Beginning with the annular solar eclipse in October of 2023, continuing with a total solar eclipse in April of 2024, and ending with Parker Solar Probe’s closest approach to the Sun in December of 2024, the Heliophysics Big Year is a global celebration of solar science and the Sun's influence on everything.",
+      "zh": "從 2023 年 10 月的日環食開始，接著是 2024 年 4 月的日全食，最後以 2024 年 12 月帕克太陽探測器最接近太陽的那一刻結束，太陽物理大年是一場全球性的慶典，慶祝太陽科學，以及太陽對一切的影響。"
+    },
+    {
+      "i": 10,
+      "start": 80.28,
+      "end": 91.02,
+      "en": "Over the course of the year we are challenging everyone - including the public, the science community, and you - to participate in as many Sun-related activities as possible.",
+      "zh": "在這一年裡，我們向每個人發出挑戰，包括一般大眾、科學界，還有你，盡可能參加越多和太陽有關的活動越好。"
+    },
+    {
+      "i": 11,
+      "start": 91.96,
+      "end": 97.36,
+      "en": "Heliophysics is the study of the Sun and its influence on, well, everything.",
+      "zh": "太陽物理學研究的是太陽，以及它對……嗯，一切的影響。"
+    },
+    {
+      "i": 12,
+      "start": 97.63,
+      "end": 108.74,
+      "en": "NASA has a fleet of strategically placed spacecraft that work alongside other missions from NASA and space agencies around the globe to monitor the Sun twenty-four seven.",
+      "zh": "NASA 有一支布署在策略位置的太空船隊，和 NASA 及全球各國太空機構的其他任務一起合作，全天候監測太陽。"
+    },
+    {
+      "i": 13,
+      "start": 109.18,
+      "end": 117.82,
+      "en": "Together, we are working to increase our understanding of solar phenomena such as solar flares, the solar wind, and space weather.",
+      "zh": "我們一起努力，增進對太陽現象的了解，像是太陽閃焰、太陽風和太空天氣。"
+    },
+    {
+      "i": 14,
+      "start": 119.05,
+      "end": 131.87,
+      "en": "We have missions studying everything from Earth's uppermost atmosphere where the International Space Station lives, to our 45-year-old Voyager mission that is investigating the outer boundaries of our solar system.",
+      "zh": "我們的任務研究的範圍無所不包，從國際太空站所在的地球最上層大氣，到已經 45 年、正在探索太陽系外圍邊界的航海家任務。"
+    },
+    {
+      "i": 15,
+      "start": 132.13,
+      "end": 136.24,
+      "en": "We've even had one mission that has actually entered the Sun's atmosphere.",
+      "zh": "我們甚至有一個任務真的進入了太陽的大氣層。"
+    },
+    {
+      "i": 16,
+      "start": 136.4,
+      "end": 139.41,
+      "en": "Parker Solar Probe touched the Sun.",
+      "zh": "帕克太陽探測器碰觸到了太陽。"
+    },
+    {
+      "i": 17,
+      "start": 139.61,
+      "end": 151.28,
+      "en": "Studying these complex systems helps us better understand our universe, including our solar system, distant stars, exoplanets, and our search for life on other planets.",
+      "zh": "研究這些複雜的系統，能幫助我們更了解宇宙，包括太陽系、遙遠的恆星、系外行星，以及我們在其他行星上尋找生命的工作。"
+    }
+  ],
+  "vocab": [
+    {
+      "sentence": 1,
+      "word": "run of the mill",
+      "pos": "idiom",
+      "zh": "普通的、一般的",
+      "example": "It was just a run-of-the-mill hotel."
+    },
+    {
+      "sentence": 2,
+      "word": "sustain",
+      "pos": "v.",
+      "zh": "維持、支撐",
+      "example": "The town can't sustain so many tourists."
+    },
+    {
+      "sentence": 3,
+      "word": "extraordinary",
+      "pos": "adj.",
+      "zh": "非凡的、了不起的",
+      "example": "She has an extraordinary memory."
+    },
+    {
+      "sentence": 6,
+      "word": "influence",
+      "pos": "n.",
+      "zh": "影響",
+      "example": "Parents have a big influence on their children."
+    },
+    {
+      "sentence": 6,
+      "word": "agriculture",
+      "pos": "n.",
+      "zh": "農業",
+      "example": "Agriculture is important in this area."
+    },
+    {
+      "sentence": 8,
+      "word": "highlight",
+      "pos": "v.",
+      "zh": "強調、突顯",
+      "example": "The report highlights the need for more teachers."
+    },
+    {
+      "sentence": 10,
+      "word": "participate in",
+      "pos": "phr. v.",
+      "zh": "參加",
+      "example": "All students must participate in the sports day."
+    },
+    {
+      "sentence": 12,
+      "word": "fleet",
+      "pos": "n.",
+      "zh": "（船、飛機、車的）隊",
+      "example": "The company has a fleet of delivery trucks."
+    },
+    {
+      "sentence": 12,
+      "word": "strategically",
+      "pos": "adv.",
+      "zh": "策略性地",
+      "example": "The cameras are strategically placed around the shop."
+    },
+    {
+      "sentence": 12,
+      "word": "twenty-four seven",
+      "pos": "phr.",
+      "zh": "全天候、一天 24 小時一週 7 天",
+      "example": "This store is open twenty-four seven."
+    },
+    {
+      "sentence": 13,
+      "word": "phenomenon (pl. phenomena)",
+      "pos": "n.",
+      "zh": "現象",
+      "example": "Rainbows are a natural phenomenon."
+    }
+  ],
+  "grammar": [
+    {
+      "sentence": 3,
+      "point": "that we know of",
+      "explanation": "「就我們所知」，關係子句修飾 star，介系詞 of 留在句尾。",
+      "example": "There's no better pizza place that I know of."
+    },
+    {
+      "sentence": 8,
+      "point": "to + V 放句首（表目的）",
+      "explanation": "To highlight … ＝為了強調……，目的放在句首，後面接主要子句。",
+      "example": "To save money, I cook at home."
+    },
+    {
+      "sentence": 10,
+      "point": "as many … as possible",
+      "explanation": "「盡可能多的……」。",
+      "example": "Read as many books as possible this summer."
+    },
+    {
+      "sentence": 17,
+      "point": "動名詞當主詞 + 單數動詞",
+      "explanation": "Studying these complex systems helps us…：動名詞片語當主詞，動詞用 helps。",
+      "example": "Learning a new language takes time."
+    }
+  ]
+}

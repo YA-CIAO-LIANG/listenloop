@@ -1,0 +1,218 @@
+{
+  "id": "nasa-box-of-treasure-from-ryugu",
+  "youtubeId": "P6eNCo72FUQ",
+  "title": "A Box of Treasure from Asteroid Ryugu",
+  "titleZh": "來自小行星「龍宮」的寶盒",
+  "subtitle": "從日本民間故事到 NASA 收到的小行星樣本",
+  "level": "intermediate",
+  "category": "science",
+  "collection": "nasa-science",
+  "accent": "us",
+  "source": "NASA",
+  "attribution": {
+    "credit": "NASA's Goddard Space Flight Center",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://science.nasa.gov/svs/a-box-of-treasure-from-asteroid-ryugu/",
+    "transcriptUrl": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014000/a014089/14089_Ryugu_Sample_V2_Captions-en_US.srt",
+    "changes": "Excerpt (0:01–1:56) of NASA's official English captions, cues 1–44 (cues 2–3, 4–5, 6–8, 11–13, 14–15, 16–17, 18–21, 22–23, 24–25, 26–28, 29–33, 34–35, 36–40, 41–43 joined into one sentence each; left out: cues 1, 9, 10, 44 (sound descriptions only); speaker labels \"[Narrator]\" and \"[Graham]\" removed from cues 2 and 11); Chinese translation, vocabulary, and grammar notes added by ListenLoop"
+  },
+  "sentences": [
+    {
+      "i": 0,
+      "start": 1.94,
+      "end": 8.76,
+      "en": "Long ago, a fisherman named Urashima Tarō rescued a small turtle from a group of mischievous children.",
+      "zh": "很久以前，一位名叫浦島太郎的漁夫，從一群調皮的孩子手中救了一隻小烏龜。"
+    },
+    {
+      "i": 1,
+      "start": 9.34,
+      "end": 15.48,
+      "en": "A few days later, a giant turtle greeted Urashima Tarō, and carried him beneath the sea to Ryūgū Castle.",
+      "zh": "幾天後，一隻巨大的烏龜來迎接浦島太郎，帶著他到海底的龍宮城。"
+    },
+    {
+      "i": 2,
+      "start": 16.08,
+      "end": 23.69,
+      "en": "There, Princess Otohime thanked Tarō for rescuing the little turtle, and rewarded him with a mysterious box of treasure.",
+      "zh": "在那裡，乙姬公主感謝太郎救了小烏龜，並送給他一個神秘的寶盒作為報答。"
+    },
+    {
+      "i": 3,
+      "start": 29.7,
+      "end": 37.74,
+      "en": "Today is really exciting, we're picking up a bunch of samples from the asteroid Ryugu, and this is an asteroid that was visited by a spacecraft from Japan.",
+      "zh": "今天真的很令人興奮，我們要來領取一批來自小行星「龍宮」的樣本，這顆小行星曾經有一艘日本的太空船造訪過。"
+    },
+    {
+      "i": 4,
+      "start": 38.14,
+      "end": 44.18,
+      "en": "This was the Hayabusa2 mission, and this is the second mission of its kind that they’ve sent out to asteroids.",
+      "zh": "那是隼鳥二號任務，也是他們派往小行星的第二個這類任務。"
+    },
+    {
+      "i": 5,
+      "start": 44.18,
+      "end": 49.18,
+      "en": "It’s very similar to the OSIRIS-REx mission that NASA has to the asteroid Bennu.",
+      "zh": "它和 NASA 前往小行星貝努的 OSIRIS-REx 任務非常相似。"
+    },
+    {
+      "i": 6,
+      "start": 49.22,
+      "end": 60.09,
+      "en": "They went and visited this asteroid and they landed, actually, two rovers on the surface to help them figure out where they wanted to sample, and then brought the samples back here to Earth December of 2020.",
+      "zh": "他們去造訪了這顆小行星，其實還在表面放下了兩台探測車，幫助他們決定要在哪裡採樣，然後在 2020 年 12 月把樣本帶回地球。"
+    },
+    {
+      "i": 7,
+      "start": 60.89,
+      "end": 65.36,
+      "en": "Our partners at the Japanese Space Agency sent us a box full of samples from Ryugu.",
+      "zh": "我們在日本宇宙航空研究開發機構的夥伴，寄給我們一整盒來自龍宮的樣本。"
+    },
+    {
+      "i": 8,
+      "start": 65.4,
+      "end": 68.44,
+      "en": "So the first thing we have to do is make sure that everything is okay.",
+      "zh": "所以我們要做的第一件事，就是確認一切都沒問題。"
+    },
+    {
+      "i": 9,
+      "start": 68.44,
+      "end": 75.28,
+      "en": "It would be really terrible to bring something that far away from space and then have something go terribly wrong in shipping from Japan to the US!",
+      "zh": "要是千辛萬苦從太空那麼遠的地方帶回來的東西，在從日本運到美國的途中出了大差錯，那就太糟糕了！"
+    },
+    {
+      "i": 10,
+      "start": 75.28,
+      "end": 87.22,
+      "en": "So we just wanted to check everything out, make sure that the packaging was intact, that everything that was shipped was there, and that nothing was leaking and it was all fine – and then we put it in the freezer for safekeeping.",
+      "zh": "所以我們想檢查一遍，確認包裝完好、寄來的東西都在、沒有任何東西外漏，一切正常，然後我們就把它放進冷凍庫妥善保存。"
+    },
+    {
+      "i": 11,
+      "start": 87.22,
+      "end": 91.26,
+      "en": "So sample return mission is a really important scientific activity.",
+      "zh": "樣本帶回任務是非常重要的科學活動。"
+    },
+    {
+      "i": 12,
+      "start": 91.26,
+      "end": 106.11,
+      "en": "Often when we think about space exploration we’re thinking about rovers and flyby missions, and we forget the true value of just bringing things back into our analytical facilities here on Earth, and that’s something the scientific community has been doing really well for a long time.",
+      "zh": "我們想到太空探索時，常常想到的是探測車和飛掠任務，卻忘了把東西帶回地球上的分析設施的真正價值，而這是科學界長久以來一直做得很好的事。"
+    },
+    {
+      "i": 13,
+      "start": 106.11,
+      "end": 115.08,
+      "en": "If you think about the Moon samples and solar particles, and now asteroids are just some of the many samples that we’re bringing back to try and understand the solar system.",
+      "zh": "想想月球樣本、太陽粒子，而現在的小行星，都只是我們帶回來、用來了解太陽系的眾多樣本中的一部分。"
+    }
+  ],
+  "vocab": [
+    {
+      "sentence": 0,
+      "word": "rescue",
+      "pos": "v.",
+      "zh": "救援、解救",
+      "example": "Firefighters rescued a cat from the tree."
+    },
+    {
+      "sentence": 0,
+      "word": "mischievous",
+      "pos": "adj.",
+      "zh": "調皮的、愛惡作劇的",
+      "example": "The mischievous boy hid his sister's shoes."
+    },
+    {
+      "sentence": 2,
+      "word": "reward",
+      "pos": "v.",
+      "zh": "獎勵、報答",
+      "example": "She was rewarded for her hard work."
+    },
+    {
+      "sentence": 3,
+      "word": "sample",
+      "pos": "n.",
+      "zh": "樣本",
+      "example": "The doctor took a blood sample."
+    },
+    {
+      "sentence": 6,
+      "word": "rover",
+      "pos": "n.",
+      "zh": "（行星）探測車",
+      "example": "The rover drove across the surface of Mars."
+    },
+    {
+      "sentence": 9,
+      "word": "shipping",
+      "pos": "n.",
+      "zh": "運送、貨運",
+      "example": "Shipping is free for orders over 500 dollars."
+    },
+    {
+      "sentence": 10,
+      "word": "intact",
+      "pos": "adj.",
+      "zh": "完好無缺的",
+      "example": "The vase arrived intact."
+    },
+    {
+      "sentence": 10,
+      "word": "leak",
+      "pos": "v.",
+      "zh": "漏出、外漏",
+      "example": "The water bottle is leaking."
+    },
+    {
+      "sentence": 10,
+      "word": "safekeeping",
+      "pos": "n.",
+      "zh": "妥善保管",
+      "example": "I gave my passport to my mom for safekeeping."
+    },
+    {
+      "sentence": 12,
+      "word": "analytical",
+      "pos": "adj.",
+      "zh": "分析的",
+      "example": "This job needs strong analytical skills."
+    }
+  ],
+  "grammar": [
+    {
+      "sentence": 0,
+      "point": "名詞 + named + 名字",
+      "explanation": "過去分詞片語修飾名詞：a fisherman named Urashima Tarō ＝一位叫浦島太郎的漁夫。",
+      "example": "I have a dog named Lucky."
+    },
+    {
+      "sentence": 3,
+      "point": "被動語態 was + 過去分詞 + by",
+      "explanation": "an asteroid that was visited by a spacecraft ＝被太空船造訪過的小行星。",
+      "example": "This book was written by a high school student."
+    },
+    {
+      "sentence": 9,
+      "point": "It would be terrible to …",
+      "explanation": "用 would 表示假設的情況：「要是……就太糟了」。",
+      "example": "It would be terrible to miss the last train."
+    },
+    {
+      "sentence": 9,
+      "point": "have something go wrong",
+      "explanation": "have + 受詞 + 原形動詞：讓（不希望的事）發生在自己身上。",
+      "example": "I don't want to have anything go wrong at the wedding."
+    }
+  ]
+}

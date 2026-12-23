@@ -1,0 +1,267 @@
+{
+  "id": "nasa-why-asteroid-bennu",
+  "youtubeId": "Q3qiPXP57SE",
+  "title": "Why Did NASA Choose Asteroid Bennu?",
+  "titleZh": "NASA 為什麼選小行星貝努？",
+  "subtitle": "距離、大小與自轉、富含碳：OSIRIS-REx 的三個理由",
+  "level": "intermediate",
+  "category": "science",
+  "collection": "nasa-science",
+  "accent": "us",
+  "source": "NASA",
+  "attribution": {
+    "credit": "NASA's Goddard Space Flight Center",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://science.nasa.gov/svs/why-did-nasa-choose-asteroid-bennu/",
+    "transcriptUrl": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014300/a014398/WhyChooseBennuCaptions-en_US.srt",
+    "changes": "Excerpt (0:01–2:08) of NASA's official English captions, cues 1–38 (cues 2–3, 4–5, 7–8, 9–10, 11–12, 14–16, 17–18, 19–20, 21–22, 23–24, 26–28, 29–31, 32–33 joined into one sentence each; left out: cues 1, 37, 38 (sound descriptions only)); Chinese translation, vocabulary, and grammar notes added by ListenLoop"
+  },
+  "sentences": [
+    {
+      "i": 0,
+      "start": 1.17,
+      "end": 6.14,
+      "en": "OSIRIS-REx was designed to retrieve a sample from asteroid Bennu and return it to Earth.",
+      "zh": "OSIRIS-REx 的任務是從小行星貝努取回樣本，並帶回地球。"
+    },
+    {
+      "i": 1,
+      "start": 6.74,
+      "end": 11.81,
+      "en": "So, of the more than 1 million known asteroids in our solar system, why Bennu?",
+      "zh": "那麼，在太陽系已知的一百多萬顆小行星裡，為什麼選貝努？"
+    },
+    {
+      "i": 2,
+      "start": 13.11,
+      "end": 16.88,
+      "en": "First, as a near-Earth asteroid, Bennu is easy to reach.",
+      "zh": "第一，貝努是近地小行星，很容易到達。"
+    },
+    {
+      "i": 3,
+      "start": 17.25,
+      "end": 23.06,
+      "en": "It takes about 14 months to orbit the Sun and comes close to Earth once every six years.",
+      "zh": "它繞太陽一圈大約要 14 個月，每六年會接近地球一次。"
+    },
+    {
+      "i": 4,
+      "start": 23.06,
+      "end": 30.33,
+      "en": "To get there, OSIRIS-REx was launched in 2016 on an Atlas V rocket with a single booster and a Centaur upper stage.",
+      "zh": "為了到達那裡，OSIRIS-REx 在 2016 年搭乘一枚擎天神五號火箭發射，火箭有一具助推器和一節半人馬座上面級。"
+    },
+    {
+      "i": 5,
+      "start": 30.83,
+      "end": 36.74,
+      "en": "It also got a big assist from Earth's gravity in 2017, allowing it to match Bennu's orbital tilt.",
+      "zh": "它在 2017 年還藉助了地球重力的大力協助，讓它能配合貝努軌道的傾斜角度。"
+    },
+    {
+      "i": 6,
+      "start": 37.34,
+      "end": 41.04,
+      "en": "The second reason that Bennu was chosen was its size and spin rate.",
+      "zh": "選擇貝努的第二個理由，是它的大小和自轉速度。"
+    },
+    {
+      "i": 7,
+      "start": 41.41,
+      "end": 51.58,
+      "en": "Bennu measures about half a kilometer in diameter and rotates on its axis once every 4.3 hours, which is actually pretty slow compared to many smaller asteroids.",
+      "zh": "貝努的直徑大約半公里，每 4.3 小時自轉一圈，和許多更小的小行星比起來，其實算相當慢。"
+    },
+    {
+      "i": 8,
+      "start": 51.85,
+      "end": 59.73,
+      "en": "This allowed OSIRIS-REx to map Bennu’s surface up close, and to match its velocity, briefly touch down, and collect a sample.",
+      "zh": "這讓 OSIRIS-REx 能近距離繪製貝努表面的地圖，配合它的速度，短暫降落並採集樣本。"
+    },
+    {
+      "i": 9,
+      "start": 60.33,
+      "end": 68.17,
+      "en": "Before OSIRIS-REx arrived, scientists thought that Bennu's slow rotation meant a low risk of flinging away most of its sampleable material.",
+      "zh": "在 OSIRIS-REx 抵達之前，科學家認為貝努自轉得慢，代表把大部分可採樣物質甩出去的風險很低。"
+    },
+    {
+      "i": 10,
+      "start": 68.44,
+      "end": 74.07,
+      "en": "But shortly after arrival, Bennu was caught on camera ejecting hundreds of pebbles.",
+      "zh": "但抵達後不久，鏡頭就拍到貝努噴出幾百顆小石子。"
+    },
+    {
+      "i": 11,
+      "start": 74.07,
+      "end": 82.62,
+      "en": "It turns out that Bennu regularly sheds small particles, but it still had plenty of loose material left on its surface for sample collection.",
+      "zh": "結果發現，貝努經常會甩掉小顆粒，但它表面仍然留有大量鬆散的物質可以採樣。"
+    },
+    {
+      "i": 12,
+      "start": 83.22,
+      "end": 87.19,
+      "en": "The third reason for choosing Bennu was its composition.",
+      "zh": "選擇貝努的第三個理由是它的成分。"
+    },
+    {
+      "i": 13,
+      "start": 87.19,
+      "end": 97.7,
+      "en": "We don't know what ingredients were present during the formation of life on Earth, but primitive asteroids like Bennu serve as time capsules, preserving material from the dawn of the solar system.",
+      "zh": "我們不知道地球生命形成時有哪些成分存在，但像貝努這樣原始的小行星就像時空膠囊，保存著太陽系初期的物質。"
+    },
+    {
+      "i": 14,
+      "start": 98.7,
+      "end": 107.27,
+      "en": "Spectrometers on OSIRIS-REx confirmed that Bennu is rich in carbon-based molecules, including organics that are the stuff of life.",
+      "zh": "OSIRIS-REx 上的光譜儀證實，貝努富含碳基分子，包括構成生命的有機物。"
+    },
+    {
+      "i": 15,
+      "start": 108.04,
+      "end": 115.52,
+      "en": "When the Bennu sample is analyzed, it will help scientists to better understand the formation of the solar system and our own origins.",
+      "zh": "分析貝努的樣本後，將能幫助科學家更了解太陽系的形成，以及我們自己的起源。"
+    },
+    {
+      "i": 16,
+      "start": 116.45,
+      "end": 118.79,
+      "en": "So why this particular asteroid?",
+      "zh": "那麼，為什麼是這顆小行星？"
+    },
+    {
+      "i": 17,
+      "start": 118.79,
+      "end": 124.16,
+      "en": "Proximity to Earth, the right size and spin, and a carbon-rich composition.",
+      "zh": "離地球近、大小和自轉剛好，還有富含碳的成分。"
+    },
+    {
+      "i": 18,
+      "start": 124.89,
+      "end": 127.23,
+      "en": "That is why we chose Bennu.",
+      "zh": "這就是我們選擇貝努的原因。"
+    }
+  ],
+  "vocab": [
+    {
+      "sentence": 0,
+      "word": "retrieve",
+      "pos": "v.",
+      "zh": "取回",
+      "example": "I went back to retrieve my umbrella."
+    },
+    {
+      "sentence": 5,
+      "word": "assist",
+      "pos": "n.",
+      "zh": "協助、助力",
+      "example": "The team won with an assist from their best player."
+    },
+    {
+      "sentence": 5,
+      "word": "tilt",
+      "pos": "n.",
+      "zh": "傾斜（角度）",
+      "example": "The Earth's tilt gives us seasons."
+    },
+    {
+      "sentence": 7,
+      "word": "diameter",
+      "pos": "n.",
+      "zh": "直徑",
+      "example": "The pizza is 30 centimeters in diameter."
+    },
+    {
+      "sentence": 7,
+      "word": "axis",
+      "pos": "n.",
+      "zh": "軸",
+      "example": "The Earth spins on its axis."
+    },
+    {
+      "sentence": 9,
+      "word": "fling",
+      "pos": "v.",
+      "zh": "猛力拋、甩",
+      "example": "He flung his bag onto the bed."
+    },
+    {
+      "sentence": 10,
+      "word": "eject",
+      "pos": "v.",
+      "zh": "噴出、彈出",
+      "example": "The machine ejected the CD."
+    },
+    {
+      "sentence": 11,
+      "word": "shed",
+      "pos": "v.",
+      "zh": "脫落、甩掉",
+      "example": "Trees shed their leaves in autumn."
+    },
+    {
+      "sentence": 13,
+      "word": "primitive",
+      "pos": "adj.",
+      "zh": "原始的",
+      "example": "Primitive people made tools from stone."
+    },
+    {
+      "sentence": 13,
+      "word": "preserve",
+      "pos": "v.",
+      "zh": "保存",
+      "example": "Salt is used to preserve fish."
+    },
+    {
+      "sentence": 15,
+      "word": "origin",
+      "pos": "n.",
+      "zh": "起源",
+      "example": "Scientists study the origin of the universe."
+    },
+    {
+      "sentence": 17,
+      "word": "proximity",
+      "pos": "n.",
+      "zh": "接近、鄰近",
+      "example": "The hotel's proximity to the station is convenient."
+    }
+  ],
+  "grammar": [
+    {
+      "sentence": 0,
+      "point": "be designed to + V",
+      "explanation": "「設計來做……」，被動語態說明目的。",
+      "example": "This app is designed to help you learn words."
+    },
+    {
+      "sentence": 5,
+      "point": "allowing it to + V（分詞構句）",
+      "explanation": "逗號後的 V-ing 補充說明前面那件事帶來的結果。",
+      "example": "It rained all night, making the roads wet."
+    },
+    {
+      "sentence": 7,
+      "point": "compared to",
+      "explanation": "「和……相比」。",
+      "example": "Compared to last year, prices are higher now."
+    },
+    {
+      "sentence": 13,
+      "point": "serve as",
+      "explanation": "「充當、作為……」。",
+      "example": "The old school now serves as a museum."
+    }
+  ]
+}

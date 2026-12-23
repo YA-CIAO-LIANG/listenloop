@@ -4463,3 +4463,14 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **做法**：新增 `beta.closedTitle`（「目前暫停開放註冊」），`closed` 用它；`full` 照舊。
 - **測試**：`e2e/beta.spec.ts`「paused sign-ups say paused, not full」。
 - **要改時看**：`app/beta/page.tsx`、翻譯檔 `beta.closedTitle`。
+
+## D247 NASA 科學影片教材 22 支：官方字幕＋YouTube 嵌入（2026-12-21，教材擴充代理人 F）
+
+- **來源**：NASA Scientific Visualization Studio（SVS，現在在 `science.nasa.gov/svs/`）的解說影片。每支的 SVS 官方頁提供英文字幕檔（`-en_US.srt`）並連到 NASA Goddard 官方 YouTube 頻道（`UCAY-SMFNfynqz1bdoaV8BeQ`）的同一支影片。字幕只用 NASA 官方頁的 `.srt`，沒有讀取 YouTube 的字幕軌。
+- **授權**：美國聯邦政府著作（17 U.S.C. §105），JSON 的 `license` 填 `Public Domain`，出處 `NASA's Goddard Space Flight Center`，授權說明連到 NASA 的[媒體使用規定](https://www.nasa.gov/nasa-brand-center/images-and-media/)。只用 YouTube 嵌入播放（不下載影音）；我們重製的只有 NASA 字幕的文字與自己寫的翻譯、講解。影片裡的配樂（SVS 頁註明的商用配樂庫）與部分合作機構的畫面屬於 NASA 自己的授權範圍，我們沒有複製。
+  - **風險註記**：少數影片的受訪者不是 NASA 員工（例如 Lucy 任務的西南研究院科學家、掠日彗星計畫的美國海軍研究實驗室研究員——後者也是聯邦政府）。NASA 把整支影片與字幕當作公共資訊發布；若 Joe 想更保守，可以只留旁白類影片，名單見 `report-F`。
+- **對齊**：每支都比對了 YouTube 片長與字幕最後一句的結束時間（相差 0～11 秒，差的是片尾畫面），時間直接用官方字幕（D245）。
+- **切段與斷句**：每支取 1～3 分鐘（較長的影片只取前段），依句尾標點把字幕合成句子，停頓超過 2 秒照規則拆開；只有音效說明的字幕（`[music]`、`♪`）略過；說話者標籤（`NARRATOR:`、`[Graham]`）、多餘空格與明顯的字幕錯字（例如 _solar rays_ → _solar arrays_）修正，都記在各支的 `attribution.changes`。
+- **新增**：合集 `nasa-science`（`lib/videos.ts`），內建影片類別 `science`，在教材庫對應到既有的「科學」分類（`lib/library.ts`）。口音一律標 `us`。
+- **程度**：依語速、句長與用字判斷：初級 1 支（紙箱針孔投影器）、中級 10 支、高級 11 支。
+- **要改時**：`data/videos/nasa-*.json`；合集名稱在翻譯檔 `collections.nasa-science`、類別名稱在 `video.categories.science`。

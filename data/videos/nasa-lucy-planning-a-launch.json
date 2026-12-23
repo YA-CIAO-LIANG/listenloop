@@ -1,0 +1,267 @@
+{
+  "id": "nasa-lucy-planning-a-launch",
+  "youtubeId": "mwr4d3QZJhM",
+  "title": "Lucy Goes to Space: Planning for a Spacecraft Launch",
+  "titleZh": "Lucy 上太空：規劃太空船發射",
+  "subtitle": "專案經理談設計太空船，以及「又搖又烤」的嚴格測試",
+  "level": "intermediate",
+  "category": "science",
+  "collection": "nasa-science",
+  "accent": "us",
+  "source": "NASA",
+  "attribution": {
+    "credit": "NASA's Goddard Space Flight Center",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://science.nasa.gov/svs/planning-for-a-spacecraft-launch-lucy-goes-to-space/",
+    "transcriptUrl": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a013900/a013940/13940_caption_spacecraft-en_US.srt",
+    "changes": "Excerpt (0:19–2:33) of NASA's official English captions, cues 1–36 (cues 2–3, 4–5, 12–14, 15–16, 21–23, 26–27, 28–29, 30–33, 34–36 joined into one sentence each; left out: cue 1 (sound descriptions only); \"solar rays\" in cue 7 corrected to \"solar arrays\"); Chinese translation, vocabulary, and grammar notes added by ListenLoop"
+  },
+  "sentences": [
+    {
+      "i": 0,
+      "start": 18.65,
+      "end": 25.59,
+      "en": "The Lucy mission is a planetary mission to the Trojan asteroids that are around Jupiter.",
+      "zh": "Lucy 任務是一項行星探測任務，目標是木星周圍的特洛伊小行星。"
+    },
+    {
+      "i": 1,
+      "start": 25.63,
+      "end": 35.07,
+      "en": "It's going to survey actually a total of eight targets, seven asteroids around Jupiter and one asteroid in the main asteroid belt.",
+      "zh": "它總共要探測八個目標：七顆在木星周圍的小行星，以及一顆在主小行星帶的小行星。"
+    },
+    {
+      "i": 2,
+      "start": 35.07,
+      "end": 38.6,
+      "en": "Once you know where you're going and the type of science that you want to take.",
+      "zh": "一旦你知道要去哪裡、想做什麼樣的科學研究，"
+    },
+    {
+      "i": 3,
+      "start": 38.64,
+      "end": 41.84,
+      "en": "One of the things that you start looking at is the spacecraft.",
+      "zh": "接下來你會開始考慮的一件事就是太空船。"
+    },
+    {
+      "i": 4,
+      "start": 43.78,
+      "end": 48.65,
+      "en": "What size spacecraft, where is it going, how much power does it need to carry?",
+      "zh": "太空船要多大？要去哪裡？需要帶多少電力？"
+    },
+    {
+      "i": 5,
+      "start": 48.65,
+      "end": 51.89,
+      "en": "Does it need solar arrays, what type of solar arrays?",
+      "zh": "需要太陽能板嗎？要哪一種太陽能板？"
+    },
+    {
+      "i": 6,
+      "start": 51.89,
+      "end": 55.82,
+      "en": "What type of vehicle is going to be used to launch it into space.",
+      "zh": "要用哪一種火箭把它送上太空？"
+    },
+    {
+      "i": 7,
+      "start": 56.29,
+      "end": 59.59,
+      "en": "So that dictates how much mass you can carry.",
+      "zh": "這會決定你能攜帶多少重量。"
+    },
+    {
+      "i": 8,
+      "start": 59.59,
+      "end": 72.57,
+      "en": "And one of the things I do as a project manager is to assemble a team of scientists and engineers and technicians and business people to design that overall spacecraft to achieve your mission.",
+      "zh": "身為專案經理，我做的事情之一，就是組成一支由科學家、工程師、技術人員和商務人員組成的團隊，來設計整艘太空船，完成任務。"
+    },
+    {
+      "i": 9,
+      "start": 74.11,
+      "end": 81.28,
+      "en": "In designing the spacecraft, you are always thinking about what type of environment is it going to be subjected to.",
+      "zh": "在設計太空船時，你一直都在想它會遇到什麼樣的環境。"
+    },
+    {
+      "i": 10,
+      "start": 81.31,
+      "end": 83.88,
+      "en": "Is it going to orbit around Earth?",
+      "zh": "它會繞地球運行嗎？"
+    },
+    {
+      "i": 11,
+      "start": 83.88,
+      "end": 86.49,
+      "en": "Is it going into deep space?",
+      "zh": "它會進入深太空嗎？"
+    },
+    {
+      "i": 12,
+      "start": 86.52,
+      "end": 88.29,
+      "en": "Is it going to Mars?",
+      "zh": "它要去火星嗎？"
+    },
+    {
+      "i": 13,
+      "start": 88.29,
+      "end": 90.39,
+      "en": "Is it going close to the Sun?",
+      "zh": "它會靠近太陽嗎？"
+    },
+    {
+      "i": 14,
+      "start": 90.39,
+      "end": 105.67,
+      "en": "And so as engineers, one of the things that you're thinking about very early on is how can you design this system and test the system in order to verify and convince yourself that it's going to survive in space.",
+      "zh": "所以身為工程師，你很早就要思考的一件事，就是怎麼設計和測試這套系統，來驗證並說服自己它能在太空中存活下來。"
+    },
+    {
+      "i": 15,
+      "start": 105.97,
+      "end": 111.24,
+      "en": "And as part of that, it goes through a very rigorous test program.",
+      "zh": "而這其中的一部分，就是讓它通過一套非常嚴格的測試計畫。"
+    },
+    {
+      "i": 16,
+      "start": 111.28,
+      "end": 114.85,
+      "en": "And so we call it shaking and baking.",
+      "zh": "我們把它叫做「又搖又烤」。"
+    },
+    {
+      "i": 17,
+      "start": 115.28,
+      "end": 122.99,
+      "en": "And so we actually put it through what we call a thermal vac chamber in which we simulate the space environment.",
+      "zh": "我們真的會把它放進我們稱為「熱真空艙」的設備裡，模擬太空環境。"
+    },
+    {
+      "i": 18,
+      "start": 123.02,
+      "end": 129.26,
+      "en": "You also put it on what we call a vibe table in which we vibrate it, so we shake it.",
+      "zh": "你也會把它放在我們稱為「振動台」的設備上，讓它振動，也就是搖它。"
+    },
+    {
+      "i": 19,
+      "start": 129.29,
+      "end": 141.91,
+      "en": "And one of the important things that you have to do in order to be convinced that it's going to survive is to make sure that the environment in which you're testing it in the simulated environment is harsher than what it's going to see in space.",
+      "zh": "要確信它能存活，有一件很重要的事，就是確保模擬測試環境比它在太空中會遇到的環境還要嚴苛。"
+    },
+    {
+      "i": 20,
+      "start": 142.28,
+      "end": 152.55,
+      "en": "So once you subject the spacecraft or that instrument to that environment, then you can have confidence that it's going to last the lifetime that it's been designed for.",
+      "zh": "所以一旦太空船或儀器通過了那樣的環境，你就能有信心，它能撐過原本設計的使用年限。"
+    }
+  ],
+  "vocab": [
+    {
+      "sentence": 1,
+      "word": "survey",
+      "pos": "v.",
+      "zh": "調查、探測",
+      "example": "The team will survey the whole area."
+    },
+    {
+      "sentence": 7,
+      "word": "dictate",
+      "pos": "v.",
+      "zh": "決定、支配",
+      "example": "The weather will dictate our plans."
+    },
+    {
+      "sentence": 8,
+      "word": "assemble",
+      "pos": "v.",
+      "zh": "組成（團隊）、組裝",
+      "example": "She assembled a team of experts."
+    },
+    {
+      "sentence": 8,
+      "word": "technician",
+      "pos": "n.",
+      "zh": "技術人員",
+      "example": "A technician came to fix the printer."
+    },
+    {
+      "sentence": 9,
+      "word": "be subjected to",
+      "pos": "phr.",
+      "zh": "遭受、經歷（某種條件）",
+      "example": "The bridge is subjected to strong winds."
+    },
+    {
+      "sentence": 14,
+      "word": "verify",
+      "pos": "v.",
+      "zh": "驗證、核實",
+      "example": "Please verify your email address."
+    },
+    {
+      "sentence": 15,
+      "word": "rigorous",
+      "pos": "adj.",
+      "zh": "嚴格的、嚴謹的",
+      "example": "The students went through rigorous training."
+    },
+    {
+      "sentence": 17,
+      "word": "simulate",
+      "pos": "v.",
+      "zh": "模擬",
+      "example": "The game simulates driving a real car."
+    },
+    {
+      "sentence": 19,
+      "word": "harsh",
+      "pos": "adj.",
+      "zh": "嚴苛的、惡劣的",
+      "example": "Plants can't grow in such a harsh climate."
+    },
+    {
+      "sentence": 20,
+      "word": "confidence",
+      "pos": "n.",
+      "zh": "信心",
+      "example": "Practice gives you confidence."
+    }
+  ],
+  "grammar": [
+    {
+      "sentence": 2,
+      "point": "once + 子句",
+      "explanation": "「一旦……」，表示某件事完成後接著發生另一件事。",
+      "example": "Once you finish your homework, you can go out."
+    },
+    {
+      "sentence": 8,
+      "point": "one of the things (that) I do is to …",
+      "explanation": "「我做的事情之一是……」，主詞是 one，動詞用單數 is。",
+      "example": "One of the things I enjoy is to cook for my friends."
+    },
+    {
+      "sentence": 18,
+      "point": "what we call …",
+      "explanation": "「我們所謂的……」，用來介紹專有名詞或術語。",
+      "example": "He works in what we call the cloud."
+    },
+    {
+      "sentence": 19,
+      "point": "比較級 + than what …",
+      "explanation": "harsher than what it's going to see：「比它將要遇到的（情況）更嚴苛」，what 引導名詞子句。",
+      "example": "The test was easier than what I expected."
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "id": "nasa-safely-view-a-solar-eclipse",
+  "youtubeId": "S3wKzsbCw8M",
+  "title": "Different Ways to Safely View a Solar Eclipse",
+  "titleZh": "安全觀賞日食的幾種方法",
+  "subtitle": "日食眼鏡、針孔投影、望遠鏡投影：怎麼看才不傷眼",
+  "level": "intermediate",
+  "category": "science",
+  "collection": "nasa-science",
+  "accent": "us",
+  "source": "NASA",
+  "attribution": {
+    "credit": "NASA's Goddard Space Flight Center",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://science.nasa.gov/svs/different-ways-to-safely-view-a-solar-eclipse/",
+    "transcriptUrl": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014500/a014532/DifferentWays-en_US.srt",
+    "changes": "Excerpt (0:06–2:51) of NASA's official English captions, cues 1–47 (cues 1–2, 3–4, 5–7, 9–10, 11–12, 13–14, 15–16, 17–18, 19–20, 21–22, 24–25, 27–28, 30–31, 32–33, 34–35, 36–37, 39–41, 44–45, 46–47 joined into one sentence each); Chinese translation, vocabulary, and grammar notes added by ListenLoop"
+  },
+  "sentences": [
+    {
+      "i": 0,
+      "start": 6.37,
+      "end": 12.41,
+      "en": "For many people, viewing a total solar eclipse in person is a once-in-a-lifetime opportunity.",
+      "zh": "對很多人來說，親眼看到日全食是一生一次的機會。"
+    },
+    {
+      "i": 1,
+      "start": 12.88,
+      "end": 18.99,
+      "en": "But whether you're a first-time viewer or an avid eclipse chaser, solar eclipse safety is essential.",
+      "zh": "不過無論你是第一次看，還是熱衷追日食的人，日食的安全都非常重要。"
+    },
+    {
+      "i": 2,
+      "start": 19.75,
+      "end": 27.53,
+      "en": "It may be tempting to gaze directly at the Sun or to use your regular sunglasses during these celestial events – don’t!",
+      "zh": "在這些天文現象發生時，你可能很想直接盯著太陽看，或者戴一般的太陽眼鏡——千萬不要！"
+    },
+    {
+      "i": 3,
+      "start": 27.53,
+      "end": 30.03,
+      "en": "Regular sunglasses aren't good enough.",
+      "zh": "一般的太陽眼鏡不夠安全。"
+    },
+    {
+      "i": 4,
+      "start": 30.03,
+      "end": 36.87,
+      "en": "You need proper, solar-safe viewing glasses, or an indirect viewing method, whenever the bright face of the Sun is visible.",
+      "zh": "只要看得到太陽明亮的表面，你就需要合格、可以安全看太陽的眼鏡，或者用間接的觀看方法。"
+    },
+    {
+      "i": 5,
+      "start": 37.94,
+      "end": 46.01,
+      "en": "The only time you can look at a total solar eclipse without eye protection is during the brief period of totality when the Moon completely covers the Sun.",
+      "zh": "唯一可以不戴護目裝備看日全食的時候，是月亮完全遮住太陽的短暫「全食」期間。"
+    },
+    {
+      "i": 6,
+      "start": 47.35,
+      "end": 54.75,
+      "en": "Viewing any part of the Sun's bright disk without protection, even for a short amount of time, could cause serious eye damage.",
+      "zh": "沒有防護就看太陽明亮的圓面任何一部分，就算時間很短，也可能造成嚴重的眼睛傷害。"
+    },
+    {
+      "i": 7,
+      "start": 55.29,
+      "end": 62.46,
+      "en": "One of the most common methods used to view a solar eclipse is with solar viewing glasses, also known as eclipse glasses.",
+      "zh": "最常見的觀看方法之一是用太陽觀測眼鏡，也就是日食眼鏡。"
+    },
+    {
+      "i": 8,
+      "start": 62.56,
+      "end": 69.44,
+      "en": "Eclipse glasses are specifically made to protect your eyes from the Sun's intense rays and are different from ordinary sunglasses.",
+      "zh": "日食眼鏡是專門用來保護眼睛不受強烈陽光傷害的，和一般太陽眼鏡不一樣。"
+    },
+    {
+      "i": 9,
+      "start": 70,
+      "end": 76.18,
+      "en": "Before using any eclipse or solar viewing glasses, check that they are ISO certified.",
+      "zh": "使用任何日食眼鏡或太陽觀測眼鏡之前，先確認它們有 ISO 認證。"
+    },
+    {
+      "i": 10,
+      "start": 76.18,
+      "end": 82.75,
+      "en": "If your eclipse glasses appear scratched or damaged, do not use them as this could result in serious eye injury.",
+      "zh": "如果你的日食眼鏡看起來有刮痕或損壞，就不要使用，因為可能造成嚴重的眼睛傷害。"
+    },
+    {
+      "i": 11,
+      "start": 82.98,
+      "end": 87.35,
+      "en": "Another easy way to safely view a solar eclipse is with pinhole projection.",
+      "zh": "另一個安全觀賞日食的簡單方法是針孔投影。"
+    },
+    {
+      "i": 12,
+      "start": 87.42,
+      "end": 95.56,
+      "en": "This is useful if you don't have access to eclipse glasses or other safe solar filters, and offers an easy way to quickly view the magic of the eclipse.",
+      "zh": "如果你沒有日食眼鏡或其他安全的太陽濾鏡，這個方法很有用，而且能讓你很快地欣賞日食的神奇景象。"
+    },
+    {
+      "i": 13,
+      "start": 96.1,
+      "end": 99.4,
+      "en": "There are several techniques you can choose from for this viewing method.",
+      "zh": "這種觀看方法有好幾種技巧可以選擇。"
+    },
+    {
+      "i": 14,
+      "start": 99.67,
+      "end": 108.81,
+      "en": "The simplest is to use your hands. With your back to the Sun, cross one hand over the other with outstretched fingers to create a waffle pattern.",
+      "zh": "最簡單的是用你的雙手。背對太陽，張開手指，把一隻手交叉疊在另一隻手上，做出像鬆餅一樣的格子。"
+    },
+    {
+      "i": 15,
+      "start": 108.91,
+      "end": 110.94,
+      "en": "Look at your hands’ shadow on the ground.",
+      "zh": "看看你的手在地上的影子。"
+    },
+    {
+      "i": 16,
+      "start": 110.94,
+      "end": 118.28,
+      "en": "The little spaces between your fingers will project a grid of small images of the Sun – showing the Sun's crescent shape during the eclipse.",
+      "zh": "手指間的小空隙會投射出一格一格的小太陽影像——日食時會看到太陽變成月牙形。"
+    },
+    {
+      "i": 17,
+      "start": 119.59,
+      "end": 124.76,
+      "en": "You can also see a similar effect as the Sun shines through holes formed between tree leaves.",
+      "zh": "陽光穿過樹葉之間的空隙時，你也能看到類似的效果。"
+    },
+    {
+      "i": 18,
+      "start": 124.86,
+      "end": 130.93,
+      "en": "The tiny spaces between the leaves act as pinhole projectors, scattering images of the Sun on the ground!",
+      "zh": "樹葉間的小空隙就像針孔投影器，把太陽的影像灑在地上！"
+    },
+    {
+      "i": 19,
+      "start": 131.3,
+      "end": 137.2,
+      "en": "Anything with small holes, like a hole-punched index card or even a colander from your kitchen, will work too.",
+      "zh": "任何有小洞的東西，像是打了洞的索引卡，甚至廚房裡的濾盆，也都可以用。"
+    },
+    {
+      "i": 20,
+      "start": 137.4,
+      "end": 140.31,
+      "en": "If you're feeling crafty, you can build a box pinhole viewer!",
+      "zh": "如果你想動手做，可以做一個紙箱針孔觀測器！"
+    },
+    {
+      "i": 21,
+      "start": 140.87,
+      "end": 149.55,
+      "en": "Using everyday household items, this method streams sunlight through a pin-sized hole to project an image of the Sun onto a white sheet of paper taped inside the box.",
+      "zh": "這個方法用家裡常見的東西，讓陽光穿過一個針孔大小的洞，把太陽的影像投射到貼在箱子裡的白紙上。"
+    },
+    {
+      "i": 22,
+      "start": 149.95,
+      "end": 153.72,
+      "en": "The longer the box, the bigger your image of the Sun will be.",
+      "zh": "箱子越長，你看到的太陽影像就越大。"
+    },
+    {
+      "i": 23,
+      "start": 153.79,
+      "end": 157.16,
+      "en": "For an even bigger image, you can use optical projection.",
+      "zh": "如果想要更大的影像，可以用光學投影。"
+    },
+    {
+      "i": 24,
+      "start": 157.26,
+      "end": 165.13,
+      "en": "This viewing method uses a telescope or binoculars, affixed with a solar filter, to project the image of the Sun onto a large viewing surface.",
+      "zh": "這種方法是用裝了太陽濾鏡的望遠鏡或雙筒望遠鏡，把太陽的影像投射到一個大的觀看平面上。"
+    },
+    {
+      "i": 25,
+      "start": 165.57,
+      "end": 171.14,
+      "en": "This method creates a bigger, brighter and sharper image that many people can view at the same time.",
+      "zh": "這個方法能產生更大、更亮、更清楚的影像，讓很多人同時觀看。"
+    }
+  ],
+  "vocab": [
+    {
+      "sentence": 0,
+      "word": "once-in-a-lifetime",
+      "pos": "adj.",
+      "zh": "一生一次的",
+      "example": "Meeting my favorite singer was a once-in-a-lifetime experience."
+    },
+    {
+      "sentence": 1,
+      "word": "avid",
+      "pos": "adj.",
+      "zh": "熱衷的",
+      "example": "He is an avid reader."
+    },
+    {
+      "sentence": 1,
+      "word": "essential",
+      "pos": "adj.",
+      "zh": "非常重要的、必要的",
+      "example": "Water is essential for life."
+    },
+    {
+      "sentence": 2,
+      "word": "tempting",
+      "pos": "adj.",
+      "zh": "誘人的、讓人想做的",
+      "example": "It's tempting to stay in bed on a cold morning."
+    },
+    {
+      "sentence": 2,
+      "word": "gaze",
+      "pos": "v.",
+      "zh": "凝視、盯著看",
+      "example": "She gazed at the stars for a long time."
+    },
+    {
+      "sentence": 5,
+      "word": "totality",
+      "pos": "n.",
+      "zh": "（日食的）全食階段",
+      "example": "Totality lasted about four minutes."
+    },
+    {
+      "sentence": 9,
+      "word": "certified",
+      "pos": "adj.",
+      "zh": "經過認證的",
+      "example": "Only certified teachers can teach here."
+    },
+    {
+      "sentence": 10,
+      "word": "scratched",
+      "pos": "adj.",
+      "zh": "有刮痕的",
+      "example": "My phone screen is scratched."
+    },
+    {
+      "sentence": 16,
+      "word": "crescent",
+      "pos": "n.",
+      "zh": "新月形、月牙形",
+      "example": "We saw a thin crescent moon last night."
+    },
+    {
+      "sentence": 19,
+      "word": "colander",
+      "pos": "n.",
+      "zh": "濾盆、瀝水籃",
+      "example": "Drain the noodles in a colander."
+    }
+  ],
+  "grammar": [
+    {
+      "sentence": 1,
+      "point": "whether … or …",
+      "explanation": "「不論是……還是……」，引導讓步子句。",
+      "example": "Whether you win or lose, you should do your best."
+    },
+    {
+      "sentence": 5,
+      "point": "The only time … is …",
+      "explanation": "「唯一……的時候是……」，強調只有一個例外。",
+      "example": "The only time I drink coffee is in the morning."
+    },
+    {
+      "sentence": 12,
+      "point": "have access to",
+      "explanation": "「能取得、能使用」，to 是介系詞，後面接名詞。",
+      "example": "Students have access to the library all day."
+    },
+    {
+      "sentence": 22,
+      "point": "the + 比較級, the + 比較級",
+      "explanation": "「越……就越……」。",
+      "example": "The more you practice, the better you get."
+    }
+  ]
+}

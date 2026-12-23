@@ -1,0 +1,253 @@
+{
+  "id": "nasa-auroral-beads",
+  "youtubeId": "fwE02OBWoKQ",
+  "title": "NASA Spacecraft Uncover Mystery Behind Auroral Beads",
+  "titleZh": "NASA 太空船解開極光珠串之謎",
+  "subtitle": "極光出現前，天空像掛了一串發光的珍珠項鍊",
+  "level": "advanced",
+  "category": "science",
+  "collection": "nasa-science",
+  "accent": "us",
+  "source": "NASA",
+  "attribution": {
+    "credit": "NASA's Goddard Space Flight Center",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://science.nasa.gov/svs/nasa-spacecraft-uncover-mystery-behind-auroral-beads/",
+    "transcriptUrl": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a013600/a013687/13687_AuroralBeads-en_US.srt",
+    "changes": "Excerpt (0:00–2:18) of NASA's official English captions, cues 1–35 (cues 4–5, 6–7, 9–10, 11–13, 14–15, 16–17, 19–20, 22–23, 24–26, 27–30, 32–33, 34–35 joined into one sentence each; an extra space removed in cue 24); Chinese translation, vocabulary, and grammar notes added by ListenLoop"
+  },
+  "sentences": [
+    {
+      "i": 0,
+      "start": 0.63,
+      "end": 6.63,
+      "en": "Right before auroras dance in the sky, there’s often an appearance of a mysterious shape.",
+      "zh": "就在極光於天空舞動之前，常常會出現一種神秘的形狀。"
+    },
+    {
+      "i": 1,
+      "start": 6.63,
+      "end": 10.82,
+      "en": "It drapes across the sky like a glowing pearl necklace.",
+      "zh": "它像一條發光的珍珠項鍊，垂掛在天空中。"
+    },
+    {
+      "i": 2,
+      "start": 10.82,
+      "end": 14.13,
+      "en": "Scientists call them auroral beads.",
+      "zh": "科學家稱它們為「極光珠串」。"
+    },
+    {
+      "i": 3,
+      "start": 14.13,
+      "end": 21.21,
+      "en": "Structures like these can reveal how Earth’s magnetic field interacts with solar material gushing through space.",
+      "zh": "像這樣的結構，可以揭示地球磁場如何和噴湧穿過太空的太陽物質互相作用。"
+    },
+    {
+      "i": 4,
+      "start": 21.21,
+      "end": 29.67,
+      "en": "Understanding these interactions better could help scientists protect low-Earth orbiting satellites from extreme solar events.",
+      "zh": "更了解這些交互作用，也許能幫助科學家保護低地球軌道的衛星，免受極端太陽活動的影響。"
+    },
+    {
+      "i": 5,
+      "start": 29.67,
+      "end": 33.48,
+      "en": "But, until now, how the beads form has been a mystery.",
+      "zh": "不過直到現在，珠串是怎麼形成的一直是個謎。"
+    },
+    {
+      "i": 6,
+      "start": 33.48,
+      "end": 41.44,
+      "en": "With the help of NASA satellites and computer models, scientists have the first evidence of how auroral beads form.",
+      "zh": "在 NASA 衛星和電腦模型的幫助下，科學家第一次找到極光珠串如何形成的證據。"
+    },
+    {
+      "i": 7,
+      "start": 41.44,
+      "end": 52.3,
+      "en": "All auroras are created when charged particles from the Sun are first trapped in Earth’s magnetic environment and are then funneled into the atmosphere.",
+      "zh": "所有的極光，都是太陽的帶電粒子先被困在地球的磁場環境裡，再被導入大氣層而形成的。"
+    },
+    {
+      "i": 8,
+      "start": 52.3,
+      "end": 60.68,
+      "en": "But scientists are now realizing that small changes in the magnetic environment can cause big differences in how the aurora can look.",
+      "zh": "但科學家現在發現，磁場環境的小小變化，就可能讓極光的樣子大不相同。"
+    },
+    {
+      "i": 9,
+      "start": 60.68,
+      "end": 67.5,
+      "en": "To analyze the auroral beads in more detail, scientists took observations from NASA’s THEMIS mission.",
+      "zh": "為了更仔細分析極光珠串，科學家使用了 NASA THEMIS 任務的觀測資料。"
+    },
+    {
+      "i": 10,
+      "start": 67.5,
+      "end": 73.09,
+      "en": "Three of the THEMIS spacecraft study near-Earth phenomena that triggers auroras.",
+      "zh": "THEMIS 的其中三艘太空船研究的是引發極光的近地現象。"
+    },
+    {
+      "i": 11,
+      "start": 73.09,
+      "end": 79.13,
+      "en": "Scientists then combined THEMIS observations with ground measurements and powerful computer models.",
+      "zh": "接著科學家把 THEMIS 的觀測和地面的測量，以及強大的電腦模型結合起來。"
+    },
+    {
+      "i": 12,
+      "start": 79.13,
+      "end": 81.16,
+      "en": "This is the result.",
+      "zh": "這就是結果。"
+    },
+    {
+      "i": 13,
+      "start": 81.16,
+      "end": 89.03,
+      "en": "It's a simulation of the near-Earth environment that scientists can analyze on scales from tens of miles to 1.2 million miles.",
+      "zh": "這是近地環境的模擬，科學家可以在從幾十英里到 120 萬英里的不同尺度上進行分析。"
+    },
+    {
+      "i": 14,
+      "start": 89.03,
+      "end": 99.35,
+      "en": "They found that when particularly large streaming clouds of plasma from the Sun reached Earth’s magnetic field, they created buoyant bubbles of plasma behind the planet.",
+      "zh": "他們發現，當來自太陽、特別大的電漿雲流到達地球磁場時，會在地球後方形成會浮升的電漿氣泡。"
+    },
+    {
+      "i": 15,
+      "start": 99.35,
+      "end": 115.32,
+      "en": "Just like a lava lamp, the buoyancy between the bubbles and heavier plasma creates fingers of plasma about 2,500 miles wide that stretch down towards Earth creating the distinct pearl necklace structure in auroral beads.",
+      "zh": "就像熔岩燈一樣，這些氣泡和較重電漿之間的浮力差，會形成大約 2,500 英里寬、往地球延伸的電漿「手指」，造就極光珠串那種獨特的珍珠項鍊結構。"
+    },
+    {
+      "i": 16,
+      "start": 115.32,
+      "end": 118.67,
+      "en": "From the ground the beads average about 30 miles wide.",
+      "zh": "從地面上看，這些珠子平均大約 30 英里寬。"
+    },
+    {
+      "i": 17,
+      "start": 118.67,
+      "end": 125.41,
+      "en": "Scientists hope these models will also be able to explain other small-scale structures seen in the auroras.",
+      "zh": "科學家希望這些模型也能解釋在極光中看到的其他小尺度結構。"
+    },
+    {
+      "i": 18,
+      "start": 125.41,
+      "end": 137.12,
+      "en": "The new results show us that even small, short-lived events within auroras can be linked to big, global phenomena in our near-Earth environment.",
+      "zh": "新的結果告訴我們，就連極光中短暫的小事件，也可能和近地環境中全球性的大現象有關。"
+    }
+  ],
+  "vocab": [
+    {
+      "sentence": 0,
+      "word": "aurora (pl. auroras)",
+      "pos": "n.",
+      "zh": "極光",
+      "example": "We went to Iceland to see the aurora."
+    },
+    {
+      "sentence": 1,
+      "word": "drape",
+      "pos": "v.",
+      "zh": "垂掛、披蓋",
+      "example": "She draped a scarf over her shoulders."
+    },
+    {
+      "sentence": 1,
+      "word": "glowing",
+      "pos": "adj.",
+      "zh": "發光的",
+      "example": "The glowing lights of the city were beautiful."
+    },
+    {
+      "sentence": 3,
+      "word": "interact with",
+      "pos": "phr. v.",
+      "zh": "與……互相作用、互動",
+      "example": "Children learn by interacting with others."
+    },
+    {
+      "sentence": 3,
+      "word": "gush",
+      "pos": "v.",
+      "zh": "噴湧",
+      "example": "Water gushed out of the broken pipe."
+    },
+    {
+      "sentence": 7,
+      "word": "charged particle",
+      "pos": "n.",
+      "zh": "帶電粒子",
+      "example": "The Sun sends out charged particles."
+    },
+    {
+      "sentence": 7,
+      "word": "funnel",
+      "pos": "v.",
+      "zh": "（像漏斗一樣）引導、匯集",
+      "example": "The money was funneled into one project."
+    },
+    {
+      "sentence": 10,
+      "word": "trigger",
+      "pos": "v.",
+      "zh": "引發",
+      "example": "Loud noises can trigger a baby's crying."
+    },
+    {
+      "sentence": 14,
+      "word": "buoyant",
+      "pos": "adj.",
+      "zh": "有浮力的、會浮起的",
+      "example": "Wood is buoyant in water."
+    },
+    {
+      "sentence": 15,
+      "word": "distinct",
+      "pos": "adj.",
+      "zh": "獨特的、明顯不同的",
+      "example": "Each bird has a distinct song."
+    }
+  ],
+  "grammar": [
+    {
+      "sentence": 5,
+      "point": "until now + 現在完成式",
+      "explanation": "until now, how the beads form has been a mystery ＝直到現在一直是個謎。主詞是名詞子句 how the beads form，動詞用單數。",
+      "example": "Until now, no one has solved the problem."
+    },
+    {
+      "sentence": 7,
+      "point": "be first … and are then …",
+      "explanation": "被動語態的兩個步驟：先被困住，再被導入。",
+      "example": "The apples are first washed and are then packed."
+    },
+    {
+      "sentence": 8,
+      "point": "small changes … can cause big differences",
+      "explanation": "對比形容詞 small / big，強調小原因造成大結果。",
+      "example": "Small habits can make a big difference."
+    },
+    {
+      "sentence": 15,
+      "point": "Just like + 名詞",
+      "explanation": "「就像……一樣」，用熟悉的東西做比喻。",
+      "example": "Just like her mother, she loves music."
+    }
+  ]
+}

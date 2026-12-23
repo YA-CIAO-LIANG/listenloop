@@ -1,0 +1,232 @@
+{
+  "id": "nasa-chasing-an-asteroids-shadow",
+  "youtubeId": "rmTotw5zpnQ",
+  "title": "Chasing an Asteroid's Shadow",
+  "titleZh": "追逐小行星的影子",
+  "subtitle": "數十位天文學家在沙漠排成一線，只為等星光消失幾秒",
+  "level": "advanced",
+  "category": "science",
+  "collection": "nasa-science",
+  "accent": "us",
+  "source": "NASA",
+  "attribution": {
+    "credit": "NASA's Goddard Space Flight Center",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://science.nasa.gov/svs/chasing-an-asteroids-shadow-3/",
+    "transcriptUrl": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014000/a014054/14054_caption-en_US.srt",
+    "changes": "Excerpt (0:02–2:09) of NASA's official English captions, cues 1–36 (cues 1–2, 3–4, 6–7, 8–9, 10–11, 12–13, 14–16, 17–19, 20–22, 23–25, 26–27, 29–31, 32–34, 35–36 joined into one sentence each; stray punctuation removed in cue 33); Chinese translation, vocabulary, and grammar notes added by ListenLoop"
+  },
+  "sentences": [
+    {
+      "i": 0,
+      "start": 2.97,
+      "end": 7.91,
+      "en": "On October 20th, 2021, dozens of astronomers gathered near Las Vegas.",
+      "zh": "2021 年 10 月 20 日，幾十位天文學家聚集在拉斯維加斯附近。"
+    },
+    {
+      "i": 1,
+      "start": 8.94,
+      "end": 15.25,
+      "en": "They pointed their telescopes at the sky and waited for the moment that the light from a faraway star blinked out.",
+      "zh": "他們把望遠鏡對準天空，等待遠方一顆恆星的光熄滅的那一刻。"
+    },
+    {
+      "i": 2,
+      "start": 16.45,
+      "end": 20.09,
+      "en": "It was an event so minuscule it would have been easy to miss.",
+      "zh": "那件事小到很容易錯過。"
+    },
+    {
+      "i": 3,
+      "start": 20.59,
+      "end": 27.53,
+      "en": "Yet the data gathered by scientists from those few seconds helped contribute to the success of NASA's Lucy mission.",
+      "zh": "然而科學家在那短短幾秒內收集到的資料，幫助了 NASA 的 Lucy 任務成功。"
+    },
+    {
+      "i": 4,
+      "start": 28.8,
+      "end": 34.87,
+      "en": "As the astronomers observed the star, it appeared to blink out as asteroid Eurybates passed in front of it.",
+      "zh": "當天文學家觀測這顆恆星時，小行星歐律巴特斯從它前面經過，恆星看起來就像熄滅了一樣。"
+    },
+    {
+      "i": 5,
+      "start": 34.87,
+      "end": 39.87,
+      "en": "Eurybates is one of seven Trojan asteroids Lucy will visit over the next twelve years.",
+      "zh": "歐律巴特斯是 Lucy 在接下來十二年要造訪的七顆特洛伊小行星之一。"
+    },
+    {
+      "i": 6,
+      "start": 39.87,
+      "end": 47.68,
+      "en": "The Trojans are clustered in two swarms that orbit the Sun at the same distance as Jupiter, though they're as far away from Jupiter as they are from the Sun.",
+      "zh": "特洛伊小行星聚集成兩群，和木星以相同的距離繞太陽運行，不過它們和木星的距離，跟它們和太陽的距離一樣遠。"
+    },
+    {
+      "i": 7,
+      "start": 48.42,
+      "end": 58.89,
+      "en": "These asteroids are remnants of the early solar system and by analyzing them up close Scientists can hone the theory of how the planets formed and ended up in their current locations.",
+      "zh": "這些小行星是早期太陽系的殘餘物，近距離分析它們，科學家就能修正行星如何形成、又如何來到現在位置的理論。"
+    },
+    {
+      "i": 8,
+      "start": 60.06,
+      "end": 69.17,
+      "en": "As Eurybates eclipsed the star, a phenomenon scientists call an occultation took place whereby a shadow the size of the asteroid passed over the region.",
+      "zh": "當歐律巴特斯遮住這顆恆星時，發生了科學家所說的「掩星」現象：一個和小行星一樣大的影子掠過了這個地區。"
+    },
+    {
+      "i": 9,
+      "start": 69.7,
+      "end": 79.71,
+      "en": "The best known example of an occultation is a solar eclipse, which occurs when the moon passes between the sun and Earth, blocking the sun from our view.",
+      "zh": "最廣為人知的掩星例子是日食，也就是月亮經過太陽和地球之間，把太陽擋住。"
+    },
+    {
+      "i": 10,
+      "start": 80.61,
+      "end": 89.82,
+      "en": "Leading up to the occultation, astronomers predict the asteroid's shadow's path across Earth and set up dozens of telescopes along a line that's perpendicular to that path.",
+      "zh": "在掩星發生之前，天文學家會預測小行星的影子在地球上經過的路徑，並沿著一條和路徑垂直的線架設幾十台望遠鏡。"
+    },
+    {
+      "i": 11,
+      "start": 90.99,
+      "end": 96.96,
+      "en": "Spread out under the asteroid's shadow, they count the seconds the starlight blinks out as the asteroid passes in front.",
+      "zh": "他們分散在小行星的影子下，計算小行星經過時星光消失了幾秒。"
+    },
+    {
+      "i": 12,
+      "start": 97.5,
+      "end": 101.3,
+      "en": "Using the asteroid's known velocity, it is possible to calculate its width.",
+      "zh": "利用已知的小行星速度，就能算出它的寬度。"
+    },
+    {
+      "i": 13,
+      "start": 101.8,
+      "end": 112.08,
+      "en": "By observing multiple occultations of the same asteroid, scientists can catch different sides of the asteroid and combine their two dimensional silhouette projections into a three dimensional shape model.",
+      "zh": "透過觀測同一顆小行星的多次掩星，科學家可以看到小行星的不同面，再把這些二維的剪影投影組合成三維的形狀模型。"
+    },
+    {
+      "i": 14,
+      "start": 112.58,
+      "end": 121.32,
+      "en": "Observing an occultation is one of the most reliable tools scientists have to gather information about Lucy's target asteroids and prepare for flybys of each of the mission's targets.",
+      "zh": "觀測掩星是科學家收集 Lucy 目標小行星資訊、準備飛掠每個任務目標時，最可靠的工具之一。"
+    },
+    {
+      "i": 15,
+      "start": 122.42,
+      "end": 128.13,
+      "en": "The team will continue to observe occultations until Lucy's last flyby of Patroclus in 2033.",
+      "zh": "團隊會持續觀測掩星，直到 2033 年 Lucy 最後一次飛掠帕特洛克羅斯為止。"
+    }
+  ],
+  "vocab": [
+    {
+      "sentence": 0,
+      "word": "astronomer",
+      "pos": "n.",
+      "zh": "天文學家",
+      "example": "The astronomer discovered a new star."
+    },
+    {
+      "sentence": 1,
+      "word": "blink out",
+      "pos": "phr. v.",
+      "zh": "（燈光）突然熄滅",
+      "example": "The lights blinked out during the storm."
+    },
+    {
+      "sentence": 2,
+      "word": "minuscule",
+      "pos": "adj.",
+      "zh": "極小的",
+      "example": "The difference in price is minuscule."
+    },
+    {
+      "sentence": 6,
+      "word": "cluster",
+      "pos": "v.",
+      "zh": "聚集、成群",
+      "example": "The students clustered around the teacher."
+    },
+    {
+      "sentence": 7,
+      "word": "hone",
+      "pos": "v.",
+      "zh": "磨練、精進",
+      "example": "She honed her skills by practicing every day."
+    },
+    {
+      "sentence": 8,
+      "word": "occultation",
+      "pos": "n.",
+      "zh": "掩星（天體被另一天體遮住）",
+      "example": "Astronomers watched the occultation of a bright star."
+    },
+    {
+      "sentence": 10,
+      "word": "perpendicular",
+      "pos": "adj.",
+      "zh": "垂直的",
+      "example": "The two roads are perpendicular to each other."
+    },
+    {
+      "sentence": 12,
+      "word": "calculate",
+      "pos": "v.",
+      "zh": "計算",
+      "example": "Can you calculate the total cost?"
+    },
+    {
+      "sentence": 13,
+      "word": "silhouette",
+      "pos": "n.",
+      "zh": "剪影、輪廓",
+      "example": "We saw the silhouette of a man at the window."
+    },
+    {
+      "sentence": 14,
+      "word": "reliable",
+      "pos": "adj.",
+      "zh": "可靠的",
+      "example": "This is a reliable car."
+    }
+  ],
+  "grammar": [
+    {
+      "sentence": 2,
+      "point": "so + 形容詞 + (that) 子句",
+      "explanation": "an event so minuscule (that) it would have been easy to miss ＝小到很容易錯過；that 可省略。",
+      "example": "The box was so heavy (that) I couldn't lift it."
+    },
+    {
+      "sentence": 6,
+      "point": "as far away from A as from B",
+      "explanation": "「離 A 和離 B 一樣遠」，as…as 比較同等程度。",
+      "example": "My school is as far from my home as the station is."
+    },
+    {
+      "sentence": 8,
+      "point": "whereby",
+      "explanation": "正式用語：「藉此、在這過程中」，引導說明方式或結果的子句。",
+      "example": "They made a plan whereby each student helps another."
+    },
+    {
+      "sentence": 11,
+      "point": "分詞構句 Spread out under …",
+      "explanation": "句首過去分詞片語說明主詞的狀態：「（他們）分散在……之下」。",
+      "example": "Seated by the window, she read her book."
+    }
+  ]
+}

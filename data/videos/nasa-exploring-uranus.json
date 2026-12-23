@@ -1,0 +1,253 @@
+{
+  "id": "nasa-exploring-uranus",
+  "youtubeId": "6dcfxVydbQY",
+  "title": "Exploring Planet Uranus",
+  "titleZh": "探索天王星",
+  "subtitle": "躺著自轉的冰巨星，和它五顆個性不同的衛星",
+  "level": "intermediate",
+  "category": "science",
+  "collection": "nasa-science",
+  "accent": "us",
+  "source": "NASA",
+  "attribution": {
+    "credit": "NASA's Goddard Space Flight Center",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://science.nasa.gov/svs/exploring-planet-uranus/",
+    "transcriptUrl": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014500/a014580/14580_ExploringPlanetUranus_4K16x9_CAPTIONS-en_US.srt",
+    "changes": "Excerpt (0:01–2:06) of NASA's official English captions, cues 1–34 (cues 1–2, 3–4, 5–6, 7–8, 9–11, 12–13, 15–16, 18–19, 20–21, 22–23, 24–25, 27–29, 31–32, 33–34 joined into one sentence each); Chinese translation, vocabulary, and grammar notes added by ListenLoop"
+  },
+  "sentences": [
+    {
+      "i": 0,
+      "start": 1.74,
+      "end": 7.81,
+      "en": "Uranus is the seventh planet from the Sun and the third-largest planet in the solar system.",
+      "zh": "天王星是距離太陽第七近的行星，也是太陽系第三大的行星。"
+    },
+    {
+      "i": 1,
+      "start": 7.81,
+      "end": 15.5,
+      "en": "It also may have the coldest interior, emitting far less heat than its counterparts Jupiter, Saturn and Neptune.",
+      "zh": "它的內部可能也是最冷的，放出的熱遠比同類的木星、土星和海王星少。"
+    },
+    {
+      "i": 2,
+      "start": 15.5,
+      "end": 24.14,
+      "en": "It is known as an “ice giant” because it contains more ices, including water, methane, and ammonia than Jupiter or Saturn.",
+      "zh": "它被稱為「冰巨星」，因為它含有比木星或土星更多的冰，包括水、甲烷和氨。"
+    },
+    {
+      "i": 3,
+      "start": 24.14,
+      "end": 32,
+      "en": "And while NASA's learned a great deal about this planet over the last three decades, there's a lot more waiting to be discovered.",
+      "zh": "雖然 NASA 在過去三十年已經對這顆行星了解很多，還有更多等著被發現。"
+    },
+    {
+      "i": 4,
+      "start": 32,
+      "end": 40.77,
+      "en": "Back in 1986, NASA's Voyager 2 spacecraft flew by Uranus, making it the first and only spacecraft to visit this distant planet.",
+      "zh": "早在 1986 年，NASA 的航海家 2 號太空船飛掠天王星，成為第一艘、也是唯一一艘造訪這顆遙遠行星的太空船。"
+    },
+    {
+      "i": 5,
+      "start": 42.56,
+      "end": 51.07,
+      "en": "Previous observations showed that Uranus has a unique tilt of its axis, so it rotates almost on its side, causing its poles to actually face the Sun.",
+      "zh": "先前的觀測顯示，天王星的自轉軸傾斜得很特別，所以它幾乎是側躺著自轉，讓它的兩極真的會面向太陽。"
+    },
+    {
+      "i": 6,
+      "start": 51.07,
+      "end": 53.95,
+      "en": "No other planet in our solar system has this feature.",
+      "zh": "太陽系裡沒有其他行星有這個特點。"
+    },
+    {
+      "i": 7,
+      "start": 55.24,
+      "end": 61.59,
+      "en": "In its quick sprint past Uranus, Voyager discovered ten new moons orbiting the planet that had not been seen before.",
+      "zh": "航海家號快速飛過天王星時，發現了十顆以前從沒見過、繞著這顆行星轉的新衛星。"
+    },
+    {
+      "i": 8,
+      "start": 61.59,
+      "end": 65.2,
+      "en": "And in the decades since, even more have been found.",
+      "zh": "而在之後的幾十年裡，又找到了更多。"
+    },
+    {
+      "i": 9,
+      "start": 65.2,
+      "end": 71.5,
+      "en": "During its encounter, Voyager also saw new faint rings and explored the complex magnetosphere.",
+      "zh": "在這次近距離接觸中，航海家號也看到了新的暗淡光環，並探索了複雜的磁層。"
+    },
+    {
+      "i": 10,
+      "start": 72.97,
+      "end": 81.53,
+      "en": "Voyager only briefly viewed the planet's five major moons: Ariel, Miranda, Titania, Oberon and Umbriel.",
+      "zh": "航海家號只短暫看到這顆行星的五顆主要衛星：天衛一 Ariel、天衛五 Miranda、天衛三 Titania、天衛四 Oberon 和天衛二 Umbriel。"
+    },
+    {
+      "i": 11,
+      "start": 81.53,
+      "end": 88.34,
+      "en": "These moons have a wide variety of terrains and geological features, some of which indicate possible subsurface oceans.",
+      "zh": "這些衛星有各式各樣的地形和地質特徵，其中一些顯示地表下可能有海洋。"
+    },
+    {
+      "i": 12,
+      "start": 89.14,
+      "end": 96.4,
+      "en": "Small Miranda has chaotic terrain, with deep canyons and tall mountains, but is likely now frozen solid.",
+      "zh": "小小的 Miranda 有雜亂的地形，有深深的峽谷和高山，但現在很可能已經完全凍結了。"
+    },
+    {
+      "i": 13,
+      "start": 96.4,
+      "end": 100.57,
+      "en": "Ariel appears to have the youngest surface with few impact craters.",
+      "zh": "Ariel 的表面看起來最年輕，撞擊坑很少。"
+    },
+    {
+      "i": 14,
+      "start": 100.57,
+      "end": 108.93,
+      "en": "While Titania has a very old surface, the lack of large craters and presence of a large canyon system may indicate ancient resurfacing.",
+      "zh": "雖然 Titania 的表面非常古老，但它缺少大型撞擊坑，又有一個大型峽谷系統，可能代表它的表面在古代曾經被重新改造過。"
+    },
+    {
+      "i": 15,
+      "start": 108.93,
+      "end": 112.5,
+      "en": "Oberon is also covered with craters and has valleys and large mountains.",
+      "zh": "Oberon 也布滿了撞擊坑，還有山谷和大山。"
+    },
+    {
+      "i": 16,
+      "start": 113.7,
+      "end": 119.54,
+      "en": "Umbriel’s surface is the darkest of the Uranian moons and it sports a strange polar ring.",
+      "zh": "Umbriel 的表面是天王星衛星中最暗的，而且它有一個奇怪的極地光環。"
+    },
+    {
+      "i": 17,
+      "start": 119.54,
+      "end": 125.46,
+      "en": "The origin of this ring is still a mystery, but scientists believe that it may have been formed by an icy impact.",
+      "zh": "這個光環的來源仍然是個謎，但科學家認為它可能是一次冰質天體撞擊形成的。"
+    }
+  ],
+  "vocab": [
+    {
+      "sentence": 1,
+      "word": "interior",
+      "pos": "n.",
+      "zh": "內部",
+      "example": "The interior of the house is very modern."
+    },
+    {
+      "sentence": 1,
+      "word": "counterpart",
+      "pos": "n.",
+      "zh": "（地位或功能）相當的人或物",
+      "example": "The minister met his Japanese counterpart."
+    },
+    {
+      "sentence": 4,
+      "word": "fly by",
+      "pos": "phr. v.",
+      "zh": "飛掠、從旁飛過",
+      "example": "A helicopter flew by our building."
+    },
+    {
+      "sentence": 5,
+      "word": "pole",
+      "pos": "n.",
+      "zh": "（地球、行星的）極",
+      "example": "Penguins live near the South Pole."
+    },
+    {
+      "sentence": 7,
+      "word": "sprint",
+      "pos": "n.",
+      "zh": "衝刺",
+      "example": "He won the 100-meter sprint."
+    },
+    {
+      "sentence": 9,
+      "word": "faint",
+      "pos": "adj.",
+      "zh": "微弱的、模糊的",
+      "example": "I heard a faint sound outside."
+    },
+    {
+      "sentence": 11,
+      "word": "terrain",
+      "pos": "n.",
+      "zh": "地形",
+      "example": "The bike is made for rough terrain."
+    },
+    {
+      "sentence": 11,
+      "word": "subsurface",
+      "pos": "adj.",
+      "zh": "地表下的",
+      "example": "Scientists found subsurface water."
+    },
+    {
+      "sentence": 12,
+      "word": "chaotic",
+      "pos": "adj.",
+      "zh": "混亂的",
+      "example": "The traffic was chaotic after the accident."
+    },
+    {
+      "sentence": 12,
+      "word": "canyon",
+      "pos": "n.",
+      "zh": "峽谷",
+      "example": "The Grand Canyon is in Arizona."
+    },
+    {
+      "sentence": 16,
+      "word": "sport",
+      "pos": "v.",
+      "zh": "（口語）有、展示（某個特徵）",
+      "example": "He sported a new haircut."
+    }
+  ],
+  "grammar": [
+    {
+      "sentence": 1,
+      "point": "far less + 名詞 + than",
+      "explanation": "far 加強比較級：「遠比……少」。",
+      "example": "This phone uses far less power than my old one."
+    },
+    {
+      "sentence": 4,
+      "point": "making it the first …（分詞構句）",
+      "explanation": "逗號後的 V-ing 片語說明前面事件的結果：「使它成為……」。",
+      "example": "She scored 30 points, making her the top player of the game."
+    },
+    {
+      "sentence": 7,
+      "point": "過去完成式 had not been seen",
+      "explanation": "比過去某時間點更早的狀態：在航海家發現之前，這些衛星從沒被看過。",
+      "example": "I had never seen snow before I went to Japan."
+    },
+    {
+      "sentence": 17,
+      "point": "may have been + 過去分詞",
+      "explanation": "對過去的推測（被動）：「可能是被……形成的」。",
+      "example": "The window may have been broken by the wind."
+    }
+  ]
+}
