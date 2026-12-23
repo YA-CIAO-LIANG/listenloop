@@ -4559,4 +4559,5 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **repo 修正**（嚴重度 2）：4 個文法例句或說明和講解的句型不一致——`nasa-chasing-an-asteroids-shadow`（as far from A as from B 的例句比的是兩個主詞）、`nasa-guide-to-a-gamma-ray-burst`（either … or 的 or 在下一句）、`nasa-lucy-planning-a-launch`（例句 enjoy is to cook 不自然）、`nasa-sungrazer-5000-comets`（「與現在事實相反」卻用過去假設的例句）。順手修 2 處中文（嚴重度 1）：「布署」→「部署」、「美好的完美結局」→「圓滿的結局」。
 - **事實與授權**：時間、距離、數字都查過，正確；NASA 為美國聯邦政府著作，Tears of Steel、Elephants Dream 為 CC BY，出處欄位齊全。
 - **Elephants Dream（資料庫）**：講解是 D118 用語言模型產生的，有誤解句子的地方（die out here 被當成片語動詞 die out「滅絕」；it is here 的 it 被說成虛主詞）、和中文翻譯矛盾的單字解釋、listen 的 t 說成會弱化等，準備修正 24 句（只動中文與講解）。寫入方式照後台內容修正（`app/admin/fixes/actions.ts`）：更新句子、用 `joinNotes` 重算講義的單字與文法、寫管理稽核。這次寫入正式資料庫被自動權限擋下，還沒寫入，等 Joe 核准後照這個做法執行。
+- **寫作題目（代理人 G 的 26 份，#311）也一起校對**：範文都在各題 `words` 範圍內、句型的 keys 都在範文裡、圖表數字和描述一致、都標明原創模擬題或國中程度引導式短文。修正：兩份多益意見題（`toeic-opinion-flexible-hours` 294 字、`toeic-opinion-meet-in-person` 295 字）少於題目寫的 minimum of 300 words（嚴重度 2，既有的多益意見題都 ≥ 301），各補一句、中文同步；另修 2 處中文（「她們家」→「他們家」、署名不另取中文名）。範文語音還沒產生，之後一次產生。
 - **要改時看**：`data/videos/*.json`；資料庫教材在 `/admin/official`、`/admin/sentences`。
