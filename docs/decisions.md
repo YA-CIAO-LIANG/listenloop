@@ -4406,3 +4406,16 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **短篇**：`lib/official-written.ts` 的 `WRITTEN_WORDS` 下限從 120 字降到 70 字（約 30 秒），讓初級與考試短題（多益 Part 2、會考基本問答、語音留言）有 75～120 字的短篇；上限 320 字不變。這次 11 份是短篇。
 - **語音**：24 份英文共約 1.5 萬字元，在代理人 E 這次的 F0 上限（12 萬字元）內。
 - **要改時**：內容改 `data/official/k-*.json`，已發布的用 `SYNC=1 npm run official:written` 同步（見 D213、D242）；長度規則在 `lib/official-written.ts`；來源記在 `docs/content-sources.md`。
+
+## D244 審過 18 份未發布的官方草稿：校對後發布 8 份，10 份留在草稿（2026-12-23，代理人 E）
+
+- **背景**：2026-11-08 的批次（D99）用 AI 寫了 18 份文字草稿，每句都有語音，一直等審核。這次逐份讀英文與中文、跑發布前檢查（`lib/official-check.ts`）。
+- **發布 8 份**（只改中文與講解，英文和語音不動，所以不花語音額度）：Summer Internship Interview、Weekend Train Trip、Ordering with a Peanut Allergy、Questions About the Lease、First-Year Advice from a Mentor、How to Make Taiwanese Scallion Pancakes at Home、After a Fake Login Email、Small Surprises in My First Month。
+  - 修正：人名寫法統一（亞歷克斯・陳）、全形 ￡ 改半形 £、pad noodles 是泰式炒河粉不是炒米粉、glaze 是醬汁不是「釉料」、桿麵棍→擀麵棍、拌麵盆→調理盆、臺式→台式、幾句不通順的翻譯。
+  - 講解超過 1,100 字的句子（`longNotes`）依序刪掉第二個例句、多餘的搭配詞、最後一個連音或單字，直到符合上限。
+- **留在草稿 10 份**：
+  - 說話者分配錯誤或內容前後矛盾：Sorry, I Can't Make It Tonight（邀請人和被邀請人的台詞混在一起）、Room Mix-up at Check-In（和櫃台說話時又說「櫃台剛剛帶我去」）、Dish Talk（「週末的週五」、洗碗機有沒有前後矛盾、第 23 句翻譯錯）。
+  - 文化或事實不準：How We Celebrate Lunar New Year（「午夜開窗迎好運」「鞠躬拜年」不是台灣常見習俗）。
+  - 句子被切成不完整的片段、在美國診所報台灣手機號碼：Calling the Campus Clinic。
+  - 和已發布教材題材重複、品質也較弱：Signing Up for the Uni Gym、At the Pharmacy、How I Split My Monthly Budget、Booking a First Counselling Session（另有人名不一致）、Using AI Tools for Homework the Right Way。
+- **要改時**：在後台 `/admin/official` 修改或發布；這次的修改是一次性的資料庫更新（只動這 8 份的 `practice_sentences.zh`、`notes` 與 `practices.vocab`、`grammar`、發布狀態）。
