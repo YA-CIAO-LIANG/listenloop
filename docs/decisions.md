@@ -4387,3 +4387,12 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **QA 掃描的網址**：`qa/sweep.spec.ts` 原本寫死 `localhost:3200`，在別的 port 跑時整輪都是假的警報。改成預設用 `E2E_PORT`（沒設時仍是 3200），和 `playwright.config.ts` 一致。
 - **測試**：`e2e/practice-layout.spec.ts`「on a phone, the on-screen keyboard doesn't push the answer box under the bottom bar」：375×740 點答案框，再把畫面縮成 375×400 模擬鍵盤，檢查答案框完整在按鈕列上方、送出按鈕在畫面內。
 - **要改時**：`app/globals.css`、`components/PracticeActions.tsx`、`qa/sweep.spec.ts`。
+
+## D242 內容校對的後續：查證後修正英文、同步時連分類一起更新（2026-12-17，代理人 E）
+
+- **查證**：上一輪校對（PR #292）回報但沒改的項目，對照 NPS〈Old Faithful Geyser〉與 NASA〈Moon Facts〉原文：
+  - 老忠實泉：NPS 寫周圍建築退後約 0.2 公里（聯邦法律規定），但老忠實旅館東翼與 Old Faithful Lodge 例外 → "all kept" 改成 "most buildings … are kept"；高度 30～55 公尺 → "more than fifty meters" 改成 "as high as fifty-five meters"。
+  - 月球：夜間 -173°C，原句「約零下 170 度」正確；自轉和公轉相同的是 rate（週期）→ "speed" 改成 "rate"。每年遠離 3.8 公分維持（月球雷射測距的公認數值；Moon Facts 頁寫約 1 英吋）。
+  - 二手書交換：第 2 句「今年」和第 9 句「去年也辦」矛盾 → "So once again this year"。
+- **同步時連分類一起更新**：D215 把 3 份學測風格聽力在檔案裡改成高中英聽（`hs-listening`），但 `SYNC=1` 只更新內容，正式站那 3 份仍是 `gsat`，在「考試英文 → 高中英聽」篩選裡找不到。`scripts/official-written.record.ts` 的同步現在也更新 `category`、`scenario`、`level`、`exam`、`exam_target`（以檔案為準）。同步前用唯讀比對確認其他 60 份的分類和檔案一致，只有這 3 份不同。
+- **要改時**：同步邏輯在 `scripts/official-written.record.ts` 的 `SYNC` 區塊。

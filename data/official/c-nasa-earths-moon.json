@@ -742,8 +742,8 @@
       }
     },
     {
-      "en": "The Moon also spins at the same speed as it travels around Earth.",
-      "zh": "月球自轉的速度也和它繞地球公轉的速度相同。",
+      "en": "The Moon also spins at the same rate as it travels around Earth.",
+      "zh": "月球自轉一圈的時間，也和它繞地球公轉一圈的時間相同。",
       "speaker": null,
       "notes": {
         "v": 2,
@@ -769,7 +769,7 @@
         "grammar": [
           {
             "point": "the same ... as",
-            "quote": "at the same speed as it travels",
+            "quote": "at the same rate as it travels",
             "explanation": "the same + 名詞 + as + 子句，表示「和…一樣的…」。",
             "examples": [
               {
@@ -777,7 +777,7 @@
                 "zh": "她穿了和我一樣的洋裝。"
               }
             ],
-            "pitfall": "不要寫成 the same speed with，要用 as。"
+            "pitfall": "不要寫成 the same rate with，要用 as。"
           }
         ],
         "chunks": [],
