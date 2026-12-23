@@ -1,0 +1,73 @@
+{
+  "id": "gept-pic-birthday-surprise",
+  "type": "gept",
+  "level": "beginner",
+  "title": {
+    "en": "A Birthday Surprise for Mom",
+    "zh": "給媽媽的生日驚喜"
+  },
+  "subtitle": "原創模擬題（全民英檢初級風格）：看圖寫一段替媽媽慶生的短文",
+  "task": "Look at the three pictures. Picture 1: A girl and her younger brother are making a chocolate cake in the kitchen while their mother is out. Picture 2: When their mother comes home, they hide behind the sofa with the lights off. Picture 3: They jump out with the cake and sing, and their mother is very happy. Write a paragraph of about 50 words describing what happened. Make sure your paragraph covers all three pictures.",
+  "taskZh": "請看三張圖（以文字描述）。圖一：媽媽出門時，女孩和弟弟在廚房做巧克力蛋糕。圖二：媽媽回家時，他們關了燈躲在沙發後面。圖三：他們捧著蛋糕跳出來唱歌，媽媽非常開心。請寫一段約 50 字的英文短文，描述發生了什麼事，三張圖的內容都要寫到。",
+  "words": {
+    "min": 50,
+    "max": 80
+  },
+  "minutes": 15,
+  "focus": [
+    "內容：三張圖的重點（做蛋糕、躲起來、跳出來慶祝）都要寫到",
+    "文法：敘述已發生的事用過去式，句子完整",
+    "用字與拼字：用簡單、正確的字詞，拼字無誤",
+    "大小寫與標點：句首、人名大寫，句尾標點正確"
+  ],
+  "model": {
+    "en": [
+      "Last Sunday, Amy and her brother Ben made a chocolate cake for their mother's birthday while she was out shopping. When they heard her at the door, they turned off the lights and hid behind the sofa. As soon as she walked in, they jumped out with the cake and sang a birthday song. Their mother was so surprised and happy that she hugged them both."
+    ],
+    "zh": [
+      "上個星期天，Amy 和弟弟 Ben 趁媽媽出門購物時，替媽媽做了一個巧克力生日蛋糕。聽到媽媽到了門口，他們就把燈關掉，躲到沙發後面。媽媽一走進來，他們就捧著蛋糕跳出來，唱起生日快樂歌。媽媽又驚喜又開心，把他們兩個都抱住了。"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "… while she was out …",
+      "zh": "趁某人不在時做某事",
+      "example": "Last Sunday, Amy and her brother Ben made a chocolate cake for their mother's birthday while she was out shopping.",
+      "keys": ["while she was out"]
+    },
+    {
+      "pattern": "When they heard …, they …",
+      "zh": "聽到……時，就……（交代先後順序）",
+      "example": "When they heard her at the door, they turned off the lights and hid behind the sofa.",
+      "keys": ["when they heard"]
+    },
+    {
+      "pattern": "As soon as …, they …",
+      "zh": "一……就……",
+      "example": "As soon as she walked in, they jumped out with the cake and sang a birthday song.",
+      "keys": ["as soon as"]
+    },
+    {
+      "pattern": "… was so … that …",
+      "zh": "如此……以致於……（描寫反應）",
+      "example": "Their mother was so surprised and happy that she hugged them both.",
+      "keys": ["so surprised", "that"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": ["They turned off the lights.", "They hid behind the sofa."],
+      "answer": "They turned off the lights and hid behind the sofa."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "Their mother was very surprised and happy.",
+      "answers": [
+        "Their mother was very surprised and pleased.",
+        "Their mom felt surprised and delighted."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

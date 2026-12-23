@@ -1,0 +1,89 @@
+{
+  "id": "campus-professor-group-member",
+  "type": "campus-professor",
+  "level": "intermediate",
+  "title": {
+    "en": "A Group Member Who Has Disappeared",
+    "zh": "組員失聯了，寫信請教授給建議"
+  },
+  "subtitle": "留學情境：分組報告有組員失聯，禮貌地向教授說明並請求建議",
+  "task": "You are working on a group project for Professor Grant's Introduction to Marketing course. One member of your group has not contributed for three weeks and does not reply to messages. Write an email to the professor. Explain the situation politely, describe what your group has already tried, and ask for advice.",
+  "taskZh": "你在 Grant 教授的「行銷學導論」課做分組報告，有一位組員已經三週沒有參與，也不回訊息。寫一封 email 給教授：禮貌地說明情況、描述你們已經嘗試過的做法，並請教授給建議。",
+  "words": {
+    "min": 120,
+    "max": 180
+  },
+  "minutes": 20,
+  "focus": [
+    "語氣客觀有禮，只陳述事實、不指責組員",
+    "說明已經嘗試過的做法，表現出主動解決問題",
+    "具體的請求（約時間、分工建議）"
+  ],
+  "model": {
+    "en": [
+      "Dear Professor Grant,",
+      "I am writing about our group project for your Introduction to Marketing course. I am sorry to trouble you, but our group has a problem that we have not been able to solve ourselves.",
+      "One of our four members has not taken part in the project for the past three weeks. He has missed our last three meetings and has not replied to our messages or emails. We have tried to include him by sharing our notes and asking him to choose any part he would like to work on, but we have not heard from him. We are worried because the presentation is due on November 28.",
+      "Would it be possible to meet you during office hours to discuss what we should do? We would also be grateful for any advice on how the work should be divided if he does not return. Thank you for your time.",
+      "Best regards, Hana Sato, on behalf of Group 6"
+    ],
+    "zh": [
+      "Grant 教授您好：",
+      "我寫信是關於您「行銷學導論」課的分組報告。很抱歉打擾您，但我們小組遇到了一個自己無法解決的問題。",
+      "我們四位組員中，有一位在過去三週都沒有參與報告。他錯過了我們最近三次的討論，也沒有回覆我們的訊息和 email。我們試著分享筆記給他，並請他選任何一個想負責的部分，希望讓他加入，但一直沒有他的消息。我們很擔心，因為報告的截止日期是 11 月 28 日。",
+      "請問能不能在您的辦公室時間和您見面，討論我們該怎麼做？如果他沒有回來，也很感謝您對工作分配給我們一些建議。謝謝您撥冗。",
+      "第 6 組 Hana Sato 敬上"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "I am sorry to trouble you, but …",
+      "zh": "客氣地帶出需要對方幫忙的問題",
+      "example": "I am sorry to trouble you, but our group has a problem that we have not been able to solve ourselves.",
+      "keys": ["sorry to trouble you", "but"]
+    },
+    {
+      "pattern": "… has not … for the past three weeks.",
+      "zh": "現在完成式：持續一段時間的情況",
+      "example": "One of our four members has not taken part in the project for the past three weeks.",
+      "keys": ["has not taken part", "for the past"]
+    },
+    {
+      "pattern": "We have tried to … by …, but …",
+      "zh": "說明已經嘗試過的做法",
+      "example": "We have tried to include him by sharing our notes and asking him to choose any part he would like to work on, but we have not heard from him.",
+      "keys": ["we have tried to", "by", "but"]
+    },
+    {
+      "pattern": "Would it be possible to …?",
+      "zh": "委婉地提出請求",
+      "example": "Would it be possible to meet you during office hours to discuss what we should do?",
+      "keys": ["would it be possible to"]
+    },
+    {
+      "pattern": "We would also be grateful for …",
+      "zh": "正式地請求建議",
+      "example": "We would also be grateful for any advice on how the work should be divided if he does not return.",
+      "keys": ["would also be grateful for"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": [
+        "He has missed our last three meetings.",
+        "He has not replied to our messages."
+      ],
+      "answer": "He has missed our last three meetings and has not replied to our messages."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "We have not heard from him.",
+      "answers": [
+        "He has not contacted us.",
+        "We have received no reply from him."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

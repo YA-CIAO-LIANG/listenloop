@@ -1,0 +1,89 @@
+{
+  "id": "toeic-email-late-delivery",
+  "type": "toeic",
+  "level": "advanced",
+  "title": {
+    "en": "Responding to a Late Delivery",
+    "zh": "回覆供應商的延遲出貨通知"
+  },
+  "subtitle": "原創模擬題（多益寫作風格）：回覆電子郵件，說明一個問題並提出兩個請求",
+  "task": "Directions: Read the e-mail below. Respond to the e-mail as if you are the office manager who placed the order. In your e-mail, describe ONE problem the delay causes and make TWO requests.\n\nFrom: Tom Novak, Brightline Office Supplies\nTo: Laura Kim\nSubject: Delay in your order #4721\n\nDear Ms. Kim,\n\nWe regret to inform you that the 40 office chairs you ordered will arrive on May 22 instead of May 15 because of a problem at our factory. We apologize for the inconvenience. Please let us know if there is anything we can do to help.\n\nSincerely,\nTom Novak",
+  "taskZh": "你是辦公室經理 Laura Kim，向 Brightline Office Supplies 訂了 40 張辦公椅。對方來信說工廠出了問題，到貨日從 5 月 15 日延到 5 月 22 日，並詢問有什麼可以幫忙的。請回信說明延誤造成的一個問題，並提出兩個請求。",
+  "words": {
+    "min": 100,
+    "max": 150
+  },
+  "minutes": 10,
+  "focus": [
+    "任務完成：問題要具體（日期、人數），兩個請求清楚可辨",
+    "組織：先回應來信，再說明問題，最後列出請求並要求回覆期限",
+    "語氣：堅定但有禮，抱怨時不失專業",
+    "文法與用字：條件句、讓步子句與商業用語正確"
+  ],
+  "model": {
+    "en": [
+      "Dear Mr. Novak,",
+      "Thank you for letting us know about the delay to order #4721. Unfortunately, the new date causes a serious problem for us. Our new branch office opens on May 18, and without the chairs, twelve new employees will have nowhere to sit during their first week.",
+      "Given the situation, I would like to make two requests. First, could you send at least twelve chairs by May 16, even if the rest arrive later? Second, since the delay was not our fault, we would appreciate it if you could waive the delivery fee of $150. Please confirm whether these arrangements are possible by Friday.",
+      "Best regards, Laura Kim, Office Manager"
+    ],
+    "zh": [
+      "Novak 先生您好：",
+      "謝謝您告知第 4721 號訂單延誤的消息。很遺憾，新的到貨日期對我們造成嚴重的問題。我們的新分公司 5 月 18 日開幕，如果沒有這批椅子，12 位新進員工在第一週將沒有地方坐。",
+      "考量到這個情況，我想提出兩個請求。第一，即使其餘的椅子晚一點到，能不能請您在 5 月 16 日前至少先送 12 張過來？第二，由於延誤並非我們的過失，如果您能免除 150 美元的運費，我們會非常感激。請在星期五前確認這些安排是否可行。",
+      "辦公室經理 Laura Kim 敬上"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "Unfortunately, … causes a serious problem for us.",
+      "zh": "客觀地點出對方造成的問題",
+      "example": "Unfortunately, the new date causes a serious problem for us.",
+      "keys": ["unfortunately", "causes a serious problem"]
+    },
+    {
+      "pattern": "Given the situation, I would like to …",
+      "zh": "根據前面的情況，轉入請求",
+      "example": "Given the situation, I would like to make two requests.",
+      "keys": ["given the situation"]
+    },
+    {
+      "pattern": "could you …, even if …?",
+      "zh": "提出請求並先說明可以讓步的部分",
+      "example": "First, could you send at least twelve chairs by May 16, even if the rest arrive later?",
+      "keys": ["could you", "even if"]
+    },
+    {
+      "pattern": "we would appreciate it if you could …",
+      "zh": "正式書信中最委婉的請求說法",
+      "example": "Second, since the delay was not our fault, we would appreciate it if you could waive the delivery fee of $150.",
+      "keys": ["since", "we would appreciate it if you could"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": [
+        "Our new branch office opens on May 18.",
+        "Without the chairs, twelve new employees will have nowhere to sit."
+      ],
+      "answer": "Our new branch office opens on May 18, and without the chairs, twelve new employees will have nowhere to sit."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "Please confirm whether these arrangements are possible by Friday.",
+      "answers": [
+        "Please let me know by Friday if you can make these arrangements.",
+        "Could you tell us by Friday whether this is possible?"
+      ]
+    },
+    {
+      "sentence": "The delay was not our fault.",
+      "answers": [
+        "We were not responsible for the delay.",
+        "The delay was not caused by us."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

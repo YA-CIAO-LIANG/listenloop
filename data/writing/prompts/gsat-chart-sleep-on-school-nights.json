@@ -1,0 +1,108 @@
+{
+  "id": "gsat-chart-sleep-on-school-nights",
+  "type": "gsat",
+  "level": "advanced",
+  "title": {
+    "en": "How Much Do Students Sleep?",
+    "zh": "高中生睡得夠嗎？"
+  },
+  "subtitle": "原創模擬題（學測風格）：圖表寫作，描述睡眠時數調查並提出建議",
+  "task": "The table below shows the results of a survey about how many hours senior high school students at one school sleep on school nights. Write an English composition of at least 120 words in two paragraphs. In the first paragraph, describe the information in the table and point out its main trend. In the second paragraph, describe your own sleeping habits on school nights and suggest one way students can get more sleep.",
+  "taskZh": "下表是某所高中針對學生上學日晚上睡眠時數所做的調查結果（虛構資料）。請寫一篇至少 120 字、兩段的英文作文。第一段描述表格的內容並指出主要趨勢；第二段描述你自己上學日晚上的睡眠習慣，並提出一個讓學生多睡一點的方法。",
+  "chart": {
+    "title": "Hours of sleep on school nights (% of students, fictional survey)",
+    "columns": ["Hours of sleep", "Grade 10", "Grade 12"],
+    "rows": [
+      ["Less than 6 hours", 12, 35],
+      ["6 to 7 hours", 41, 44],
+      ["7 to 8 hours", 33, 17],
+      ["8 hours or more", 14, 4]
+    ]
+  },
+  "words": {
+    "min": 120,
+    "max": 180
+  },
+  "minutes": 30,
+  "focus": [
+    "內容：第一段正確引用數字並點出趨勢，第二段有自己的經驗與具體建議",
+    "組織：兩段分工清楚，描述圖表時由整體到細節",
+    "文法句構：比較、百分比的說法正確，句型有變化",
+    "字彙拼字：描述增減的動詞與副詞用得精確"
+  ],
+  "model": {
+    "en": [
+      "The table shows how many hours senior high school students sleep on school nights, comparing tenth graders with twelfth graders. Most tenth graders sleep six to eight hours, and only 12% of them sleep less than six hours. Among twelfth graders, however, this figure rises sharply to 35%, while just 4% get eight hours or more. Clearly, students sleep less as they get closer to the college entrance exams.",
+      "As a tenth grader, I usually go to bed around midnight, so I sleep about six and a half hours. On many mornings, I find it hard to stay awake in my first class. To get more sleep, students could leave their phones outside their bedrooms an hour before bedtime. In my experience, I fall asleep much faster when I am not scrolling through messages, and I feel more focused the next day."
+    ],
+    "zh": [
+      "這張表顯示高中生在上學日晚上睡幾個小時，並比較高一和高三學生的差異。大多數高一學生睡 6 到 8 小時，只有 12% 睡不到 6 小時。然而在高三學生中，這個比例大幅升高到 35%，只有 4% 能睡滿 8 小時以上。很明顯，越接近大學入學考試，學生睡得越少。",
+      "身為高一學生，我通常在午夜左右上床，所以大約睡 6 個半小時。很多個早上，我在第一節課都很難保持清醒。為了多睡一點，學生可以在睡前一小時把手機放在臥室外面。就我的經驗，不滑訊息時我入睡快得多，隔天也比較專心。"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "The table shows how many …, comparing … with …",
+      "zh": "圖表寫作的開頭：說明圖表內容與比較對象",
+      "example": "The table shows how many hours senior high school students sleep on school nights, comparing tenth graders with twelfth graders.",
+      "keys": ["the table shows", "comparing", "with"]
+    },
+    {
+      "pattern": "Among …, however, this figure rises sharply to …, while …",
+      "zh": "指出明顯的變化並對比另一個數字",
+      "example": "Among twelfth graders, however, this figure rises sharply to 35%, while just 4% get eight hours or more.",
+      "keys": ["among", "however", "rises sharply to", "while"]
+    },
+    {
+      "pattern": "Clearly, … as …",
+      "zh": "用一句話歸納趨勢（隨著……而……）",
+      "example": "Clearly, students sleep less as they get closer to the college entrance exams.",
+      "keys": ["clearly", "as"]
+    },
+    {
+      "pattern": "I find it hard to …",
+      "zh": "我覺得很難……（描述自身困擾）",
+      "example": "On many mornings, I find it hard to stay awake in my first class.",
+      "keys": ["find it hard to"]
+    },
+    {
+      "pattern": "To …, students could …",
+      "zh": "為了……，學生可以……（提出建議）",
+      "example": "To get more sleep, students could leave their phones outside their bedrooms an hour before bedtime.",
+      "keys": ["to get more sleep", "could"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": [
+        "I usually go to bed around midnight.",
+        "I sleep about six and a half hours."
+      ],
+      "answer": "I usually go to bed around midnight, so I sleep about six and a half hours."
+    },
+    {
+      "parts": [
+        "This figure rises sharply to 35%.",
+        "Just 4% get eight hours or more."
+      ],
+      "answer": "This figure rises sharply to 35%, while just 4% get eight hours or more."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "Students sleep less as they get closer to the college entrance exams.",
+      "answers": [
+        "The closer the exams are, the less students sleep.",
+        "Students get less sleep as the entrance exams approach."
+      ]
+    },
+    {
+      "sentence": "I fall asleep much faster when I am not scrolling through messages.",
+      "answers": [
+        "I fall asleep more quickly if I stop reading messages.",
+        "Without my phone, it takes me much less time to fall asleep."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

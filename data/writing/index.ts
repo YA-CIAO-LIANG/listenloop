@@ -142,6 +142,32 @@ import toeicEmailFitnessMembership from "./prompts/toeic-email-fitness-membershi
 import toeicEmailOfficeMove from "./prompts/toeic-email-office-move.json";
 import toeicOpinionOfficeDressCode from "./prompts/toeic-opinion-office-dress-code.json";
 import toeicOpinionSmallOrLargeCompany from "./prompts/toeic-opinion-small-or-large-company.json";
+import toeicEmailHotelGroupBooking from "./prompts/toeic-email-hotel-group-booking.json";
+import toeicEmailLateDelivery from "./prompts/toeic-email-late-delivery.json";
+import toeicOpinionMeetInPerson from "./prompts/toeic-opinion-meet-in-person.json";
+import toeicOpinionFlexibleHours from "./prompts/toeic-opinion-flexible-hours.json";
+import gsatChartSleepOnSchoolNights from "./prompts/gsat-chart-sleep-on-school-nights.json";
+import gsatChartAllowanceSpending from "./prompts/gsat-chart-allowance-spending.json";
+import gsatPicturePuppyInTheRain from "./prompts/gsat-picture-puppy-in-the-rain.json";
+import gsatEssayTeachingGrandmaTech from "./prompts/gsat-essay-teaching-grandma-tech.json";
+import toeflQuietOrSocialLibrary from "./prompts/toefl-quiet-or-social-library.json";
+import toeflRequiredInternships from "./prompts/toefl-required-internships.json";
+import toeflCarFreeCityCenters from "./prompts/toefl-car-free-city-centers.json";
+import ieltsTask1CafeDrinksByTime from "./prompts/ielts-task1-cafe-drinks-by-time.json";
+import ieltsTask1CampusThenAndNow from "./prompts/ielts-task1-campus-then-and-now.json";
+import ieltsTask2PayingKidsForChores from "./prompts/ielts-task2-paying-kids-for-chores.json";
+import ieltsTask2FreeUniversity from "./prompts/ielts-task2-free-university.json";
+import geptPicBirthdaySurprise from "./prompts/gept-pic-birthday-surprise.json";
+import geptEssayHowIRelax from "./prompts/gept-essay-how-i-relax.json";
+import geptHiEssayOnlineReviews from "./prompts/gept-hi-essay-online-reviews.json";
+import capMyBestFriend from "./prompts/cap-my-best-friend.json";
+import capFavoritePlaceAtSchool from "./prompts/cap-favorite-place-at-school.json";
+import capAGiftIWillNeverForget from "./prompts/cap-a-gift-i-will-never-forget.json";
+import diaryHomesickNightAbroad from "./prompts/diary-homesick-night-abroad.json";
+import diaryLostInANewCity from "./prompts/diary-lost-in-a-new-city.json";
+import dailyNeighborhoodGarden from "./prompts/daily-neighborhood-garden.json";
+import emailFormalEnrollmentLetter from "./prompts/email-formal-enrollment-letter.json";
+import campusProfessorGroupMember from "./prompts/campus-professor-group-member.json";
 
 /**
  * Every official writing prompt (D187), in library order. Imported
@@ -158,18 +184,22 @@ const all = [
   dailyHabitToBuild,
   dailyLunarNewYear,
   dailyMyDesk,
+  dailyNeighborhoodGarden,
   diaryConversationChangedMind,
   diaryDayWentWrong,
   diaryFirstWeekNewPlace,
   diaryRainyDayAtHome,
   diarySmallWinToday,
   diaryFirstPartTimeShift,
+  diaryHomesickNightAbroad,
+  diaryLostInANewCity,
   emailFormalLostLibraryBook,
   emailFormalRefundRequest,
   emailFormalInternshipInquiry,
   emailFormalExchangeApplication,
   emailFormalJoinSchoolClub,
   emailFormalNoiseComplaint,
+  emailFormalEnrollmentLetter,
   emailInformalInviteFriend,
   emailInformalThankHostFamily,
   emailInformalAdviceNewStudent,
@@ -206,6 +236,7 @@ const all = [
   campusProfessorGradeFeedback,
   campusProfessorResearchAssistant,
   campusProfessorTextbookEdition,
+  campusProfessorGroupMember,
   campusHousingRoomViewing,
   campusHousingHeatingRepair,
   campusHousingRoommateAgreement,
@@ -220,6 +251,8 @@ const all = [
   ieltsTask1HouseholdWaterUse,
   ieltsTask1RainwaterCollection,
   ieltsTask1WeekendActivities,
+  ieltsTask1CafeDrinksByTime,
+  ieltsTask1CampusThenAndNow,
   ieltsTask2QuietPublicSpaces,
   ieltsTask2RepairOrReplace,
   ieltsTask2StreetFoodMarkets,
@@ -228,6 +261,8 @@ const all = [
   ieltsTask2FourDayWorkWeek,
   ieltsTask2LivingAlone,
   ieltsTask2TouristOvercrowding,
+  ieltsTask2PayingKidsForChores,
+  ieltsTask2FreeUniversity,
   toeflGroupOrSoloProjects,
   toeflDiningHallFoodWaste,
   toeflGreenRoofsOrStreetTrees,
@@ -236,6 +271,9 @@ const all = [
   toeflFourDayWorkWeek,
   toeflLocalOrWorldHistory,
   toeflZoosAndConservation,
+  toeflQuietOrSocialLibrary,
+  toeflRequiredInternships,
+  toeflCarFreeCityCenters,
   toeflIntegratedBikeSharing,
   toeflIntegratedFourDaySchoolWeek,
   toeflIntegratedMammothRevival,
@@ -251,11 +289,13 @@ const all = [
   geptEssayLessPlasticAtHome,
   geptEssayMemorableClassTrip,
   geptEssayMistakeILearnedFrom,
+  geptEssayHowIRelax,
   geptHiEssayAiHomeworkRules,
   geptHiEssayFourDayWeek,
   geptHiEssayGapYear,
   geptHiEssayNewsOnSocialMedia,
   geptHiEssayTouristsSmallTowns,
+  geptHiEssayOnlineReviews,
   geptHiLetterAdviseCousinMajor,
   geptHiLetterSaferSidewalks,
   geptHiLetterVolunteerApplication,
@@ -268,6 +308,7 @@ const all = [
   geptPicSharingAnUmbrella,
   geptPicSportsDayRelay,
   geptPicTyphoonDayAtHome,
+  geptPicBirthdaySurprise,
   gsatEssayDayWithoutPhone,
   gsatPictureRainyBusStop,
   gsatEssayGraduationTrip,
@@ -276,6 +317,10 @@ const all = [
   gsatEssayConvenienceStores,
   gsatEssayLearningFromFailure,
   gsatPictureWalletOnTheMrt,
+  gsatChartSleepOnSchoolNights,
+  gsatChartAllowanceSpending,
+  gsatPicturePuppyInTheRain,
+  gsatEssayTeachingGrandmaTech,
   toeicEmailCateringOrder,
   toeicEmailSoftwareTraining,
   toeicOpinionPromoteFromWithin,
@@ -284,6 +329,10 @@ const all = [
   toeicEmailOfficeMove,
   toeicOpinionOfficeDressCode,
   toeicOpinionSmallOrLargeCompany,
+  toeicEmailHotelGroupBooking,
+  toeicEmailLateDelivery,
+  toeicOpinionMeetInPerson,
+  toeicOpinionFlexibleHours,
   capAHelpfulClassmate,
   capCookingForMyFamily,
   capSummerVacationPlan,
@@ -292,6 +341,9 @@ const all = [
   capMyDreamJob,
   capMyFavoriteSeason,
   capSchoolSportsDay,
+  capMyBestFriend,
+  capFavoritePlaceAtSchool,
+  capAGiftIWillNeverForget,
 ] as unknown as WritingPrompt[];
 
 for (const prompt of all) {

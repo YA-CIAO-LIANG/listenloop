@@ -1,0 +1,93 @@
+{
+  "id": "gept-hi-essay-online-reviews",
+  "type": "gept",
+  "level": "advanced",
+  "title": {
+    "en": "Can We Trust Online Reviews?",
+    "zh": "網路評論可以相信嗎？"
+  },
+  "subtitle": "原創模擬題（中高級寫作風格）：討論網路評論的幫助與問題",
+  "task": "Before buying a product or choosing a restaurant, many people read online reviews. Write an essay of 150–180 words. In your essay, (1) discuss how online reviews can help consumers and one problem with them, and (2) explain how you decide whether to trust a review.",
+  "taskZh": "很多人在買東西或選餐廳之前會先看網路評論。請寫一篇 150–180 字的英文文章：(1) 討論網路評論對消費者有什麼幫助，以及它的一個問題，(2) 說明你怎麼判斷一則評論能不能相信。",
+  "words": {
+    "min": 150,
+    "max": 180
+  },
+  "minutes": 35,
+  "focus": [
+    "內容：幫助、問題、自己的判斷方法都要寫到，論點具體",
+    "組織：引言、正反討論、個人做法層次分明，段落間轉折自然",
+    "文法：句型多樣（讓步、比較、動名詞片語）且正確",
+    "用字：字彙豐富精確，避免重複，拼字與標點正確"
+  ],
+  "model": {
+    "en": [
+      "These days, few people choose a restaurant or buy a new phone without first checking online reviews. Reviews can be extremely helpful, since they reveal what real customers think rather than what advertisements claim. A dozen comments about slow service, for example, can save us from a disappointing dinner.",
+      "However, not every review can be trusted. Some businesses pay people to post glowing comments, while competitors may leave unfairly negative ones. As a result, a product with a perfect rating is not necessarily a good one.",
+      "When I read reviews, I follow two simple rules. First, I pay more attention to detailed reviews that describe specific experiences than to short ones that simply say a product is great or terrible. Second, I look at the dates and check whether many positive reviews appeared within a few days, which is often a sign of fake ones. By reading carefully, I can make the most of reviews without being misled by them."
+    ],
+    "zh": [
+      "現在很少有人在選餐廳或買新手機之前，不先看看網路評論。評論可能非常有幫助，因為它呈現的是真實顧客的想法，而不是廣告的說法。例如，十幾則抱怨上菜很慢的評論，就能讓我們避開一頓令人失望的晚餐。",
+      "然而，並不是每則評論都可以相信。有些商家花錢請人寫大力稱讚的評論，而競爭對手則可能留下不公平的負評。因此，評分滿分的產品不一定就是好產品。",
+      "看評論時，我遵守兩個簡單的原則。第一，比起只說產品很棒或很糟的簡短評論，我更注意描述具體經驗的詳細評論。第二，我會看發文日期，檢查是否有很多好評在短短幾天內出現，因為這常常是假評論的跡象。只要仔細閱讀，我就能善用評論，而不會被它們誤導。"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "few people … without first …",
+      "zh": "很少有人不先……就……（強調普遍的習慣）",
+      "example": "These days, few people choose a restaurant or buy a new phone without first checking online reviews.",
+      "keys": ["few people", "without first"]
+    },
+    {
+      "pattern": "…, since they reveal what … rather than what …",
+      "zh": "說明理由並對比兩種來源",
+      "example": "Reviews can be extremely helpful, since they reveal what real customers think rather than what advertisements claim.",
+      "keys": ["since", "rather than what"]
+    },
+    {
+      "pattern": "… is not necessarily …",
+      "zh": "不一定是……（反駁直覺的看法）",
+      "example": "As a result, a product with a perfect rating is not necessarily a good one.",
+      "keys": ["as a result", "not necessarily"]
+    },
+    {
+      "pattern": "I pay more attention to … than to …",
+      "zh": "比較自己重視的程度",
+      "example": "First, I pay more attention to detailed reviews that describe specific experiences than to short ones that simply say a product is great or terrible.",
+      "keys": ["pay more attention to", "than to"]
+    },
+    {
+      "pattern": "By …, I can … without being …",
+      "zh": "藉由……就能……而不會被……（結論）",
+      "example": "By reading carefully, I can make the most of reviews without being misled by them.",
+      "keys": ["by reading carefully", "without being misled"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": [
+        "Some businesses pay people to post glowing comments.",
+        "Competitors may leave unfairly negative ones."
+      ],
+      "answer": "Some businesses pay people to post glowing comments, while competitors may leave unfairly negative ones."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "Not every review can be trusted.",
+      "answers": [
+        "Some reviews are not reliable.",
+        "We cannot believe all reviews."
+      ]
+    },
+    {
+      "sentence": "Reviews can be extremely helpful.",
+      "answers": [
+        "Reviews can be very useful.",
+        "Reading reviews can help a lot."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

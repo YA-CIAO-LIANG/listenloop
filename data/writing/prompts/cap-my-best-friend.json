@@ -1,0 +1,69 @@
+{
+  "id": "cap-my-best-friend",
+  "type": "cap",
+  "level": "beginner",
+  "title": {
+    "en": "My Best Friend",
+    "zh": "我最好的朋友"
+  },
+  "subtitle": "國中程度引導式短文：回答三個問題，介紹你最好的朋友",
+  "task": "Write a short passage of 60–100 words about your best friend. Your passage should answer these questions: (1) Who is your best friend, and how did you meet? (2) What do you like to do together? (3) Why is this person important to you?",
+  "taskZh": "寫一篇 60–100 字的英文短文，介紹你最好的朋友。短文要回答這三個問題：(1) 你最好的朋友是誰？你們怎麼認識的？(2) 你們喜歡一起做什麼？(3) 為什麼這個人對你很重要？",
+  "words": {
+    "min": 60,
+    "max": 100
+  },
+  "minutes": 15,
+  "focus": [
+    "內容：三個問題都要回答到",
+    "文法：現在式描述習慣、過去式描述經驗，時態正確",
+    "連接詞：用 and、when、because 讓句子連貫",
+    "拼字與標點：句首大寫、句尾加句點"
+  ],
+  "model": {
+    "en": [
+      "My best friend is Lily. We met in seventh grade when we sat next to each other in class. She is funny, and she always helps me with math.",
+      "On weekends, we often ride our bikes along the river or study together at the library. Last month, when I was sick, she brought me her notes every day. She is important to me because she is always there when I need her."
+    ],
+    "zh": [
+      "我最好的朋友是 Lily。我們在七年級時認識，那時我們在班上坐隔壁。她很有趣，而且總是教我數學。",
+      "週末時，我們常常沿著河邊騎腳踏車，或一起去圖書館讀書。上個月我生病時，她每天都把她的筆記拿來給我。她對我很重要，因為每當我需要她，她總是在我身邊。"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "We met in … when …",
+      "zh": "說明兩人怎麼認識",
+      "example": "We met in seventh grade when we sat next to each other in class.",
+      "keys": ["we met", "when"]
+    },
+    {
+      "pattern": "… always helps me with …",
+      "zh": "總是幫我……（描述習慣）",
+      "example": "She is funny, and she always helps me with math.",
+      "keys": ["always helps me with"]
+    },
+    {
+      "pattern": "… because she is always there when I need her",
+      "zh": "說明這個人重要的原因",
+      "example": "She is important to me because she is always there when I need her.",
+      "keys": ["because", "always there when"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": ["She is funny.", "She always helps me with math."],
+      "answer": "She is funny, and she always helps me with math."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "We often ride our bikes along the river.",
+      "answers": [
+        "We usually go cycling by the river.",
+        "We often bike along the river together."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

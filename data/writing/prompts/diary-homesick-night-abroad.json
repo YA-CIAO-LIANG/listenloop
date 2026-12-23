@@ -1,0 +1,85 @@
+{
+  "id": "diary-homesick-night-abroad",
+  "type": "diary",
+  "level": "advanced",
+  "title": {
+    "en": "A Homesick Night Abroad",
+    "zh": "在國外想家的一晚"
+  },
+  "subtitle": "記錄留學時第一次真正想家的晚上，以及之後的領悟",
+  "task": "Write a diary entry about a night when you felt homesick while studying or living abroad. Describe what triggered the feeling, what you did about it, and what you realized afterwards.",
+  "taskZh": "寫一篇日記，記錄你在國外讀書或生活時想家的一個晚上：是什麼引發了這種感覺？你做了什麼？事後你領悟到什麼？",
+  "words": {
+    "min": 150,
+    "max": 220
+  },
+  "minutes": 25,
+  "focus": [
+    "用具體的感官細節寫出引發情緒的那一刻",
+    "過去式、過去完成式與現在式（寫日記的當下）切換正確",
+    "結尾寫出反思與接下來的行動，不只停在情緒"
+  ],
+  "model": {
+    "en": [
+      "Tonight was the first time since arriving in London that I felt truly homesick. It started at the supermarket, where I noticed a packet of Taiwanese instant noodles on the shelf. Suddenly, I remembered eating the same noodles with my dad after late-night swimming lessons, and my eyes filled with tears right there in the aisle.",
+      "Back in my room, I could not focus on my reading for tomorrow's seminar. Instead, I called my parents, even though it was almost three in the morning in Taipei. My mom answered in her pajamas and showed me our cat sleeping on my bed, which made me laugh and cry at the same time. Talking to them for half an hour made the distance feel smaller.",
+      "Writing this now, I realize that feeling homesick is not a sign of weakness but a sign of how much I love the people at home. I also realize that I need to build a life here, not just wait for the holidays. Tomorrow, I will ask my classmates from the seminar whether they want to cook dinner together this weekend. Maybe I will even teach them how to make those noodles taste like home."
+    ],
+    "zh": [
+      "今晚是我到倫敦以來，第一次真正感到想家。一切從超市開始，我在貨架上看到一包台灣的泡麵。突然間，我想起以前晚上游泳課下課後，和爸爸一起吃同一款泡麵的情景，就在走道上紅了眼眶。",
+      "回到房間後，我沒辦法專心讀明天專題討論課的資料。於是我打電話給爸媽，雖然台北那時已經快凌晨三點了。媽媽穿著睡衣接起電話，讓我看我們家的貓睡在我床上，讓我又哭又笑。和他們聊了半小時，距離好像就沒那麼遠了。",
+      "現在寫下這些，我明白想家不是軟弱的表現，而是代表我有多愛家裡的人。我也明白，我需要在這裡建立自己的生活，而不只是等著放假。明天，我要問問專題討論課的同學，這個週末想不想一起煮晚餐。說不定我還會教他們，怎麼把那包泡麵煮出家的味道。"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "… was the first time since … that I …",
+      "zh": "……以來第一次……（強調這一刻的特別）",
+      "example": "Tonight was the first time since arriving in London that I felt truly homesick.",
+      "keys": ["was the first time since", "that i"]
+    },
+    {
+      "pattern": "…, where I noticed …",
+      "zh": "用 where 帶出地點裡發生的事",
+      "example": "It started at the supermarket, where I noticed a packet of Taiwanese instant noodles on the shelf.",
+      "keys": ["where i noticed"]
+    },
+    {
+      "pattern": "…, even though …",
+      "zh": "儘管……（讓步）",
+      "example": "Instead, I called my parents, even though it was almost three in the morning in Taipei.",
+      "keys": ["instead", "even though"]
+    },
+    {
+      "pattern": "…, which made me … and … at the same time",
+      "zh": "用 which 帶出複雜的情緒反應",
+      "example": "My mom answered in her pajamas and showed me our cat sleeping on my bed, which made me laugh and cry at the same time.",
+      "keys": ["which made me", "at the same time"]
+    },
+    {
+      "pattern": "… is not a sign of … but a sign of …",
+      "zh": "不是……的表現，而是……的表現（重新詮釋）",
+      "example": "Writing this now, I realize that feeling homesick is not a sign of weakness but a sign of how much I love the people at home.",
+      "keys": ["is not a sign of", "but a sign of"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": [
+        "I called my parents.",
+        "It was almost three in the morning in Taipei."
+      ],
+      "answer": "I called my parents, even though it was almost three in the morning in Taipei."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "Talking to them for half an hour made the distance feel smaller.",
+      "answers": [
+        "After talking to them, home did not feel so far away.",
+        "Our conversation made me feel closer to home."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

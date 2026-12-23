@@ -1,0 +1,85 @@
+{
+  "id": "diary-lost-in-a-new-city",
+  "type": "diary",
+  "level": "intermediate",
+  "title": {
+    "en": "Lost in a New City",
+    "zh": "在陌生城市迷路了"
+  },
+  "subtitle": "記錄在陌生城市迷路的經過、怎麼找到路，以及學到的事",
+  "task": "Write a diary entry about a time you got lost in a new city. Describe how it happened, how you found your way, and how you felt afterwards.",
+  "taskZh": "寫一篇日記，記錄你在陌生城市迷路的經驗：怎麼迷路的？你怎麼找到路？事後有什麼感受？",
+  "words": {
+    "min": 120,
+    "max": 180
+  },
+  "minutes": 20,
+  "focus": [
+    "用過去式依時間順序寫出經過",
+    "寫出心情的轉變（慌張 → 求助 → 自豪）",
+    "結尾寫出學到的事與下次的做法"
+  ],
+  "model": {
+    "en": [
+      "Today I got completely lost in Tokyo. I wanted to visit a famous bookstore, but my phone battery died just after I left the station. All the streets looked the same, and I could not read most of the signs.",
+      "At first, I panicked and walked in circles for almost twenty minutes. Then I decided to ask for help. I went into a small bakery and showed the owner the name of the bookstore, which I had written in my notebook. She did not speak much English, but she drew me a simple map on a paper bag and even walked me to the corner.",
+      "When I finally found the bookstore, I felt proud rather than tired. Getting lost taught me that I can solve problems without my phone. From now on, I will always carry a paper map and a power bank."
+    ],
+    "zh": [
+      "今天我在東京完全迷路了。我想去一家有名的書店，但一出車站，手機就沒電了。每條街看起來都一樣，大部分的招牌我也看不懂。",
+      "一開始，我很慌張，在原地繞了將近二十分鐘。後來我決定開口求助。我走進一家小麵包店，把寫在筆記本上的書店名稱拿給老闆娘看。她不太會說英文，但她在紙袋上替我畫了一張簡單的地圖，甚至陪我走到街角。",
+      "終於找到書店時，我覺得自豪，而不是疲累。迷路讓我學到，就算沒有手機，我也能解決問題。從現在起，我一定會隨身帶著紙本地圖和行動電源。"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "… just after I …",
+      "zh": "就在……之後（交代時間點）",
+      "example": "I wanted to visit a famous bookstore, but my phone battery died just after I left the station.",
+      "keys": ["but", "just after"]
+    },
+    {
+      "pattern": "…, which I had written …",
+      "zh": "關係子句加過去完成式（更早之前做的事）",
+      "example": "I went into a small bakery and showed the owner the name of the bookstore, which I had written in my notebook.",
+      "keys": ["which i had written"]
+    },
+    {
+      "pattern": "She did not …, but she …",
+      "zh": "對比：雖然不……，但還是……",
+      "example": "She did not speak much English, but she drew me a simple map on a paper bag and even walked me to the corner.",
+      "keys": ["did not speak much english", "but"]
+    },
+    {
+      "pattern": "I felt … rather than …",
+      "zh": "感到……而不是……（描寫意外的情緒）",
+      "example": "When I finally found the bookstore, I felt proud rather than tired.",
+      "keys": ["when i finally", "rather than"]
+    },
+    {
+      "pattern": "From now on, I will always …",
+      "zh": "從現在起，我一定會……（寫下決心）",
+      "example": "From now on, I will always carry a paper map and a power bank.",
+      "keys": ["from now on", "i will always"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": [
+        "All the streets looked the same.",
+        "I could not read most of the signs."
+      ],
+      "answer": "All the streets looked the same, and I could not read most of the signs."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "Getting lost taught me that I can solve problems without my phone.",
+      "answers": [
+        "Being lost showed me that I can manage without my phone.",
+        "I learned that I can deal with problems even without my phone."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

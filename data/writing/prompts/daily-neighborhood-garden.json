@@ -1,0 +1,87 @@
+{
+  "id": "daily-neighborhood-garden",
+  "type": "daily",
+  "level": "advanced",
+  "title": {
+    "en": "A Change in My Neighborhood",
+    "zh": "我家附近的一個改變"
+  },
+  "subtitle": "寫社區近年的一個改變、它對居民的影響，以及你的看法",
+  "task": "Write about a change in your neighborhood over the past few years. Describe the change, explain how it has affected the people who live there, and say whether you think it is a change for the better.",
+  "taskZh": "寫一個你家附近近幾年的改變：描述這個改變、說明它怎麼影響住在那裡的人，並說說你認為這是不是好的改變。",
+  "words": {
+    "min": 180,
+    "max": 280
+  },
+  "minutes": 30,
+  "focus": [
+    "現在完成式與過去式的正確搭配（過去的狀態 vs. 到現在的改變）",
+    "具體描寫對不同居民的影響，不只泛泛而談",
+    "結尾清楚表態，並承認小缺點"
+  ],
+  "model": {
+    "en": [
+      "Three years ago, the empty lot at the end of my street was full of weeds and broken bottles. People hurried past it at night, and parents told their children to stay away. Today, the same piece of land has become a community garden, and it is one of the liveliest places in the neighborhood.",
+      "The change began when a retired teacher named Mrs. Huang asked the city government for permission to use the land. A few neighbors helped her clear the rubbish, and the local primary school donated seeds and tools. Since then, families have planted vegetables, herbs and even a small lemon tree, and every Saturday morning people gather there to water the plants and share what they have grown.",
+      "The garden has affected the neighborhood in ways that go beyond food. Neighbors who used to nod at each other in the elevator now know each other's names. Older residents, many of whom live alone, have a reason to leave their apartments and talk with young families. Children, including my little cousin, have learned where tomatoes actually come from.",
+      "In my opinion, this is clearly a change for the better. Of course, the garden needs constant care, and some neighbors complain about mosquitoes in summer. Still, a space that once made people feel unsafe now brings them together, and I cannot imagine our street without it."
+    ],
+    "zh": [
+      "三年前，我家這條街盡頭的空地長滿雜草，到處是破酒瓶。晚上大家都快步經過，父母也叫孩子離那裡遠一點。如今，同一塊地變成了社區菜園，是附近最熱鬧的地方之一。",
+      "這個改變始於一位退休的黃老師向市政府申請使用這塊地。幾位鄰居幫她清除垃圾，附近的國小也捐了種子和工具。從那時起，各家庭在那裡種了蔬菜、香草，甚至一棵小檸檬樹，每個星期六早上，大家都會聚在那裡澆水，分享自己種出來的東西。",
+      "菜園對社區的影響不只是食物而已。以前在電梯裡只會點頭打招呼的鄰居，現在都知道彼此的名字了。許多獨居的長輩有了走出家門、和年輕家庭聊天的理由。孩子們，包括我的小表弟，也學到了番茄真正是從哪裡來的。",
+      "我認為這顯然是一個好的改變。當然，菜園需要持續照顧，也有鄰居抱怨夏天蚊子很多。儘管如此，一個曾經讓人感到不安全的地方，現在把大家聚在一起，我已經無法想像我們這條街少了它會是什麼樣子。"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "… has become …, and it is one of the … places …",
+      "zh": "用現在完成式描述「到現在的改變」",
+      "example": "Today, the same piece of land has become a community garden, and it is one of the liveliest places in the neighborhood.",
+      "keys": ["has become", "one of the liveliest"]
+    },
+    {
+      "pattern": "The change began when …",
+      "zh": "交代改變的起點",
+      "example": "The change began when a retired teacher named Mrs. Huang asked the city government for permission to use the land.",
+      "keys": ["the change began when"]
+    },
+    {
+      "pattern": "… who used to … now …",
+      "zh": "對比過去與現在的習慣",
+      "example": "Neighbors who used to nod at each other in the elevator now know each other's names.",
+      "keys": ["who used to", "now"]
+    },
+    {
+      "pattern": "…, many of whom …",
+      "zh": "用關係子句補充群體中的多數",
+      "example": "Older residents, many of whom live alone, have a reason to leave their apartments and talk with young families.",
+      "keys": ["many of whom"]
+    },
+    {
+      "pattern": "Still, … that once … now …",
+      "zh": "承認缺點後轉回立場，對比過去與現在",
+      "example": "Still, a space that once made people feel unsafe now brings them together, and I cannot imagine our street without it.",
+      "keys": ["still", "once", "now"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": [
+        "A few neighbors helped her clear the rubbish.",
+        "The local primary school donated seeds and tools."
+      ],
+      "answer": "A few neighbors helped her clear the rubbish, and the local primary school donated seeds and tools."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "This is clearly a change for the better.",
+      "answers": [
+        "This change has definitely improved our neighborhood.",
+        "The neighborhood is clearly better because of this change."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

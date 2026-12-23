@@ -1,0 +1,100 @@
+{
+  "id": "gsat-chart-allowance-spending",
+  "type": "gsat",
+  "level": "intermediate",
+  "title": {
+    "en": "Where Does Our Allowance Go?",
+    "zh": "零用錢都花到哪裡去了？"
+  },
+  "subtitle": "原創模擬題（學測風格）：圖表寫作，描述零用錢用途並談自己的理財習慣",
+  "task": "The table below shows how a group of senior high school students spend their weekly allowance. Write an English composition of at least 120 words in two paragraphs. In the first paragraph, describe the information in the table and explain what it tells us. In the second paragraph, describe how you use your own allowance and explain why.",
+  "taskZh": "下表呈現一群高中生每週零用錢的用途（虛構資料）。請寫一篇至少 120 字、兩段的英文作文。第一段描述表格內容並說明它透露了什麼；第二段描述你自己怎麼使用零用錢，並說明原因。",
+  "chart": {
+    "title": "How students spend their weekly allowance (fictional survey)",
+    "columns": ["Category", "Share of allowance (%)"],
+    "rows": [
+      ["Food and drinks", 38],
+      ["Entertainment", 20],
+      ["Transportation", 15],
+      ["Savings", 15],
+      ["Books and stationery", 12]
+    ]
+  },
+  "words": {
+    "min": 120,
+    "max": 180
+  },
+  "minutes": 30,
+  "focus": [
+    "內容：第一段正確引用比例並歸納意義，第二段寫出自己的做法與原因",
+    "組織：圖表描述由最大到最小，第二段與第一段形成對照",
+    "文法句構：followed by、while、rather than 等句型正確",
+    "字彙拼字：比例、花費相關用字精確"
+  ],
+  "model": {
+    "en": [
+      "The table shows how a group of senior high school students spend their weekly allowance. The largest share, 38%, goes to food and drinks, followed by entertainment at 20%. Transportation and savings each take up 15%, while books and stationery make up the smallest part, only 12%. In other words, students spend most of their money on things they enjoy right away rather than on their future.",
+      "My own spending is quite different from the table. I receive 500 dollars a week, and I put about a third of it into a savings jar on my desk. Since I bring lunch from home, I spend little on food. Last year, I used my savings to buy a used guitar, which taught me that small amounts can add up to something meaningful. I believe that learning to save early is a habit that will help me for the rest of my life."
+    ],
+    "zh": [
+      "這張表呈現一群高中生每週零用錢的用途。最大的一部分，也就是 38%，花在食物和飲料上，其次是娛樂，占 20%。交通和儲蓄各占 15%，而書籍與文具所占的比例最小，只有 12%。換句話說，學生把大部分的錢花在能馬上享受的東西上，而不是花在未來。",
+      "我自己的花費和這張表很不一樣。我每週有 500 元零用錢，會把大約三分之一放進書桌上的存錢筒。因為我從家裡帶午餐，所以花在食物上的錢很少。去年，我用存下來的錢買了一把二手吉他，這讓我學到，一點一滴的小錢也能累積成有意義的東西。我相信及早學會存錢，是一個能讓我受用一輩子的習慣。"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "The largest share, …, goes to …, followed by …",
+      "zh": "描述最大的項目與第二大的項目",
+      "example": "The largest share, 38%, goes to food and drinks, followed by entertainment at 20%.",
+      "keys": ["the largest share", "goes to", "followed by"]
+    },
+    {
+      "pattern": "… each take up …, while … make up the smallest part",
+      "zh": "描述相同比例的項目與最小的項目",
+      "example": "Transportation and savings each take up 15%, while books and stationery make up the smallest part, only 12%.",
+      "keys": ["each take up", "while", "make up the smallest part"]
+    },
+    {
+      "pattern": "In other words, … rather than …",
+      "zh": "換句話說（歸納圖表透露的意義）",
+      "example": "In other words, students spend most of their money on things they enjoy right away rather than on their future.",
+      "keys": ["in other words", "rather than"]
+    },
+    {
+      "pattern": "…, which taught me that …",
+      "zh": "用關係子句帶出從經驗學到的事",
+      "example": "Last year, I used my savings to buy a used guitar, which taught me that small amounts can add up to something meaningful.",
+      "keys": ["which taught me that"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": ["I bring lunch from home.", "I spend little on food."],
+      "answer": "Since I bring lunch from home, I spend little on food."
+    },
+    {
+      "parts": [
+        "I receive 500 dollars a week.",
+        "I put about a third of it into a savings jar."
+      ],
+      "answer": "I receive 500 dollars a week, and I put about a third of it into a savings jar."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "Small amounts can add up to something meaningful.",
+      "answers": [
+        "A little money saved each week can become a lot.",
+        "Saving small amounts can lead to something big."
+      ]
+    },
+    {
+      "sentence": "My own spending is quite different from the table.",
+      "answers": [
+        "I spend my money quite differently from the students in the table.",
+        "My spending habits are not like the ones in the table."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

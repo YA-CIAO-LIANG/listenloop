@@ -1,0 +1,90 @@
+{
+  "id": "toeic-email-hotel-group-booking",
+  "type": "toeic",
+  "level": "intermediate",
+  "title": {
+    "en": "Replying About a Group Hotel Booking",
+    "zh": "回覆飯店團體訂房"
+  },
+  "subtitle": "原創模擬題（多益寫作風格）：回覆電子郵件，提供一項資訊並提出兩個請求",
+  "task": "Directions: Read the e-mail below. Respond to the e-mail as if you are the person who made the booking. In your e-mail, give ONE piece of information and make TWO requests.\n\nFrom: Priya Patel, Reservations, Harbor View Hotel\nTo: Kevin Chen\nSubject: Your group booking, April 8–10\n\nDear Mr. Chen,\n\nThank you for booking five rooms at Harbor View Hotel for your sales team from April 8 to 10. To help us prepare for your stay, please tell us about any special needs your group may have.\n\nKind regards,\nPriya Patel",
+  "taskZh": "你替公司業務團隊在 Harbor View Hotel 訂了 4 月 8 日到 10 日的五間房，訂房組來信請你告知團體有沒有特別需求。請以訂房人 Kevin Chen 的身分回信，提供一項資訊，並提出兩個請求。",
+  "words": {
+    "min": 90,
+    "max": 140
+  },
+  "minutes": 10,
+  "focus": [
+    "任務完成：一項資訊、兩個請求都要寫到，而且容易辨認",
+    "組織：開頭回應來信，資訊和請求分段，最後道謝",
+    "語氣：對外的正式書信，請求用 could you、would it be possible 等委婉說法",
+    "文法與用字：日期、時間寫法正確，問句語序正確"
+  ],
+  "model": {
+    "en": [
+      "Dear Ms. Patel,",
+      "Thank you for confirming our booking. I would like to let you know that two members of our team will arrive late on April 8, at around 11 p.m., because their flight lands in the evening, so they will need a late check-in.",
+      "I also have two requests. First, could you reserve a small meeting room for our team on the morning of April 9? We need space for six people and a projector. Second, would it be possible to have breakfast served from 6:30 a.m. on April 10? Our team has to leave early for the airport that day. Thank you for your help.",
+      "Best regards, Kevin Chen, Sales Department"
+    ],
+    "zh": [
+      "Patel 小姐您好：",
+      "謝謝您確認我們的訂房。我想告訴您，我們團隊有兩位成員 4 月 8 日會晚到，大約晚上 11 點才抵達，因為他們的班機傍晚才降落，所以需要辦理晚間入住。",
+      "另外，我有兩個請求。第一，可以請您在 4 月 9 日上午為我們團隊保留一間小會議室嗎？我們需要可容納 6 個人、附投影機的空間。第二，4 月 10 日的早餐能不能從早上 6 點半開始供應？我們團隊當天要提早出發去機場。謝謝您的協助。",
+      "業務部 陳凱文 敬上"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "I would like to let you know that …",
+      "zh": "正式地告知對方一項資訊",
+      "example": "I would like to let you know that two members of our team will arrive late on April 8, at around 11 p.m., because their flight lands in the evening, so they will need a late check-in.",
+      "keys": ["i would like to let you know that"]
+    },
+    {
+      "pattern": "First, could you …?",
+      "zh": "有禮貌地提出第一個請求",
+      "example": "First, could you reserve a small meeting room for our team on the morning of April 9?",
+      "keys": ["first", "could you"]
+    },
+    {
+      "pattern": "Would it be possible to have … served …?",
+      "zh": "更委婉地提出請求（請對方安排某件事）",
+      "example": "Second, would it be possible to have breakfast served from 6:30 a.m. on April 10?",
+      "keys": ["would it be possible to", "served"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": [
+        "Two members of our team will arrive late.",
+        "Their flight lands in the evening."
+      ],
+      "answer": "Two members of our team will arrive late because their flight lands in the evening."
+    },
+    {
+      "parts": [
+        "We need a small meeting room.",
+        "It should have space for six people and a projector."
+      ],
+      "answer": "We need a small meeting room with space for six people and a projector."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "Thank you for your help.",
+      "answers": [
+        "I appreciate your help.",
+        "Thanks very much for your assistance."
+      ]
+    },
+    {
+      "sentence": "Our team has to leave early for the airport that day.",
+      "answers": [
+        "We need to set off for the airport early that day.",
+        "Our team must head to the airport early that morning."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}

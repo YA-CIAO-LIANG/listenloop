@@ -116,6 +116,46 @@
 
 2026-11-25 新增的 22 份寫作題目（多益 3、國中程度 3、托福 1、雅思 Task 1 與 Task 2 各 1、全民英檢 1、學測 2、日記 5、生活寫作 5）全部是 ListenLoop 原創，只模仿考試的題型格式；範文與翻譯也是原創。
 
+### 2026-12-17 第一批（D248，13 份，全部 ListenLoop 原創）
+
+| 題目 id                           | 題型／考試                | 程度         | 來源            | 授權依據 |
+| --------------------------------- | ------------------------- | ------------ | --------------- | -------- |
+| toeic-email-hotel-group-booking   | 多益寫作：回覆 email      | intermediate | ListenLoop 原創 | 原創     |
+| toeic-email-late-delivery         | 多益寫作：回覆 email      | advanced     | ListenLoop 原創 | 原創     |
+| toeic-opinion-meet-in-person      | 多益寫作：意見論述        | advanced     | ListenLoop 原創 | 原創     |
+| toeic-opinion-flexible-hours      | 多益寫作：意見論述        | advanced     | ListenLoop 原創 | 原創     |
+| gsat-chart-sleep-on-school-nights | 學測風格：圖表寫作        | advanced     | ListenLoop 原創 | 原創     |
+| gsat-chart-allowance-spending     | 學測風格：圖表寫作        | intermediate | ListenLoop 原創 | 原創     |
+| gsat-picture-puppy-in-the-rain    | 學測風格：看圖寫作        | intermediate | ListenLoop 原創 | 原創     |
+| gsat-essay-teaching-grandma-tech  | 學測風格：主題作文        | advanced     | ListenLoop 原創 | 原創     |
+| toefl-quiet-or-social-library     | 托福 Academic Discussion  | intermediate | ListenLoop 原創 | 原創     |
+| toefl-required-internships        | 托福 Academic Discussion  | intermediate | ListenLoop 原創 | 原創     |
+| toefl-car-free-city-centers       | 托福 Academic Discussion  | advanced     | ListenLoop 原創 | 原創     |
+| ielts-task1-cafe-drinks-by-time   | 雅思 Task 1：表格         | intermediate | ListenLoop 原創 | 原創     |
+| ielts-task1-campus-then-and-now   | 雅思 Task 1：地圖（表格） | intermediate | ListenLoop 原創 | 原創     |
+
+圖表與表格的數字都是虛構資料，題目中已標示；沒有使用任何官方題目、考古題、教科書課文或他人範文。
+
+### 2026-12-21 第二批（D249，13 份，全部 ListenLoop 原創）
+
+| 題目 id                            | 題型／考試                      | 程度         | 來源            | 授權依據 |
+| ---------------------------------- | ------------------------------- | ------------ | --------------- | -------- |
+| ielts-task2-paying-kids-for-chores | 雅思 Task 2：Discuss both views | intermediate | ListenLoop 原創 | 原創     |
+| ielts-task2-free-university        | 雅思 Task 2：優缺點             | intermediate | ListenLoop 原創 | 原創     |
+| gept-pic-birthday-surprise         | 全民英檢初級風格：看圖寫作      | beginner     | ListenLoop 原創 | 原創     |
+| gept-essay-how-i-relax             | 全民英檢中級風格：短文          | intermediate | ListenLoop 原創 | 原創     |
+| gept-hi-essay-online-reviews       | 全民英檢中高級風格：短文        | advanced     | ListenLoop 原創 | 原創     |
+| cap-my-best-friend                 | 國中程度引導式短文              | beginner     | ListenLoop 原創 | 原創     |
+| cap-favorite-place-at-school       | 國中程度引導式短文              | beginner     | ListenLoop 原創 | 原創     |
+| cap-a-gift-i-will-never-forget     | 國中程度引導式短文              | beginner     | ListenLoop 原創 | 原創     |
+| diary-homesick-night-abroad        | 日記（留學）                    | advanced     | ListenLoop 原創 | 原創     |
+| diary-lost-in-a-new-city           | 日記                            | intermediate | ListenLoop 原創 | 原創     |
+| daily-neighborhood-garden          | 日常短文                        | advanced     | ListenLoop 原創 | 原創     |
+| email-formal-enrollment-letter     | 正式 email（留學）              | intermediate | ListenLoop 原創 | 原創     |
+| campus-professor-group-member      | 問教授問題（留學）              | intermediate | ListenLoop 原創 | 原創     |
+
+國中程度的題目不宣稱是會考題（會考英語沒有寫作，D213）；沒有使用任何官方題目、考古題、教科書課文或他人範文。
+
 ## 影片教材（YouTube 嵌入播放，D245～D247）
 
 只用 YouTube 官方上傳嵌入播放，不下載影片或音檔。句子與時間點取自官方字幕檔，YouTube 片長和字幕對得上才上架。

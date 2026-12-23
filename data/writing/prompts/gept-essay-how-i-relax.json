@@ -1,0 +1,90 @@
+{
+  "id": "gept-essay-how-i-relax",
+  "type": "gept",
+  "level": "intermediate",
+  "title": {
+    "en": "How I Relax After a Busy Day",
+    "zh": "忙碌一天後我怎麼放鬆"
+  },
+  "subtitle": "原創模擬題（中級寫作風格）：介紹自己的放鬆方式與想嘗試的新方法",
+  "task": "Everyone needs to relax after a busy day. Write an essay of 120–160 words. In your essay, (1) describe how you usually relax, (2) explain why this way works for you, and (3) describe one way of relaxing that you would like to try in the future.",
+  "taskZh": "每個人在忙碌的一天之後都需要放鬆。請寫一篇 120–160 字的英文短文：(1) 描述你通常怎麼放鬆，(2) 說明這個方法為什麼對你有效，(3) 描述一個你將來想嘗試的放鬆方式。",
+  "words": {
+    "min": 120,
+    "max": 160
+  },
+  "minutes": 25,
+  "focus": [
+    "內容：三個要求都要寫到，理由具體",
+    "組織：一個要求一段，First、Second 讓理由清楚",
+    "文法與用字：關係子句、現在完成式正確",
+    "拼字與標點：拼字正確，句子完整"
+  ],
+  "model": {
+    "en": [
+      "After a long day of classes and cram school, I need some time to relax. My favorite way to do this is to take a walk in the park near my home. I usually go after dinner, when the air is cooler and the park is quiet.",
+      "Walking works well for me for two reasons. First, it gives my eyes a break from screens, which I stare at for hours every day. Second, moving my body helps me stop thinking about tests and homework. By the time I get home, I feel calm and ready to sleep.",
+      "In the future, I would like to try yoga. My aunt has practiced it for years, and she says it has helped her sleep better and feel less stressed. I hope it can do the same for me."
+    ],
+    "zh": [
+      "上了一整天的課和補習班之後，我需要一些時間放鬆。我最喜歡的放鬆方式是到家附近的公園散步。我通常在晚餐後去，那時空氣比較涼，公園也很安靜。",
+      "散步對我很有效，有兩個原因。第一，它讓我的眼睛離開螢幕休息一下，我每天都要盯著螢幕好幾個小時。第二，活動身體能幫我不再想著考試和作業。等我回到家，就覺得心情平靜，準備好睡覺了。",
+      "將來，我想試試瑜伽。我阿姨練瑜伽好多年了，她說瑜伽讓她睡得更好，壓力也變小了。我希望瑜伽對我也有同樣的效果。"
+    ]
+  },
+  "patterns": [
+    {
+      "pattern": "My favorite way to … is to …",
+      "zh": "介紹自己最喜歡的做法",
+      "example": "My favorite way to do this is to take a walk in the park near my home.",
+      "keys": ["my favorite way to", "is to"]
+    },
+    {
+      "pattern": "…, when …",
+      "zh": "用 when 補充時間的細節",
+      "example": "I usually go after dinner, when the air is cooler and the park is quiet.",
+      "keys": ["after dinner", "when"]
+    },
+    {
+      "pattern": "…, which I …",
+      "zh": "用關係子句補充說明前面的名詞",
+      "example": "First, it gives my eyes a break from screens, which I stare at for hours every day.",
+      "keys": ["first", "which i stare at"]
+    },
+    {
+      "pattern": "By the time …, I …",
+      "zh": "等到……的時候（說明結果）",
+      "example": "By the time I get home, I feel calm and ready to sleep.",
+      "keys": ["by the time"]
+    },
+    {
+      "pattern": "… has practiced it for years",
+      "zh": "現在完成式：持續到現在的習慣",
+      "example": "My aunt has practiced it for years, and she says it has helped her sleep better and feel less stressed.",
+      "keys": ["has practiced", "for years"]
+    }
+  ],
+  "combine": [
+    {
+      "parts": ["I usually go after dinner.", "The air is cooler then."],
+      "answer": "I usually go after dinner, when the air is cooler."
+    }
+  ],
+  "paraphrase": [
+    {
+      "sentence": "I feel calm and ready to sleep.",
+      "answers": [
+        "I feel relaxed and ready for bed.",
+        "I am calm and prepared to go to sleep."
+      ]
+    },
+    {
+      "sentence": "Walking works well for me.",
+      "answers": [
+        "Walking is very helpful for me.",
+        "Going for a walk really helps me."
+      ]
+    }
+  ],
+  "listenVideo": "sintel"
+}
