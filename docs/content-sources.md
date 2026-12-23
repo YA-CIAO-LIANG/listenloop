@@ -112,6 +112,21 @@
 | Why Mars Is Red（火星為什麼是紅色的）                             | science／space                         | intermediate | in   | ListenLoop 原創                                                                                                       | 原創                                                                                                                                       |
 | Can I Work on a Student Visa?（拿學生簽證可以打工嗎？）           | study-abroad／international-office     | intermediate | us   | ListenLoop 原創                                                                                                       | 原創                                                                                                                                       |
 
+## 2026-12-23 補充：審過後發布的 D99 批次草稿（D244、D251）
+
+這 8 份只存在資料庫（沒有 `data/official/` 檔案），英文由 D99 批次用語言模型撰寫，內容是原創情境，沒有引用外部文章；2026-12-23 由代理人 E 審過後發布，代理人 H 再逐句校對（D251）。要修改時在後台 `/admin/official` 改。
+
+| 教材                                                                | 類別／情境                   | 程度         | 口音 | 來源                        | 授權依據 |
+| ------------------------------------------------------------------- | ---------------------------- | ------------ | ---- | --------------------------- | -------- |
+| After a Fake Login Email（收到假登入信後的處理）                    | tech／account-security       | intermediate | au   | ListenLoop 原創（D99 批次） | 原創     |
+| Summer Internship Interview（暑期實習面試）                         | career／internship-interview | intermediate | us   | ListenLoop 原創（D99 批次） | 原創     |
+| Weekend Train Trip（週末火車旅行）                                  | leisure／trip-planning       | intermediate | gb   | ListenLoop 原創（D99 批次） | 原創     |
+| Ordering with a Peanut Allergy（點餐時說明花生過敏）                | food／dietary-needs          | intermediate | gb   | ListenLoop 原創（D99 批次） | 原創     |
+| Small Surprises in My First Month（第一個月的小驚喜）               | culture／culture-shock       | intermediate | in   | ListenLoop 原創（D99 批次） | 原創     |
+| Questions About the Lease（詢問租約細節）                           | money-admin／lease-terms     | intermediate | au   | ListenLoop 原創（D99 批次） | 原創     |
+| First-Year Advice from a Mentor（職場第一年導師的建議）             | career／career-advice        | advanced     | in   | ListenLoop 原創（D99 批次） | 原創     |
+| How to Make Taiwanese Scallion Pancakes at Home（在家做台式蔥油餅） | food／recipe                 | beginner     | au   | ListenLoop 原創（D99 批次） | 原創     |
+
 ## 寫作題目
 
 2026-11-25 新增的 22 份寫作題目（多益 3、國中程度 3、托福 1、雅思 Task 1 與 Task 2 各 1、全民英檢 1、學測 2、日記 5、生活寫作 5）全部是 ListenLoop 原創，只模仿考試的題型格式；範文與翻譯也是原創。

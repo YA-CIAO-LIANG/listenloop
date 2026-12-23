@@ -10,6 +10,7 @@
  *   OFFICIAL_WRITTEN_YES=1 npm run official:written   # makes them
  *   SYNC=1 OFFICIAL_WRITTEN_YES=1 npm run official:written  # also updates
  *     published ones from their corrected files
+ *   ONLY=slug,slug …                            # just these files
  *
  * A material that already exists (same owner, same English title) is
  * skipped, so a stopped run can simply be started again. Stops before
@@ -95,10 +96,24 @@ it(
       m.meta.category === "classics" ||
       m.meta.category === "school" ||
       m.meta.exam === "gsat";
+    // ONLY=slug,slug: touch just these files (a proofreading fix syncs the
+    // materials it corrected and leaves every other live row alone, D251).
+    const only = env("ONLY")
+      .split(",")
+      .map((s) => s.trim())
+      .filter(Boolean);
+    for (const slug of only) {
+      expect(
+        materials.some((m) => m.slug === slug),
+        `ONLY: no file ${slug}`,
+      ).toBe(true);
+    }
     const todo: WrittenOfficial[] = [];
     const existingIds = new Map<WrittenOfficial, string>();
     for (const m of materials.filter(
-      (m) => env("ONLY_KNOWN") !== "1" || !fresh(m),
+      (m) =>
+        (env("ONLY_KNOWN") !== "1" || !fresh(m)) &&
+        (only.length === 0 || only.includes(m.slug)),
     )) {
       const { data: existing } = await admin
         .from("practices")
