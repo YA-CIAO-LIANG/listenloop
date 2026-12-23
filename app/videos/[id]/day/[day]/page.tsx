@@ -15,7 +15,7 @@ import {
   preparingMetadata,
 } from "@/lib/practice-material";
 
-// Which task a day is depends on the practice's dictation plan (DPLAN),
+// Which task a day is depends on the practice's dictation plan (D260),
 // read from progress in the browser: the page gives the title and intro of
 // each task, and DaySession picks one. DayGate keeps days closed until
 // they unlock.

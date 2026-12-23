@@ -2,7 +2,7 @@ import type { CycleDay } from "./cycle";
 import type { Progress } from "./progress";
 
 /**
- * Which days of a week are dictation (DPLAN). Days without dictation are
+ * Which days of a week are dictation (D260). Days without dictation are
  * shadowing, so every day still has something to do and a way to finish.
  * - "none": no dictation; all seven days are shadowing.
  * - "last": only Day 7 is dictation (the default for new practices).

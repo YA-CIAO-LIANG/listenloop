@@ -43,7 +43,7 @@ export type DayKey = `${CycleDay}`;
 export type WeekSummary = {
   week: number;
   startedAt: LocalDate;
-  /** Day 1's dictation accuracy; missing when Day 1 wasn't dictation (DPLAN). */
+  /** Day 1's dictation accuracy; missing when Day 1 wasn't dictation (D260). */
   day1Score?: number;
   /** Day 7's dictation accuracy; missing when the week had no dictation. */
   day7Score?: number;
@@ -51,7 +51,7 @@ export type WeekSummary = {
   day1Weighted?: number;
   day7Weighted?: number;
   passed: boolean;
-  /** The week's dictation plan (DPLAN); missing on older weeks ("both"). */
+  /** The week's dictation plan (D260); missing on older weeks ("both"). */
   dictation?: DictationPlan;
 };
 
@@ -78,7 +78,7 @@ export type Progress = {
    */
   rules?: PassRules;
   /**
-   * Which days are dictation (DPLAN). Missing on progress from before plans
+   * Which days are dictation (D260). Missing on progress from before plans
    * existed, which keeps dictation on Day 1 and Day 7 (dictationPlanOf).
    */
   dictation?: DictationPlan;

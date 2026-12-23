@@ -16,7 +16,7 @@ type DayTrackerProps = {
   statuses: readonly DayStatus[];
   /** Makes unlocked days buttons (e.g. open that day's practice). */
   onSelect?: (day: CycleDay) => void;
-  /** Which days are dictation (DPLAN), for each day's task name. */
+  /** Which days are dictation (D260), for each day's task name. */
   plan: DictationPlan;
 };
 

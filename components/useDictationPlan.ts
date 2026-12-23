@@ -33,7 +33,7 @@ function read(): DictationPlan | null {
 }
 
 /**
- * The dictation plan chosen for practices not started yet (DPLAN), or null
+ * The dictation plan chosen for practices not started yet (D260), or null
  * when none was chosen (the default applies); null on the server. The
  * setter is heard by every open component.
  */
@@ -56,7 +56,7 @@ export function usePreferredPlan(): [
 
 /**
  * The open day's dictation plan, provided by DayGate once progress has
- * loaded, so the day shows dictation or shadowing (DPLAN).
+ * loaded, so the day shows dictation or shadowing (D260).
  */
 export const DayPlanContext = createContext<DictationPlan | null>(null);
 

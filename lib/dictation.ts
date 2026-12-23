@@ -104,7 +104,7 @@ export function startDictation(
   today: LocalDate,
   /** A created practice's version, fixed for the week when it starts (D44). */
   materialVersion?: number,
-  /** The dictation plan a new practice starts with (DPLAN). */
+  /** The dictation plan a new practice starts with (D260). */
   dictation?: DictationPlan,
 ): Progress {
   const base = pinVersion(

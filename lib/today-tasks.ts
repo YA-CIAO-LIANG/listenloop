@@ -22,7 +22,7 @@ export type TodayTask = {
   newWeek?: true;
   /** What opens tomorrow, once today's task is done. */
   tomorrow?: { day: CycleDay } | { week: number };
-  /** The practice's dictation plan (DPLAN), for the task names. */
+  /** The practice's dictation plan (D260), for the task names. */
   plan: DictationPlan;
 };
 

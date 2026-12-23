@@ -32,7 +32,7 @@ export function officialScore(record: {
 }
 
 /**
- * A day's task under the practice's dictation plan (DPLAN). With "both",
+ * A day's task under the practice's dictation plan (D260). With "both",
  * Day 1 is dictation, Days 2–6 shadowing, Day 7 re-dictation; with "last",
  * Days 1–6 are shadowing and Day 7 dictation; with "none", every day is
  * shadowing.
@@ -125,7 +125,7 @@ export function canOpenDay(
 
 /**
  * Closes the week once Day 7 is done, by the practice's dictation plan and
- * pass rules (D92, DPLAN): pass, otherwise "repeat". The week's scores (the
+ * pass rules (D92, D260): pass, otherwise "repeat". The week's scores (the
  * dictation days it had) are appended to history.
  */
 export function settleWeek(progress: Progress): Progress {
@@ -217,7 +217,7 @@ export type WeekComparison = {
 
 /**
  * Day 1 vs Day 7 accuracy, overall and per sentence; null until both are
- * scored, and always null when the plan doesn't dictate both (DPLAN).
+ * scored, and always null when the plan doesn't dictate both (D260).
  */
 export function weekComparison(
   sentences: readonly Sentence[],

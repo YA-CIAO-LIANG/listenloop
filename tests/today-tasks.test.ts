@@ -51,6 +51,7 @@ describe("todayTasks", () => {
     ).toEqual([
       {
         videoId: "sintel",
+        plan: "both",
         title: "Sintel",
         week: 1,
         day: 2,
@@ -69,6 +70,7 @@ describe("todayTasks", () => {
     ).toEqual([
       {
         videoId: "sintel",
+        plan: "both",
         title: "Sintel",
         week: 1,
         day: 2,
@@ -92,6 +94,7 @@ describe("todayTasks", () => {
     expect(todayTasks([repeat], TODAY, options)).toEqual([
       {
         videoId: "sintel",
+        plan: "both",
         title: "Sintel",
         week: 1,
         day: 7,
@@ -102,6 +105,7 @@ describe("todayTasks", () => {
     expect(todayTasks([repeat], "2026-10-30", options)).toEqual([
       {
         videoId: "sintel",
+        plan: "both",
         title: "Sintel",
         week: 2,
         day: 1,

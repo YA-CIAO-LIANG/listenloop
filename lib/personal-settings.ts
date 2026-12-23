@@ -29,7 +29,7 @@ export const PERSONAL_SETTING_KEYS = [
   MATERIALS_VIEW_KEY,
   // How sentences play, everywhere (D220).
   PLAYBACK_KEY,
-  // Which days new practices dictate (DPLAN).
+  // Which days new practices dictate (D260).
   DICTATION_PLAN_KEY,
 ] as const;
 

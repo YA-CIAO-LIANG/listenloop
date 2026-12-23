@@ -53,7 +53,7 @@ export function PassRulesSettings({
   const id = useId();
   const current = saved ?? progress;
   const rules = passRulesOf(current);
-  // The plan decides which settings apply (DPLAN). A plan chosen above is
+  // The plan decides which settings apply (D260). A plan chosen above is
   // announced through the preferred plan; read the practice again then.
   const [preferred] = usePreferredPlan();
   useEffect(() => {

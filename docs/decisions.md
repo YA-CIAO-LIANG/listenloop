@@ -4388,6 +4388,28 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **測試**：`e2e/practice-layout.spec.ts`「on a phone, the on-screen keyboard doesn't push the answer box under the bottom bar」：375×740 點答案框，再把畫面縮成 375×400 模擬鍵盤，檢查答案框完整在按鈕列上方、送出按鈕在畫面內。
 - **要改時**：`app/globals.css`、`components/PracticeActions.tsx`、`qa/sweep.spec.ts`。
 
+## D260 聽寫天數可以選：不聽寫、只有最後一天聽寫（預設）、第 1 天和最後一天都聽寫（推薦）（2026-12-21，Joe 指定「簡單模式」）
+
+- **三種聽寫安排**（`lib/dictation-plan.ts`）：
+  - **只有最後一天聽寫**（`last`，新練習的預設）：第 1～6 天跟讀，第 7 天聽寫。
+  - **第 1 天和最後一天都聽寫**（`both`，標「推薦」）：原本的做法，第 7 天和第 1 天比較。
+  - **不聽寫**（`none`）：7 天都是跟讀。
+- **沒有聽寫的天數改成跟讀，不是「只聽」**：理由是每一天都要有可以檢查的產出和明確的完成條件。跟讀已經有語音辨識的涵蓋率、沒有麥克風時的「我念完了」、重練與錯字紀錄，沿用同一套流程、同一份進度格式（`sentences`），不必發明新的「聽完了」判斷；被動聆聽無法確認有沒有做，也不屬於「主動回想」（active recall）的練習。想單純聽的人仍可以用講義與聆聽模式（D135）。
+- **週結算**（`passesWeek`，D92 的延伸）：
+  - `both`：照原本的第 7 天條件（預設比第 1 天進步）。
+  - `last`：沒有第 1 天可比，預設「完成第 7 天就通過」；通關條件設成「正確率達到 N%」時要達到。設定頁的選項在這個模式顯示「完成就通過」。
+  - `none`：7 天都完成就通過；聽寫最低正確率與第 7 天條件不適用（設定頁停用並說明）。
+  - 進步卡、分享卡、逐句「第 1 天 → 第 7 天」比較只在 `both` 顯示；`last` 顯示第 7 天的分數與逐句結果；`none` 只顯示通過訊息。
+- **存在哪裡**：每份練習的進度多一個 `dictation` 欄位；週紀錄（`history`）也記這一週的安排，日曆能正確顯示過去那週每天是聽寫還是跟讀。還沒開始的練習用「個人設定」`ll-dictation-plan:v1`（跟著帳號同步，D138），開始第 1 天時寫進進度。
+- **舊資料**：沒有 `dictation` 欄位的進度一律視為 `both`，行為完全不變；週紀錄的 `day1Score`、`day7Score` 改成選填（沒聽寫的那天沒有分數），舊資料都有值。沒有 migration，雲端 `progress` 是 JSON，不需要改資料表。
+- **在哪裡選**：影片頁七天進度格下方（`DictationPlanPicker`，原生 radio＋每項一行說明）。這一週還沒完成任何一天時可以改；改的時候這一週還沒完成的那天（例如跟讀做到一半的第 1 天）會清掉，換成新的形式重新開始。完成任何一天之後只顯示一行目前的安排，等重來一週（沒通過）時可以再改。選擇也會記成下一份新練習的預設。
+- **為什麼預設 `last`、推薦 `both`**：Joe 指定。第 1 天就盲聽寫對初學者門檻最高；先跟讀六天再聽寫，第 7 天的成績更能反映這週學到的。想看到進步曲線的人選推薦的 `both`。
+- **練習頁的標題**：第 1 天和第 7 天是哪種任務要看進度（在瀏覽器），所以分頁標題只寫「第 N 天」；頁面上的標題與說明由伺服器準備每種任務的版本，`DaySession` 依安排選一個。
+- **測試**：`tests/dictation-plan.test.ts`（三種安排各跑完整一週、通過條件、舊資料、更改時機）、`tests/components/cycle-status.test.tsx`；E2E `e2e/dictation-plan.spec.ts`。其他聽力 E2E 用 fixture 選項 `classicDictationPlan`（預設開）維持第 1、7 天聽寫，和寫作的 `classicWritingDays` 同一種做法。
+- **測試不發出聲音**（Joe 指定）：`playwright.config.ts` 的 Chromium 加 `--mute-audio`（QA 設定沿用），截圖腳本也一樣。
+- **順手確認**：聽寫評分、逐字標示（含講義、週結果的「沒寫對」）、跟讀涵蓋率都先轉小寫再比對，句首或專有名詞的大小寫不會算錯；加了回歸測試 `tests/scoring-case.test.ts`。
+- **要改時看**：`lib/dictation-plan.ts`、`lib/cycle.ts`（`taskForDay`、`settleWeek`）、`lib/pass-rules.ts`（`passesWeek`）、`components/CycleStatus.tsx`、`components/DictationPlanPicker.tsx`、`components/DaySession.tsx`、`components/WeekResult.tsx`、`components/PassRulesSettings.tsx`；文字在翻譯檔 `dictationPlan.*`。
+
 ## D242 內容校對的後續：查證後修正英文、同步時連分類一起更新（2026-12-17，代理人 E）
 
 - **查證**：上一輪校對（PR #292）回報但沒改的項目，對照 NPS〈Old Faithful Geyser〉與 NASA〈Moon Facts〉原文：

@@ -496,6 +496,13 @@ Button、Card、ProgressBar、SentenceRow、DayTracker（7 天進度）、ScoreB
 - **結果頁**：三個數字卡（拼字正確、翻譯正確、使用提示），加上每個字的結果清單；拼字和翻譯各用 ✓／✗ 加文字。
 - **入口卡 `QuizInvite`**：`border-accent` + `bg-band`，按鈕是「開始測驗」（primary、small）與「跳過」（ghost）。
 
+## 聽寫安排 `DictationPlanPicker`（D260）
+
+- 位置：影片頁「七天進度」格的正下方、今日任務按鈕之上。
+- 可以改時（這一週還沒完成任何一天）：`fieldset`＋font-medium 的 `legend`「聽寫安排」；三個整列 `label`（至少 44px 高），裡面是原生 radio（accent 色）＋選項名稱，下方一行 supporting、ink-muted 的說明。「第 1 天和最後一天都聽寫」後面加 accent 色的 `Tag`「推薦」。最下方一行 supporting、ink-muted 說明沒聽寫的天數改成跟讀、何時可以再改。
+- 不能改時：只有一行 supporting、ink-muted「聽寫安排：…（下一週開始前可以更改）」。
+- 選了之後七天進度格的任務名稱（聽寫／跟讀／重新聽寫）和開始按鈕立刻跟著變。
+
 ## 跟讀畫面
 
 第 2～6 天共用同一個畫面（`ShadowingSession`），版面比照聽寫畫面。

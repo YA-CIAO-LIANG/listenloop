@@ -75,7 +75,7 @@ export function meetsShadowingMin(coverage: number, rules: PassRules): boolean {
 }
 
 /**
- * Whether the week passes (D92, DPLAN), from Day 1's and Day 7's (weighted)
+ * Whether the week passes (D92, D260), from Day 1's and Day 7's (weighted)
  * dictation accuracy; null where that day wasn't dictation.
  * - No dictation at all: finishing the seven days passes.
  * - Day 7 only: "reach a score" needs the score; "improve" has nothing to

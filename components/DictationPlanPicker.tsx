@@ -10,7 +10,7 @@ import {
 import { Tag } from "./Tag";
 
 /**
- * Which days of the week are dictation (DPLAN): Day 7 only (the default),
+ * Which days of the week are dictation (D260): Day 7 only (the default),
  * Day 1 and Day 7 (recommended), or none. A fieldset of native radios,
  * each with a one-line hint. While the week has started it's read-only:
  * one line with the plan and when it can change.

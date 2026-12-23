@@ -14,7 +14,8 @@ const svg = readFileSync("brand/icon.svg", "utf8");
 mkdirSync("public/icons", { recursive: true });
 mkdirSync("docs/store", { recursive: true });
 
-const browser = await chromium.launch();
+// Never a sound on the machine running it (Joe, 2026-12-21).
+const browser = await chromium.launch({ args: ["--mute-audio"] });
 const page = await browser.newPage();
 
 async function render(

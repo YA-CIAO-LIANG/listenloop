@@ -79,7 +79,7 @@ type LastResult = { heard: string; coverage: number; complete: boolean };
 type ShadowingSessionProps = {
   video: PracticeMaterial;
   day: ShadowingDay;
-  /** The plan a new practice starts with (DPLAN); saved progress keeps its own. */
+  /** The plan a new practice starts with (D260); saved progress keeps its own. */
   dictationPlan?: DictationPlan;
   title: string;
   /** Start a retry right away if today's run is already done (?retry=1). */
@@ -98,7 +98,7 @@ const isReplayShortcut = (event: globalThis.KeyboardEvent) =>
   (event.key === "Enter" || event.key === " " || event.code === "Space");
 
 /**
- * Shadowing (Days 2–6, and Day 1 or 7 without dictation, DPLAN): "Play and shadow" plays the sentence, then listens
+ * Shadowing (Days 2–6, and Day 1 or 7 without dictation, D260): "Play and shadow" plays the sentence, then listens
  * automatically and ends after a short pause. The practice's coverage
  * minimum (D92; 60% by default) or more completes
  * the sentence (missed words are underlined); otherwise try again, as often
@@ -244,7 +244,7 @@ export function ShadowingSession({
         dictationPlan,
       );
       setProgress(started);
-      // Without Day 1 dictation (DPLAN), a practice starts with shadowing.
+      // Without Day 1 dictation (D260), a practice starts with shadowing.
       if (!saved) {
         logClientEvent({ type: "practice_start", videoId: video.id, day });
       }
@@ -493,7 +493,7 @@ export function ShadowingSession({
     );
   }
 
-  // Without dictation (DPLAN), Day 7 is shadowing and its official
+  // Without dictation (D260), Day 7 is shadowing and its official
   // completion is the week result (settled on finishing).
   if (
     !practicing &&

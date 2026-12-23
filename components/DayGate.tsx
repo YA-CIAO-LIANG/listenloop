@@ -58,7 +58,7 @@ export function DayGate({
   const reason = lockReason(progress, day, toLocalDate(new Date()), {
     ignoreDates: isDevTestMode(),
   });
-  // The day's plan (DPLAN): the practice's own, or the chosen one for a
+  // The day's plan (D260): the practice's own, or the chosen one for a
   // practice that starts here.
   if (!reason) {
     return (

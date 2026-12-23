@@ -33,7 +33,7 @@ type WeekResultProps = {
 /**
  * The official Day 7 completion screen: Day 1 → Day 7 accuracy with the
  * change (Day 7's alone when only Day 7 is dictation; neither without
- * dictation, DPLAN), the verdict (passed, or another week from tomorrow), each
+ * dictation, D260), the verdict (passed, or another week from tomorrow), each
  * sentence compared, and earlier weeks.
  */
 export function WeekResult({ video, progress, store }: WeekResultProps) {
@@ -44,7 +44,7 @@ export function WeekResult({ video, progress, store }: WeekResultProps) {
   const tListen = useTranslations("listen");
   const format = useFormatter();
   const signedIn = useProgressVisible();
-  // Day 1 → Day 7 only when the week dictated both (DPLAN); with Day 7
+  // Day 1 → Day 7 only when the week dictated both (D260); with Day 7
   // only, its score; without dictation, just the verdict.
   const comparison = weekComparison(video.sentences, progress);
   const day7Record = progress.days[7];
@@ -73,7 +73,7 @@ export function WeekResult({ video, progress, store }: WeekResultProps) {
     day7Record?.speeds ?? [],
   );
 
-  // A week's line in the history, with the dictations it had (DPLAN).
+  // A week's line in the history, with the dictations it had (D260).
   const historyRow = (week: WeekSummary) => {
     const result = week.passed ? t("passed") : t("notPassed");
     const day1 = week.day1Weighted ?? week.day1Score;

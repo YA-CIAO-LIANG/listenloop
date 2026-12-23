@@ -56,7 +56,7 @@ export function CycleStatus({ videoId, store }: CycleStatusProps) {
     loaded,
     store: progressStore,
   } = useVideoProgress(videoId, store);
-  // A plan change saved here, ahead of the next read (DPLAN).
+  // A plan change saved here, ahead of the next read (D260).
   const [saved, setSaved] = useState<Progress | null>(null);
   const [planSaving, setPlanSaving] = useState(false);
   const progress = saved ?? loadedProgress;
@@ -94,7 +94,7 @@ export function CycleStatus({ videoId, store }: CycleStatusProps) {
     format.number(value, { style: "percent", maximumFractionDigits: 0 });
   const day1Score = progress?.days[1]?.score;
   const day7Score = progress?.days[7]?.score ?? 0;
-  // The settled week's scores, as far as the plan dictated (DPLAN).
+  // The settled week's scores, as far as the plan dictated (D260).
   const weekSummary =
     progress?.days[7]?.score === undefined
       ? null

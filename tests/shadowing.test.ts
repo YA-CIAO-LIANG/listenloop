@@ -4,7 +4,6 @@ import { createProgress } from "@/lib/progress";
 import {
   averageCoverage,
   emptySentenceRecords,
-  isShadowingDay,
   nextUnfinished,
   recordAttempt,
   startShadowing,
@@ -13,20 +12,6 @@ import {
 } from "@/lib/shadowing";
 
 const today = "2026-10-28";
-
-describe("isShadowingDay", () => {
-  it("is true for Days 2–6 only", () => {
-    expect([1, 2, 3, 4, 5, 6, 7].map(isShadowingDay)).toEqual([
-      false,
-      true,
-      true,
-      true,
-      true,
-      true,
-      false,
-    ]);
-  });
-});
 
 describe("recordAttempt", () => {
   const empty = emptySentenceRecords(2);

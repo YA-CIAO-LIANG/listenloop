@@ -17,7 +17,7 @@ const ShadowingSession = dynamic(() =>
 );
 
 /**
- * A practice day's session, by the practice's dictation plan (DPLAN):
+ * A practice day's session, by the practice's dictation plan (D260):
  * shadowing on Days 2–6 and on Day 1 or 7 without dictation, dictation
  * otherwise. The page gives the title and intro of each task the day can
  * be; the plan comes from DayGate once progress has loaded.

@@ -17,7 +17,7 @@ import {
 
 /**
  * Shadowing is always on Days 2–6, and on Day 1 or Day 7 when the
- * practice's dictation plan leaves them without dictation (DPLAN).
+ * practice's dictation plan leaves them without dictation (D260).
  */
 export type ShadowingDay = CycleDay;
 
@@ -94,7 +94,7 @@ export function startShadowing(
   today: LocalDate,
   /** A created practice's version, fixed for the week when it starts (D44). */
   materialVersion?: number,
-  /** The dictation plan a new practice starts with (DPLAN). */
+  /** The dictation plan a new practice starts with (D260). */
   dictation?: DictationPlan,
 ): Progress {
   const base = pinVersion(
@@ -133,7 +133,7 @@ export function submitShadowing(
     ...(done ? { date: today } : {}),
     sentences: [...next],
   });
-  // Without dictation (DPLAN), Day 7 is shadowing and finishing it closes
+  // Without dictation (D260), Day 7 is shadowing and finishing it closes
   // the week.
   return done && day === 7 ? settleWeek(updated) : updated;
 }

@@ -139,7 +139,7 @@ describe("DayTracker", () => {
   ];
 
   it("lists seven days with full screen-reader labels", () => {
-    renderWithIntl(<DayTracker statuses={statuses} />);
+    renderWithIntl(<DayTracker statuses={statuses} plan="both" />);
     const list = screen.getByRole("list", { name: "七天進度" });
     expect(within(list).getAllByRole("listitem")).toHaveLength(7);
     expect(screen.getByText("第 1 天，聽寫，已完成")).toBeDefined();
@@ -150,7 +150,7 @@ describe("DayTracker", () => {
   it("only makes unlocked days clickable", async () => {
     const onSelect = vi.fn();
     renderWithIntl(
-      <DayTracker statuses={statuses} onSelect={onSelect} />,
+      <DayTracker statuses={statuses} onSelect={onSelect} plan="both" />,
       "en",
     );
 

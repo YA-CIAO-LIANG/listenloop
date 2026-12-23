@@ -89,7 +89,7 @@ type Mode = "official" | "retry";
 type DictationSessionProps = {
   video: PracticeMaterial;
   day: DictationDay;
-  /** The plan a new practice starts with (DPLAN); saved progress keeps its own. */
+  /** The plan a new practice starts with (D260); saved progress keeps its own. */
   dictationPlan?: DictationPlan;
   /** Page heading, e.g. "Day 1: Dictation". */
   title: string;

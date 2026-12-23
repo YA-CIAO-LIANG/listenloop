@@ -64,7 +64,7 @@ function TaskList({
 }: {
   tasks: PracticeTask[];
   customTitles: Record<string, string>;
-  /** The dictation plan of a task's week (DPLAN), for its task name. */
+  /** The dictation plan of a task's week (D260), for its task name. */
   planOf: (task: PracticeTask) => DictationPlan;
 }) {
   const t = useTranslations("calendar");
@@ -163,7 +163,7 @@ function CalendarMonth({
   const [tasks, setTasks] = useState<Map<LocalDate, PracticeTask[]> | null>(
     null,
   );
-  // Each practice's progress, for the plan a task's week had (DPLAN).
+  // Each practice's progress, for the plan a task's week had (D260).
   const [progressById, setProgressById] = useState<Map<string, Progress>>(
     new Map(),
   );
