@@ -45,6 +45,18 @@ export const test = base.extend<{
     },
     provide,
   ) => {
+    // Tests make no sound (Joe, 2026-12-24): --mute-audio silences media
+    // elements, but on macOS the browser's speech synthesis speaks through
+    // the system voice, so every utterance is spoken at volume 0. The
+    // events (start, end) still fire, so the app behaves the same.
+    await context.addInitScript(() => {
+      if (!("speechSynthesis" in window)) return;
+      const speak = window.speechSynthesis.speak.bind(window.speechSynthesis);
+      window.speechSynthesis.speak = (utterance) => {
+        utterance.volume = 0;
+        speak(utterance);
+      };
+    });
     if (classicDictationPlan) {
       await page.addInitScript(() => {
         const key = "ll-dictation-plan:v1";
