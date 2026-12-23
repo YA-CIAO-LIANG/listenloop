@@ -1113,9 +1113,11 @@ test("T21 paid: IELTS Task 2 — find it, write Day 1, AI feedback, the model, D
     page.getByRole("link", { name: /Repair or Replace/i }).click(),
   );
   await writeDayOne(page, "t21-ielts", false);
-  await step(page, "t21-ielts", "5-model", () =>
-    page.getByRole("heading", { name: "範例文章" }).scrollIntoViewIfNeeded(),
-  );
+  // The model is folded under "看範文" since D218.
+  await step(page, "t21-ielts", "5-model", async () => {
+    await page.getByText("看範文").click();
+    await page.getByText("看範文").scrollIntoViewIfNeeded();
+  });
   await setToday(page, "2026-11-17");
   await step(page, "t21-ielts", "6-day2-drills", () =>
     page.goto("/writing/ielts-task2-repair-or-replace/day/2"),

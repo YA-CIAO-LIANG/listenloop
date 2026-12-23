@@ -77,7 +77,7 @@ describe("HandoutGate", () => {
     );
     await act(async () => {});
     expect(screen.queryByText("Handout content")).toBeNull();
-    expect(screen.getByText(/完成第 1 天的聽寫後/)).toBeDefined();
+    expect(screen.getByText(/完成第 1 天後/)).toBeDefined();
     expect(
       screen.getByRole("link", { name: "前往第 1 天" }).getAttribute("href"),
     ).toBe("/videos/sintel/day/1");
