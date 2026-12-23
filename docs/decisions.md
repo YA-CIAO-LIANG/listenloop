@@ -4588,7 +4588,7 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 
 - **做法**：`usability/tasks.spec.ts` 新增 T36。8 個角色（P3 UIUC 留學生、P15 多益、P16 雅思留學生、P8 學測、P1 會考、P4 上班族、P14 初級成人、P6 無障礙）各自用**新使用者的預設**走完聽力 7 天（D260：預設只有第 7 天聽寫；P8、P16 選「第 1 天和最後一天」，P14 選「不聽寫」）和寫作 7 天（D219 的五種方式），`page.clock` 每天前進一個日曆日、晚上 9 點（美國中部晚上 8 點），第 2、5 天早上先看首頁。版本選擇（D218）由腳本照畫面自己選，不用 fixture 的自動處理，才看得到使用者看到的那一步。
 - **每個角色固定一台裝置與時區**（iPhone 15、Pixel 7、1280 px；台灣、美國中部），8 週合起來涵蓋三台裝置與兩個時區，而不是每週跑三次（跑一輪約 5 分鐘，而不是 15 分鐘以上）。要改分配看 `journeys` 陣列。
-- **測試靜音**：`usability/playwright.config.ts` 明確加上 `--mute-audio`（Joe 指定）。
+- **測試靜音**：`usability/playwright.config.ts` 明確加上 `--mute-audio`；`usability/tasks.spec.ts` 的 `beforeEach` 把瀏覽器語音（`speechSynthesis`）每句音量設成 0，因為 macOS 的系統語音不受 `--mute-audio` 控制（Joe 指定，共同規則第 16 點）。usability 一律 1 個 worker。
 - **新角色 P16**（`docs/personas.md`）：準備雅思的留學生，人在美國中部；P3 在這次測試是 UIUC 的留學生。
 - **寫作分享卡分數不變時**：原本在分數下面顯示孤立的「0」，看起來像另一個分數；改成和聽力一樣寫「和第 1 天一樣」（`week.same`），邏輯在 `lib/writing/metrics.ts` 的 `signedChange`，測試 `tests/writing-share-change.test.ts`。
 - **要改時看**：`usability/tasks.spec.ts` 的 T36、`docs/usability-ai-test.md` 的 2026-12-23 一節。

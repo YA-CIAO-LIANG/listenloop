@@ -291,6 +291,22 @@ const seed = (page: Page, key: string, value: unknown) =>
     [key, JSON.stringify(value)] as const,
   );
 
+/**
+ * No sound at all (Joe): --mute-audio doesn't reach the system voice
+ * that speechSynthesis uses on macOS, so every utterance is silent.
+ */
+test.beforeEach(async ({ page }) => {
+  await page.addInitScript(() => {
+    const synth = window.speechSynthesis;
+    if (!synth) return;
+    const speak = synth.speak.bind(synth);
+    synth.speak = (utterance: SpeechSynthesisUtterance) => {
+      utterance.volume = 0;
+      speak(utterance);
+    };
+  });
+});
+
 // ---------------------------------------------------------------- guest
 
 test("T1 guest first visit: five seconds, level test, first material (P1 國中生, P5 長輩, P8 高三生)", async ({
