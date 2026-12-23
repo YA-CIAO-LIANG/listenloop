@@ -107,6 +107,9 @@ const WIDE_QUERY = "(min-width: 64rem)";
 /** Narrow screens show the notes below the buttons, so we scroll for them. */
 const isNarrow = () => window.matchMedia?.(WIDE_QUERY).matches === false;
 
+/** A touch screen: the on-screen keyboard covers part of the page. */
+const isCoarse = () => !!window.matchMedia?.("(pointer: coarse)").matches;
+
 function scrollToTop(element: HTMLElement | null) {
   const reduceMotion = window.matchMedia?.(
     "(prefers-reduced-motion: reduce)",
@@ -327,9 +330,14 @@ export function DictationSession({
   // `loaded` and `mode` matter: the input appears once progress has loaded,
   // and again when a retry starts from the results screen.
   const loaded = progress !== null;
+  // Phones and narrow windows scroll on their own (onInputFocus, the
+  // feedback below), so this focus doesn't: the browser's own scroll here
+  // landed in the frame the practice first appears, one big layout shift
+  // (CLS, D239).
   useEffect(() => {
-    if (feedbackIndex !== null) nextRef.current?.focus();
-    else inputRef.current?.focus();
+    const options = { preventScroll: isNarrow() || isCoarse() };
+    if (feedbackIndex !== null) nextRef.current?.focus(options);
+    else inputRef.current?.focus(options);
   }, [loaded, mode, feedbackIndex, current]);
 
   // Narrow screens: after answering, bring feedback, buttons, and notes into
@@ -474,15 +482,8 @@ export function DictationSession({
 
   // Phones and narrow windows: keep video, input, and buttons together
   // (above the keyboard on phones).
-  // Two frames later: the input is focused as the practice first appears,
-  // and a scroll in that same frame counts, with the practice replacing
-  // its placeholder, as one big layout shift (CLS, D239).
   function onInputFocus() {
-    if (window.matchMedia?.("(pointer: coarse)").matches || isNarrow()) {
-      requestAnimationFrame(() =>
-        requestAnimationFrame(() => scrollToTop(videoRef.current)),
-      );
-    }
+    if (isCoarse() || isNarrow()) scrollToTop(videoRef.current);
   }
 
   // The video must be on screen while it plays (YouTube terms).
