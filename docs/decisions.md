@@ -4551,3 +4551,12 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **為什麼是業界做法**：手機上的練習題（Duolingo、Quizlet 的學習模式）在作答時都佔滿畫面，檢查後收起鍵盤，把回饋和「繼續」按鈕放在同一個畫面；焦點移到下一步的主要按鈕，螢幕閱讀器和鍵盤使用者也知道下一步在哪（WCAG 2.4.3 焦點順序）。上一輪提的兩個方案，(a) 檢查後捲到頂端就是這個做法；(b) 把結果移出捲動區，會讓「下一句」離開固定位置（D199 要求同一個位置），所以沒有採用。
 - **測試**：E2E `e2e/writing-layout.spec.ts` 新增兩個測試（電腦、iPhone 15、Pixel 7）：檢查後結果、作答框、「下一句」都完整在畫面內，手機上「下一句」有焦點、按下後焦點回到輸入框；「聽與看」的正確版本進入時就看得到，填空的結果完整在畫面內。`e2e/writing-back.spec.ts` 的「檢查和下一句在同一個位置」改成等作答區捲到頂端、位置穩定後再量。
 - **要改時看哪裡**：`components/writing/WritingWorkspace.tsx`（`bringWorkspaceToTop`、`showWorkspaceResult`、`data-workspace-actions`）、`components/writing/BackTranslation.tsx`、`components/writing/FormatRuns.tsx`、`docs/design-system.md` 的「作答版面」。
+
+## D252 校對代理人 F 的影片教材：英文和官方字幕全部一致，修 6 處講解與中文（2026-12-23，代理人 H）
+
+- **範圍**：repo 的 Tears of Steel 4 支、NASA 22 支（`data/videos/`），以及資料庫的 Elephants Dream 3 份。英文用程式抓每支影片 `transcriptUrl` 的官方字幕逐句比對，中文、單字、文法逐句人工讀。
+- **英文**：全部和官方字幕一致；只有 3 處刻意改寫（rockstar → rock star、Could'a → Could've、Lucy 字幕的 solar rays → solar arrays），都已寫在各支影片的 `attribution.changes`，保留。官方旁白本身的口誤（例如 inside of a of a、hone in）照字幕保留，因為聽寫要和聲音一致。
+- **repo 修正**（嚴重度 2）：4 個文法例句或說明和講解的句型不一致——`nasa-chasing-an-asteroids-shadow`（as far from A as from B 的例句比的是兩個主詞）、`nasa-guide-to-a-gamma-ray-burst`（either … or 的 or 在下一句）、`nasa-lucy-planning-a-launch`（例句 enjoy is to cook 不自然）、`nasa-sungrazer-5000-comets`（「與現在事實相反」卻用過去假設的例句）。順手修 2 處中文（嚴重度 1）：「布署」→「部署」、「美好的完美結局」→「圓滿的結局」。
+- **事實與授權**：時間、距離、數字都查過，正確；NASA 為美國聯邦政府著作，Tears of Steel、Elephants Dream 為 CC BY，出處欄位齊全。
+- **Elephants Dream（資料庫）**：講解是 D118 用語言模型產生的，有誤解句子的地方（die out here 被當成片語動詞 die out「滅絕」；it is here 的 it 被說成虛主詞）、和中文翻譯矛盾的單字解釋、listen 的 t 說成會弱化等，準備修正 24 句（只動中文與講解）。寫入方式照後台內容修正（`app/admin/fixes/actions.ts`）：更新句子、用 `joinNotes` 重算講義的單字與文法、寫管理稽核。這次寫入正式資料庫被自動權限擋下，還沒寫入，等 Joe 核准後照這個做法執行。
+- **要改時看**：`data/videos/*.json`；資料庫教材在 `/admin/official`、`/admin/sentences`。
