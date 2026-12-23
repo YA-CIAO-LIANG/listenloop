@@ -146,6 +146,8 @@ for (const device of ["desktop", "iPhone 15", "Pixel 7"] as const) {
     test("cloze and listen-and-read show what they ask (D230)", async ({
       page,
     }) => {
+      // Day 1, all of Day 2, and Day 3: longer than the default.
+      test.setTimeout(90_000);
       await page.addInitScript(() =>
         localStorage.setItem(
           "ll-writing-settings:v1",
@@ -162,7 +164,7 @@ for (const device of ["desktop", "iPhone 15", "Pixel 7"] as const) {
       const seen = page.getByRole("button", { name: /^(下一句|看完了)$/ });
       await expect(seen).toBeInViewport();
       const done = page.getByRole("heading", { name: /今天的練習完成了/ });
-      while (!(await done.isVisible())) {
+      for (let step = 0; step < 12 && !(await done.isVisible()); step++) {
         await seen.click();
         await expect(seen.or(done).first()).toBeVisible();
       }
