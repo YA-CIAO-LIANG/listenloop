@@ -6,6 +6,7 @@ import { searchOfficialLibrary } from "@/app/library-actions";
 import {
   activeFilterCount,
   filterLibrary,
+  matchesLibraryFilter,
   NO_LIBRARY_FILTER,
   presentValues,
   type LibraryFilter,
@@ -109,7 +110,8 @@ function SingleChoice<T extends string | number>({
  * categories"), then type, audio length, and accent. All chips, applied
  * at once. A group shows only when the library has more than one value
  * for it (or one is chosen); each chip counts the materials with that
- * value.
+ * value that also pass the other groups' filters (D227), so a chip's
+ * number is what choosing it would add, not a dead end.
  */
 export function LibraryFilters({ items, filter, onChange }: ViewProps) {
   const t = useTranslations("library.filters");
@@ -118,6 +120,23 @@ export function LibraryFilters({ items, filter, onChange }: ViewProps) {
   const present = presentValues(items);
   const count = (match: (item: LibraryItem) => boolean) =>
     items.filter(match).length;
+  // Faceted counts (D227): within what the other filters leave, with this
+  // group's own choices set aside (several in a group are "any of").
+  const countWithout =
+    (cleared: Partial<LibraryFilter>) =>
+    (match: (item: LibraryItem) => boolean) => {
+      const rest = { ...filter, ...cleared };
+      return items.filter(
+        (item) => matchesLibraryFilter(item, rest) && match(item),
+      ).length;
+    };
+  const examCount = countWithout({ exams: [] });
+  const minutesCount = countWithout({ minutes: null });
+  const levelCount = countWithout({ levels: [] });
+  const categoryCount = countWithout({ categories: [], scenarios: [] });
+  const scenarioCount = countWithout({ scenarios: [] });
+  const kindCount = countWithout({ kinds: [] });
+  const accentCount = countWithout({ accents: [] });
   const shows = (values: readonly unknown[], chosen: readonly unknown[]) =>
     values.length > 1 || chosen.length > 0;
   const tCategories = useTranslations("categories");
@@ -176,7 +195,7 @@ export function LibraryFilters({ items, filter, onChange }: ViewProps) {
       >
         {t("option", {
           label: tAll(`categories.names.${category}`),
-          count: count((i) => i.category === category),
+          count: categoryCount((i) => i.category === category),
         })}
       </FilterChip>
     );
@@ -211,7 +230,7 @@ export function LibraryFilters({ items, filter, onChange }: ViewProps) {
                 >
                   {t("option", {
                     label: tAll(`examTracks.${track.id}`),
-                    count: count((i) => inListeningTrack(i, track)),
+                    count: examCount((i) => inListeningTrack(i, track)),
                   })}
                 </FilterChip>
               );
@@ -234,7 +253,7 @@ export function LibraryFilters({ items, filter, onChange }: ViewProps) {
           value: minutes,
           label: t("option", {
             label: t("minutesOption", { minutes }),
-            count: count((i) => dailyMinutes(i) <= minutes),
+            count: minutesCount((i) => dailyMinutes(i) <= minutes),
           }),
         }))}
         onChange={(minutes) => onChange({ ...filter, minutes })}
@@ -254,7 +273,7 @@ export function LibraryFilters({ items, filter, onChange }: ViewProps) {
             >
               {t("option", {
                 label: tAll(`video.levels.${level}`),
-                count: count((i) => i.level === level),
+                count: levelCount((i) => i.level === level),
               })}
             </FilterChip>
           ))}
@@ -314,7 +333,7 @@ export function LibraryFilters({ items, filter, onChange }: ViewProps) {
                 label: tCategories(
                   `scenarios.${scenario}` as "scenarios.restaurant",
                 ),
-                count: count((i) => i.scenario === scenario),
+                count: scenarioCount((i) => i.scenario === scenario),
               })}
             </FilterChip>
           ))}
@@ -335,7 +354,7 @@ export function LibraryFilters({ items, filter, onChange }: ViewProps) {
             >
               {t("option", {
                 label: tAll(`library.kinds.${kind}`),
-                count: count((i) => i.kind === kind),
+                count: kindCount((i) => i.kind === kind),
               })}
             </FilterChip>
           ))}
@@ -366,7 +385,7 @@ export function LibraryFilters({ items, filter, onChange }: ViewProps) {
             >
               {t("option", {
                 label: tAll(`voicePicker.accents.${accent}`),
-                count: count((i) => i.accent === accent),
+                count: accentCount((i) => i.accent === accent),
               })}
             </FilterChip>
           ))}
