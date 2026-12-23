@@ -78,7 +78,7 @@ for (const device of ["desktop", "Pixel 7"] as const) {
       await expect(today).toHaveAttribute("aria-label", /額外練習 1 組/);
       const day = page.getByTestId("writing-calendar-day");
       await expect(
-        day.getByRole("link", { name: /第 2 天 聽寫回譯/ }),
+        day.getByRole("link", { name: /第 2 天 記憶練習/ }),
       ).toHaveAttribute("href", `/writing/${PROMPT}/day/2`);
       await expect(
         day.getByRole("link", { name: /額外練習（正確率 \d+%）/ }),
@@ -133,7 +133,7 @@ test("in English and dark: readable, nothing for axe", async ({ page }) => {
   ).toBeVisible();
   await expect(
     page.getByTestId("writing-calendar-day").getByRole("link", {
-      name: /day 2: back-translation/,
+      name: /day 2: memory practice/,
     }),
   ).toBeVisible();
   const axe = await new AxeBuilder({ page })
