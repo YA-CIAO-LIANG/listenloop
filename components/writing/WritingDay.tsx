@@ -29,9 +29,18 @@ export function WritingDay({
   title: string;
 }) {
   const t = useTranslations("writing");
+  const tStates = useTranslations("states");
   const today = useToday();
   const progress = useWritingProgress(prompt.id);
-  if (!today || progress === undefined) return null;
+  if (!today || progress === undefined) {
+    // The page's main is a screen tall (D239), so the footer stays put
+    // while progress loads.
+    return (
+      <p role="status" className="text-ink-muted">
+        {tStates("loading")}
+      </p>
+    );
+  }
   if (day === 30) {
     // Open from 29 days after Day 1 of a finished week (D203).
     const state = day30State(progress, today);

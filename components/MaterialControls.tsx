@@ -29,7 +29,7 @@ import { Button } from "./Button";
 import { useRouter } from "next/navigation";
 
 const selectClass =
-  "h-8 rounded-base border border-line bg-surface px-2 text-supporting focus-visible:border-accent pointer-coarse:min-h-11";
+  "h-8 max-w-full rounded-base border border-line bg-surface px-2 text-supporting focus-visible:border-accent pointer-coarse:min-h-11";
 
 type MaterialControlsProps = {
   practice: {

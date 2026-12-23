@@ -4561,3 +4561,17 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **Elephants Dream（資料庫）**：講解是 D118 用語言模型產生的，有誤解句子的地方（die out here 被當成片語動詞 die out「滅絕」；it is here 的 it 被說成虛主詞）、和中文翻譯矛盾的單字解釋、listen 的 t 說成會弱化等，準備修正 24 句（只動中文與講解）。寫入方式照後台內容修正（`app/admin/fixes/actions.ts`）：更新句子、用 `joinNotes` 重算講義的單字與文法、寫管理稽核。這次寫入正式資料庫被自動權限擋下，還沒寫入，等 Joe 核准後照這個做法執行。
 - **寫作題目（代理人 G 的 26 份，#311）也一起校對**：範文都在各題 `words` 範圍內、句型的 keys 都在範文裡、圖表數字和描述一致、都標明原創模擬題或國中程度引導式短文。修正：兩份多益意見題（`toeic-opinion-flexible-hours` 294 字、`toeic-opinion-meet-in-person` 295 字）少於題目寫的 minimum of 300 words（嚴重度 2，既有的多益意見題都 ≥ 301），各補一句、中文同步；另修 2 處中文（「她們家」→「他們家」、署名不另取中文名）。範文語音還沒產生，之後一次產生。
 - **要改時看**：`data/videos/*.json`；資料庫教材在 `/admin/official`、`/admin/sentences`。
+
+## D239 練習頁載入時不跳動（CLS）、寫作題目頁標題層級、管理員官方教材頁在手機不變寬（2026-12-23，全站檢查代理人 D）
+
+- **聽寫頁手機 CLS 0.164**（嚴重度 2）：`DayGate` 在伺服器輸出一個螢幕高的骨架；水合後換成 `DaySession`，但聽寫／跟讀的程式是 `next/dynamic` 分開下載的，下載完成前畫面是空的，介紹、出處、頁尾先往上跳、再被練習推下去。
+  - 做法：骨架抽成 `PracticeLoading`（`components/DayGate.tsx`），同時當作 `dynamic()` 的 `loading`，形狀（影片／音檔）和 `DayGate` 一致；聽寫、跟讀自己的「載入進度中」狀態也至少一個螢幕高。練習頁的 `main` 設 `min-h-svh`，鎖住的天數（短訊息）也不會把頁尾拉上來。
+  - 練習出現時程式會把焦點放到答案框，瀏覽器自己的「捲到看得見」偶爾和「練習取代骨架」落在同一個畫格，被算成一次大位移（量到 0.21，機器忙時才出現）。手機與窄螢幕本來就由 `onInputFocus` 把影片捲到頂端，所以這次聚焦改用 `focus({ preventScroll: true })`。
+  - 寫作第 1～7 天：`WritingDay` 讀進度前原本回傳 `null`（CLS 0.135），改成狀態文字（`states.loading`），頁面 `main` 一樣是 `min-h-svh`。
+  - 本機 Lighthouse 手機：聽寫第 1 天 0.164 → 0.023；寫作第 1 天 0.135 → 0；寫作第 2 天（鎖住）0.282 → 0（數字見 qa-log 第 75 輪）。剩下的 0.02 來自 YouTube 播放器內部。
+  - 這是骨架畫面（skeleton screen）的常見做法：預留和最終內容差不多的空間，而不是空白。
+- **寫作題目頁的「評分重點」用 `h3` 緊接在 `h1` 後**（Lighthouse heading-order，無障礙 98）：`PromptTask` 的小標改成 `h2`，樣式不變。`h2` 在任何位置都不會跳級。
+- **`/admin/official` 在 360～414px 變寬**：不是管理導覽列（它本來就可以橫向捲動），而是 `MaterialControls` 的考試題型選單依最長選項撐到 430px。選單加 `max-w-full`。
+- **QA 掃描靜音**：`qa/playwright.config.ts` 的 Chromium 加 `--mute-audio`（Joe 指定測試不准發出聲音）。
+- **測試**：`e2e/practice-layout.spec.ts` 四個頁面（聽寫第 1、2 天、寫作第 1、2 天）手機 CLS < 0.1；`e2e/official.spec.ts` 360px 不變寬；`e2e/a11y-structure.spec.ts` 加入寫作三頁。
+- **要改時**：`components/DayGate.tsx`、`components/DaySession.tsx`、`components/writing/WritingDay.tsx`、`components/writing/PromptTask.tsx`、`components/MaterialControls.tsx`、`app/videos/[id]/day/[day]/page.tsx`、`app/writing/[id]/day/[day]/page.tsx`。

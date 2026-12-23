@@ -41,19 +41,7 @@ export function DayGate({
   const { progress, loaded } = useVideoProgress(videoId, store);
   const [preferred] = usePreferredPlan();
 
-  if (!loaded) {
-    // As tall as the practice to come, so nothing jumps (D62).
-    // At least a screen tall: the practice that replaces it is taller, so
-    // the footer stays below the first screen instead of jumping (CLS, D120).
-    return (
-      <div className="practice-column min-h-svh space-y-4">
-        <p role="status" className="text-ink-muted">
-          {t("loading")}
-        </p>
-        <PracticeSkeleton audio={isCustomPracticeId(videoId)} />
-      </div>
-    );
-  }
+  if (!loaded) return <PracticeLoading audio={isCustomPracticeId(videoId)} />;
 
   const reason = lockReason(progress, day, toLocalDate(new Date()), {
     ignoreDates: isDevTestMode(),
@@ -103,6 +91,25 @@ export function DayGate({
           {t("backToVideo")}
         </ButtonLink>
       </div>
+    </div>
+  );
+}
+
+/**
+ * A practice page before its practice is in place: the status line and a
+ * skeleton the shape of the practice (D62), at least a screen tall so the
+ * intro, credits, and footer stay below the first screen until the
+ * practice replaces it (CLS, D120, D239). Shared by DayGate and the
+ * practice's own code while it downloads (DaySession).
+ */
+export function PracticeLoading({ audio }: { audio: boolean }) {
+  const t = useTranslations("cycle");
+  return (
+    <div className="practice-column min-h-svh space-y-4">
+      <p role="status" className="text-ink-muted">
+        {t("loading")}
+      </p>
+      <PracticeSkeleton audio={audio} />
     </div>
   );
 }

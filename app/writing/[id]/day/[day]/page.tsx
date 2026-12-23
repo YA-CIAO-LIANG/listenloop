@@ -45,7 +45,7 @@ export default async function WritingDayPage({
   if (isCustomPromptId(id)) {
     const user = await getSignedInUser();
     return (
-      <main className="mx-auto flex w-full max-w-content flex-1 flex-col gap-4 px-4 py-4 split:gap-6 split:px-6 split:py-8">
+      <main className="mx-auto flex min-h-svh w-full max-w-content flex-1 flex-col gap-4 px-4 py-4 split:gap-6 split:px-6 split:py-8">
         <CustomPromptDay
           id={id}
           day={day as WritingDayNumber}
@@ -62,7 +62,7 @@ export default async function WritingDayPage({
   ]);
   const title = locale === "en" ? prompt.title.en : prompt.title.zh;
   return (
-    <main className="mx-auto flex w-full max-w-content flex-1 flex-col gap-4 px-4 py-4 split:gap-6 split:px-6 split:py-8">
+    <main className="mx-auto flex min-h-svh w-full max-w-content flex-1 flex-col gap-4 px-4 py-4 split:gap-6 split:px-6 split:py-8">
       <nav className="text-supporting">
         <Link
           href={`/writing/${prompt.id}`}

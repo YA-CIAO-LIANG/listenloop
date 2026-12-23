@@ -69,7 +69,7 @@ async function check(page: Page, paths: string[]) {
 
 test("public pages: landmarks, headings, axe", async ({ page }) => {
   // Many pages in one test; slower than 30 s under a full parallel run.
-  test.setTimeout(60_000);
+  test.setTimeout(90_000);
   await check(page, [
     "/",
     "/level-test",
@@ -83,6 +83,10 @@ test("public pages: landmarks, headings, axe", async ({ page }) => {
     "/videos/sintel/day/2",
     "/login",
     "/beta",
+    // Writing (D239: the prompt page's "what's scored" heading skipped h2).
+    "/writing",
+    "/writing/daily-perfect-weekend",
+    "/writing/daily-perfect-weekend/day/1",
   ]);
 });
 

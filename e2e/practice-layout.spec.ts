@@ -104,3 +104,42 @@ test("hands-free starts with one tap and can be turned off on the page (D125)", 
   await expect(page.getByRole("button", { name: "送出" })).toBeVisible();
   await expect(page.getByRole("button", { name: "開始練習" })).toHaveCount(0);
 });
+
+for (const path of [
+  "/videos/sintel/day/1",
+  "/videos/sintel/day/2",
+  "/writing/daily-perfect-weekend/day/1",
+  "/writing/daily-perfect-weekend/day/2",
+]) {
+  test(`on a phone, ${path} doesn't jump while it loads (CLS < 0.1)`, async ({
+    page,
+  }) => {
+    // The placeholder stays until the practice's code and progress are in;
+    // the page is a screen tall, so the footer never jumps (D239). Day 2
+    // is locked here: its short message mustn't pull the footer up.
+    await page.setViewportSize({ width: 412, height: 839 });
+    await page.route(/youtube|ytimg/, (route) => route.abort());
+    await page.addInitScript(() => {
+      const shifts: number[] = [];
+      (window as unknown as { shifts: number[] }).shifts = shifts;
+      new PerformanceObserver((list) => {
+        for (const entry of list.getEntries() as unknown as {
+          value: number;
+          hadRecentInput: boolean;
+        }[]) {
+          if (!entry.hadRecentInput) shifts.push(entry.value);
+        }
+      }).observe({ type: "layout-shift", buffered: true });
+    });
+    await page.goto(path);
+    await page.waitForLoadState("networkidle");
+    await page.waitForTimeout(1000);
+    const total = await page.evaluate(() =>
+      (window as unknown as { shifts: number[] }).shifts.reduce(
+        (sum, value) => sum + value,
+        0,
+      ),
+    );
+    expect(total).toBeLessThan(0.1);
+  });
+}

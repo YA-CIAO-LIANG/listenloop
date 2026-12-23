@@ -481,7 +481,7 @@ export function ShadowingSession({
   if (!progress) {
     return (
       <>
-        <div className="practice-column space-y-4">
+        <div className="practice-column min-h-svh space-y-4">
           {header}
           <p role="status" className="text-ink-muted">
             {t("loading")}
