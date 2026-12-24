@@ -4683,3 +4683,14 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **打包**：`npm run extension:build`（正式站）、`-- --site http://localhost:3000`（本機）、`-- --store`（上架用 zip，去掉 `key`）。安裝與上架步驟見 `docs/extension.md`。
 - **還沒做的**：Firefox、Safari（Safari 需要 Xcode 包裝）；Edge 可以直接安裝 Chrome 版。
 - **要改時看**：`extension/`、`lib/extension.ts`、`components/extension/`、`app/ext/`、`components/useSentencePlayer.ts`、`components/PracticeFrame.tsx`、`lib/supabase/browser.ts`、`lib/security/csp.ts`、`scripts/extension-build.mts`、`docs/extension.md`。
+
+## D281
+
+**2026-12-24：擴充功能側邊欄的雙語字幕（Joe 指定）**
+
+- **做了什麼**：在 YouTube 影片旁打開側邊欄（`/ext/youtube/<id>`），先看到整支影片的雙語字幕：目前在念的那一句反白並自動捲到中間，點任何一句，YouTube 分頁就從那句開始播；下方有「練習這支影片（7 天循環）」進到原本的練習流程。可以切換「只看英文」。
+- **中文從哪來**（Joe 選擇）：官方教材與已建立的練習直接用練習裡的中文（不花錢）。還沒有練習的影片先只顯示 YouTube 的英文字幕；按「顯示中文（建立練習）」才用 AI 翻譯整支影片，同時存成使用者的練習，之後重看不再翻譯，算在方案額度內。
+- **觀看紀錄**（Joe 選擇）：看字幕的時間記成練習時間（D74）；有練習時記在那份練習，沒有練習時記在 `yt-<youtubeId>`（`lib/extension-watch.ts` `watchTimeKey`，算聽力時間）。7 天循環的正式進度仍以聽寫、跟讀任務為準。
+- **怎麼做**：側邊欄每 0.25 秒向 YouTube 分頁的內容腳本讀一次播放時間（`tab:time`），只在字幕頁開著時讀（`player:watch`／`player:unwatch`）；點句子送 `player:seek`。廣告播放時不算任何一句。內容腳本只讀 `<video>` 的時間、不在播放器上加任何東西（YouTube 條款）。
+- **一部片有好幾份練習**（例如切段的官方影片）：字幕用句子最多的那份（通常是完整版）。
+- **要改時看**：`lib/extension-watch.ts`、`components/extension/WatchTranscript.tsx`、`TabTranscript.tsx`、`useTabTime.ts`、`app/ext/youtube/[youtubeId]/page.tsx`、`extension/src/youtube.js`、`sidepanel.js`、`shared.js`；測試 `tests/extension-watch.test.ts`、`e2e/extension.spec.ts`。

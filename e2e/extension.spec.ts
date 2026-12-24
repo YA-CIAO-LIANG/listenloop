@@ -77,7 +77,30 @@ test.beforeEach(async () => {
   await context.route("https://www.youtube.com/**", (route) => {
     const url = new URL(route.request().url());
     if (url.pathname === "/fake.wav") {
-      return route.fulfill({ contentType: "audio/wav", body: silence(30) });
+      // Byte ranges, as a real server answers: without them the browser
+      // can't seek (the transcript's taps jump the video).
+      const body = silence(30);
+      const range = /bytes=(\d+)-(\d*)/.exec(
+        route.request().headers().range ?? "",
+      );
+      if (!range) {
+        return route.fulfill({
+          contentType: "audio/wav",
+          headers: { "Accept-Ranges": "bytes" },
+          body,
+        });
+      }
+      const from = Number(range[1]);
+      const to = range[2] ? Number(range[2]) : body.length - 1;
+      return route.fulfill({
+        status: 206,
+        contentType: "audio/wav",
+        headers: {
+          "Accept-Ranges": "bytes",
+          "Content-Range": `bytes ${from}-${to}/${body.length}`,
+        },
+        body: body.subarray(from, to + 1),
+      });
     }
     if (url.pathname === "/watch") {
       return route.fulfill({ contentType: "text/html", body: FAKE_WATCH });
@@ -195,10 +218,12 @@ test("a library video: the side panel's practice plays each sentence in the YouT
   );
   const { frame } = await openPanel(youtube);
 
-  // Its only practice is the library's: the panel goes straight there.
+  // Its only practice is the library's: its transcript, and the way in.
   await expect(
     frame.getByRole("heading", { level: 1, name: /Black Holes/ }),
   ).toBeVisible();
+  await expect(frame.getByRole("heading", { name: "雙語字幕" })).toBeVisible();
+  await frame.getByRole("link", { name: /練習這支影片/ }).click();
   await expect(frame.getByText("影片在 YouTube 分頁播放")).toBeVisible();
   // No YouTube player in the panel: the tab is the player.
   await expect(frame.locator("iframe")).toHaveCount(0);
@@ -233,6 +258,47 @@ test("a library video: the side panel's practice plays each sentence in the YouT
   ).toHaveCount(0);
 });
 
+test("the bilingual transcript follows the YouTube tab, and a tap on a line plays from it", async () => {
+  const youtube = await context.newPage();
+  await youtube.goto("https://www.youtube.com/watch?v=9G5hE_tJIpA");
+  const { frame } = await openPanel(youtube);
+  const lines = frame.getByRole("listitem").getByRole("button");
+  await expect(lines.first()).toContainText("So, you're looking to find");
+  // Both languages, the English marked as English.
+  await expect(lines.first()).toContainText("所以，你想找到");
+
+  // The tab plays on its own: the line being said is highlighted.
+  await youtube.evaluate(async () => {
+    const video = document.querySelector("video")!;
+    // A seek before the metadata is in would be dropped.
+    if (video.readyState < 1) {
+      await new Promise((loaded) =>
+        video.addEventListener("loadedmetadata", loaded, { once: true }),
+      );
+    }
+    video.currentTime = 8;
+    await video.play();
+  });
+  await expect(frame.locator('[aria-current="true"]')).toContainText(
+    "But, before you get to all the fancy ones",
+  );
+
+  // A tap on a line: the tab's video plays from its start.
+  await lines.nth(1).click();
+  await expect
+    .poll(() =>
+      youtube.evaluate(() => document.querySelector("video")!.currentTime),
+    )
+    .toBeGreaterThanOrEqual(3.9);
+  await expect(frame.locator('[aria-current="true"]')).toContainText(
+    "And there are quite a few of them",
+  );
+
+  // Chinese can be hidden, for listening first.
+  await frame.getByRole("button", { name: "只看英文" }).click();
+  await expect(lines.first()).not.toContainText("所以，你想找到");
+});
+
 test("signed in, an answer in the side panel is saved to the account", async () => {
   // The stand-in Supabase keeps the progress of "e2e-ref-" accounts.
   const learner = `e2e-ref-extension-${Date.now()}`;
@@ -240,6 +306,7 @@ test("signed in, an answer in the side panel is saved to the account", async () 
   const youtube = await context.newPage();
   await youtube.goto("https://www.youtube.com/watch?v=9G5hE_tJIpA");
   const { frame } = await openPanel(youtube);
+  await frame.getByRole("link", { name: /練習這支影片/ }).click();
   await expect(frame.getByText("影片在 YouTube 分頁播放")).toBeVisible();
   // Into Day 1 the way a learner goes: the link on the video page.
   await frame.getByRole("link", { name: /開始第 1 天/ }).click();
@@ -267,14 +334,19 @@ test("signed in, an answer in the side panel is saved to the account", async () 
     .toContain("looking to find and watch");
 });
 
-test("a video with no practice: signed in, its transcript is read from the tab", async () => {
+test('a video with no practice: its English transcript, and "Show Chinese" makes one', async () => {
   await signIn("e2e-paid", "paid@example.com");
   const youtube = await context.newPage();
   await youtube.goto("https://www.youtube.com/watch?v=ccVideo0001");
   const { frame } = await openPanel(youtube);
 
-  // Signed in inside the frame (the account's cookies), on the create
-  // form, with the tab's video already read.
+  // No practice yet: YouTube's English lines, from the tab, follow it.
+  await expect(
+    frame.getByRole("button", { name: /0:01.*so how does sleep work\?/ }),
+  ).toBeVisible();
+  // "Show Chinese" makes a practice: signed in inside the frame (the
+  // account's cookies), on the create form, with the tab's video read.
+  await frame.getByRole("link", { name: /顯示中文/ }).click();
   await expect(frame.getByText("Open Lecture: How Sleep Works")).toBeVisible();
   await frame
     .getByRole("button", { name: "從 YouTube 分頁讀取字幕記錄" })
