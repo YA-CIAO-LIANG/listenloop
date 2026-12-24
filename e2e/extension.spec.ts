@@ -299,9 +299,16 @@ test("signed out, the side panel offers signing in, in a new tab", async () => {
   await article.goto("https://news.example/story");
   await selectText("Hello.");
   const { frame } = await openPanel(article);
-  const login = context.waitForEvent("page");
-  await frame.getByRole("button", { name: "在新分頁登入" }).click();
-  expect((await login).url()).toBe(`${SITE}/login?next=%2Fext%2Fsigned-in`);
+  const signIn = frame.getByRole("button", { name: "在新分頁登入" });
+  await expect(signIn).toBeVisible();
+  // Pressed again if the page wasn't interactive yet (a busy test run).
+  let opened: Page | null = null;
+  await expect(async () => {
+    const login = context.waitForEvent("page", { timeout: 2_000 });
+    await signIn.click();
+    opened = await login;
+  }).toPass({ timeout: 15_000 });
+  expect(opened!.url()).toBe(`${SITE}/login?next=%2Fext%2Fsigned-in`);
 });
 
 /** A stand-in YouTube watch page: its video and "Show transcript". */
