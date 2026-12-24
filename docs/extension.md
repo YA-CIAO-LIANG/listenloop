@@ -21,7 +21,7 @@ npm run extension:build -- --site http://localhost:3000
 2. 「載入未封裝項目」→ 選 `extension-dist/localhost-3000`。
 3. 另一個終端機 `npm run dev`。
 
-正式站版本：`npm run extension:build`，資料夾是 `extension-dist/listenloop-three.vercel.app`。
+正式站版本：`npm run extension:build`，資料夾是 `extension-dist/listenloop-three-vercel-app`（名稱不能以 `.app` 結尾，macOS 會把它當成應用程式，Chrome 選不到）。
 
 擴充功能的 id 固定是 `ebnaoggkjalgdocgdpebcphihnnckgcd`（manifest 的 `key`），網站的 CSP 只允許這個 id 嵌入。
 
@@ -29,7 +29,7 @@ npm run extension:build -- --site http://localhost:3000
 
 上架需要 Chrome Web Store 開發者帳號，**一次性註冊費 US$5，需要信用卡**，所以要 Joe 同意才做。不上架也可以用「載入未封裝項目」安裝（例如 Beta 測試者）。
 
-1. `npm run extension:build -- --store` → 產生 `extension-dist/listenloop-three.vercel.app.zip`（沒有 `key`）。
+1. `npm run extension:build -- --store` → 產生 `extension-dist/listenloop-three-vercel-app.zip`（沒有 `key`）。
 2. 到 <https://chrome.google.com/webstore/devconsole> 註冊開發者帳號（US$5）。
 3. 「新增項目」→ 上傳 zip。
 4. 商店資訊：

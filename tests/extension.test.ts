@@ -14,6 +14,7 @@ import {
 import { parseYouTubeTranscript } from "@/lib/draft-video";
 import {
   configFor,
+  folderFor,
   manifestFor,
   parseArgs,
   PRODUCTION_SITE,
@@ -249,6 +250,13 @@ describe("the extension's half", () => {
 
 describe("npm run extension:build", () => {
   const manifest = readJson("extension/manifest.json");
+
+  it("names the folder so macOS doesn't take it for an app", () => {
+    // "listenloop-three.vercel.app" is an application bundle to Finder,
+    // and Chrome's "Load unpacked" picker can't choose it.
+    expect(folderFor(PRODUCTION_SITE)).toBe("listenloop-three-vercel-app");
+    expect(folderFor("http://localhost:3000")).toBe("localhost-3000");
+  });
 
   it("points the extension at the site it's built for", () => {
     const built = manifestFor(
