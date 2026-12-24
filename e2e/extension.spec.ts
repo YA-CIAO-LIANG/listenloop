@@ -206,7 +206,8 @@ test("a library video: the side panel's practice plays each sentence in the YouT
   // Into Day 1 the way a learner goes: the link on the video page.
   await frame.getByRole("link", { name: /開始第 1 天/ }).click();
   await frame
-    .getByRole("button", { name: "播放", exact: true })
+    // The first sentence may already have played by itself (D90).
+    .getByRole("button", { name: /^(播放|重播)$/ })
     .first()
     .click();
   // The tab plays the first sentence (0–3.92 s, padded) and pauses.
@@ -243,7 +244,8 @@ test("signed in, an answer in the side panel is saved to the account", async () 
   // Into Day 1 the way a learner goes: the link on the video page.
   await frame.getByRole("link", { name: /開始第 1 天/ }).click();
   await frame
-    .getByRole("button", { name: "播放", exact: true })
+    // The first sentence may already have played by itself (D90).
+    .getByRole("button", { name: /^(播放|重播)$/ })
     .first()
     .click();
   await frame
