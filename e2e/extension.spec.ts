@@ -294,6 +294,11 @@ test("the bilingual transcript follows the YouTube tab, and a tap on a line play
     "And there are quite a few of them",
   );
 
+  // The panel's header is compact (D281): progress and the account only.
+  const nav = frame.getByRole("navigation", { name: "主要導覽" });
+  await expect(nav.getByRole("link", { name: "學習進度" })).toBeVisible();
+  await expect(nav.getByRole("link", { name: "教材庫" })).toBeHidden();
+
   // Chinese can be hidden, for listening first.
   await frame.getByRole("button", { name: "只看英文" }).click();
   await expect(lines.first()).not.toContainText("所以，你想找到");

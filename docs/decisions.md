@@ -4694,3 +4694,4 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **怎麼做**：側邊欄每 0.25 秒向 YouTube 分頁的內容腳本讀一次播放時間（`tab:time`），只在字幕頁開著時讀（`player:watch`／`player:unwatch`）；點句子送 `player:seek`。廣告播放時不算任何一句。內容腳本只讀 `<video>` 的時間、不在播放器上加任何東西（YouTube 條款）。
 - **一部片有好幾份練習**（例如切段的官方影片）：字幕用句子最多的那份（通常是完整版）。
 - **要改時看**：`lib/extension-watch.ts`、`components/extension/WatchTranscript.tsx`、`TabTranscript.tsx`、`useTabTime.ts`、`app/ext/youtube/[youtubeId]/page.tsx`、`extension/src/youtube.js`、`sidepanel.js`、`shared.js`；測試 `tests/extension-watch.test.ts`、`e2e/extension.spec.ts`。
+- **側邊欄的精簡頁首**（2026-12-24 補充）：側邊欄很窄，網站導覽列原本佔掉上半部。`lib/theme.ts` 的開頭腳本在網站被擴充功能框住時（只有我們的擴充功能能框住網站，CSP `frame-ancestors`）在 `<html>` 標上 `data-frame="extension"`，第一次繪製前就生效、不會閃動；`app/globals.css` 的 `ext:` 變體依此隱藏頁首其他連結、建立按鈕、語言與主題切換，只留 Logo、學習進度、帳號。頁尾保留：第一版連頁尾一起藏，頁面變短後建立頁最下面的「斷句並翻譯」按鈕點了沒反應（E2E 抓到，原因未完全查清），所以不藏頁尾。要改時看 `components/SiteHeader.tsx`（`ext:hidden` 的包裝）。

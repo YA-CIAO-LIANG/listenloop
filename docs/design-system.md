@@ -1037,3 +1037,8 @@ CardLink，內容由上到下：
 - **`/ext` 頁面**：h1 → 說明 → 內容（步驟清單、練習的 CardLink 清單、登入卡片 `ExtensionSignIn`：Card 內 h2、說明、primary 按鈕「在新分頁登入」、supporting 說明）。
 - **YouTube 頁面上的按鈕**：固定在視窗右下角 16px（不在播放器上），白底、1px accent 邊框、accent-ink 文字、4px 圓角、至少 44px 高；全螢幕時隱藏。YouTube 頁面讀不到網站的 CSS 變數，所以直接寫 token 的淺色值。
 - **麥克風權限頁**（`extension/src/permission.html`）：置中 560px，h1、說明、primary 樣式按鈕「允許使用麥克風」、結果文字。
+
+### 擴充功能側邊欄的頁首（D281）
+
+- 在側邊欄裡（`<html data-frame="extension">`）頁首只顯示 Logo、「學習進度」與帳號；其他連結、建立按鈕、語言與主題切換用 `ext:hidden` 隱藏。頁尾照常顯示。
+- 雙語字幕：每句一列，左邊時間（`text-supporting text-ink-muted`），英文（`lang="en"`）下方中文（`text-ink-muted`）；目前那句用 `border-l-4 border-accent bg-band`，`aria-current="true"`。
