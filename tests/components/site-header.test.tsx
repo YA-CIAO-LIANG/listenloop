@@ -53,7 +53,7 @@ describe("SiteHeader", () => {
     expect(screen.queryByRole("link", { name: /建立練習/ })).toBeNull();
   });
 
-  it("goes to writing's own pages in the writing area (D224, D225)", () => {
+  it("goes to writing's own pages in the writing area (D224, D225, D271)", () => {
     pathname = "/writing/progress";
     renderWithIntl(<SiteHeader showMaterials />);
     pathname = "/";
@@ -65,7 +65,7 @@ describe("SiteHeader", () => {
       ["寫作", "/writing"],
       ["題目庫", "/writing#writing-library"],
       ["學習進度", "/writing/progress"],
-      ["學習分析", "/stats"],
+      ["學習分析", "/writing/stats"],
       ["班級", "/classroom"],
       ["我的題目", "/writing/mine"],
     ]);

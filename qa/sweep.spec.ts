@@ -94,6 +94,7 @@ const PAGES: { path: string; role: Role; state?: string; then?: Step }[] = [
     "/writing/daily-perfect-weekend/day/30",
     "/writing/new",
     "/writing/chat",
+    "/writing/stats",
     ...(LIVE ? [] : [`/videos/p-${shared}`]),
     "/no-such-page",
   ].map((path) => ({ path, role: "none" as const })),
@@ -116,6 +117,7 @@ const PAGES: { path: string; role: Role; state?: string; then?: Step }[] = [
           "/classroom",
           "/writing",
           "/writing/daily-perfect-weekend/day/1",
+          "/writing/stats",
         ].map((path) => ({ path, role: "author" as const })),
         ...[
           "/",

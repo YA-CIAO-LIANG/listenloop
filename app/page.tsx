@@ -13,9 +13,7 @@ import { QuickStart } from "@/components/QuickStart";
 import { ProgressGate } from "@/components/ProgressGate";
 import { LibrarySkeleton } from "@/components/Skeleton";
 import { HomeProgress } from "@/components/HomeProgress";
-import { HomeWriting } from "@/components/writing/HomeWriting";
-import { writingPrompts } from "@/data/writing";
-import { useLocale, useTranslations } from "next-intl";
+import { useTranslations } from "next-intl";
 import type { LibraryItem } from "@/lib/library";
 import { JsonLd } from "@/components/JsonLd";
 import { publicPageMetadata } from "@/i18n/metadata";
@@ -29,8 +27,9 @@ export function generateMetadata() {
 }
 
 /**
- * The home page (D79). Signed in: the practice calendar, today's tasks,
- * then the official library. Signed out: what the seven-day loop is,
+ * The home page (D79). Signed in: the listening calendar, today's
+ * listening tasks, then the official library. Listening only (D271):
+ * writing's tasks, calendar, and report are on /writing. Signed out: what the seven-day loop is,
  * then the library. The library is for everyone, with "how many minutes
  * do I have today?" on top.
  */
@@ -62,8 +61,6 @@ export default function Home() {
         <ProgressGate place="home" signedOut={<ProductIntro />}>
           <FixedReportsNotice />
           <HomeProgress />
-          {/* Writing's own tasks and calendar, in its color (D187, D217). */}
-          <HomeWritingSection />
         </ProgressGate>
       </div>
 
@@ -87,20 +84,4 @@ async function Library() {
       <MaterialLibrary items={items} savedDefault={savedDefault} />
     </Suspense>
   );
-}
-
-/** Official writing prompts' titles in the page's language. */
-function writingTitlesFor(locale: string): Record<string, string> {
-  return Object.fromEntries(
-    writingPrompts.map((p) => [
-      p.id,
-      locale === "en" ? p.title.en : p.title.zh,
-    ]),
-  );
-}
-
-/** Today's writing and the writing calendar, by the prompts' titles here. */
-function HomeWritingSection() {
-  const locale = useLocale();
-  return <HomeWriting titles={writingTitlesFor(locale)} />;
 }
