@@ -50,9 +50,10 @@ import { usePlan } from "./PlanProvider";
 import { can, needsCount, type PlanBlock } from "@/lib/plans";
 import { PracticeActions, PracticeActionsSpacer } from "./PracticeActions";
 import { PracticeFrame } from "./PracticeFrame";
-import { HandsFreeSetting } from "./HandsFreeSetting";
+import { DictationAutoSetting } from "./DictationAutoSetting";
 import { HandsFreeStatus } from "./HandsFreeStatus";
-import { useHandsFree } from "./useHandsFree";
+import { useDictationAuto } from "./useDictationAuto";
+import { DICTATION_AUTO_NEXT_MS } from "@/lib/hands-free";
 import { ProgressBar } from "./ProgressBar";
 import { QuizInvite } from "./QuizInvite";
 import { RewardGainedNote } from "./RewardBadge";
@@ -164,8 +165,9 @@ export function DictationSession({
   const [feedbackIndex, setFeedbackIndex] = useState<number | null>(null);
   const [input, setInput] = useState("");
   const [skipArmed, setSkipArmed] = useState(false);
-  // Hands-free (D125): one tap on "Start practice" lets the sound play.
-  const [handsFree] = useHandsFree();
+  // Auto mode (D271, off by default): one tap on "Start practice" lets
+  // the sound play, then each answer moves on by itself after a pause.
+  const [auto] = useDictationAuto();
   const [started, setStarted] = useState(false);
   const [paused, setPaused] = useState(false);
   const plan = usePlan();
@@ -378,13 +380,13 @@ export function DictationSession({
   const autoPlayed = useRef(false);
   const ready = player.status === "ready";
   useEffect(() => {
-    if (autoPlayed.current || !ready || !practicing || handsFree) return;
+    if (autoPlayed.current || !ready || !practicing || auto) return;
     if (feedbackIndex !== null) return;
     autoPlayed.current = true;
     play();
-  }, [ready, practicing, feedbackIndex, play, handsFree]);
+  }, [ready, practicing, feedbackIndex, play, auto]);
 
-  /** Hands-free (D125): the tap the browser needs before any sound. */
+  /** Auto mode (D271): the tap the browser needs before any sound. */
   function startPractice() {
     autoPlayed.current = true;
     setStarted(true);
@@ -476,9 +478,37 @@ export function DictationSession({
     setFeedbackIndex(null);
     if (nextIndex === -1) return; // all answered → results view
     setCurrent(nextIndex);
-    // Paused hands-free practice waits for "Play" (D125).
-    if (!(handsFree && paused)) looping.start(nextIndex);
+    // Paused auto mode waits for "Resume" (D271).
+    if (!(auto && paused)) looping.start(nextIndex);
   }
+
+  // Auto mode (D271): after an answer the result shows for a while, then
+  // the next sentence plays by itself. Never on the last sentence (the
+  // learner opens the results), never while paused, and never when the
+  // learner has moved focus away from "Next" (replaying, reporting,
+  // reading the notes with the keyboard): then "Next" waits for them.
+  const goNextRef = useRef(goNext);
+  useLayoutEffect(() => {
+    goNextRef.current = goNext;
+  });
+  const autoNext =
+    auto &&
+    started &&
+    !paused &&
+    feedbackIndex !== null &&
+    nextUnanswered(answers) !== -1;
+  useEffect(() => {
+    if (!autoNext) return;
+    const timer = window.setTimeout(() => {
+      const active = document.activeElement;
+      const elsewhere =
+        active !== null &&
+        active !== document.body &&
+        active !== nextRef.current;
+      if (!elsewhere) goNextRef.current();
+    }, DICTATION_AUTO_NEXT_MS);
+    return () => window.clearTimeout(timer);
+  }, [autoNext, feedbackIndex]);
 
   // Phones and narrow windows: keep video, input, and buttons together
   // (above the keyboard on phones).
@@ -670,7 +700,7 @@ export function DictationSession({
           {/* Plays per sentence and the pause, kept everywhere (D220). */}
           <PlaybackControls compact only={["repeats", "gap"]} />
 
-          {handsFree && (
+          {auto && (
             <HandsFreeStatus
               state={
                 !started
@@ -681,7 +711,9 @@ export function DictationSession({
                       ? "playing"
                       : feedbackIndex === null
                         ? "type"
-                        : null
+                        : autoNext
+                          ? "next"
+                          : null
               }
             />
           )}
@@ -735,7 +767,7 @@ export function DictationSession({
           <PracticeActions
             primary={
               feedbackIndex === null &&
-              handsFree &&
+              auto &&
               !started &&
               input.trim() === "" ? (
                 <Button
@@ -783,7 +815,7 @@ export function DictationSession({
                 {skipArmed ? t("confirmSkip") : t("skip")}
               </Button>
             )}
-            {handsFree && started && (
+            {auto && started && (
               <Button variant="ghost" onClick={togglePause}>
                 {paused ? tHands("resume") : tHands("pause")}
               </Button>
@@ -792,7 +824,7 @@ export function DictationSession({
           <p className="text-metadata text-ink-muted pointer-coarse:hidden">
             {t("shortcuts")}
           </p>
-          <HandsFreeSetting compact />
+          <DictationAutoSetting compact />
           {saveError}
           {feedbackIndex !== null && (
             <div

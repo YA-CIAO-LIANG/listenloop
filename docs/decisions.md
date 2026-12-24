@@ -2247,7 +2247,20 @@
   - 麥克風被拒、找不到或瀏覽器不支援：沿用「我念完了」模式（既有提示框），按下後仍自動播放下一句。
 - **狀態顯示**：播放中、請跟著念（收音中、還沒聽到字）、辨識中…（已經聽到字），放在句子上方的狀態區（D124），螢幕閱讀器會念出變化。
 - **測試**：元件測試涵蓋開始前不出聲、自動進下一句、沒過自動重播、暫停與繼續、錯誤時停止、麥克風被拒時改為「我念完了」、頁面上關閉；原本的元件測試在關閉免手動的狀態下照常執行。E2E 檢查開始、暫停、關閉後重新整理仍記得。
-- **要改時**：`lib/hands-free.ts`（時間）、`components/useHandsFree.ts`、`components/HandsFreeSetting.tsx`、`components/HandsFreeStatus.tsx`、`DictationSession`、`ShadowingSession`；翻譯檔 `handsFree`。
+- **要改時**：`lib/hands-free.ts`（時間）、`components/useHandsFree.ts`、`components/HandsFreeSetting.tsx`、`components/HandsFreeStatus.tsx`、`ShadowingSession`；翻譯檔 `handsFree`。
+- **2026-12-24 更新（D271）**：聽寫不再讀這個開關，改用自己的「聽寫自動模式」（預設關閉）；這個開關只影響跟讀。
+
+## D271 聽寫有自己的「自動模式」，預設手動（2026-12-24，Joe 指定）
+
+- **Joe 的要求**：「聽寫要讓使用者自己可以選擇自動模式，但預設是手動模式」。原本聽寫跟著 D125 的免手動開關（預設開啟），但聽寫的免手動只多一個「開始練習」和暫停，答完仍要自己按下一句。
+- **手動模式（預設）**：和原本關閉免手動時一樣：第一句載入後自動播放（D90）並循環到作答，Enter 送出看結果，Enter 或「下一句」往下。
+- **自動模式**：按一次「開始練習」（瀏覽器規定先點一下才能出聲）；每句送出或略過後，結果停 **2.5 秒**（`DICTATION_AUTO_NEXT_MS`，比跟讀的 1.2 秒長，留時間看逐字比對），接著自動進下一句並播放。「暫停」隨時停止，「繼續」接著倒數。
+  - 不搶使用者的操作：倒數只在結果畫面（這時輸入框是空的）；時間到時焦點若已被使用者移到「下一句」以外（按重播、開回報、讀講解），這句不自動往下，等使用者自己按。
+  - 最後一句不自動跳到結果頁，讓使用者看完再按「看結果」。
+- **獨立的設定**：`ll-dictation-auto:v1`（開啟時存 `on`，預設沒有＝關閉），是個人設定（D138，`PERSONAL_SETTING_KEYS`），跟著帳號同步。D125 的免手動（`ll-hands-free:v1`）只剩跟讀使用，仍預設開啟；開關文字改成「跟讀免手動練習」，避免和聽寫的開關混淆。
+- **在哪裡切換**：聽寫頁按鈕下方（精簡版）、帳號頁「練習方式」（附說明，放在跟讀開關上方）。
+- **業界做法**：自動前進是「使用者可選、預設不開」的設定（例如語言學習 App 的自動播放下一題），預設手動讓使用者掌控節奏、符合 WCAG 2.2.1（時間限制可以關掉或暫停）。
+- **要改時**：`lib/hands-free.ts`（時間與讀取）、`components/useDictationAuto.ts`、`components/DictationAutoSetting.tsx`、`components/DictationSession.tsx`；翻譯 `dictationAuto`、`handsFree.status.next`；測試 `tests/components/dictation-session.test.tsx`、`e2e/practice-layout.spec.ts`。
 
 ## D126 評分時數字的各種寫法視為相同（2026-11-13，Joe 指定）
 

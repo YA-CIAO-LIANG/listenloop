@@ -20,3 +20,23 @@ export function readHandsFree(
     return true;
   }
 }
+
+/**
+ * Dictation's own auto mode (D271): off by default (manual). When on, one
+ * tap on "Start practice", then after each answer the result shows for a
+ * while and the next sentence plays by itself. Longer than shadowing's
+ * pause, so the word-by-word comparison can be read.
+ */
+export const DICTATION_AUTO_KEY = "ll-dictation-auto:v1";
+export const DICTATION_AUTO_NEXT_MS = 2500;
+
+/** Stored as "on" when turned on; anything else (or nothing) is off. */
+export function readDictationAuto(
+  storage: Pick<Storage, "getItem"> | null,
+): boolean {
+  try {
+    return storage?.getItem(DICTATION_AUTO_KEY) === "on";
+  } catch {
+    return false;
+  }
+}

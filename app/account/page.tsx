@@ -10,6 +10,7 @@ import { UsageNoticeText } from "@/components/UsageNotice";
 import { BackgroundPicker } from "@/components/BackgroundPicker";
 import { clarityProjectId } from "@/lib/analytics-consent";
 import { HandsFreeSetting } from "@/components/HandsFreeSetting";
+import { DictationAutoSetting } from "@/components/DictationAutoSetting";
 import { AreaMessages } from "@/components/AreaMessages";
 import { WritingSettingsForm } from "@/components/writing/WritingSettingsForm";
 import { BillingSection } from "@/components/BillingSection";
@@ -78,7 +79,8 @@ export default async function AccountPage({
           <BackgroundPicker />
           <section className="mt-16 max-w-reading border-t border-line pt-8">
             <h2 className="font-display text-h2">{tHands("settingsTitle")}</h2>
-            <div className="mt-4">
+            <div className="mt-4 space-y-6">
+              <DictationAutoSetting />
               <HandsFreeSetting />
             </div>
           </section>

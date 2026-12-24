@@ -3726,8 +3726,8 @@
     "relatedArticles": "Related articles"
   },
   "handsFree": {
-    "label": "Hands-free practice (plays and listens by itself)",
-    "hint": "After one tap on “Start practice”, sentences play by themselves. In shadowing, listening starts when a sentence ends, your try is checked when you pause, and it moves on when you pass or plays again when you don’t. Saved on this device only.",
+    "label": "Hands-free shadowing (plays and listens by itself)",
+    "hint": "In shadowing, after one tap on “Start practice”, sentences play by themselves, listening starts when a sentence ends, your try is checked when you pause, and it moves on when you pass or plays again when you don’t. Saved on this device only.",
     "start": "Start practice",
     "pause": "Pause",
     "resume": "Resume",
@@ -3737,9 +3737,14 @@
       "listen": "Say it after me",
       "recognizing": "Recognizing…",
       "type": "Type what you heard",
+      "next": "Next sentence in a moment…",
       "paused": "Paused. Tap “Resume” to go on."
     },
     "settingsTitle": "How you practice"
+  },
+  "dictationAuto": {
+    "label": "Dictation auto mode (moves on after each answer)",
+    "hint": "Manual by default: after each answer, press Enter or “Next” to go on. Turn this on and tap “Start practice” once: after each answer the result shows for about 2.5 seconds, then the next sentence plays by itself. “Pause” stops it."
   },
   "upload": {
     "paidOnly": "Making materials from your own MP3 or MP4 is part of the Listening and All-in-One plans: AI writes down the recording with each sentence's timing, then translates and explains; you practice with your own recording.",

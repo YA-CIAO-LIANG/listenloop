@@ -15,8 +15,8 @@ test("on a phone, Submit and Next sit in the same bottom bar for every sentence"
   await signInAsAuthor(page);
   await page.goto(`/videos/${id}/day/1`);
   const input = page.getByRole("textbox");
-  // Hands-free (D125): the first tap starts the sound, in the same place.
-  const start = page.getByRole("button", { name: "開始練習" });
+  // Manual mode by default (D271): Submit waits in the main place.
+  const start = page.getByRole("button", { name: "送出" });
   await expect(start).toBeVisible();
   const first = await start.boundingBox();
   // In the bottom bar, on the right, where the thumb is.
@@ -67,9 +67,7 @@ test("on a laptop, the main button is on the right, below the answer, and doesn'
   await page.goto(`/videos/${id}/day/1`);
   const input = page.getByRole("textbox");
   const box = await input.boundingBox();
-  const submit = await page
-    .getByRole("button", { name: "開始練習" })
-    .boundingBox();
+  const submit = await page.getByRole("button", { name: "送出" }).boundingBox();
   expect(submit!.y).toBeGreaterThan(box!.y + box!.height);
   expect(submit!.x + submit!.width).toBeCloseTo(box!.x + box!.width, 0);
 
@@ -88,21 +86,55 @@ test("on a laptop, the main button is on the right, below the answer, and doesn'
   expect(reportBox!.y).toBeLessThan(notes!.y + 80);
 });
 
-test("hands-free starts with one tap and can be turned off on the page (D125)", async ({
+test("dictation is manual by default; auto mode moves on by itself and is remembered (D271)", async ({
   page,
 }) => {
   await signInAsAuthor(page);
   await page.goto(`/videos/${id}/day/1`);
+  const input = page.getByRole("textbox");
+  // Manual: no Start button, and the result waits for "Next".
+  await expect(page.getByRole("button", { name: "送出" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "開始練習" })).toHaveCount(0);
+  const toggle = page.getByRole("checkbox", { name: /聽寫自動模式/ });
+  await expect(toggle).not.toBeChecked();
+  await input.fill("The station is on the left.");
+  await input.press("Enter");
+  await page.waitForTimeout(3500);
+  await expect(page.getByText("第 1 / 2 句")).toBeVisible();
+  await page.getByRole("button", { name: "下一句" }).click();
+  await expect(page.getByText("第 2 / 2 句")).toBeVisible();
+
+  // Auto mode, remembered on this device.
+  await toggle.check();
+  await page.reload();
   await expect(page.getByText(/按「開始練習」後自動播放/)).toBeVisible();
   await page.getByRole("button", { name: "開始練習" }).click();
   await expect(page.getByRole("button", { name: "暫停" })).toBeVisible();
-  await expect(page.getByRole("textbox")).toBeFocused();
-  await page.getByRole("checkbox", { name: /免手動練習/ }).uncheck();
-  await expect(page.getByRole("button", { name: "暫停" })).toHaveCount(0);
-  await page.reload();
-  // Remembered on this device: no start button any more.
-  await expect(page.getByRole("button", { name: "送出" })).toBeVisible();
-  await expect(page.getByRole("button", { name: "開始練習" })).toHaveCount(0);
+  await expect(input).toBeFocused();
+  // Retry from the start: answer sentence 1, then wait.
+  await expect(page.getByText("第 2 / 2 句")).toBeVisible();
+  await input.fill("Turn right at the bank.");
+  await input.press("Enter");
+  // The last sentence never jumps to the results by itself.
+  await page.waitForTimeout(3500);
+  await expect(page.getByRole("button", { name: "查看結果" })).toBeVisible();
+});
+
+test("dictation auto mode advances to the next sentence after a short pause (D271)", async ({
+  page,
+}) => {
+  await page.addInitScript(() =>
+    localStorage.setItem("ll-dictation-auto:v1", "on"),
+  );
+  await signInAsAuthor(page);
+  await page.goto(`/videos/${id}/day/1`);
+  await page.getByRole("button", { name: "開始練習" }).click();
+  const input = page.getByRole("textbox");
+  await input.fill("The station is on the left.");
+  await input.press("Enter");
+  await expect(page.getByText("馬上進下一句…")).toBeVisible();
+  await expect(page.getByText("第 2 / 2 句")).toBeVisible({ timeout: 6000 });
+  await expect(input).toBeFocused();
 });
 
 for (const path of [

@@ -107,6 +107,7 @@ describe("personal settings (D138)", () => {
     ).toEqual({ values: { "ll-theme": "dark" }, at: 3 });
     expect(parseSettingsDocument({ values: {} })).toBeNull();
     expect(PERSONAL_SETTING_KEYS).toContain("ll-hands-free:v1");
+    expect(PERSONAL_SETTING_KEYS).toContain("ll-dictation-auto:v1");
   });
 
   it("on another account's device the account wins; on its own, the newer", () => {
