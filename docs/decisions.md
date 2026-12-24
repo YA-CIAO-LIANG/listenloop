@@ -4417,6 +4417,19 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **為什麼這樣做**：摘要在前、細節按需展開（progressive disclosure）是資訊密度高的儀表板常見做法；原生 `<details>` 不需要 JavaScript、鍵盤與螢幕閱讀器都能用，和圖表的「查看資料表」同一種元件。區域的無障礙名稱維持「上週學習報告」（不含日期）。
 - **要改時看**：`components/WeeklyReport.tsx`、`components/HomeProgress.tsx`；文字在翻譯檔 `weeklyReport.summary*`、`weeklyReport.details`。測試：`tests/components/weekly-report.test.tsx`、`e2e/streak-weekly-report.spec.ts`。
 
+## D273 通過後仍可重播、再念一次（2026-12-24，Joe 指定「就算通過也能重唸一次或是重播聲音」）
+
+- **跟讀**：一句念完（通過）之後，結果下方多兩個按鈕：「重播」（只播這句，不聽）和「再念一次」（播放後再聽一次，顯示這次的涵蓋率）。「下一句／查看結果」仍是主要按鈕，位置不變（D124）。
+- **再念一次怎麼算**：這句的正式紀錄**只會變好、不會變差**。
+  - 同一天還沒完成時，涵蓋率更高就更新成最好的一次；更低就保留原本的，句子仍算念完（`recordAttempt` 本來就取最高、不會把完成改回未完成，D92）。
+  - 這一天已經完成（全部句子都念完）後，正式紀錄不再改變（「完成的一天不再變動」，和重練一樣）；畫面仍顯示這次的涵蓋率。
+  - 這次不到門檻時顯示「這句已經念完了，再念不會降低紀錄。」，不顯示「還差一點」，也照樣可以按「下一句」。
+  - 理由：再念是額外練習，不能讓當天任務變難；「取最好的一次」是練習型產品常見的做法：使用者願意多練，不會因此被扣分。
+- **回到前面的句子**：逐句紀錄裡已念完的句子變成按鈕（螢幕閱讀器讀「重播或再念一次：＋句子」），點了回到那句並自動播放一次，再按「播放並跟讀」就是再念一次；結果畫面（全部完成後）的清單也可以點，點了回到練習畫面，「查看結果」回來。正在播放或聽的時候不能切換。按「下一句」一律前往下一個還沒念完的句子；全部念完就回到結果。
+- **免手動模式**（D125）：通過後 1.2 秒自動前往下一句；在這之前按「再念一次」會取消自動前進（結果被清掉，計時器跟著取消）。已念完的句子再念不到門檻時，自動「前往下一句」，不會一直重試；也不會累計成「一直辨識不出來」的跳過對話框（D52）。
+- **聽寫**：每句第一次送出就算分，**不能重答**（評分規則不變）。送出後的回饋畫面本來就有「重播」與「循環播放」；全部作答完的結果頁「逐句回顧」每句多一個「重播」（無障礙名稱「重播第 N 句」），點了打開那句的答案與講解並播放一次，「查看結果」回到結果頁。結果頁本身沒有播放器，所以這樣借用回饋畫面，影片也一定在畫面上（YouTube 條款）。第 7 天通關後的週結果畫面不變。
+- **要改時看**：`components/ShadowingSession.tsx`（`reviewing`、`openSentence`、`RecordList`）、`components/DictationSession.tsx`（`reviewSentence`、`DictationResult` 的 `onReplay`）、`lib/shadowing.ts`（`recordAttempt`、`submitShadowing`）；文字在翻譯檔 `shadowing.replay`、`readAgain`、`keptBest`、`resume`、`openSentence`、`dictation.replaySentence`。測試：`tests/shadowing.test.ts`、`tests/components/shadowing-session.test.tsx`、`tests/components/dictation-session.test.tsx`、E2E `e2e/reread-after-pass.spec.ts`。
+
 ## D242 內容校對的後續：查證後修正英文、同步時連分類一起更新（2026-12-17，代理人 E）
 
 - **查證**：上一輪校對（PR #292）回報但沒改的項目，對照 NPS〈Old Faithful Geyser〉與 NASA〈Moon Facts〉原文：
