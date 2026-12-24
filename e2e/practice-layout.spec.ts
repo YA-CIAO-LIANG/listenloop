@@ -15,7 +15,7 @@ test("on a phone, Submit and Next sit in the same bottom bar for every sentence"
   await signInAsAuthor(page);
   await page.goto(`/videos/${id}/day/1`);
   const input = page.getByRole("textbox");
-  // Manual mode by default (D271): Submit waits in the main place.
+  // Manual mode by default (D273): Submit waits in the main place.
   const start = page.getByRole("button", { name: "送出" });
   await expect(start).toBeVisible();
   const first = await start.boundingBox();
@@ -86,7 +86,7 @@ test("on a laptop, the main button is on the right, below the answer, and doesn'
   expect(reportBox!.y).toBeLessThan(notes!.y + 80);
 });
 
-test("dictation is manual by default; auto mode moves on by itself and is remembered (D271)", async ({
+test("dictation is manual by default; auto mode moves on by itself and is remembered (D273)", async ({
   page,
 }) => {
   await signInAsAuthor(page);
@@ -120,7 +120,7 @@ test("dictation is manual by default; auto mode moves on by itself and is rememb
   await expect(page.getByRole("button", { name: "查看結果" })).toBeVisible();
 });
 
-test("dictation auto mode advances to the next sentence after a short pause (D271)", async ({
+test("dictation auto mode advances to the next sentence after a short pause (D273)", async ({
   page,
 }) => {
   await page.addInitScript(() =>

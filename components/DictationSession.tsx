@@ -167,7 +167,7 @@ export function DictationSession({
   const [feedbackIndex, setFeedbackIndex] = useState<number | null>(null);
   const [input, setInput] = useState("");
   const [skipArmed, setSkipArmed] = useState(false);
-  // Auto mode (D271, off by default): one tap on "Start practice" lets
+  // Auto mode (D273, off by default): one tap on "Start practice" lets
   // the sound play, then each answer moves on by itself after a pause.
   const [auto] = useDictationAuto();
   const [started, setStarted] = useState(false);
@@ -388,7 +388,7 @@ export function DictationSession({
     play();
   }, [ready, practicing, feedbackIndex, play, auto]);
 
-  /** Auto mode (D271): the tap the browser needs before any sound. */
+  /** Auto mode (D273): the tap the browser needs before any sound. */
   function startPractice() {
     autoPlayed.current = true;
     setStarted(true);
@@ -480,11 +480,11 @@ export function DictationSession({
     setFeedbackIndex(null);
     if (nextIndex === -1) return; // all answered → results view
     setCurrent(nextIndex);
-    // Paused auto mode waits for "Resume" (D271).
+    // Paused auto mode waits for "Resume" (D273).
     if (!(auto && paused)) looping.start(nextIndex);
   }
 
-  // Auto mode (D271): after an answer the result shows for a while, then
+  // Auto mode (D273): after an answer the result shows for a while, then
   // the next sentence plays by itself. Never on the last sentence (the
   // learner opens the results), never while paused, and never when the
   // learner has moved focus away from "Next" (replaying, reporting,

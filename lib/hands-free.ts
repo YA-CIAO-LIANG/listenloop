@@ -22,7 +22,7 @@ export function readHandsFree(
 }
 
 /**
- * Dictation's own auto mode (D271): off by default (manual). When on, one
+ * Dictation's own auto mode (D273): off by default (manual). When on, one
  * tap on "Start practice", then after each answer the result shows for a
  * while and the next sentence plays by itself. Longer than shadowing's
  * pause, so the word-by-word comparison can be read.

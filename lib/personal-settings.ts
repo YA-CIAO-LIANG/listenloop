@@ -31,7 +31,7 @@ export const PERSONAL_SETTING_KEYS = [
   PLAYBACK_KEY,
   // Which days new practices dictate (D260).
   DICTATION_PLAN_KEY,
-  // Dictation's auto mode, off by default (D271).
+  // Dictation's auto mode, off by default (D273).
   DICTATION_AUTO_KEY,
 ] as const;
 

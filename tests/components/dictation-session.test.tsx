@@ -116,7 +116,7 @@ async function renderSession(store = memoryStore()) {
 
 const input = () => screen.getByRole("textbox", { name: "你聽到的句子" });
 
-// Manual mode is the default (D271); shadowing's hands-free switch (on by
+// Manual mode is the default (D273); shadowing's hands-free switch (on by
 // default, D125) doesn't change dictation.
 beforeEach(() => {
   localStorage.removeItem(DICTATION_AUTO_KEY);
@@ -624,7 +624,7 @@ describe("DictationSession with a created practice", () => {
   });
 });
 
-describe("DictationSession manual mode (default, D271)", () => {
+describe("DictationSession manual mode (default, D273)", () => {
   beforeEach(() => playSegment.mockClear());
   afterEach(() => vi.useRealTimers());
 
@@ -654,7 +654,7 @@ describe("DictationSession manual mode (default, D271)", () => {
   });
 });
 
-describe("DictationSession auto mode (D271)", () => {
+describe("DictationSession auto mode (D273)", () => {
   beforeEach(() => {
     localStorage.setItem(DICTATION_AUTO_KEY, "on");
     playSegment.mockClear();
