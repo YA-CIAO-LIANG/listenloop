@@ -35,6 +35,7 @@
   // ---- What to show ----
 
   function load(target) {
+    unwatch();
     loaded = target;
     hideNotice();
     const path =
@@ -219,6 +220,68 @@
     post({ type: "transcript", youtubeId, text });
   }
 
+  // ---- The bilingual transcript (D281): the tab's time, a few times a second ----
+
+  /** How often the watched tab's time is read. */
+  const WATCH_MS = 250;
+  let watchTimer = null;
+
+  function unwatch() {
+    if (watchTimer !== null) window.clearInterval(watchTimer);
+    watchTimer = null;
+  }
+
+  function watch(youtubeId) {
+    unwatch();
+    watched = youtubeId;
+    let busy = false;
+    watchTimer = window.setInterval(async () => {
+      if (busy) return;
+      busy = true;
+      try {
+        const tab = await tabWith(youtubeId);
+        const answer = tab
+          ? await chrome.tabs
+              .sendMessage(tab.id, { mark: MARK, type: "tab:time" })
+              .catch(() => null)
+          : null;
+        if (
+          answer?.youtubeId === youtubeId &&
+          typeof answer.time === "number"
+        ) {
+          post({
+            type: "player:time",
+            youtubeId,
+            time: answer.time,
+            playing: answer.playing === true,
+          });
+        }
+      } finally {
+        busy = false;
+      }
+    }, WATCH_MS);
+  }
+
+  async function seek({ youtubeId, time }) {
+    const tab = await tabWith(youtubeId);
+    if (!tab) {
+      offerVideo(youtubeId);
+      return;
+    }
+    playingTab = tab.id;
+    const answer = await chrome.tabs
+      .sendMessage(tab.id, { mark: MARK, type: "tab:seek", youtubeId, time })
+      .catch(() => null);
+    if (answer === null) {
+      showNotice(t("reloadYouTube"), t("reloadYouTubeAction"), () => {
+        hideNotice();
+        chrome.tabs.reload(tab.id);
+      });
+    } else if (answer.status === "blocked") {
+      showNotice(t("playBlocked"));
+    }
+  }
+
   // The content script: a sentence ended, or the learner paused it.
   chrome.runtime.onMessage.addListener((message, sender) => {
     if (message?.mark !== MARK || sender.tab?.windowId !== windowId) return;
@@ -250,6 +313,15 @@
         return;
       case "player:play":
         void play(message);
+        return;
+      case "player:watch":
+        watch(message.youtubeId);
+        return;
+      case "player:unwatch":
+        unwatch();
+        return;
+      case "player:seek":
+        void seek(message);
         return;
       case "player:stop":
         if (playingTab !== null) {

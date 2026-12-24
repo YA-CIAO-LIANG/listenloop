@@ -65,6 +65,33 @@
     return { ok: true };
   }
 
+  /** Where the tab's video is, for the bilingual transcript (D281). */
+  function time() {
+    const video = mainVideo();
+    if (!video) return { youtubeId: currentId(), time: null, playing: false };
+    const ad = !!document.querySelector("#movie_player.ad-showing");
+    return {
+      youtubeId: currentId(),
+      // During an ad the time is the ad's: no sentence is "now".
+      time: ad ? null : video.currentTime,
+      playing: !ad && !video.paused && !video.ended,
+    };
+  }
+
+  /** A sentence tapped in the transcript: play on from its start. */
+  async function seek({ youtubeId, time: to }) {
+    finish("replaced");
+    const video = mainVideo();
+    if (currentId() !== youtubeId || !video) return { ok: false };
+    video.currentTime = to;
+    try {
+      await video.play();
+    } catch {
+      return { ok: false, status: "blocked" };
+    }
+    return { ok: true };
+  }
+
   function stop() {
     const video = playing?.video;
     finish("silent");
@@ -128,6 +155,12 @@
         return;
       case "tab:play":
         play(message).then(sendResponse);
+        return true;
+      case "tab:time":
+        sendResponse(time());
+        return;
+      case "tab:seek":
+        seek(message).then(sendResponse);
         return true;
       case "tab:stop":
         stop();

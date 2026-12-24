@@ -1,0 +1,135 @@
+"use client";
+
+import { useTranslations } from "next-intl";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { formatClock, lineAt, type WatchLine } from "@/lib/extension-watch";
+import { usePracticeTimer } from "../usePracticeTimer";
+import { useTabTime } from "./useTabTime";
+
+/** After the learner scrolls the list, it stops following for this long. */
+const FOLLOW_PAUSE_MS = 4_000;
+
+/**
+ * The bilingual transcript beside the learner's YouTube tab (D281): every
+ * line, English and (once there is one) Chinese; the one being said now
+ * highlighted and kept in view; a tap on a line plays the video from it.
+ * Watching counts as practice time (D74) under `timeKey`.
+ */
+export function WatchTranscript({
+  youtubeId,
+  lines,
+  timeKey,
+}: {
+  youtubeId: string;
+  lines: readonly WatchLine[];
+  timeKey: string;
+}) {
+  const t = useTranslations("extension.watch");
+  const { time, playing, seek } = useTabTime(youtubeId);
+  usePracticeTimer(timeKey, playing);
+  const [showZh, setShowZh] = useState(true);
+  const hasZh = useMemo(() => lines.some((line) => line.zh), [lines]);
+  const current = time === null ? null : lineAt(lines, time);
+
+  const listRef = useRef<HTMLOListElement>(null);
+  const scrolledAt = useRef(0);
+  const programmatic = useRef(false);
+  useEffect(() => {
+    if (current === null) return;
+    if (Date.now() - scrolledAt.current < FOLLOW_PAUSE_MS) return;
+    const item = listRef.current?.children[current];
+    if (!(item instanceof HTMLElement)) return;
+    const reduce = window.matchMedia?.(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    programmatic.current = true;
+    item.scrollIntoView?.({
+      block: "center",
+      behavior: reduce ? "auto" : "smooth",
+    });
+    const done = window.setTimeout(() => {
+      programmatic.current = false;
+    }, 800);
+    return () => window.clearTimeout(done);
+  }, [current]);
+
+  useEffect(() => {
+    // The learner reading ahead (or back): don't pull the list away.
+    const onScroll = () => {
+      if (!programmatic.current) scrolledAt.current = Date.now();
+    };
+    const events = ["wheel", "touchmove", "keydown"] as const;
+    for (const name of events) {
+      window.addEventListener(name, onScroll, { passive: true });
+    }
+    return () => {
+      for (const name of events) window.removeEventListener(name, onScroll);
+    };
+  }, []);
+
+  return (
+    <section aria-labelledby="watch-title" className="space-y-4">
+      <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
+        <h2 id="watch-title" className="font-display text-h3">
+          {t("title")}
+        </h2>
+        {hasZh && (
+          <button
+            type="button"
+            aria-pressed={showZh}
+            onClick={() => setShowZh((shown) => !shown)}
+            className="tap text-supporting text-ink-muted underline underline-offset-4 hover:text-ink"
+          >
+            {showZh ? t("hideZh") : t("showZh")}
+          </button>
+        )}
+      </div>
+      <p className="text-supporting text-ink-muted">
+        {time === null ? t("connecting") : t("hint")}
+      </p>
+      <ol ref={listRef} className="divide-y divide-line border-y border-line">
+        {lines.map((line, index) => {
+          const now = index === current;
+          return (
+            <li key={`${line.start}-${index}`}>
+              <button
+                type="button"
+                aria-current={now ? "true" : undefined}
+                aria-label={t("playFrom", {
+                  time: formatClock(line.start),
+                  text: line.en,
+                })}
+                onClick={() => {
+                  scrolledAt.current = 0;
+                  seek(line.start);
+                }}
+                className={`flex w-full gap-3 border-l-4 px-3 py-3 text-left transition-colors motion-reduce:transition-none ${
+                  now
+                    ? "border-accent bg-band"
+                    : "border-transparent hover:bg-band"
+                }`}
+              >
+                <span className="w-10 shrink-0 pt-0.5 text-supporting text-ink-muted tabular-nums">
+                  {formatClock(line.start)}
+                </span>
+                <span className="min-w-0 space-y-1">
+                  <span
+                    lang="en"
+                    className={`block ${now ? "font-medium text-ink" : "text-ink"}`}
+                  >
+                    {line.en}
+                  </span>
+                  {showZh && line.zh && (
+                    <span className="block text-supporting text-ink-muted">
+                      {line.zh}
+                    </span>
+                  )}
+                </span>
+              </button>
+            </li>
+          );
+        })}
+      </ol>
+    </section>
+  );
+}

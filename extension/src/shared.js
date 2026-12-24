@@ -76,9 +76,15 @@
             }
           : null;
       case "player:stop":
+      case "player:unwatch":
       case "selection:get":
         return { type: data.type };
+      case "player:seek":
+        return isId(data.youtubeId) && isTime(data.time)
+          ? { type: data.type, youtubeId: data.youtubeId, time: data.time }
+          : null;
       case "player:check":
+      case "player:watch":
       case "transcript:get":
         return isId(data.youtubeId)
           ? { type: data.type, youtubeId: data.youtubeId }

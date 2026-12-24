@@ -5392,11 +5392,13 @@
     "youtube": {
       "title": "Practice this video",
       "several": "This video has several practices. Pick one:",
-      "none": "This video has no practice yet. Sign in to make one from its transcript; the video plays in its YouTube tab.",
-      "noneUnavailable": "This video has no practice, and practices can't be made from YouTube videos yet. Try a library video, or select text in an English article to make a practice.",
+      "none": "This video has no practice yet. Below is YouTube's English transcript; the line being said is highlighted as the video plays.",
+      "noneUnavailable": "This video has no practice yet, so only the English transcript can be shown. You can practice a library video, or select text in an English article to make a practice.",
       "official": "Official material",
       "own": "My practice",
-      "create": "Make a new practice from this video"
+      "practice": "Practice this video (7-day cycle)",
+      "showZh": "Show Chinese (make a practice)",
+      "showZhNote": "AI translates the whole video's Chinese, vocabulary, and grammar, and saves it as your practice — once, so watching again needs no translating. Counts toward your plan."
     },
     "text": {
       "title": "Practice the selected text",
@@ -5418,6 +5420,18 @@
       "checking": "Connecting to the YouTube tab…",
       "otherVideo": "The YouTube tab isn't showing this video. Open this practice's video in the tab, then press Play.",
       "noTab": "Can't find the YouTube tab. Open this practice's video in this window (as the active tab), then press Play."
+    },
+    "watch": {
+      "title": "Bilingual transcript",
+      "hint": "The line being said in the video on the left is highlighted; tap any line to play the video from there.",
+      "connecting": "Connecting to the YouTube tab… Make sure it shows this video.",
+      "showZh": "Show Chinese",
+      "hideZh": "English only",
+      "playFrom": "Play from {time}: {text}",
+      "reading": "Reading YouTube's transcript…",
+      "noTranscript": "Couldn't read this video's transcript. Check that the YouTube tab still shows this video and that it has English captions.",
+      "retry": "Try again",
+      "open": "See this video's bilingual transcript"
     }
   }
 }

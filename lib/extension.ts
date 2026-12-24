@@ -60,6 +60,11 @@ export type FrameMessage =
       end: number;
     }
   | { type: "player:stop" }
+  /** Report the tab's playing time (the bilingual transcript, D281). */
+  | { type: "player:watch"; youtubeId: string }
+  | { type: "player:unwatch" }
+  /** Jump the tab's video to `time` (seconds) and play on from there. */
+  | { type: "player:seek"; youtubeId: string; time: number }
   /** Is the tab showing this video, ready to play? */
   | { type: "player:check"; youtubeId: string }
   /** Read the transcript YouTube shows for the tab's video. */
@@ -83,6 +88,8 @@ export type PanelMessage =
   | { type: "player:playing"; request: number }
   | { type: "player:ended"; request: number }
   | { type: "player:failed"; request: number; status: RemotePlayerStatus }
+  /** The tab's video time while watched (a few times a second, D281). */
+  | { type: "player:time"; youtubeId: string; time: number; playing: boolean }
   | {
       type: "transcript";
       youtubeId: string;
@@ -117,6 +124,18 @@ export function parsePanelMessage(data: unknown): PanelMessage | null {
       return request === null ? null : { type, request };
     case "player:failed":
       return request === null || !status ? null : { type, request, status };
+    case "player:time":
+      return isYouTubeId(data.youtubeId) &&
+        typeof data.time === "number" &&
+        Number.isFinite(data.time) &&
+        data.time >= 0
+        ? {
+            type,
+            youtubeId: data.youtubeId,
+            time: data.time,
+            playing: data.playing === true,
+          }
+        : null;
     case "transcript":
       return isYouTubeId(data.youtubeId)
         ? {
