@@ -18,6 +18,7 @@ import type { Progress } from "@/lib/progress";
 import {
   reportWeek,
   WEEKLY_REPORT_DISMISSED_KEY,
+  WRITING_REPORT_DISMISSED_KEY,
   weeklyReport,
   type WeeklyReport as Report,
 } from "@/lib/weekly-report";
@@ -28,24 +29,32 @@ import { StatTile } from "./StatTile";
 import { useStores } from "./StoresProvider";
 import { useToday } from "./useToday";
 
-function readDismissed(): string | null {
+type Area = "listening" | "writing";
+
+/** Each area remembers its own dismissed week (D271). */
+const dismissedKey = (area: Area) =>
+  area === "writing"
+    ? WRITING_REPORT_DISMISSED_KEY
+    : WEEKLY_REPORT_DISMISSED_KEY;
+
+function readDismissed(area: Area): string | null {
   try {
-    return localStorage.getItem(WEEKLY_REPORT_DISMISSED_KEY);
+    return localStorage.getItem(dismissedKey(area));
   } catch {
     return null;
   }
 }
 
 /**
- * Last week's learning report on the signed-in home page (D176), under the
- * listening calendar: one line of numbers, the rest behind "details"
- * (D261). From
- * Monday for a few days (lib/weekly-report.ts) until "got it", which this
- * device remembers for the week. Listening and writing each have their
- * own part with their own numbers, never added together (D214). Drawn in
- * the browser only: "this week" is the viewer's.
+ * Last week's learning report (D176): one line of numbers, the rest
+ * behind "details" (D261). From Monday for a few days
+ * (lib/weekly-report.ts) until "got it", which this device remembers for
+ * the week. One area per card (D271): listening's on the signed-in home
+ * page under its calendar, writing's on /writing under its calendar;
+ * never added together (D214). Drawn in the browser only: "this week" is
+ * the viewer's.
  */
-export function WeeklyReport() {
+export function WeeklyReport({ area = "listening" }: { area?: Area }) {
   const today = useToday();
   const { progress, rewards } = useStores();
   const [data, setData] = useState<{
@@ -59,14 +68,14 @@ export function WeeklyReport() {
     Promise.all([progress.list(), rewards.getActivity()])
       .then(([progresses, activity]) => {
         if (!cancelled) {
-          setData({ progresses, activity, dismissed: readDismissed() });
+          setData({ progresses, activity, dismissed: readDismissed(area) });
         }
       })
       .catch(() => {});
     return () => {
       cancelled = true;
     };
-  }, [progress, rewards]);
+  }, [progress, rewards, area]);
   const writingProgress = useAllWritingProgress();
   const writingLog = useWritingLog();
   const chats = useChats();
@@ -76,50 +85,54 @@ export function WeeklyReport() {
   }
   const span = reportWeek(today);
   if (!span || data.dismissed === span.week) return null;
-  const listening = weeklyReport(data.progresses, data.activity, today);
-  const writing = writingWeeklyReport({
-    progresses: writingProgress,
-    days: writingCalendar(writingLog, writingProgress, chats),
-    activity: data.activity,
-    today,
-  });
-  if (!listening && !writing) return null;
-
   const dismiss = () => {
     try {
-      localStorage.setItem(WEEKLY_REPORT_DISMISSED_KEY, span.week);
+      localStorage.setItem(dismissedKey(area), span.week);
     } catch {
       // Private mode: it just shows again next visit.
     }
     setData({ ...data, dismissed: span.week });
   };
+  if (area === "writing") {
+    const writing = writingWeeklyReport({
+      progresses: writingProgress,
+      days: writingCalendar(writingLog, writingProgress, chats),
+      activity: data.activity,
+      today,
+    });
+    if (!writing) return null;
+    return (
+      <WritingReportCard
+        from={span.from}
+        to={span.to}
+        report={writing}
+        onDismiss={dismiss}
+      />
+    );
+  }
+  const listening = weeklyReport(data.progresses, data.activity, today);
+  if (!listening) return null;
   return (
     <ReportCard
       from={span.from}
       to={span.to}
       report={listening}
-      writing={writing}
       onDismiss={dismiss}
     />
   );
 }
 
-function ReportCard({
+/** The card's title row: "Last week", its dates, and "got it". */
+function ReportHeader({
   from,
   to,
-  report,
-  writing,
   onDismiss,
 }: {
   from: LocalDate;
   to: LocalDate;
-  /** Listening's week, or null when there was none (D214). */
-  report: Report | null;
-  writing: WritingWeeklyReport | null;
   onDismiss: () => void;
 }) {
   const t = useTranslations("weeklyReport");
-  const tToday = useTranslations("today");
   const format = useFormatter();
   // A calendar date, the same everywhere: noon UTC, shown in UTC.
   const day = (date: LocalDate) =>
@@ -128,11 +141,81 @@ function ReportCard({
       day: "numeric",
       timeZone: "UTC",
     });
+  return (
+    <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
+      <h2 className="font-medium">
+        <span id="weekly-report-title">{t("title")}</span>
+        <span className="sr-only"> · </span>
+        <span className="ml-2 text-supporting font-normal text-ink-muted tabular-nums">
+          {t("range", { from: day(from), to: day(to) })}
+        </span>
+      </h2>
+      <Button variant="ghost" size="sm" onClick={onDismiss}>
+        {t("dismiss")}
+      </Button>
+    </div>
+  );
+}
+
+/** Writing's report on /writing (D271): its own line and details. */
+function WritingReportCard({
+  from,
+  to,
+  report,
+  onDismiss,
+}: {
+  from: LocalDate;
+  to: LocalDate;
+  report: WritingWeeklyReport;
+  onDismiss: () => void;
+}) {
+  const t = useTranslations("weeklyReport");
+  return (
+    <Card
+      className="space-y-2 max-split:p-4"
+      role="region"
+      aria-labelledby="weekly-report-title"
+    >
+      <ReportHeader from={from} to={to} onDismiss={onDismiss} />
+      <p className="text-supporting" data-testid="weekly-report-summary">
+        {t("summaryWriting", {
+          minutes: report.minutes,
+          days: report.days,
+          tasks: report.tasks,
+        })}
+      </p>
+      <details className="group">
+        <summary className="tap cursor-pointer text-supporting text-accent-ink underline-offset-4 hover:underline">
+          {t("details")}
+        </summary>
+        <div className="mt-4">
+          <WritingWeek report={report} />
+        </div>
+      </details>
+    </Card>
+  );
+}
+
+/** Listening's report on the home page: its own line and details. */
+function ReportCard({
+  from,
+  to,
+  report,
+  onDismiss,
+}: {
+  from: LocalDate;
+  to: LocalDate;
+  report: Report;
+  onDismiss: () => void;
+}) {
+  const t = useTranslations("weeklyReport");
+  const tToday = useTranslations("today");
+  const format = useFormatter();
   const percent = (n: number) =>
     format.number(n, { style: "percent", maximumFractionDigits: 0 });
 
-  const accuracy = report?.accuracy ?? null;
-  const previousAccuracy = report?.previousAccuracy ?? null;
+  const accuracy = report.accuracy;
+  const previousAccuracy = report.previousAccuracy;
   let change: string | null = null;
   if (accuracy !== null) {
     if (previousAccuracy === null) change = t("changeNone");
@@ -148,27 +231,15 @@ function ReportCard({
   }
 
   // One line first (D261); the numbers, words, and suggestion on demand.
-  const summary = [
-    report
-      ? t("summaryListening", {
-          minutes: report.minutes,
-          days: report.days,
-          tasks: report.tasks,
-        }) +
-        (accuracy === null
-          ? ""
-          : t("summaryAccuracy", { accuracy: percent(accuracy) }))
-      : t("summaryListeningNone"),
-    ...(writing
-      ? [
-          t("summaryWriting", {
-            minutes: writing.minutes,
-            days: writing.days,
-            tasks: writing.tasks,
-          }),
-        ]
-      : []),
-  ];
+  const summary =
+    t("summaryListening", {
+      minutes: report.minutes,
+      days: report.days,
+      tasks: report.tasks,
+    }) +
+    (accuracy === null
+      ? ""
+      : t("summaryAccuracy", { accuracy: percent(accuracy) }));
 
   return (
     <Card
@@ -176,47 +247,24 @@ function ReportCard({
       role="region"
       aria-labelledby="weekly-report-title"
     >
-      <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
-        <h2 className="font-medium">
-          <span id="weekly-report-title">{t("title")}</span>
-          <span className="sr-only"> · </span>
-          <span className="ml-2 text-supporting font-normal text-ink-muted tabular-nums">
-            {t("range", { from: day(from), to: day(to) })}
-          </span>
-        </h2>
-        <Button variant="ghost" size="sm" onClick={onDismiss}>
-          {t("dismiss")}
-        </Button>
-      </div>
+      <ReportHeader from={from} to={to} onDismiss={onDismiss} />
       <p className="text-supporting" data-testid="weekly-report-summary">
-        {summary.map((part, index) => (
-          <span key={index} className="inline-block pr-4">
-            {part}
-          </span>
-        ))}
+        {summary}
       </p>
       <details className="group">
         <summary className="tap cursor-pointer text-supporting text-accent-ink underline-offset-4 hover:underline">
           {t("details")}
         </summary>
-        <div className="mt-4 space-y-5">
-          <div data-testid="weekly-report-listening" className="space-y-4">
-            <h3 className="font-medium">{t("listening")}</h3>
-            {report ? (
-              <ListeningWeek
-                report={report}
-                accuracy={accuracy}
-                change={change}
-                percent={percent}
-              />
-            ) : (
-              <p className="text-ink-muted">{t("listeningNone")}</p>
-            )}
-          </div>
-          <WritingWeek report={writing} />
+        <div data-testid="weekly-report-listening" className="mt-4 space-y-4">
+          <ListeningWeek
+            report={report}
+            accuracy={accuracy}
+            change={change}
+            percent={percent}
+          />
         </div>
       </details>
-      {report?.suggestion === "review" && (
+      {report.suggestion === "review" && (
         <ButtonLink href="/review" variant="primary" size="sm" arrow>
           {tToday("reviewStart")}
         </ButtonLink>
@@ -286,44 +334,37 @@ function ListeningWeek({
  * Writing's part of the report (WritingLoop, D190): its own time, days,
  * and tasks (D214), then the essays and back-translation days.
  */
-function WritingWeek({ report }: { report: WritingWeeklyReport | null }) {
+function WritingWeek({ report }: { report: WritingWeeklyReport }) {
   const t = useTranslations("writingReport");
   const tr = useTranslations("weeklyReport");
   return (
     <div data-testid="weekly-report-writing" className="space-y-4">
-      <h3 className="font-medium">{t("heading")}</h3>
-      {report ? (
-        <>
-          <dl className="grid grid-cols-2 gap-4 wide:grid-cols-4">
-            <StatTile
-              label={tr("minutes")}
-              value={tr("minutesValue", { n: report.minutes })}
-            />
-            <StatTile
-              label={tr("days")}
-              value={tr("daysValue", { n: report.days })}
-            />
-            <StatTile
-              label={tr("tasks")}
-              value={tr("tasksValue", { n: report.tasks })}
-            />
-          </dl>
-          {(report.essays > 0 || report.drills > 0) && (
-            <p>{t("line", { essays: report.essays, drills: report.drills })}</p>
-          )}
-          {report.improvement !== null && (
-            <p className="text-supporting text-ink-muted">
-              {t("improvement", {
-                n:
-                  report.improvement > 0
-                    ? `+${report.improvement}`
-                    : String(report.improvement),
-              })}
-            </p>
-          )}
-        </>
-      ) : (
-        <p className="text-ink-muted">{t("none")}</p>
+      <dl className="grid grid-cols-2 gap-4 wide:grid-cols-4">
+        <StatTile
+          label={tr("minutes")}
+          value={tr("minutesValue", { n: report.minutes })}
+        />
+        <StatTile
+          label={tr("days")}
+          value={tr("daysValue", { n: report.days })}
+        />
+        <StatTile
+          label={tr("tasks")}
+          value={tr("tasksValue", { n: report.tasks })}
+        />
+      </dl>
+      {(report.essays > 0 || report.drills > 0) && (
+        <p>{t("line", { essays: report.essays, drills: report.drills })}</p>
+      )}
+      {report.improvement !== null && (
+        <p className="text-supporting text-ink-muted">
+          {t("improvement", {
+            n:
+              report.improvement > 0
+                ? `+${report.improvement}`
+                : String(report.improvement),
+          })}
+        </p>
       )}
     </div>
   );

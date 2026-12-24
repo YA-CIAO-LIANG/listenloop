@@ -6,6 +6,7 @@ import { ButtonLink } from "@/components/ButtonLink";
 import { WritingLibrary } from "@/components/writing/WritingLibrary";
 import { WritingCalendar } from "@/components/writing/WritingCalendar";
 import { WritingTasks } from "@/components/writing/WritingTasks";
+import { WritingWeeklyReport } from "@/components/writing/WritingWeeklyReport";
 import { CustomPromptList } from "@/components/writing/CustomPrompts";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -18,8 +19,9 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 /**
- * WritingLoop's home (D187): today's writing, then every prompt with
- * the library's filters.
+ * WritingLoop's home (D187): today's writing, its calendar and weekly
+ * report (only here, not on the listening home page, D271), then every
+ * prompt with the library's filters.
  */
 export default async function WritingPage() {
   const [t, tSettings, tChat, locale] = await Promise.all([
@@ -68,8 +70,12 @@ export default async function WritingPage() {
         </div>
       </header>
       <WritingTasks titles={titles} />
-      {/* Its own calendar (D201); the home page shows it too (D217). */}
-      <WritingCalendar titles={titles} />
+      {/* Its own calendar (D201) and last week's report under it, like
+          listening's on the home page; only here, not there (D271). */}
+      <div className="space-y-6">
+        <WritingCalendar titles={titles} />
+        <WritingWeeklyReport />
+      </div>
       <CustomPromptList />
       <Suspense fallback={null}>
         <WritingLibrary prompts={prompts} />

@@ -4205,7 +4205,7 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
   - **主題色**：寫作區一律用藍綠色（teal），聽力維持網站的主題色（預設橘色）。做法是 CSS 範圍：`[data-area="writing"]` 把 `--ll-accent`、`--ll-accent-ink`、`--ll-focus`、熱度色階、`--ll-heat-ink-strong`、光暈 `--ll-glow` 換成藍綠色（`app/globals.css`）。按鈕、進度條、連結、焦點框、日曆的熱度與光暈都用 token，所以不用改元件就跟著變。
   - **套用範圍**：`app/writing/layout.tsx` 的外框（所有寫作頁）、頁首「寫作」分頁、首頁寫作區、學習分析的寫作區，以及 `WritingCalendar`、`WritingTasks` 元件本身（放到哪裡都是藍綠色）。寫作頁的 h1 用 accent-ink。
   - **頁首「聽力｜寫作」**：目前的分頁用該區的顏色（accent 14% 底色、accent-ink 文字、2px 底線），取代原本兩區共用的黑底白字。顏色和底色同時表示「在哪一區」，不只靠顏色。
-  - **首頁並列兩個日曆**：Joe 的規格是「首頁如果同時呈現，顯示兩個分開的日曆」。首頁本來就有聽力與寫作的今日任務，所以首頁依序顯示「聽力日曆＋聽力今日任務」，接著「今日寫作＋寫作日曆」（`components/writing/HomeWriting.tsx`，動態載入，只給登入者，同 D120）。兩個日曆各算各的（D214 不變）。上一個對話做到一半的「聽力日曆｜寫作日曆」分頁版本沒有採用，因為規格要的是兩個分開的日曆，不是切換（備份在對話的 scratchpad，未提交）。
+  - **首頁並列兩個日曆**（2026-12-24 由 D271 取代：首頁只有聽力）：Joe 的規格是「首頁如果同時呈現，顯示兩個分開的日曆」。首頁本來就有聽力與寫作的今日任務，所以首頁依序顯示「聽力日曆＋聽力今日任務」，接著「今日寫作＋寫作日曆」（`components/writing/HomeWriting.tsx`，動態載入，只給登入者，同 D120）。兩個日曆各算各的（D214 不變）。上一個對話做到一半的「聽力日曆｜寫作日曆」分頁版本沒有採用，因為規格要的是兩個分開的日曆，不是切換（備份在對話的 scratchpad，未提交）。
   - **日期提示**：兩個日曆滑過（或用鍵盤移到）日期時，提示顯示日期、完成任務數、練習時間、光暈等級（縮小的光暈圓點＋「光暈第 2 級：30 分鐘以上」）和完成的任務；手機點選日期時，日曆下方的內容也有同一行。螢幕閱讀器的日期名稱也加上光暈等級。寫作日曆原本沒有滑過提示，這次補上（`data-testid="writing-calendar-tip"`）。共用元件 `components/RingLevel.tsx`。
   - **光暈規則**：寫作日曆的門檻、粗細和聽力完全相同（`lib/practice-rings.ts`、`components/practice-rings.ts`），只有顏色是藍綠色。
 - **選色理由**：藍綠色是使用者原本就能選的主題色（D93），已通過每個背景主題的 AA 測試；和橘色在色相上接近互補。色弱模擬（Machado 2009，完全二色視）下，橘色與藍綠色的色差 ΔE：紅色盲 ≥ 41、綠色盲 ≥ 55、藍色盲 ≥ 70（20 以上就明顯不同）。全色盲（只看亮度）時兩色接近，所以顏色不是唯一的線索：頁首分頁、標題、日曆名稱都寫著「聽力」「寫作」。
@@ -4605,3 +4605,13 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **問題**（T36，嚴重度 2）：第 1 天結果卡寫「明天開始聽寫回譯：每天 5～8 句」，第 2 天打開卻是「記憶練習：聽與看」，不用打字；寫作首頁的步驟、meta 說明、自訂題目說明、寫作日曆的任務行與週報也都寫「聽寫回譯」。
 - **做法**：只改翻譯檔的值：說成「記憶練習，每天換一種方式（聽與看、填空、提示、看中文寫英文、默寫段落）」。「聽寫回譯」作為一種方式的名稱（設定頁、額外練習、舊的一週）仍正確，不改。
 - **要改時看**：`messages/*.json` 的 `writing.steps.middle`、`writing.essay.nextDays`、`writing.metaDescription`、`writingCustom.newIntro`、`writingCalendar.taskLine`、`writingReport.line`。
+
+## D271 聽力和寫作的儀表板拆開：首頁只有聽力，寫作的今日任務、日曆、週報、學習分析都在寫作區（2026-12-24，Joe 指定「listen 跟 writing 要拆開，不要把 dashboard 放同一個頁面」）
+
+- **問題**：D214 已經讓兩邊的數字分開算，但 D217 讓首頁同時放「聽力日曆＋今日任務」和「今日寫作＋寫作日曆」，週報卡片也同時有聽力和寫作兩部分，學習分析 `/stats` 上下兩區也是聽力＋寫作。Joe 要兩個系統的儀表板分開。
+- **首頁**（登入後）：只有聽力——聽力日曆、聽力週報、今日聽力任務、官方教材庫。移除 `components/writing/HomeWriting.tsx`。寫作的今日任務和日曆原本就在 `/writing`，不用搬。
+- **週報**：`WeeklyReport` 加 `area`（`listening` 預設／`writing`），一張卡片只有一個區。聽力的在首頁聽力日曆下方（D261 不變）；寫作的在 `/writing` 寫作日曆下方（`components/writing/WritingWeeklyReport.tsx`，只給登入者，同 D176）。兩邊各自記住「知道了」：聽力沿用 `ll-weekly-report-dismissed:v1`，寫作用新的 `ll-writing-report-dismissed:v1`（登出時一起清掉，`lib/personal-settings.ts`）。沒有那一區的資料就不顯示卡片（以前聽力沒練、寫作有練時會顯示「聽力：上週沒有練習」）。
+- **學習分析**：`/stats` 只剩聽力；寫作的移到新頁 `/writing/stats`（h1「寫作學習分析」、`noindex`、未登入顯示登入卡片，`robots.txt` 也排除）。頁首的「學習分析」改用 `AreaNavLink`，在寫作區連到 `/writing/stats`，做法同 D224 的「學習進度」。
+- **為什麼這是業界做法**：同一個產品裡的不同模組（例如 Duolingo 的不同語言、Google Workspace 的各個 App）各有自己的首頁與統計，使用者在哪個區就只看那個區的資料，避免資訊過載；導覽列用同一個標籤、依區域連到各自的頁面，使用者不用學兩套位置。
+- **測試**：`tests/components/weekly-report.test.tsx`（聽力卡片沒有寫作、寫作卡片沒有寫作資料就不顯示）、`tests/components/site-header.test.tsx`（寫作區的「學習分析」連到 `/writing/stats`）、`e2e/separate-calendars.spec.ts`（首頁沒有寫作日曆，寫作日曆的顏色與提示改在 `/writing` 檢查）、`e2e/writing.spec.ts`（首頁沒有今日寫作、`/stats` 沒有寫作分數、從頁首進 `/writing/stats`）；`qa/sweep.spec.ts` 加入 `/writing/stats`。
+- **要改時**：`app/page.tsx`、`components/HomeProgress.tsx`、`components/WeeklyReport.tsx`、`components/writing/WritingWeeklyReport.tsx`、`app/writing/page.tsx`、`app/stats/page.tsx`、`app/writing/stats/page.tsx`、`components/SiteHeader.tsx`、`lib/site.ts`；文字在翻譯檔 `stats.intro`、`stats.timeSummary`、`writingStats.pageTitle`、`writingStats.pageIntro`。

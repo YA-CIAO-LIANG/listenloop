@@ -112,8 +112,8 @@ function WritingPractice() {
 }
 
 /**
- * Writing on the learning stats page (D189), its own section apart from
- * listening's (D214): writing's streak and time, weeks finished, the average
+ * Writing's stats page, /writing/stats (D189), apart from listening's
+ * /stats (D214, D271): writing's streak and time, weeks finished, the average
  * Day 1 → Day 7 change, patterns mastered, the score over time, each
  * criterion's average, and the most common kinds of mistakes. Every
  * chart has its data table (ChartFrame).
@@ -142,14 +142,7 @@ export function WritingStats({
     });
 
   return (
-    <section
-      aria-labelledby="writing-stats"
-      data-area="writing"
-      className="space-y-6"
-    >
-      <h2 id="writing-stats" className="font-display text-h2">
-        {t("title")}
-      </h2>
+    <div data-area="writing" className="space-y-6">
       <WritingPractice />
       {progresses.length === 0 ? (
         <p className="text-ink-muted">{t("empty")}</p>
@@ -245,6 +238,6 @@ export function WritingStats({
           </ChartFrame>
         </>
       )}
-    </section>
+    </div>
   );
 }

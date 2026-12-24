@@ -178,3 +178,6 @@ export function weeklyReport(
 
 /** Where a dismissed week is remembered on this device. */
 export const WEEKLY_REPORT_DISMISSED_KEY = "ll-weekly-report-dismissed:v1";
+
+/** Writing's report on /writing remembers its own dismissed week (D271). */
+export const WRITING_REPORT_DISMISSED_KEY = "ll-writing-report-dismissed:v1";

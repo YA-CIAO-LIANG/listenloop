@@ -255,7 +255,7 @@ test("a draft is saved and comes back after leaving the page", async ({
   );
 });
 
-test("the home page shows today's writing next to listening", async ({
+test("writing's tasks and stats stay in the writing area (D271)", async ({
   page,
 }) => {
   await signInWithEmail(page, "e2e-home-writer", "home-writer@example.com");
@@ -266,15 +266,32 @@ test("the home page shows today's writing next to listening", async ({
   await page.getByRole("button", { name: "送出，取得 AI 回饋" }).click();
   await expect(page.getByRole("heading", { name: "整體分數" })).toBeVisible();
   await setToday(page, day(2));
+  // Home is listening's: no writing tasks or calendar there.
   await page.goto("/");
+  await expect(page.getByRole("heading", { name: /聽力日曆/ })).toBeVisible();
+  await expect(page.getByRole("region", { name: "今天的寫作" })).toHaveCount(0);
+  await expect(page.getByTestId("writing-calendar")).toHaveCount(0);
+  // /writing has today's writing.
+  await page.goto("/writing");
   const tasks = page.getByRole("region", { name: "今天的寫作" });
   await expect(tasks).toContainText("我理想的週末");
   await expect(tasks).toContainText("今天：第 2 天");
-  // The stats page has writing too (D190), every chart with its table.
+  // Listening's stats leave writing out.
   await page.goto("/stats");
-  const writing = page.getByRole("region", { name: "寫作" });
-  await expect(writing.getByText("寫作分數")).toBeVisible();
-  await expect(writing.getByText("最常犯的錯誤類型")).toBeVisible();
+  await expect(page.getByText("寫作分數")).toHaveCount(0);
+  // Writing's stats (D190) from the header in the writing area, every
+  // chart with its table.
+  await page.goto("/writing");
+  await page
+    .getByRole("navigation", { name: "主要導覽" })
+    .getByRole("link", { name: "學習分析" })
+    .click();
+  await expect(page).toHaveURL(/\/writing\/stats$/);
+  await expect(
+    page.getByRole("heading", { name: "寫作學習分析", level: 1 }),
+  ).toBeVisible();
+  await expect(page.getByText("寫作分數")).toBeVisible();
+  await expect(page.getByText("最常犯的錯誤類型")).toBeVisible();
   const results = await new AxeBuilder({ page })
     .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
     .analyze();
@@ -483,9 +500,9 @@ for (const device of ["desktop", "Pixel 7"] as const) {
       await expect(page.getByRole("heading", { name: "範例文章" })).toHaveCount(
         0,
       );
-      // The home page lists it with today's writing.
+      // /writing lists it with today's writing (not the home page, D271).
       await setToday(page, day(2));
-      await page.goto("/");
+      await page.goto("/writing");
       await expect(
         page.getByRole("region", { name: "今天的寫作" }),
       ).toContainText("日記（11/11）");

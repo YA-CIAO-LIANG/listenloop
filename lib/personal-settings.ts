@@ -46,6 +46,8 @@ const PERSONAL_DATA_KEYS = [
   SETTINGS_AT_KEY,
   // lib/weekly-report.ts WEEKLY_REPORT_DISMISSED_KEY (D176).
   "ll-weekly-report-dismissed:v1",
+  // lib/weekly-report.ts WRITING_REPORT_DISMISSED_KEY (D271).
+  "ll-writing-report-dismissed:v1",
 ];
 const PERSONAL_DATA_PREFIXES = [
   "ll-progress:v1:",

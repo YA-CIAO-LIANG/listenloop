@@ -76,3 +76,21 @@ describe("WeeklyReport is one line (D261)", () => {
     expect(details?.textContent).toContain("這週試著多練幾天");
   });
 });
+
+describe("WeeklyReport keeps listening and writing apart (D271)", () => {
+  it("shows only listening on the home page", async () => {
+    await renderOn(new Date(2026, 10, 23, 9));
+    expect(screen.getByTestId("weekly-report-listening")).toBeTruthy();
+    expect(screen.queryByTestId("weekly-report-writing")).toBeNull();
+    expect(
+      screen.getByTestId("weekly-report-summary").textContent,
+    ).not.toContain("寫作");
+  });
+
+  it("shows nothing on /writing without a week of writing", async () => {
+    vi.setSystemTime(new Date(2026, 10, 23, 9));
+    renderWithIntl(<WeeklyReport area="writing" />);
+    await act(async () => {});
+    expect(screen.queryByRole("region")).toBeNull();
+  });
+});

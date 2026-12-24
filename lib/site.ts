@@ -20,6 +20,7 @@ export const PRIVATE_PATHS = [
   "/materials",
   "/practices",
   "/stats",
+  "/writing/stats",
   "/review",
   "/auth",
   "/api",

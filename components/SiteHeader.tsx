@@ -64,12 +64,12 @@ export function SiteHeader({
             className="tap text-supporting text-ink-muted underline-offset-4 hover:text-ink hover:underline"
           />
           {showMaterials && (
-            <Link
-              href="/stats"
+            // Each area's own stats (D271).
+            <AreaNavLink
+              listening={{ href: "/stats", label: t("stats") }}
+              writing={{ href: "/writing/stats", label: t("stats") }}
               className="tap text-supporting text-ink-muted underline-offset-4 hover:text-ink hover:underline"
-            >
-              {t("stats")}
-            </Link>
+            />
           )}
           <AreaNavLink
             listening={{ href: "/explore", label: t("explore") }}
