@@ -451,7 +451,7 @@ Button、Card、ProgressBar、SentenceRow、DayTracker（7 天進度）、ScoreB
 - 免費方案：只顯示一段說明和「看方案 →」。
 - 「我的教材」：YouTube 練習沒有「編輯」；標準授權的不顯示公開開關，改成說明只能私人使用。
 
-## 免手動練習（D125）與聽寫自動模式（D273）
+## 免手動練習（D125）與聽寫自動模式（D274）
 
 - 開關 `HandsFreeSetting`：checkbox「跟讀免手動練習（自動播放、自動收音）」，只影響跟讀，預設開啟（`ll-hands-free:v1`，關閉時為 `off`）。帳號頁「練習方式」有完整說明；跟讀頁在快捷鍵說明下方放精簡版（未登入也能切換）。
 - 開關 `DictationAutoSetting`：checkbox「聽寫自動模式（答完自動進下一句）」，只影響聽寫，**預設關閉**（手動模式，`ll-dictation-auto:v1`，開啟時為 `on`）。和 `HandsFreeSetting` 同一個樣式；帳號頁「練習方式」放在跟讀開關上方，附完整說明；聽寫頁在快捷鍵說明下方放精簡版。

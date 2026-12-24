@@ -116,7 +116,7 @@ async function renderSession(store = memoryStore()) {
 
 const input = () => screen.getByRole("textbox", { name: "你聽到的句子" });
 
-// Manual mode is the default (D273); shadowing's hands-free switch (on by
+// Manual mode is the default (D274); shadowing's hands-free switch (on by
 // default, D125) doesn't change dictation.
 beforeEach(() => {
   localStorage.removeItem(DICTATION_AUTO_KEY);
@@ -624,7 +624,7 @@ describe("DictationSession with a created practice", () => {
   });
 });
 
-describe("DictationSession manual mode (default, D273)", () => {
+describe("DictationSession manual mode (default, D274)", () => {
   beforeEach(() => playSegment.mockClear());
   afterEach(() => vi.useRealTimers());
 
@@ -654,7 +654,7 @@ describe("DictationSession manual mode (default, D273)", () => {
   });
 });
 
-describe("DictationSession auto mode (D273)", () => {
+describe("DictationSession auto mode (D274)", () => {
   beforeEach(() => {
     localStorage.setItem(DICTATION_AUTO_KEY, "on");
     playSegment.mockClear();
@@ -819,5 +819,42 @@ describe("DictationSession pass target (D272)", () => {
     expect(await renderDay(7, "last", custom)).toContain(
       "這次要達到 70% 才算完成 · 本週通過：正確率達到 90%",
     );
+  });
+});
+
+describe("DictationSession replay after answering (D273)", () => {
+  it("replays from the button while the feedback is showing", async () => {
+    await renderSession();
+    await userEvent.type(input(), "go home{Enter}");
+    await userEvent.click(screen.getByRole("button", { name: "重播" }));
+    expect(playSegment).toHaveBeenLastCalledWith(
+      0.85,
+      2.25,
+      expect.any(Function),
+    );
+  });
+
+  it("replays each sentence from the results, keeping the first answer's score", async () => {
+    let done = startDictation(null, video.id, 1, 2, "2026-10-27");
+    done = submitAnswer(done, 1, 0, "go home", video.sentences, "2026-10-27");
+    done = submitAnswer(done, 1, 1, "x", video.sentences, "2026-10-27");
+    const store = await renderSession(memoryStore(done));
+
+    await userEvent.click(screen.getByRole("button", { name: "重播第 2 句" }));
+    // Its answer and notes, and it plays by itself.
+    expect(screen.getByText("你的答案")).toBeDefined();
+    expect(screen.queryByRole("textbox")).toBeNull();
+    expect(playSegment).toHaveBeenLastCalledWith(
+      2.85,
+      5.25,
+      expect.any(Function),
+    );
+    await userEvent.click(screen.getByRole("button", { name: "重播" }));
+    expect(playSegment).toHaveBeenCalledTimes(2);
+
+    // Back to the results; nothing was saved again.
+    await userEvent.click(screen.getByRole("button", { name: "查看結果" }));
+    expect(screen.getByRole("heading", { name: "逐句回顧" })).toBeDefined();
+    expect(store.saved()).toBe(done);
   });
 });

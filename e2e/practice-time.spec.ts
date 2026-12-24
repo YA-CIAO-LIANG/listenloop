@@ -34,7 +34,7 @@ test.describe("the timer, in Chicago", () => {
   }) => {
     // 23:59 on 2026-11-14 in Chicago (05:59 UTC on the 15th).
     await page.clock.install({ time: new Date("2026-11-15T05:59:00Z") });
-    // Nothing plays before "Start practice" in auto mode (D273). In manual
+    // Nothing plays before "Start practice" in auto mode (D274). In manual
     // mode the first sentence plays by itself (D90), and with the clock
     // paused its end (watched with requestAnimationFrame) never comes, so
     // "playing" would keep the timer going: not what this test measures.

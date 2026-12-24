@@ -5,7 +5,7 @@ import { useId } from "react";
 import { useDictationAuto } from "./useDictationAuto";
 
 /**
- * Dictation's auto mode switch (D273): on the account page, and below the
+ * Dictation's auto mode switch (D274): on the account page, and below the
  * buttons on dictation pages. Off (manual) by default.
  */
 export function DictationAutoSetting({

@@ -147,10 +147,16 @@ export function ShadowingSession({
   // Each result plays its own celebration.
   const [resultCount, setResultCount] = useState(0);
   const nextRef = useRef<HTMLButtonElement>(null);
+  const shadowRef = useRef<HTMLButtonElement>(null);
   // Hands-free (D125): after one tap, play → listen → next or again.
   const [handsFree] = useHandsFree();
   const [started, setStarted] = useState(false);
   const [paused, setPaused] = useState(false);
+  // Back on a sentence that is already done, to replay or read it again
+  // (D273): keeps the practice view open even when every sentence is done.
+  const [reviewing, setReviewing] = useState(false);
+  // A sentence opened from the list plays once the player is ready (D273).
+  const pendingPlay = useRef<number | null>(null);
 
   const { sentences } = video;
   const official = progress?.days[day];
@@ -162,7 +168,10 @@ export function ShadowingSession({
   const phase =
     rawPhase === "listening" && speech.status === "error" ? "ready" : rawPhase;
   const showingResult = phase === "result" && lastResult !== null;
-  const practicing = progress !== null && (!allDone || showingResult);
+  const practicing =
+    progress !== null && (!allDone || showingResult || reviewing);
+  // Done before or by this attempt: the learner can always move on (D273).
+  const currentDone = records[current]?.done ?? false;
   // Errors that retrying can't fix switch to "I said it" (manual) mode.
   const notice: SpeechError | null =
     speech.error && BLOCKING_ERRORS.includes(speech.error)
@@ -230,6 +239,7 @@ export function ShadowingSession({
     setCurrent(0);
     setPhase("ready");
     setLastResult(null);
+    setReviewing(false);
   }
 
   // Load saved progress (or start fresh) once, in the browser.
@@ -285,6 +295,19 @@ export function ShadowingSession({
     if (showingResult && lastResult?.complete) nextRef.current?.focus();
   }, [showingResult, lastResult]);
 
+  // A done sentence opened from the list plays by itself (D273), once the
+  // player is there (it isn't on the results view).
+  const ready = player.status === "ready";
+  const { playAt } = playback;
+  useEffect(() => {
+    if (pendingPlay.current === null || !ready || !practicing) return;
+    const index = pendingPlay.current;
+    pendingPlay.current = null;
+    // The list row that was pressed is gone; keyboard focus goes on.
+    shadowRef.current?.focus({ preventScroll: true });
+    playAt(index);
+  }, [ready, practicing, playAt, current]);
+
   // Replay shortcut while practicing (never while listening).
   const { play } = playback;
   useEffect(() => {
@@ -302,7 +325,6 @@ export function ShadowingSession({
   // listening starts only when the learner presses the shadow button, so
   // the permission prompt never appears on its own.
   const autoPlayed = useRef(false);
-  const ready = player.status === "ready";
   useEffect(() => {
     if (autoPlayed.current || !ready || !practicing || showingResult) return;
     if (handsFree) return; // waits for "Start practice" (D125)
@@ -318,18 +340,18 @@ export function ShadowingSession({
   useEffect(() => {
     advance.current = { goNext, retry: () => attempt(current) };
   });
+  // A sentence already done moves on even when reading it again fell short
+  // (D273). Pressing "Read again" clears the result, which cancels this.
   const autoResult = showingResult ? lastResult : null;
+  const autoNext = autoResult !== null && (autoResult.complete || currentDone);
   useEffect(() => {
     if (!handsFree || !started || paused || troubleOpen || !autoResult) return;
     const timer = window.setTimeout(
-      () =>
-        autoResult.complete
-          ? advance.current.goNext()
-          : advance.current.retry(),
-      autoResult.complete ? HANDS_FREE_NEXT_MS : HANDS_FREE_RETRY_MS,
+      () => (autoNext ? advance.current.goNext() : advance.current.retry()),
+      autoNext ? HANDS_FREE_NEXT_MS : HANDS_FREE_RETRY_MS,
     );
     return () => window.clearTimeout(timer);
-  }, [handsFree, started, paused, troubleOpen, autoResult]);
+  }, [handsFree, started, paused, troubleOpen, autoResult, autoNext]);
 
   function record(index: number, attempt: ShadowingAttempt) {
     if (!progress) return;
@@ -358,6 +380,8 @@ export function ShadowingSession({
   /** Play the sentence, then (unless in manual mode) listen automatically. */
   function attempt(index: number) {
     if (index !== current) troubleRef.current = [];
+    // Reading a done sentence again is practice: it never asks to skip it.
+    const wasDone = records[index]?.done ?? false;
     setCurrent(index);
     setLastResult(null);
     setPhase("playing");
@@ -382,7 +406,7 @@ export function ShadowingSession({
         setResultCount((count) => count + 1);
         setPhase("result");
         const tries =
-          result.coverage >= TROUBLE_COVERAGE
+          wasDone || result.coverage >= TROUBLE_COVERAGE
             ? []
             : [...troubleRef.current, { coverage: result.coverage, heard }];
         troubleRef.current = tries;
@@ -395,8 +419,26 @@ export function ShadowingSession({
     const nextIndex = nextUnfinished(records);
     setLastResult(null);
     setPhase("ready");
+    setReviewing(false);
     if (nextIndex === -1) return; // all done → results view
     attempt(nextIndex);
+  }
+
+  /**
+   * Back to a sentence that is already done, from the list (D273): it
+   * plays, then "Play and shadow" reads it again. The record keeps its
+   * best try, so this can never make the day harder.
+   */
+  function openSentence(index: number) {
+    speech.reset();
+    player.stop();
+    troubleRef.current = [];
+    setCurrent(index);
+    setLastResult(null);
+    setPhase("ready");
+    setReviewing(true);
+    pendingPlay.current = index;
+    window.scrollTo?.({ top: 0 });
   }
 
   /**
@@ -431,6 +473,7 @@ export function ShadowingSession({
     const nextIndex = nextUnfinished(after);
     setLastResult(null);
     setPhase("ready");
+    setReviewing(false);
     if (nextIndex === -1) return;
     setCurrent(nextIndex);
     // Hands-free without a microphone still plays the next one (D125).
@@ -456,7 +499,7 @@ export function ShadowingSession({
     }
     setPaused(false);
     if (manual) playback.play();
-    else if (showingResult && lastResult?.complete) goNext();
+    else if (showingResult && currentDone) goNext();
     else attempt(current);
   }
 
@@ -569,7 +612,7 @@ export function ShadowingSession({
             </div>
             {saveError}
           </div>
-          <RecordList video={video} records={records} />
+          <RecordList video={video} records={records} onOpen={openSentence} />
         </div>
         {children}
       </>
@@ -678,7 +721,9 @@ export function ShadowingSession({
                 score: percent(lastResult.coverage),
                 min: percent(passRulesOf(progress).shadowingMin),
               })}
-              {!lastResult.complete && <> · {t("notYet")}</>}
+              {!lastResult.complete && (
+                <> · {currentDone ? t("keptBest") : t("notYet")}</>
+              )}
               {lastResult.coverage === 1 && (
                 <PerfectCelebration key={resultCount} />
               )}
@@ -736,12 +781,13 @@ export function ShadowingSession({
               <Button variant="secondary" onClick={speech.stop}>
                 {t("stop")}
               </Button>
-            ) : showingResult && lastResult?.complete ? (
+            ) : showingResult && currentDone ? (
               <Button ref={nextRef} variant="primary" arrow onClick={goNext}>
                 {isLast ? t("seeResult") : t("next")}
               </Button>
             ) : (
               <Button
+                ref={shadowRef}
                 variant="primary"
                 disabled={player.status !== "ready"}
                 onClick={() => attempt(current)}
@@ -764,6 +810,31 @@ export function ShadowingSession({
             ) : null
           }
         >
+          {/* A sentence that is done can still be heard and read again
+              (D273); the record keeps its best try. */}
+          {!manual && showingResult && currentDone && (
+            <>
+              <Button
+                variant="secondary"
+                disabled={player.status !== "ready"}
+                onClick={() => playback.play()}
+              >
+                {t("replay")}
+              </Button>
+              <Button
+                variant="secondary"
+                disabled={player.status !== "ready"}
+                onClick={() => attempt(current)}
+              >
+                {t("readAgain")}
+              </Button>
+            </>
+          )}
+          {reviewing && phase === "ready" && !showingResult && (
+            <Button variant="ghost" onClick={goNext}>
+              {isLast ? t("seeResult") : t("resume")}
+            </Button>
+          )}
           {handsFree && started && (
             <Button variant="ghost" onClick={togglePause}>
               {paused ? tHands("resume") : tHands("pause")}
@@ -834,7 +905,16 @@ export function ShadowingSession({
       {children}
 
       <section className="practice-column mt-12">
-        <RecordList video={video} records={records} current={current} />
+        <RecordList
+          video={video}
+          records={records}
+          current={current}
+          onOpen={
+            phase === "playing" || phase === "listening"
+              ? undefined
+              : openSentence
+          }
+        />
       </section>
       <PracticeActionsSpacer />
     </>
@@ -845,23 +925,24 @@ function RecordList({
   video,
   records,
   current,
+  onOpen,
 }: {
   video: PracticeMaterial;
   records: SentenceRecords;
   current?: number;
+  /** Opens a done sentence to replay or read again (D273). */
+  onOpen?: (index: number) => void;
 }) {
   const t = useTranslations("shadowing");
   const format = useFormatter();
+  const rowClassName =
+    "grid w-full grid-cols-[2rem_1fr_auto] items-baseline gap-4 py-4 text-left";
   return (
     <ol className="border-t border-line">
       {video.sentences.map((sentence, index) => {
         const record = records[index];
-        return (
-          <li
-            key={sentence.i}
-            aria-current={index === current ? "step" : undefined}
-            className="grid grid-cols-[2rem_1fr_auto] items-baseline gap-4 border-b border-line py-4"
-          >
+        const content = (
+          <>
             <span className="text-metadata text-ink-muted tabular-nums">
               {String(index + 1).padStart(2, "0")}
             </span>
@@ -885,6 +966,26 @@ function RecordList({
                     ? t("manualDone")
                     : ""}
             </span>
+          </>
+        );
+        return (
+          <li
+            key={sentence.i}
+            aria-current={index === current ? "step" : undefined}
+            className="border-b border-line"
+          >
+            {record?.done && onOpen && index !== current ? (
+              <button
+                type="button"
+                onClick={() => onOpen(index)}
+                className={`${rowClassName} relative rounded-base hover:bg-ink/4`}
+              >
+                <span className="sr-only">{t("openSentence")} </span>
+                {content}
+              </button>
+            ) : (
+              <div className={rowClassName}>{content}</div>
+            )}
           </li>
         );
       })}

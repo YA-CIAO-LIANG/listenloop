@@ -19,7 +19,7 @@ const read = () =>
   readDictationAuto(typeof window === "undefined" ? null : window.localStorage);
 
 /**
- * Whether dictation's auto mode is on for this device (D273), and a setter
+ * Whether dictation's auto mode is on for this device (D274), and a setter
  * that every open component hears. Off while rendering on the server.
  */
 export function useDictationAuto(): [boolean, (on: boolean) => void] {

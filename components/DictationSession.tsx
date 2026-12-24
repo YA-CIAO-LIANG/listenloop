@@ -167,7 +167,7 @@ export function DictationSession({
   const [feedbackIndex, setFeedbackIndex] = useState<number | null>(null);
   const [input, setInput] = useState("");
   const [skipArmed, setSkipArmed] = useState(false);
-  // Auto mode (D273, off by default): one tap on "Start practice" lets
+  // Auto mode (D274, off by default): one tap on "Start practice" lets
   // the sound play, then each answer moves on by itself after a pause.
   const [auto] = useDictationAuto();
   const [started, setStarted] = useState(false);
@@ -388,7 +388,27 @@ export function DictationSession({
     play();
   }, [ready, practicing, feedbackIndex, play, auto]);
 
-  /** Auto mode (D273): the tap the browser needs before any sound. */
+  // A sentence opened from the results plays once the player is there
+  // (D273): the results view has no player of its own.
+  const pendingPlay = useRef(false);
+  useEffect(() => {
+    if (!pendingPlay.current || !ready || feedbackIndex === null) return;
+    pendingPlay.current = false;
+    replay(play);
+  }, [ready, feedbackIndex, play]);
+
+  /**
+   * Back to an answered sentence from the results (D273): its answer and
+   * notes, with "Replay" and "Loop"; the score stays the first answer.
+   * "See results" comes back.
+   */
+  function reviewSentence(index: number) {
+    pendingPlay.current = true;
+    setFeedbackIndex(index);
+    window.scrollTo?.({ top: 0 });
+  }
+
+  /** Auto mode (D274): the tap the browser needs before any sound. */
   function startPractice() {
     autoPlayed.current = true;
     setStarted(true);
@@ -480,11 +500,11 @@ export function DictationSession({
     setFeedbackIndex(null);
     if (nextIndex === -1) return; // all answered → results view
     setCurrent(nextIndex);
-    // Paused auto mode waits for "Resume" (D273).
+    // Paused auto mode waits for "Resume" (D274).
     if (!(auto && paused)) looping.start(nextIndex);
   }
 
-  // Auto mode (D273): after an answer the result shows for a while, then
+  // Auto mode (D274): after an answer the result shows for a while, then
   // the next sentence plays by itself. Never on the last sentence (the
   // learner opens the results), never while paused, and never when the
   // learner has moved focus away from "Next" (replaying, reporting,
@@ -656,6 +676,7 @@ export function DictationSession({
           )}
           officialScore={officialScore}
           onRetry={beginRetry}
+          onReplay={reviewSentence}
           saveError={saveError}
         />
         {children}
@@ -914,6 +935,7 @@ function DictationResult({
   pace: heardPace,
   officialScore,
   onRetry,
+  onReplay,
   saveError,
 }: {
   video: PracticeMaterial;
@@ -931,6 +953,8 @@ function DictationResult({
   pace: Pace | null;
   officialScore: number;
   onRetry: () => void;
+  /** Opens an answered sentence to hear it again (D273). */
+  onReplay: (index: number) => void;
   saveError: ReactNode;
 }) {
   const t = useTranslations("dictation");
@@ -1013,9 +1037,19 @@ function DictationResult({
                     {sentence.zh}
                   </p>
                 </div>
-                <span className="text-supporting text-ink-muted tabular-nums">
-                  {percent(accuracy)}
-                </span>
+                <div className="flex items-baseline gap-3 split:flex-col split:items-end">
+                  <span className="text-supporting text-ink-muted tabular-nums">
+                    {percent(accuracy)}
+                  </span>
+                  <Button
+                    variant="ghost"
+                    size="sm"
+                    aria-label={t("replaySentence", { n: index + 1 })}
+                    onClick={() => onReplay(index)}
+                  >
+                    {t("replay")}
+                  </Button>
+                </div>
               </li>
             );
           })}
