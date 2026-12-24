@@ -10,6 +10,7 @@ import { recordTask } from "@/lib/activity";
 import { perfectSentences } from "@/lib/score-points";
 import { logOfficial, logRetry, updateActivity } from "@/lib/claim-rewards";
 import { passRulesOf } from "@/lib/pass-rules";
+import { practiceTarget } from "@/lib/practice-target";
 import type { Progress } from "@/lib/progress";
 import { scoreShadowing } from "@/lib/scoring/shadowing";
 import { wordDiff } from "@/lib/scoring/word-diff";
@@ -39,13 +40,14 @@ import { ButtonLink } from "./ButtonLink";
 import { PracticeSkeleton } from "./Skeleton";
 import { Dialog } from "./Dialog";
 import { PerfectCelebration } from "./PerfectCelebration";
-import type { DictationPlan } from "@/lib/dictation-plan";
+import { dictationPlanOf, type DictationPlan } from "@/lib/dictation-plan";
 import { WeekResult } from "./WeekResult";
 import { NextDayNote } from "./NextDayNote";
 import { ReportSentence } from "./ReportSentence";
 import { SentenceExplanation } from "./SentenceExplanation";
 import { missedPieces } from "@/lib/custom-practice/marks";
 import { notesForSentence } from "@/lib/videos";
+import { PassTarget } from "./PassTarget";
 import { ProgressBar } from "./ProgressBar";
 import { RewardGainedNote } from "./RewardBadge";
 import {
@@ -117,6 +119,7 @@ export function ShadowingSession({
   reportTrouble = reportShadowingTrouble,
 }: ShadowingSessionProps) {
   const t = useTranslations("shadowing");
+  const tTarget = useTranslations("passTarget");
   const tHands = useTranslations("handsFree");
   const tHandout = useTranslations("handout");
   const tListen = useTranslations("listen");
@@ -597,6 +600,15 @@ export function ShadowingSession({
             showCount={false}
           />
         </div>
+        {/* The practice's own target, in both runs (D272). */}
+        <PassTarget
+          videoId={video.id}
+          target={practiceTarget(
+            day,
+            dictationPlanOf(progress),
+            passRulesOf(progress),
+          )}
+        />
 
         {notice && (
           <div
@@ -662,7 +674,10 @@ export function ShadowingSession({
             >
               {lastResult.complete && <span aria-hidden="true">✓ </span>}
               {lastResult.complete ? `${t("passed")} · ` : ""}
-              {t("coverage", { score: percent(lastResult.coverage) })}
+              {tTarget("coverage", {
+                score: percent(lastResult.coverage),
+                min: percent(passRulesOf(progress).shadowingMin),
+              })}
               {!lastResult.complete && <> · {t("notYet")}</>}
               {lastResult.coverage === 1 && (
                 <PerfectCelebration key={resultCount} />

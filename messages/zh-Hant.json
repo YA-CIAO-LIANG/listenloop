@@ -3076,6 +3076,18 @@
     "finishDay7": "完成就通過",
     "noDictation": "這份練習不聽寫：7 天的跟讀都完成就通過，聽寫的條件不適用。"
   },
+  "passTarget": {
+    "shadowing": "每句念到 {min} 以上算念完",
+    "dictationAny": "每句都作答即完成",
+    "dictationMin": "這次要達到 {min} 才算完成",
+    "weekImprove": "本週通過：正確率比第 1 天進步",
+    "weekScore": "本週通過：正確率達到 {score}",
+    "weekFinish": "本週通過：完成第 7 天",
+    "separator": " · ",
+    "adjust": "調整",
+    "adjustLabel": "調整通關條件",
+    "coverage": "涵蓋率 {score}（門檻 {min}）"
+  },
   "score": {
     "title": "分數",
     "rules": "每完成一天的任務 +10；每句 100% 再 +2；連續練習第 2 天起每天 +5。分數只會增加，用來解鎖網站的主題顏色。",

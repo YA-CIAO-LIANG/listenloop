@@ -32,6 +32,7 @@ import {
   type Speeds,
 } from "@/lib/dictation";
 import { passRulesOf } from "@/lib/pass-rules";
+import { practiceTarget } from "@/lib/practice-target";
 import { DEFAULT_SPEED, pace, type Pace, type Speed } from "@/lib/speed";
 import { recordTask } from "@/lib/activity";
 import { addMisses, sentenceMisses } from "@/lib/review";
@@ -53,6 +54,7 @@ import { PracticeFrame } from "./PracticeFrame";
 import { HandsFreeSetting } from "./HandsFreeSetting";
 import { HandsFreeStatus } from "./HandsFreeStatus";
 import { useHandsFree } from "./useHandsFree";
+import { PassTarget } from "./PassTarget";
 import { ProgressBar } from "./ProgressBar";
 import { QuizInvite } from "./QuizInvite";
 import { RewardGainedNote } from "./RewardBadge";
@@ -71,7 +73,7 @@ import { useSentencePlayback } from "./useSentencePlayback";
 import { usePracticeTimer } from "./usePracticeTimer";
 import { useSentencePlayer } from "./useSentencePlayer";
 import { WeekResult } from "./WeekResult";
-import type { DictationPlan } from "@/lib/dictation-plan";
+import { dictationPlanOf, type DictationPlan } from "@/lib/dictation-plan";
 import { WordDiffView } from "./WordDiffView";
 import { useStores } from "./StoresProvider";
 import { logClientEvent } from "./useEventLog";
@@ -660,6 +662,15 @@ export function DictationSession({
               showCount={false}
             />
           </div>
+          {/* The practice's own target, in both runs (D272). */}
+          <PassTarget
+            videoId={video.id}
+            target={practiceTarget(
+              day,
+              dictationPlanOf(progress),
+              passRulesOf(progress),
+            )}
+          />
 
           <div ref={videoRef} className="scroll-mt-16">
             <PracticeFrame player={player} />

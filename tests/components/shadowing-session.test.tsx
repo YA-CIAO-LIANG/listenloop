@@ -186,6 +186,42 @@ describe("ShadowingSession", () => {
     });
   });
 
+  it("shows the practice's own threshold, with a link to change it (D272)", async () => {
+    const start = startShadowing(null, "test-video", 2, 2, "2026-10-25");
+    await renderSession(
+      memoryStore({
+        ...start,
+        rules: {
+          dictationMin: 0,
+          shadowingMin: 0.8,
+          day7: { kind: "improve" },
+        },
+      }),
+    );
+    expect(screen.getByTestId("pass-target").textContent).toContain(
+      "每句念到 80% 以上算念完",
+    );
+    expect(
+      screen.getByRole("link", { name: "調整通關條件" }).getAttribute("href"),
+    ).toBe("/videos/test-video#pass-rules");
+
+    fireEvent.click(button("播放並跟讀"));
+    finishPlaying();
+    say("go");
+    expect(screen.getByText(/涵蓋率 50%（門檻 80%）/)).toBeDefined();
+  });
+
+  it("shows the default threshold in practice mode too (D272)", async () => {
+    let done = startShadowing(null, video.id, 2, 2, today);
+    done = submitShadowing(done, 2, 0, { coverage: 0.8 }, today);
+    done = submitShadowing(done, 2, 1, { coverage: 1 }, today);
+    await renderSession(memoryStore(done), true);
+    expect(screen.getByText(/練習模式/)).toBeDefined();
+    expect(screen.getByTestId("pass-target").textContent).toContain(
+      "每句念到 60% 以上算念完",
+    );
+  });
+
   it("plays the first sentence by itself, without listening (D90)", async () => {
     playSegment.mockClear();
     FakeRecognition.last = undefined;
@@ -234,7 +270,7 @@ describe("ShadowingSession", () => {
     finishPlaying();
     say("go");
 
-    expect(screen.getByText(/涵蓋率 50% · 還差一點/)).toBeDefined();
+    expect(screen.getByText(/涵蓋率 50%（門檻 60%） · 還差一點/)).toBeDefined();
     const missed = screen.getByText("（漏念）").parentElement;
     expect(missed?.textContent).toBe("home.（漏念）");
     expect(missed?.className).toContain("underline");

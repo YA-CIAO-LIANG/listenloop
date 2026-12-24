@@ -103,6 +103,22 @@ describe("official result screen", () => {
 });
 
 describe("retry", () => {
+  it("shows the practice's own target while retrying (D272)", async () => {
+    const done: Progress = {
+      ...officiallyDone(),
+      rules: {
+        dictationMin: 0.2,
+        shadowingMin: 0.6,
+        day7: { kind: "improve" },
+      },
+    };
+    await renderSession(memoryStore(done), true);
+    expect(screen.getByText(/練習模式/)).toBeDefined();
+    expect(screen.getByTestId("pass-target").textContent).toContain(
+      "這次要達到 20% 才算完成",
+    );
+  });
+
   it("never changes the saved official score", async () => {
     const store = memoryStore(officiallyDone());
     const before = structuredClone(store.saved());

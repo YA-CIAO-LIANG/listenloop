@@ -3078,6 +3078,18 @@
     "finishDay7": "Finishing it passes",
     "noDictation": "This practice has no dictation: finishing all seven days of shadowing passes, and the dictation rules don’t apply."
   },
+  "passTarget": {
+    "shadowing": "A sentence counts as read at {min} or more",
+    "dictationAny": "Answer every sentence to finish",
+    "dictationMin": "Reach {min} this time to finish",
+    "weekImprove": "Week passes: beat Day 1’s accuracy",
+    "weekScore": "Week passes: reach {score} accuracy",
+    "weekFinish": "Week passes: finish Day 7",
+    "separator": " · ",
+    "adjust": "Adjust",
+    "adjustLabel": "Adjust pass rules",
+    "coverage": "Coverage {score} (target {min})"
+  },
   "score": {
     "title": "Score",
     "rules": "Each finished day +10; each sentence at 100% +2 more; from the 2nd day in a row, +5 a day. Your score only goes up, and unlocks the site’s accent colors.",
