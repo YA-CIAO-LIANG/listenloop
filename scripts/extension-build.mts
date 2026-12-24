@@ -5,7 +5,7 @@
  *   npm run extension:build -- --site http://localhost:3000
  *   npm run extension:build -- --store            # zip for the Web Store
  *
- * Copies extension/ to extension-dist/<host>/, points config.js and the
+ * Copies extension/ to extension-dist/<host, dashed>/, points config.js and the
  * host permission at the site, and with --store leaves out the manifest's
  * `key` (the Web Store gives the listing its own) and zips the folder.
  * Load the folder in chrome://extensions ("Load unpacked").
@@ -57,16 +57,20 @@ export function manifestFor(
   return result;
 }
 
+/**
+ * The output folder's name for `site`: letters, digits and dashes only.
+ * A folder whose name ends in ".app" (listenloop-three.vercel.app) is an
+ * application to macOS, and Chrome's folder picker can't choose it.
+ */
+export const folderFor = (site: string) =>
+  new URL(site).host.replace(/[^a-z0-9]+/gi, "-");
+
 export const configFor = (site: string) =>
   `// Written by npm run extension:build.\nglobalThis.LISTENLOOP_CONFIG = { siteUrl: ${JSON.stringify(site)} };\n`;
 
 function build(options: BuildOptions): string {
   const root = resolve(import.meta.dirname, "..");
-  const out = join(
-    root,
-    "extension-dist",
-    new URL(options.site).host.replace(":", "-"),
-  );
+  const out = join(root, "extension-dist", folderFor(options.site));
   rmSync(out, { recursive: true, force: true });
   mkdirSync(out, { recursive: true });
   cpSync(join(root, "extension"), out, { recursive: true });
