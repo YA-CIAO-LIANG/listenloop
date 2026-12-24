@@ -121,7 +121,7 @@ async function renderSession(store = memoryStore(), startInRetry = false) {
   return store;
 }
 
-const button = (name: string) => screen.getByRole("button", { name });
+const button = (name: string | RegExp) => screen.getByRole("button", { name });
 
 /** Ends the playing segment, as the player does after `end`. */
 function finishPlaying() {
@@ -640,5 +640,150 @@ describe("ShadowingSession hands-free (D125)", () => {
     fireEvent.click(screen.getByRole("checkbox", { name: /免手動練習/ }));
     expect(localStorage.getItem(HANDS_FREE_KEY)).toBe("off");
     expect(button("播放並跟讀")).toBeDefined();
+  });
+});
+
+describe("ShadowingSession after a sentence passes (D273)", () => {
+  it("replays the sentence and reads it again, keeping the best record", async () => {
+    const store = await renderSession();
+    shadow("go home");
+    expect(screen.getByText(/念完了 · 涵蓋率 100%/)).toBeDefined();
+
+    // Replay: plays the same sentence, nothing else changes.
+    playSegment.mockClear();
+    fireEvent.click(button("重播"));
+    expect(playSegment).toHaveBeenLastCalledWith(0.85, 2.25, undefined);
+    expect(screen.getByText(/念完了 · 涵蓋率 100%/)).toBeDefined();
+
+    // Read again: plays, listens, and shows this try's coverage.
+    fireEvent.click(button("再念一次"));
+    finishPlaying();
+    expect(screen.getByText("正在聽你念…")).toBeDefined();
+    say("go");
+    expect(
+      screen.getByText(/涵蓋率 50%（門檻 60%） · 這句已經念完了/),
+    ).toBeDefined();
+    // The worse try never un-passes it or lowers its coverage.
+    expect(store.saved()?.days[2]?.sentences?.[0]).toEqual({
+      done: true,
+      coverage: 1,
+    });
+    // Still free to move on.
+    fireEvent.click(button("下一句"));
+    expect(screen.getByText("第 2 / 2 句")).toBeDefined();
+  });
+
+  it("a better try raises the stored coverage", async () => {
+    const store = await renderSession();
+    shadow("go home");
+    fireEvent.click(button("下一句"));
+    finishPlaying();
+    say("we moved to city");
+    expect(screen.getByText(/念完了 · 涵蓋率 80%/)).toBeDefined();
+    expect(store.saved()?.days[2]?.done).toBe(true);
+    // The day is finished, so its record no longer changes…
+    fireEvent.click(button("再念一次"));
+    finishPlaying();
+    say("we moved to the city");
+    // …but this try's coverage shows.
+    expect(screen.getByText(/念完了 · 涵蓋率 100%/)).toBeDefined();
+    expect(store.saved()?.days[2]?.sentences?.[1]?.coverage).toBe(0.8);
+    fireEvent.click(button("查看結果"));
+    expect(screen.getByText("今天的跟讀完成了！")).toBeDefined();
+  });
+
+  it("before the day is done, a better try raises the stored coverage", async () => {
+    let started = startShadowing(null, video.id, 2, 2, today);
+    started = submitShadowing(started, 2, 1, { coverage: 0.8 }, today);
+    const store = await renderSession(memoryStore(started));
+    expect(screen.getByText("第 1 / 2 句")).toBeDefined();
+    fireEvent.click(button(/重播或再念一次：.*We moved/));
+    shadow("we moved to the city");
+    expect(store.saved()?.days[2]?.sentences?.[1]).toEqual({
+      done: true,
+      coverage: 1,
+    });
+    // "Next" goes back to the sentence still open.
+    fireEvent.click(button("下一句"));
+    expect(screen.getByText("第 1 / 2 句")).toBeDefined();
+  });
+
+  it("goes back to a done sentence from the list to replay and read it again", async () => {
+    const store = await renderSession();
+    shadow("go home");
+    fireEvent.click(button("下一句"));
+    // Not while sentence 2 plays or listens.
+    expect(screen.queryByRole("button", { name: /重播或再念一次/ })).toBeNull();
+    finishPlaying();
+    act(() => FakeRecognition.last?.onerror?.({ error: "no-speech" }));
+    playSegment.mockClear();
+
+    fireEvent.click(button(/重播或再念一次：.*Go home\./));
+    expect(screen.getByText("第 1 / 2 句")).toBeDefined();
+    // It plays by itself, without listening; focus is on reading it again.
+    expect(playSegment).toHaveBeenLastCalledWith(0.85, 2.25, undefined);
+    expect(document.activeElement).toBe(button("播放並跟讀"));
+    shadow("go home");
+    expect(screen.getByText(/念完了 · 涵蓋率 100%/)).toBeDefined();
+    // "Next" goes to the sentence still open.
+    fireEvent.click(button("下一句"));
+    expect(screen.getByText("第 2 / 2 句")).toBeDefined();
+    expect(store.saved()?.days[2]?.sentences?.[1]?.done).toBe(false);
+  });
+
+  it("from the results, reads a sentence again without changing the finished day", async () => {
+    let done = startShadowing(null, video.id, 2, 2, today);
+    done = submitShadowing(done, 2, 0, { coverage: 0.8 }, today);
+    done = submitShadowing(done, 2, 1, { coverage: 1 }, today);
+    const store = await renderSession(memoryStore(done));
+    expect(screen.getByText("今天的跟讀完成了！")).toBeDefined();
+
+    fireEvent.click(button(/重播或再念一次：.*Go home\./));
+    expect(screen.getByText("第 1 / 2 句")).toBeDefined();
+    shadow("go home");
+    expect(screen.getByText(/念完了 · 涵蓋率 100%/)).toBeDefined();
+    // A finished day never changes.
+    expect(store.saved()).toBe(done);
+
+    fireEvent.click(button("查看結果"));
+    expect(screen.getByText("今天的跟讀完成了！")).toBeDefined();
+  });
+
+  it("without reading, “See results” leads back from a reopened sentence", async () => {
+    let done = startShadowing(null, video.id, 2, 2, today);
+    done = submitShadowing(done, 2, 0, { coverage: 0.8 }, today);
+    done = submitShadowing(done, 2, 1, { coverage: 1 }, today);
+    await renderSession(memoryStore(done));
+    fireEvent.click(button(/重播或再念一次：.*We moved/));
+    expect(screen.getByText("第 2 / 2 句")).toBeDefined();
+    fireEvent.click(button("查看結果"));
+    expect(screen.getByText("今天的跟讀完成了！")).toBeDefined();
+  });
+});
+
+describe("ShadowingSession hands-free after a pass (D273)", () => {
+  beforeEach(() => localStorage.removeItem(HANDS_FREE_KEY));
+
+  it("“Read again” cancels moving on, and a short re-read still moves on", async () => {
+    const store = await renderSession();
+    fireEvent.click(button("開始練習"));
+    finishPlaying();
+    say("go home");
+    expect(screen.getByText(/念完了 · 涵蓋率 100%/)).toBeDefined();
+
+    // Before the pause ends, read it again: no moving on.
+    fireEvent.click(button("再念一次"));
+    act(() => vi.advanceTimersByTime(HANDS_FREE_NEXT_MS * 2));
+    expect(screen.getByText("第 1 / 2 句")).toBeDefined();
+    finishPlaying();
+    say("go");
+    expect(
+      screen.getByText(/涵蓋率 50%（門檻 60%） · 這句已經念完了/),
+    ).toBeDefined();
+    expect(store.saved()?.days[2]?.sentences?.[0]?.done).toBe(true);
+
+    // The sentence is done, so it moves on instead of trying again.
+    act(() => vi.advanceTimersByTime(HANDS_FREE_NEXT_MS));
+    expect(screen.getByText("第 2 / 2 句")).toBeDefined();
   });
 });

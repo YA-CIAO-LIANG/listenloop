@@ -386,6 +386,26 @@ export function DictationSession({
     play();
   }, [ready, practicing, feedbackIndex, play, handsFree]);
 
+  // A sentence opened from the results plays once the player is there
+  // (D273): the results view has no player of its own.
+  const pendingPlay = useRef(false);
+  useEffect(() => {
+    if (!pendingPlay.current || !ready || feedbackIndex === null) return;
+    pendingPlay.current = false;
+    replay(play);
+  }, [ready, feedbackIndex, play]);
+
+  /**
+   * Back to an answered sentence from the results (D273): its answer and
+   * notes, with "Replay" and "Loop"; the score stays the first answer.
+   * "See results" comes back.
+   */
+  function reviewSentence(index: number) {
+    pendingPlay.current = true;
+    setFeedbackIndex(index);
+    window.scrollTo?.({ top: 0 });
+  }
+
   /** Hands-free (D125): the tap the browser needs before any sound. */
   function startPractice() {
     autoPlayed.current = true;
@@ -626,6 +646,7 @@ export function DictationSession({
           )}
           officialScore={officialScore}
           onRetry={beginRetry}
+          onReplay={reviewSentence}
           saveError={saveError}
         />
         {children}
@@ -882,6 +903,7 @@ function DictationResult({
   pace: heardPace,
   officialScore,
   onRetry,
+  onReplay,
   saveError,
 }: {
   video: PracticeMaterial;
@@ -899,6 +921,8 @@ function DictationResult({
   pace: Pace | null;
   officialScore: number;
   onRetry: () => void;
+  /** Opens an answered sentence to hear it again (D273). */
+  onReplay: (index: number) => void;
   saveError: ReactNode;
 }) {
   const t = useTranslations("dictation");
@@ -981,9 +1005,19 @@ function DictationResult({
                     {sentence.zh}
                   </p>
                 </div>
-                <span className="text-supporting text-ink-muted tabular-nums">
-                  {percent(accuracy)}
-                </span>
+                <div className="flex items-baseline gap-3 split:flex-col split:items-end">
+                  <span className="text-supporting text-ink-muted tabular-nums">
+                    {percent(accuracy)}
+                  </span>
+                  <Button
+                    variant="ghost"
+                    size="sm"
+                    aria-label={t("replaySentence", { n: index + 1 })}
+                    onClick={() => onReplay(index)}
+                  >
+                    {t("replay")}
+                  </Button>
+                </div>
               </li>
             );
           })}

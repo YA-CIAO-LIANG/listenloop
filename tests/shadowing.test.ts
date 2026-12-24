@@ -131,3 +131,30 @@ describe("official shadowing run", () => {
     );
   });
 });
+
+describe("reading a done sentence again (D273)", () => {
+  it("raises the stored coverage on a better try while the day is open", () => {
+    let progress = startShadowing(null, "sintel", 2, 2, today);
+    progress = submitShadowing(progress, 2, 0, { coverage: 0.7 }, today);
+    progress = submitShadowing(progress, 2, 0, { coverage: 0.9 }, today);
+    expect(progress.days[2]?.sentences?.[0]).toEqual({
+      done: true,
+      coverage: 0.9,
+    });
+    expect(progress.days[2]?.done).toBe(false);
+  });
+
+  it("never un-passes a sentence or lowers its coverage on a worse try", () => {
+    let progress = startShadowing(null, "sintel", 2, 2, today);
+    progress = submitShadowing(progress, 2, 0, { coverage: 0.9 }, today);
+    const after = submitShadowing(progress, 2, 0, { coverage: 0.1 }, today);
+    expect(after).toBe(progress);
+    // "I said it" or skipping can't change a done sentence either.
+    expect(submitShadowing(progress, 2, 0, { manual: true }, today)).toBe(
+      progress,
+    );
+    expect(submitShadowing(progress, 2, 0, { skipped: true }, today)).toBe(
+      progress,
+    );
+  });
+});
