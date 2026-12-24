@@ -3,7 +3,7 @@
 import { useTranslations } from "next-intl";
 
 export type HandsFreeState =
-  "start" | "playing" | "listen" | "recognizing" | "type" | "paused";
+  "start" | "playing" | "listen" | "recognizing" | "type" | "next" | "paused";
 
 /**
  * What hands-free practice is doing now (D125): "Playing", "Say it after

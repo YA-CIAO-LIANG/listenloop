@@ -5,7 +5,11 @@ import {
   DictationSession,
   SKIP_CONFIRM_MS,
 } from "@/components/DictationSession";
-import { HANDS_FREE_KEY } from "@/lib/hands-free";
+import {
+  DICTATION_AUTO_KEY,
+  DICTATION_AUTO_NEXT_MS,
+  HANDS_FREE_KEY,
+} from "@/lib/hands-free";
 import { startDictation, submitAnswer } from "@/lib/dictation";
 import { LOOP_GAP_MS, LOOP_STORAGE_KEY } from "@/lib/player/loop";
 import { createProgress, type Progress } from "@/lib/progress";
@@ -112,8 +116,12 @@ async function renderSession(store = memoryStore()) {
 
 const input = () => screen.getByRole("textbox", { name: "你聽到的句子" });
 
-// These tests use the buttons as before; hands-free has its own (D125).
-beforeEach(() => localStorage.setItem(HANDS_FREE_KEY, "off"));
+// Manual mode is the default (D274); shadowing's hands-free switch (on by
+// default, D125) doesn't change dictation.
+beforeEach(() => {
+  localStorage.removeItem(DICTATION_AUTO_KEY);
+  localStorage.removeItem(HANDS_FREE_KEY);
+});
 
 describe("DictationSession", () => {
   beforeEach(() => playSegment.mockClear());
@@ -616,13 +624,11 @@ describe("DictationSession with a created practice", () => {
   });
 });
 
-describe("DictationSession hands-free (D125)", () => {
-  beforeEach(() => {
-    localStorage.removeItem(HANDS_FREE_KEY);
-    playSegment.mockClear();
-  });
+describe("DictationSession manual mode (default, D274)", () => {
+  beforeEach(() => playSegment.mockClear());
+  afterEach(() => vi.useRealTimers());
 
-  it("waits for “Start practice”, then plays each sentence by itself", async () => {
+  it("has no Start button and never moves on by itself", async () => {
     renderWithIntl(
       <DictationSession
         video={video}
@@ -632,25 +638,112 @@ describe("DictationSession hands-free (D125)", () => {
       />,
     );
     await act(async () => {});
+    // The first sentence played by itself once the player was ready (D90).
+    expect(playSegment).toHaveBeenCalledTimes(1);
+    expect(screen.queryByRole("button", { name: "開始練習" })).toBeNull();
+    expect(screen.queryByRole("button", { name: "暫停" })).toBeNull();
+    const toggle = screen.getByRole("checkbox", { name: /聽寫自動模式/ });
+    expect((toggle as HTMLInputElement).checked).toBe(false);
+
+    vi.useFakeTimers();
+    fireEvent.change(input(), { target: { value: "go home" } });
+    fireEvent.keyDown(input(), { key: "Enter" });
+    act(() => vi.advanceTimersByTime(DICTATION_AUTO_NEXT_MS * 3));
+    expect(screen.getByRole("button", { name: "下一句" })).toBeDefined();
+    expect(screen.getByText("第 1 / 2 句")).toBeDefined();
+  });
+});
+
+describe("DictationSession auto mode (D274)", () => {
+  beforeEach(() => {
+    localStorage.setItem(DICTATION_AUTO_KEY, "on");
+    playSegment.mockClear();
+  });
+  afterEach(() => vi.useRealTimers());
+
+  async function renderAuto() {
+    renderWithIntl(
+      <DictationSession
+        video={video}
+        day={1}
+        title="第 1 天：精聽聽寫"
+        store={memoryStore()}
+      />,
+    );
+    await act(async () => {});
+  }
+
+  function answer(text: string) {
+    fireEvent.change(input(), { target: { value: text } });
+    fireEvent.keyDown(input(), { key: "Enter" });
+  }
+
+  it("waits for “Start practice”, then moves on and plays after each answer", async () => {
+    await renderAuto();
     expect(playSegment).not.toHaveBeenCalled();
+    expect(screen.getByText(/按「開始練習」後自動播放/)).toBeDefined();
     fireEvent.click(screen.getByRole("button", { name: "開始練習" }));
     expect(playSegment).toHaveBeenCalledTimes(1);
-    await userEvent.type(input(), "go home{Enter}");
+    expect(document.activeElement).toBe(input());
+
+    vi.useFakeTimers();
+    answer("go home");
+    expect(screen.getByText("馬上進下一句…")).toBeDefined();
+    playSegment.mockClear();
+    act(() => vi.advanceTimersByTime(DICTATION_AUTO_NEXT_MS - 100));
+    // The result stays long enough to read.
+    expect(screen.getByRole("button", { name: "下一句" })).toBeDefined();
+    act(() => vi.advanceTimersByTime(100));
+    expect(screen.getByText("第 2 / 2 句")).toBeDefined();
+    expect(playSegment).toHaveBeenCalledTimes(1);
+    expect(document.activeElement).toBe(input());
+
+    // The last sentence waits for the learner to open the results.
+    answer("we moved");
+    act(() => vi.advanceTimersByTime(DICTATION_AUTO_NEXT_MS * 3));
+    expect(screen.getByRole("button", { name: "查看結果" })).toBeDefined();
+  });
+
+  it("a skipped sentence moves on the same way", async () => {
+    await renderAuto();
+    fireEvent.click(screen.getByRole("button", { name: "開始練習" }));
+    vi.useFakeTimers();
+    fireEvent.click(screen.getByRole("button", { name: "跳過" }));
+    fireEvent.click(screen.getByRole("button", { name: "確定跳過？" }));
+    act(() => vi.advanceTimersByTime(DICTATION_AUTO_NEXT_MS));
+    expect(screen.getByText("第 2 / 2 句")).toBeDefined();
+  });
+
+  it("pause stops the countdown; resume picks it up again", async () => {
+    await renderAuto();
+    fireEvent.click(screen.getByRole("button", { name: "開始練習" }));
+    vi.useFakeTimers();
+    answer("go home");
+    fireEvent.click(screen.getByRole("button", { name: "暫停" }));
+    act(() => vi.advanceTimersByTime(DICTATION_AUTO_NEXT_MS * 3));
+    expect(screen.getByText("第 1 / 2 句")).toBeDefined();
+    expect(screen.getByText(/已暫停/)).toBeDefined();
+    fireEvent.click(screen.getByRole("button", { name: "繼續" }));
+    act(() => vi.advanceTimersByTime(DICTATION_AUTO_NEXT_MS));
+    expect(screen.getByText("第 2 / 2 句")).toBeDefined();
+  });
+
+  it("doesn't move on when the learner moved focus elsewhere (replay)", async () => {
+    await renderAuto();
+    fireEvent.click(screen.getByRole("button", { name: "開始練習" }));
+    vi.useFakeTimers();
+    answer("go home");
+    const replayButton = screen.getByRole("button", { name: "重播" });
+    replayButton.focus();
+    fireEvent.click(replayButton);
+    act(() => vi.advanceTimersByTime(DICTATION_AUTO_NEXT_MS * 3));
+    expect(screen.getByText("第 1 / 2 句")).toBeDefined();
     fireEvent.click(screen.getByRole("button", { name: "下一句" }));
-    expect(playSegment).toHaveBeenCalledTimes(2);
     expect(screen.getByText("第 2 / 2 句")).toBeDefined();
   });
 
   it("typing first counts as starting; pause keeps the next sentence quiet", async () => {
-    renderWithIntl(
-      <DictationSession
-        video={video}
-        day={1}
-        title="第 1 天：精聽聽寫"
-        store={memoryStore()}
-      />,
-    );
-    await act(async () => {});
+    await renderAuto();
     await userEvent.type(input(), "go");
     // A typed answer shows Submit instead of Start.
     expect(screen.getByRole("button", { name: "送出" })).toBeDefined();
@@ -661,6 +754,17 @@ describe("DictationSession hands-free (D125)", () => {
     expect(playSegment).not.toHaveBeenCalled();
     fireEvent.click(screen.getByRole("button", { name: "繼續" }));
     expect(playSegment).toHaveBeenCalledTimes(1);
+  });
+
+  it("the switch on the page turns it off and is remembered on this device", async () => {
+    await renderAuto();
+    const toggle = screen.getByRole("checkbox", { name: /聽寫自動模式/ });
+    expect((toggle as HTMLInputElement).checked).toBe(true);
+    fireEvent.click(toggle);
+    expect(localStorage.getItem(DICTATION_AUTO_KEY)).toBeNull();
+    expect(screen.queryByRole("button", { name: "開始練習" })).toBeNull();
+    fireEvent.click(toggle);
+    expect(localStorage.getItem(DICTATION_AUTO_KEY)).toBe("on");
   });
 });
 

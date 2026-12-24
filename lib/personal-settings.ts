@@ -1,7 +1,7 @@
 import { ACCENT_STORAGE_KEY, DEFAULT_ACCENT } from "./accents";
 import { BACKGROUND_STORAGE_KEY, DEFAULT_BACKGROUND } from "./background-ids";
 import { DICTATION_PLAN_KEY } from "./dictation-plan";
-import { HANDS_FREE_KEY } from "./hands-free";
+import { DICTATION_AUTO_KEY, HANDS_FREE_KEY } from "./hands-free";
 import { LEVEL_TEST_KEY } from "./level-test";
 import { MATERIALS_VIEW_KEY } from "./material-folders";
 import { LIBRARY_DEFAULT_STORAGE_KEY } from "./library-config";
@@ -31,6 +31,8 @@ export const PERSONAL_SETTING_KEYS = [
   PLAYBACK_KEY,
   // Which days new practices dictate (D260).
   DICTATION_PLAN_KEY,
+  // Dictation's auto mode, off by default (D274).
+  DICTATION_AUTO_KEY,
 ] as const;
 
 /** When this device's settings last changed (ms), to merge with the account's. */
