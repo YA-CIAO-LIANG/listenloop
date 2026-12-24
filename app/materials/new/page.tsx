@@ -17,6 +17,7 @@ import { ButtonLink } from "@/components/ButtonLink";
 import { featurePaused } from "@/auth/site-switches";
 import { getSignedInUser } from "@/auth/session";
 import { canCreatePractices, getCreator } from "@/auth/creator";
+import { parseExtensionCreateSource } from "@/lib/extension";
 
 /**
  * The server actions on this page call the AI providers: up to 60 s
@@ -52,9 +53,11 @@ export default async function NewMaterialPage({
     }
     notFound();
   }
+  const query = await searchParams;
   // ?official=1: an admin making an official material (D80).
-  const official =
-    (await searchParams).official === "1" && creator.user.role === "admin";
+  const official = query.official === "1" && creator.user.role === "admin";
+  // ?from=extension: the extension's side panel opened it (D280).
+  const fromExtension = official ? null : parseExtensionCreateSource(query);
   const {
     check: allowed,
     week,
@@ -148,6 +151,7 @@ export default async function NewMaterialPage({
             official={official}
             sitePace={await getGenerationPace()}
             allowance={official ? null : allowanceLeft}
+            fromExtension={fromExtension}
             planChars={official ? null : limits.charsPerPractice}
             // Speech to text set up (D130); the plan is checked inside.
             upload={

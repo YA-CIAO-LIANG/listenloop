@@ -1,0 +1,24 @@
+main {
+  max-width: 560px;
+  margin: 48px auto;
+  padding: 0 16px;
+}
+h1 {
+  font-size: 28px;
+  font-weight: 600;
+}
+.primary {
+  min-height: 44px;
+  padding: 10px 20px;
+  border: 1px solid var(--ll-accent);
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--ll-accent) 14%, transparent);
+  color: var(--ll-accent-ink);
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+.primary:focus-visible {
+  outline: 2px solid var(--ll-focus);
+  outline-offset: 2px;
+}

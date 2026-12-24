@@ -5366,5 +5366,58 @@
     "recommended": "Recommended",
     "note": "Days without dictation are shadowing. Once the first day is done, the choice can change from the next week.",
     "current": "Dictation days: {plan} (can change before the next week)"
+  },
+  "extension": {
+    "home": {
+      "title": "ListenLoop extension",
+      "intro": "Practice right beside YouTube or any English web page. Your progress is saved to your account, the same as on the website.",
+      "steps": {
+        "youtube": "Open a YouTube video and click the ListenLoop icon in the toolbar (or \"Practice with ListenLoop\" below the video). Dictate and shadow in the side panel while the video plays in its tab.",
+        "text": "Select some text in an English article, right-click, and choose \"Practice the selected text with ListenLoop\". It becomes a practice with audio.",
+        "progress": "Every task you finish syncs to your account, so you see it on the website, your phone, and here."
+      },
+      "progress": "My progress",
+      "materials": "My materials"
+    },
+    "signIn": {
+      "title": "Sign in first",
+      "body": "Once you sign in, your practice is saved to your account. The website and the extension share the same progress.",
+      "button": "Sign in in a new tab",
+      "after": "When you're done, come back here. The side panel updates by itself."
+    },
+    "signedIn": {
+      "title": "You're signed in",
+      "body": "You can close this tab and go back to the ListenLoop side panel."
+    },
+    "youtube": {
+      "title": "Practice this video",
+      "several": "This video has several practices. Pick one:",
+      "none": "This video has no practice yet. Sign in to make one from its transcript; the video plays in its YouTube tab.",
+      "noneUnavailable": "This video has no practice, and practices can't be made from YouTube videos yet. Try a library video, or select text in an English article to make a practice.",
+      "official": "Official material",
+      "own": "My practice",
+      "create": "Make a new practice from this video"
+    },
+    "text": {
+      "title": "Practice the selected text",
+      "signedOut": "Making a practice needs an account, which is also where your progress is saved."
+    },
+    "create": {
+      "transcriptHint": "Click \"Read the transcript from the YouTube tab\" to fill it in. If that doesn't work, click \"Show transcript\" in the video's description on YouTube, then copy and paste it here.",
+      "readTranscript": "Read the transcript from the YouTube tab",
+      "transcriptFailed": "Couldn't read this video's transcript. Check that the YouTube tab still shows this video and that it has captions, or copy and paste the transcript.",
+      "selectionWaiting": "Reading the text you selected…",
+      "selectionNone": "No selected text came through. Select some text in the article, right-click, and choose \"Practice the selected text with ListenLoop\", or paste it here.",
+      "selectionLoaded": "Filled in the text you selected on \"{title}\".",
+      "selectionRights": "Someone else's article is for your own practice only: practices are private by default, so please don't share it."
+    },
+    "player": {
+      "title": "The video plays in its YouTube tab",
+      "hint": "Press Play and the YouTube tab plays each sentence.",
+      "playing": "Playing…",
+      "checking": "Connecting to the YouTube tab…",
+      "otherVideo": "The YouTube tab isn't showing this video. Open this practice's video in the tab, then press Play.",
+      "noTab": "Can't find the YouTube tab. Open this practice's video in this window (as the active tab), then press Play."
+    }
   }
 }

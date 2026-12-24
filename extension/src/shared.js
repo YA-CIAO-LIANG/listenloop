@@ -1,0 +1,111 @@
+// Helpers shared by the side panel, the background worker, and the
+// YouTube content script (D280). A classic script, not a module: content
+// scripts can't import, so this sets globalThis.ListenLoop. The site's
+// half of the messages is lib/extension.ts; keep the two in step.
+(function (root) {
+  "use strict";
+
+  /** Every message carries this marker (lib/extension.ts MESSAGE_MARK). */
+  const MARK = "listenloop-extension";
+
+  /** The id of a YouTube video page ("watch", "shorts", or youtu.be). */
+  function youtubeIdFromUrl(value) {
+    let url;
+    try {
+      url = new URL(value);
+    } catch {
+      return null;
+    }
+    const host = url.hostname.replace(/^(www|m)\./, "");
+    let id = null;
+    if (host === "youtube.com") {
+      if (url.pathname === "/watch") id = url.searchParams.get("v");
+      else {
+        const match = /^\/(?:shorts|embed|live)\/([\w-]{11})/.exec(
+          url.pathname,
+        );
+        id = match ? match[1] : null;
+      }
+    } else if (host === "youtu.be") {
+      id = url.pathname.slice(1, 12);
+    }
+    return id && /^[\w-]{11}$/.test(id) ? id : null;
+  }
+
+  /** "1:05" style times only; anything else isn't a transcript line. */
+  const TIME = /^(?:\d+:)?\d{1,2}:\d{2}$/;
+
+  /**
+   * Transcript segments ({ time: "0:01", text: "Words" }) as the text a
+   * learner copies from YouTube's "Show transcript": a time line, then its
+   * words (lib/draft-video.ts parseYouTubeTranscript reads it).
+   */
+  function formatTranscript(segments) {
+    return segments
+      .map((segment) => ({
+        time: String(segment.time ?? "").trim(),
+        text: String(segment.text ?? "")
+          .replace(/\s+/g, " ")
+          .trim(),
+      }))
+      .filter((segment) => TIME.test(segment.time) && segment.text)
+      .map((segment) => `${segment.time}\n${segment.text}`)
+      .join("\n");
+  }
+
+  /** The frame's messages the panel acts on, or null (lib/extension.ts). */
+  function parseFrameMessage(data) {
+    if (!data || typeof data !== "object" || data.mark !== MARK) return null;
+    const isId = (value) =>
+      typeof value === "string" && /^[\w-]{11}$/.test(value);
+    const isTime = (value) =>
+      typeof value === "number" && Number.isFinite(value) && value >= 0;
+    switch (data.type) {
+      case "player:play":
+        return isId(data.youtubeId) &&
+          Number.isInteger(data.request) &&
+          isTime(data.start) &&
+          isTime(data.end) &&
+          data.end > data.start
+          ? {
+              type: data.type,
+              request: data.request,
+              youtubeId: data.youtubeId,
+              start: data.start,
+              end: data.end,
+            }
+          : null;
+      case "player:stop":
+      case "selection:get":
+        return { type: data.type };
+      case "player:check":
+      case "transcript:get":
+        return isId(data.youtubeId)
+          ? { type: data.type, youtubeId: data.youtubeId }
+          : null;
+      case "open":
+        return isSitePath(data.path)
+          ? { type: data.type, path: data.path }
+          : null;
+      default:
+        return null;
+    }
+  }
+
+  /** A path on the site ("/login?next=…"), never another host. */
+  function isSitePath(path) {
+    return (
+      typeof path === "string" &&
+      /^\/(?!\/)[\w\-./?=&%]*$/.test(path) &&
+      !path.includes("\\")
+    );
+  }
+
+  root.ListenLoop = {
+    MARK,
+    youtubeIdFromUrl,
+    formatTranscript,
+    parseFrameMessage,
+    isSitePath,
+  };
+})(globalThis);

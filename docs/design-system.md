@@ -1029,3 +1029,11 @@ CardLink，內容由上到下：
   - 自我傷害：用 `role="alert"` 的卡片取代輸入框，專線是 `tel:` 連結。
 - **段落重組**：用「上移」「下移」按鈕排序，不用拖曳，讓鍵盤和螢幕閱讀器都能操作。每個按鈕的名稱會說出是第幾句。
 - **默寫重建**：倒數秒數放在 `aria-live="polite"` 裡讀出來。
+
+## 瀏覽器擴充功能（D280）
+
+- **側邊欄**（`extension/src/sidepanel.*`）：上方一條 surface 底、1px line 底線的列：左邊 font-medium「ListenLoop」，右邊 accent-ink 底線文字按鈕「允許麥克風」（已允許就隱藏）、「重新整理」。需要使用者處理的事（換了影片、沒開影片、YouTube 分頁要重新整理、廣告、自動播放被擋）顯示在列下方的 band 底提示列，一行說明加一個文字按鈕。下方整個是網站的 iframe。顏色用設計系統 token 的淺色與深色值（側邊欄不是網站的頁面，所以 CSS 變數照抄一份）。
+- **網站頁面在側邊欄裡**：版面和手機寬度相同（側邊欄約 360～500px）。練習頁放影片的位置改成 `RemoteVideoFrame`：和 `AudioFrame` 同樣的面板（min-h-24、band 底、1px line、圓角），左邊 24px `VideoIcon`（播放中 accent-ink），右邊 font-medium「影片在 YouTube 分頁播放」與 supporting、ink-muted 的說明；下方的狀態：連線中（status）、分頁不是這支影片或找不到分頁（error 色，alert）。關字幕提示 `CaptionHint` 照常顯示。
+- **`/ext` 頁面**：h1 → 說明 → 內容（步驟清單、練習的 CardLink 清單、登入卡片 `ExtensionSignIn`：Card 內 h2、說明、primary 按鈕「在新分頁登入」、supporting 說明）。
+- **YouTube 頁面上的按鈕**：固定在視窗右下角 16px（不在播放器上），白底、1px accent 邊框、accent-ink 文字、4px 圓角、至少 44px 高；全螢幕時隱藏。YouTube 頁面讀不到網站的 CSS 變數，所以直接寫 token 的淺色值。
+- **麥克風權限頁**（`extension/src/permission.html`）：置中 560px，h1、說明、primary 樣式按鈕「允許使用麥克風」、結果文字。

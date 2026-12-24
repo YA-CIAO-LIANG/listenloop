@@ -4654,3 +4654,32 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **為什麼這是業界做法**：同一個產品裡的不同模組（例如 Duolingo 的不同語言、Google Workspace 的各個 App）各有自己的首頁與統計，使用者在哪個區就只看那個區的資料，避免資訊過載；導覽列用同一個標籤、依區域連到各自的頁面，使用者不用學兩套位置。
 - **測試**：`tests/components/weekly-report.test.tsx`（聽力卡片沒有寫作、寫作卡片沒有寫作資料就不顯示）、`tests/components/site-header.test.tsx`（寫作區的「學習分析」連到 `/writing/stats`）、`e2e/separate-calendars.spec.ts`（首頁沒有寫作日曆，寫作日曆的顏色與提示改在 `/writing` 檢查）、`e2e/writing.spec.ts`（首頁沒有今日寫作、`/stats` 沒有寫作分數、從頁首進 `/writing/stats`）；`qa/sweep.spec.ts` 加入 `/writing/stats`。
 - **要改時**：`app/page.tsx`、`components/HomeProgress.tsx`、`components/WeeklyReport.tsx`、`components/writing/WritingWeeklyReport.tsx`、`app/writing/page.tsx`、`app/stats/page.tsx`、`app/writing/stats/page.tsx`、`components/SiteHeader.tsx`、`lib/site.ts`；文字在翻譯檔 `stats.intro`、`stats.timeSummary`、`writingStats.pageTitle`、`writingStats.pageIntro`。
+
+## D280 瀏覽器擴充功能：在 YouTube 與任何英文文章旁邊練習（2026-12-24，Joe 要求「插件版」）
+
+- **需求**（Joe）：做成瀏覽器插件，在 YouTube 上直接練習（功能和 ListenLoop 一樣）；在電腦上選取英文文章的一段，直接在那個網頁練習；練習紀錄存在使用者帳號。
+- **做法：側邊欄嵌入網站，而不是另寫一套**（`extension/`，Chrome Manifest V3，Chrome 116 以上）：
+  - 擴充功能的側邊欄（`sidePanel`）是一個 iframe，載入正式站的 `/ext` 頁面。聽寫、跟讀、講義、7 天循環、通關條件、評分、方案額度、雲端同步全部是網站原本的程式，網站改了擴充功能就跟著改，不用另外上架新版。
+  - 這是業界常見的「薄殼」做法（例如 Notion、Grammarly 的側邊欄）：擴充功能只負責「瀏覽器才做得到的事」（控制 YouTube 分頁、讀取選取的文字、開側邊欄），商業邏輯只有一份，測試也只有一份。
+- **YouTube**：
+  - 打開影片時，側邊欄載入 `/ext/youtube/<影片 id>`：官方教材或自己建立過這支影片的練習只有一份時直接打開；有好幾份時讓使用者選；沒有時（要登入）打開建立頁，自動讀取影片資訊。
+  - **影片在 YouTube 分頁本身播放**：練習頁在側邊欄時（`useExtensionMode`），逐句播放器改用 `useRemotePlayer`，經由側邊欄把「播放 start→end」送到 YouTube 分頁的內容腳本（`extension/src/youtube.js`），由它設定 `<video>` 的時間、播放、到結束時間暫停。前後緩衝（`lib/player/padding.ts`）和網站相同。側邊欄裡不放 YouTube 播放器（`RemoteVideoFrame` 說明影片在分頁播放）。使用者在分頁自己按暫停時，這句視為中斷（不算播完）。
+  - **字幕記錄**：建立頁的「從 YouTube 分頁讀取字幕記錄」由內容腳本打開 YouTube 自己的「顯示字幕記錄」面板，讀取畫面上的文字（和使用者手動複製一樣），不下載字幕檔、不呼叫未公開的 API（D97 的原則不變）。YouTube 改版讀不到時，一樣可以手動貼上。
+  - **不在播放器上加任何東西**：頁面右下角的「用 ListenLoop 練習」按鈕在播放器外（全螢幕時隱藏）；關字幕仍然是提示使用者自己按 CC。
+  - **方案不變**：用 YouTube 影片建立練習仍是付費方案功能（D97、D270，`lib/plans.ts`），免費方案看到的是原本的說明與「看方案」；官方教材的影片人人都能練。
+- **文章**：選取文字 → 右鍵「用 ListenLoop 練習選取的文字」→ 側邊欄打開建立頁，帶入選取的文字（保留段落）與網頁標題，照原本的流程產生聲音（方案額度照舊）。選取的文字只經由 `postMessage` 交給頁面，不放在網址（隱私）。提示使用者別人的文章只供自己練習、預設私人、不要公開。
+- **練習紀錄存在帳號**：側邊欄的頁面就是網站，登入後每次存檔照常送到 Supabase（`lib/storage`）。
+  - 但 iframe 在擴充功能的頁面裡，瀏覽器會在請求裡帶網站的 cookie，卻**不讓頁面的 JavaScript 讀 cookie**（E2E 實測 `document.cookie` 是空的），瀏覽器端的 Supabase 用戶端因此拿不到登入狀態、不會同步。所以在側邊欄裡，`lib/supabase/browser.ts` 改用 server action `sessionCookies()`（`app/ext/actions.ts`）向伺服器要一次登入 cookie，放在頁面記憶體；token 更新也只留在記憶體（伺服器每次載入頁面都會更新 cookie）。這些就是同一個網站在自己分頁裡 JavaScript 本來就讀得到的 cookie，server action 只接受本站頁面呼叫。
+  - Google 登入頁不能放在 iframe 裡，所以側邊欄的「在新分頁登入」打開 `/login?next=/ext/signed-in`；回到側邊欄時頁面自動重新整理成已登入。
+- **安全**：
+  - CSP 的 `frame-ancestors` 從 `'none'` 改成只允許我們的擴充功能（`chrome-extension://<id>`），其他網站和頁面仍然不能嵌入（防點擊劫持）。有 `frame-ancestors` 時瀏覽器會忽略 `X-Frame-Options`，所以 `X-Frame-Options: DENY` 保留給不支援 CSP 的舊瀏覽器。
+  - 擴充功能 id 用 manifest 的 `key` 固定（`ebnaoggkjalgdocgdpebcphihnnckgcd`，`lib/extension.ts` 的 `EXTENSION_ID`；私鑰沒有保存，也不需要）。上架 Chrome 線上應用程式商店後會有商店自己的 id，用 Vercel 環境變數 `NEXT_PUBLIC_EXTENSION_IDS`（逗號分隔）加入即可，不用改程式。
+  - 兩邊的訊息都檢查來源：網站只接受 parent 是我們擴充功能的訊息；側邊欄只接受來自 iframe、來源是網站的訊息。兩邊都驗證格式（`lib/extension.ts`、`extension/src/shared.js`），「打開頁面」只能開本站路徑。
+  - 權限只要 `sidePanel`、`contextMenus`、`storage`、`activeTab`、`scripting`，網站權限只有 YouTube 與 ListenLoop。讀取選取文字用 `activeTab`（使用者按右鍵選單才取得那一頁的權限），不要求讀取所有網站。
+- **麥克風**：側邊欄不能自己跳出麥克風權限詢問，所以側邊欄上方有「允許麥克風」，打開擴充功能自己的一頁詢問一次；之後 iframe（`allow="microphone"`）就能用。
+- **介面文字**：擴充功能自己的文字放在 `extension/_locales/zh_TW`、`en`（Chrome 的翻譯檔格式），網站的文字放在 `messages/*.json` 的 `extension`。測試檢查兩種語言的 key 相同、程式用到的 key 都存在。
+- **顏色**：側邊欄與權限頁的 CSS 變數照抄設計系統的 token（淺色、深色）；YouTube 頁面上的按鈕不能用網站的 CSS 變數，所以直接寫 token 的淺色值。
+- **測試**：`tests/extension.test.ts`（訊息格式、字幕記錄格式、id 與 key 一致、翻譯檔、打包）；`e2e/extension.spec.ts` 用 Playwright 真的載入擴充功能（`channel: "chromium"`），以假的 YouTube 頁與文章頁驗證：側邊欄嵌入、登入 cookie、逐句在 YouTube 分頁播放、讀取字幕記錄、帶入選取文字、作答存到帳號、未登入時在新分頁登入。
+- **打包**：`npm run extension:build`（正式站）、`-- --site http://localhost:3000`（本機）、`-- --store`（上架用 zip，去掉 `key`）。安裝與上架步驟見 `docs/extension.md`。
+- **還沒做的**：Firefox、Safari（Safari 需要 Xcode 包裝）；Edge 可以直接安裝 Chrome 版。
+- **要改時看**：`extension/`、`lib/extension.ts`、`components/extension/`、`app/ext/`、`components/useSentencePlayer.ts`、`components/PracticeFrame.tsx`、`lib/supabase/browser.ts`、`lib/security/csp.ts`、`scripts/extension-build.mts`、`docs/extension.md`。

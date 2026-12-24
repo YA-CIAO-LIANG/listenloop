@@ -71,6 +71,11 @@ import { SegmentedControl } from "./SegmentedControl";
 import { RevisePanel, type ReviseText } from "./RevisePanel";
 import { UploadCreate } from "./UploadCreate";
 import { YouTubeCreate } from "./YouTubeCreate";
+import type { ExtensionCreateSource } from "@/lib/extension";
+import {
+  readTabSelection,
+  type TabSelection,
+} from "./extension/panel-requests";
 import { StageProgress } from "./StageProgress";
 import { UNDO_STEPS } from "@/lib/custom-practice/revise";
 import { VoiceMenu, voiceSampleUrl } from "./VoiceMenu";
@@ -130,6 +135,13 @@ type CreatePracticeFormProps = {
    * stopped at 2,000 after pressing the button.
    */
   planChars?: number | null;
+  /**
+   * Opened by the extension's side panel (D280): start from the tab's
+   * YouTube video, or from the text the learner selected on a page.
+   */
+  fromExtension?: ExtensionCreateSource;
+  /** Injected in tests; asks the side panel otherwise. */
+  readSelection?: () => Promise<TabSelection | null>;
 };
 
 type FormError =
@@ -176,6 +188,8 @@ export function CreatePracticeForm({
   recordTime = recordGenerationTime,
   allowance = null,
   planChars = null,
+  fromExtension = null,
+  readSelection = readTabSelection,
 }: CreatePracticeFormProps) {
   const tPlans = useTranslations("plans");
   const tSpeakers = useTranslations("speakers");
@@ -186,8 +200,9 @@ export function CreatePracticeForm({
   const tCategories = useTranslations("categories");
   // Paste or upload text, or have it written (e+ 5).
   const [source, setSource] = useState<"text" | "ai" | "youtube" | "upload">(
-    "text",
+    fromExtension?.kind === "youtube" && youtube === true ? "youtube" : "text",
   );
+  const tExtension = useTranslations("extension.create");
   // Both titles and the subtitle (D83): typed ones are kept exactly.
   const [titleEn, setTitleEn] = useState("");
   const [titleZh, setTitleZh] = useState("");
@@ -269,6 +284,30 @@ export function CreatePracticeForm({
     setText(value);
     if (!languageChosen && value.trim()) setLanguage(detectTextLanguage(value));
   }
+
+  // Opened from "Practice the selected text" (D280): the selection, and
+  // the page's title as the practice's, once the side panel sends them.
+  const [selection, setSelection] = useState<
+    TabSelection | "waiting" | "none" | null
+  >(fromExtension?.kind === "text" ? "waiting" : null);
+  const selectionAsked = useRef(false);
+  useEffect(() => {
+    if (fromExtension?.kind !== "text" || selectionAsked.current) return;
+    selectionAsked.current = true;
+    void readSelection()
+      .catch(() => null)
+      .then((selected) => {
+        setSelection(selected ?? "none");
+        if (!selected) return;
+        setText(selected.text);
+        setLanguage(detectTextLanguage(selected.text));
+        const title = selected.title?.trim().slice(0, 100) ?? "";
+        if (title) {
+          if (/[\u3400-\u9fff]/.test(title)) setTitleZh(title);
+          else setTitleEn(title);
+        }
+      });
+  }, [fromExtension, readSelection]);
 
   /** Written text goes into the form to review and edit (it's English). */
   function applyGenerated(generated: GeneratedPractice) {
@@ -995,7 +1034,13 @@ export function CreatePracticeForm({
             </ButtonLink>
           </div>
         ) : (
-          <YouTubeCreate />
+          <YouTubeCreate
+            fromExtension={
+              fromExtension?.kind === "youtube"
+                ? fromExtension.youtubeId
+                : undefined
+            }
+          />
         )
       ) : source === "ai" ? (
         <GenerateTextPanel
@@ -1005,6 +1050,25 @@ export function CreatePracticeForm({
         />
       ) : (
         <>
+          {selection !== null && (
+            <p
+              role="status"
+              className="rounded-base border border-line surface-card px-4 py-3 text-supporting"
+            >
+              {selection === "waiting"
+                ? tExtension("selectionWaiting")
+                : selection === "none"
+                  ? tExtension("selectionNone")
+                  : tExtension("selectionLoaded", {
+                      title: selection.title ?? selection.url ?? "",
+                    })}{" "}
+              {selection !== "waiting" && selection !== "none" && (
+                <span className="text-ink-muted">
+                  {tExtension("selectionRights")}
+                </span>
+              )}
+            </p>
+          )}
           <div className="space-y-2">
             <label htmlFor={ids.text} className="block font-medium">
               {t("textLabel")}
