@@ -1,0 +1,86 @@
+{
+  "extensionName": {
+    "message": "ListenLoop：YouTube 與文章英語聽力練習",
+    "description": "擴充功能名稱"
+  },
+  "extensionDescription": {
+    "message": "在 YouTube 影片和英文文章旁邊直接做 7 天聽寫與跟讀，練習紀錄存在你的 ListenLoop 帳號。",
+    "description": "擴充功能說明"
+  },
+  "actionTitle": {
+    "message": "打開 ListenLoop 練習",
+    "description": "工具列按鈕"
+  },
+  "menuPracticeSelection": {
+    "message": "用 ListenLoop 練習選取的文字",
+    "description": "右鍵選單"
+  },
+  "practiceButton": {
+    "message": "用 ListenLoop 練習",
+    "description": "YouTube 頁面按鈕"
+  },
+  "openFromToolbar": {
+    "message": "請按瀏覽器工具列的 ListenLoop 圖示打開側邊欄。",
+    "description": "側邊欄無法自動打開時"
+  },
+  "reload": {
+    "message": "重新整理",
+    "description": "側邊欄：依目前分頁重新載入"
+  },
+  "microphone": {
+    "message": "允許麥克風",
+    "description": "側邊欄：跟讀需要麥克風"
+  },
+  "otherVideoNotice": {
+    "message": "這個分頁是另一支影片。",
+    "description": "側邊欄提示"
+  },
+  "practiceThisVideo": {
+    "message": "練習這支影片",
+    "description": "側邊欄按鈕"
+  },
+  "openVideoNotice": {
+    "message": "這個視窗沒有開著這份練習的影片。",
+    "description": "側邊欄提示"
+  },
+  "openVideo": {
+    "message": "在 YouTube 打開",
+    "description": "側邊欄按鈕"
+  },
+  "reloadYouTube": {
+    "message": "YouTube 分頁在安裝擴充功能之前就開著了，需要重新整理一次。",
+    "description": "側邊欄提示"
+  },
+  "reloadYouTubeAction": {
+    "message": "重新整理 YouTube 分頁",
+    "description": "側邊欄按鈕"
+  },
+  "adPlaying": {
+    "message": "YouTube 正在播廣告，播完再按播放。",
+    "description": "側邊欄提示"
+  },
+  "playBlocked": {
+    "message": "瀏覽器擋住了自動播放。請在 YouTube 分頁點一下影片，再按播放。",
+    "description": "側邊欄提示"
+  },
+  "micTitle": {
+    "message": "允許 ListenLoop 使用麥克風",
+    "description": "權限頁標題"
+  },
+  "micBody": {
+    "message": "跟讀需要聽你念的句子。側邊欄沒辦法自己詢問麥克風權限，所以請在這裡允許一次，之後側邊欄就能使用。",
+    "description": "權限頁說明"
+  },
+  "micAllow": {
+    "message": "允許使用麥克風",
+    "description": "權限頁按鈕"
+  },
+  "micGranted": {
+    "message": "好了！可以關閉這個分頁，回到側邊欄跟讀。",
+    "description": "權限頁結果"
+  },
+  "micDenied": {
+    "message": "沒有取得麥克風權限。請按網址列左邊的圖示，把麥克風改成「允許」，再按一次。",
+    "description": "權限頁結果"
+  }
+}

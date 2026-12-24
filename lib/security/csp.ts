@@ -1,6 +1,7 @@
 // Relative: next.config.ts imports this file, without the @/ alias.
 import { CLARITY_HOSTS } from "../analytics-consent";
 import { TURNSTILE_ORIGIN } from "../turnstile";
+import { extensionIds, extensionOrigin } from "../extension";
 
 /**
  * The Content Security Policy (P1, D63): what a page may load and run.
@@ -20,6 +21,7 @@ export function contentSecurityPolicy({
   development = false,
   clarity = false,
   turnstile = false,
+  extensions = extensionIds(),
 }: {
   nonce: string;
   supabaseUrl: string | null;
@@ -28,6 +30,8 @@ export function contentSecurityPolicy({
   clarity?: boolean;
   /** Cloudflare Turnstile is set up (D160): its script and frame. */
   turnstile?: boolean;
+  /** Extensions whose side panel may frame the site (D280). */
+  extensions?: readonly string[];
 }): string {
   const bots = turnstile ? TURNSTILE_ORIGIN : null;
   const analytics = (hosts: readonly string[]) => (clarity ? hosts : []);
@@ -74,7 +78,11 @@ export function contentSecurityPolicy({
     "object-src": ["'none'"],
     "base-uri": ["'self'"],
     "form-action": ["'self'"],
-    "frame-ancestors": ["'none'"],
+    // Only our browser extension's side panel may frame the site (D280);
+    // no other page, not even our own. With frame-ancestors present,
+    // browsers ignore X-Frame-Options (still DENY, for older ones).
+    "frame-ancestors":
+      extensions.length > 0 ? extensions.map(extensionOrigin) : ["'none'"],
   };
   const policy = Object.entries(directives)
     .map(([name, values]) =>

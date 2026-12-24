@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ListenLoop</title>
+    <link rel="stylesheet" href="sidepanel.css" />
+  </head>
+  <body>
+    <header class="bar">
+      <span class="brand">ListenLoop</span>
+      <span class="actions">
+        <button
+          type="button"
+          id="mic"
+          class="link"
+          data-i18n="microphone"
+        ></button>
+        <button
+          type="button"
+          id="reload"
+          class="link"
+          data-i18n="reload"
+        ></button>
+      </span>
+    </header>
+    <p id="notice" class="notice" role="status" hidden>
+      <span id="notice-text"></span>
+      <button type="button" id="notice-action" class="link"></button>
+    </p>
+    <iframe
+      id="frame"
+      title="ListenLoop"
+      allow="microphone; autoplay; clipboard-write"
+    ></iframe>
+    <script src="config.js"></script>
+    <script src="shared.js"></script>
+    <script src="sidepanel.js"></script>
+  </body>
+</html>

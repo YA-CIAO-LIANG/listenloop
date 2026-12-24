@@ -4,6 +4,7 @@ import {
   createNonce,
   SECURITY_HEADERS,
 } from "@/lib/security/csp";
+import { EXTENSION_ID, extensionIds } from "@/lib/extension";
 
 /** Security headers (D63). */
 const directives = (policy: string) =>
@@ -30,8 +31,24 @@ describe("contentSecurityPolicy", () => {
       "https://s.ytimg.com",
     ]);
     expect(map.get("object-src")).toEqual(["'none'"]);
-    expect(map.get("frame-ancestors")).toEqual(["'none'"]);
+    expect(map.get("frame-ancestors")).toEqual([
+      `chrome-extension://${EXTENSION_ID}`,
+    ]);
     expect(policy).not.toContain("unsafe-eval");
+  });
+
+  it("may be framed only by our extension's side panel (D280)", () => {
+    const framing = (extensions: string[]) =>
+      directives(
+        contentSecurityPolicy({ nonce: "n", supabaseUrl: null, extensions }),
+      ).get("frame-ancestors");
+    expect(framing([])).toEqual(["'none'"]);
+    expect(framing(extensionIds("abcdefghijklmnopabcdefghijklmnop"))).toEqual([
+      `chrome-extension://${EXTENSION_ID}`,
+      "chrome-extension://abcdefghijklmnopabcdefghijklmnop",
+    ]);
+    // Anything that isn't an extension id is dropped.
+    expect(extensionIds("https://evil.example, *, x")).toEqual([EXTENSION_ID]);
   });
 
   it("allows the YouTube player and Supabase, nothing else outside", () => {

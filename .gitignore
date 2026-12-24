@@ -67,3 +67,6 @@ android/app/
 *.apk
 *.idsig
 .claude/worktrees/
+
+# Browser extension builds (npm run extension:build, D280)
+/extension-dist/

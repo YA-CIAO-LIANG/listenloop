@@ -20,6 +20,8 @@ const eslintConfig = defineConfig([
     "next-env.d.ts",
     // Other checkouts (agents' git worktrees) inside this one.
     ".claude/worktrees/**",
+    // Browser extension builds (npm run extension:build, D280).
+    "extension-dist/**",
   ]),
 ]);
 

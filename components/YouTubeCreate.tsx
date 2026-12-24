@@ -32,6 +32,7 @@ import { ButtonLink } from "./ButtonLink";
 import { usePlan } from "./PlanProvider";
 import { prepareForPractice, type Stage } from "./practice-generation";
 import { StageProgress } from "./StageProgress";
+import { readTabTranscript } from "./extension/panel-requests";
 import { Tag } from "./Tag";
 
 const fieldClassName =
@@ -67,7 +68,15 @@ export function YouTubeCreate({
   generateNotes = generatePracticeNotes,
   generate = generatePracticeAudio,
   record = recordIntent,
+  fromExtension,
+  readTranscript = readTabTranscript,
 }: {
+  /**
+   * The video the extension's side panel opened this for (D280): read at
+   * once, and its transcript can be read from the learner's YouTube tab.
+   */
+  fromExtension?: string;
+  readTranscript?: (youtubeId: string) => Promise<string | null>;
   /** Injected in tests; the Server Actions otherwise. */
   lookup?: (url: string) => Promise<LookupYouTubeResult>;
   create?: (input: unknown) => Promise<CreateYouTubePracticeResult>;
@@ -80,7 +89,10 @@ export function YouTubeCreate({
   const router = useRouter();
   const plan = usePlan();
   const ids = { url: useId(), transcript: useId(), hint: useId() };
-  const [url, setUrl] = useState("");
+  const tExtension = useTranslations("extension.create");
+  const [url, setUrl] = useState(() =>
+    fromExtension ? `https://www.youtube.com/watch?v=${fromExtension}` : "",
+  );
   const [video, setVideo] = useState<YouTubeVideoInfo | null>(null);
   const [transcript, setTranscript] = useState("");
   const [from, setFrom] = useState("");
@@ -106,6 +118,22 @@ export function YouTubeCreate({
       source: "youtube",
     }).catch(() => {});
   }, [allowed, record]);
+  // Opened from the side panel on a video: look it up right away (D280).
+  const autoRead = useRef(false);
+  useEffect(() => {
+    if (!fromExtension || !allowed || autoRead.current) return;
+    autoRead.current = true;
+    void lookup(fromExtension)
+      .catch((): LookupYouTubeResult => ({ ok: false, reason: "failed" }))
+      .then((result) => {
+        if (!result.ok) {
+          setError(t(`errors.${result.reason}`));
+          return;
+        }
+        setVideo(result.video);
+        setTitleEn(result.video.title.slice(0, 100));
+      });
+  }, [fromExtension, allowed, lookup, t]);
 
   if (!allowed) {
     return (
@@ -138,6 +166,17 @@ export function YouTubeCreate({
     }
     setVideo(result.video);
     setTitleEn(result.video.title.slice(0, 100));
+  }
+
+  /** The transcript YouTube shows in the learner's tab (D280). */
+  async function readFromTab() {
+    if (!video) return;
+    setPending(true);
+    setError(null);
+    const text = await readTranscript(video.id).catch(() => null);
+    setPending(false);
+    if (text) setTranscript(text);
+    else setError(tExtension("transcriptFailed"));
   }
 
   async function prepare() {
@@ -315,8 +354,20 @@ export function YouTubeCreate({
               {t("transcriptLabel")}
             </label>
             <p id={ids.hint} className="text-supporting text-ink-muted">
-              {t("transcriptHint")}
+              {fromExtension
+                ? tExtension("transcriptHint")
+                : t("transcriptHint")}
             </p>
+            {fromExtension && (
+              <Button
+                variant="secondary"
+                size="sm"
+                onClick={readFromTab}
+                disabled={pending}
+              >
+                {tExtension("readTranscript")}
+              </Button>
+            )}
             <textarea
               id={ids.transcript}
               aria-describedby={ids.hint}

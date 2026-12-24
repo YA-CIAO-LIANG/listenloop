@@ -17,6 +17,8 @@ ListenLoop is an English listening practice site: pick one material and spend 7 
 11. [Plans](#11-plans)
 12. [Account and privacy](#12-account-and-privacy)
 13. [Questions](#13-questions)
+14. [Writing (WritingLoop)](#14-writing-writingloop)
+15. [Browser extension](#15-browser-extension-d280)
 
 ---
 
@@ -322,6 +324,18 @@ Paid plans come in three lines (D210), each in three tiers (Student, Plus, Pro):
 7. **My writing notebook** (`/writing/notebook`): your mistakes and the patterns you learned come back after 1, 3, and 7 days.
 8. **Allowance**: AI essay reviews a week are 2 on Free; 7 on Student and Plus and 19 on Pro for the Writing and All-in-One plans (a Listening plan has Free's 2). AI scores are estimates, not official results.
 9. **Privacy**: only you can see your writing. Admins never see it, and it's never used to train AI.
+
+---
+
+## 15. Browser extension (D280)
+
+With the ListenLoop extension in Chrome or Edge, you practice right beside YouTube and any English article, with the same account and progress as the website.
+
+1. **YouTube**: open a video → click the ListenLoop icon in the toolbar (or "Practice with ListenLoop" at the page's bottom right) → the side panel opens the video's practice, and Play plays each sentence in the YouTube tab. Library videos are ready to practice; for other videos, sign in to make a practice (a paid feature) and click "Read the transcript from the YouTube tab" to fill in the transcript.
+2. **Articles**: select some English → right-click → "Practice the selected text with ListenLoop" → the side panel fills in the text, and you make the practice the usual way (its words count towards your plan). Someone else's article is for your own practice only; please don't share it.
+3. **Shadowing**: before your first shadowing, click "Allow microphone" at the top of the side panel and allow it once in the tab that opens.
+4. **Signing in**: click "Sign in in a new tab" in the side panel; back in the panel, it updates by itself.
+5. How to install: see `docs/extension.md`.
 
 ---
 

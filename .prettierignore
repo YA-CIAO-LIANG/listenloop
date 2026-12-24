@@ -23,3 +23,6 @@ tests/fixtures/eval/
 
 # Other checkouts (agents' git worktrees)
 .claude/worktrees
+
+# Browser extension builds (npm run extension:build, D280)
+extension-dist/

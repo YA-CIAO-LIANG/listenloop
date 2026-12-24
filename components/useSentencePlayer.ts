@@ -4,6 +4,9 @@ import { useCallback, useMemo } from "react";
 import { DEFAULT_PADDING, paddedSegment } from "@/lib/player/padding";
 import type { PracticeMaterial } from "@/lib/practice-material";
 import { useAudioPlayer } from "./audio/useAudioPlayer";
+import { useExtensionMode } from "./extension/useExtensionMode";
+import { useRemotePlayer } from "./extension/useRemotePlayer";
+import type { RemotePlayerStatus } from "@/lib/extension";
 import {
   useYouTubePlayer,
   type PlayerError,
@@ -21,6 +24,12 @@ export type SentencePlayer = {
   stop: () => void;
   /** The YouTube player's mount point; unused for audio. */
   containerRef: (element: HTMLDivElement | null) => void;
+  /**
+   * In the extension's side panel (D280), a video plays in the learner's
+   * own YouTube tab: what that tab is doing (null: not asked yet). Absent
+   * on the site, where the video plays in the page.
+   */
+  remote?: RemotePlayerStatus | null;
 };
 
 /**
@@ -44,9 +53,14 @@ export function useSentencePlayer(
         : null,
     [material.audioClips, sentences],
   );
-  const youtube = useYouTubePlayer(material.youtubeId ?? "");
+  // In the side panel a video plays in the YouTube tab, not here (D280).
+  const inExtension = useExtensionMode();
+  const remoteId =
+    inExtension && !material.audioUrls ? (material.youtubeId ?? null) : null;
+  const youtube = useYouTubePlayer(remoteId ? "" : (material.youtubeId ?? ""));
+  const remote = useRemotePlayer(remoteId);
   const audio = useAudioPlayer(material.audioUrls ?? NO_URLS, rate, clips);
-  const { playSegment } = youtube;
+  const playSegment = remoteId ? remote.playSegment : youtube.playSegment;
 
   const playYouTubeSentence = useCallback(
     (index: number, onEnd?: () => void) => {
@@ -58,6 +72,20 @@ export function useSentencePlayer(
 
   if (material.audioUrls) {
     return { kind: "audio", ...audio, containerRef: noop };
+  }
+  if (remoteId) {
+    return {
+      kind: "youtube",
+      // Practice pages wait for "ready"; a tab on another video still
+      // lets the learner press play, which then says what to do.
+      status: "ready",
+      error: null,
+      isPlaying: remote.isPlaying,
+      playSentence: playYouTubeSentence,
+      stop: remote.stop,
+      containerRef: noop,
+      remote: remote.status,
+    };
   }
   return {
     kind: "youtube",

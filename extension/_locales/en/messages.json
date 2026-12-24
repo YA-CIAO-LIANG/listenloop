@@ -1,0 +1,86 @@
+{
+  "extensionName": {
+    "message": "ListenLoop: English listening on YouTube and articles",
+    "description": "擴充功能名稱"
+  },
+  "extensionDescription": {
+    "message": "Dictate and shadow right beside YouTube videos and English articles in a 7-day loop. Your progress is saved to your ListenLoop account.",
+    "description": "擴充功能說明"
+  },
+  "actionTitle": {
+    "message": "Open ListenLoop practice",
+    "description": "工具列按鈕"
+  },
+  "menuPracticeSelection": {
+    "message": "Practice the selected text with ListenLoop",
+    "description": "右鍵選單"
+  },
+  "practiceButton": {
+    "message": "Practice with ListenLoop",
+    "description": "YouTube 頁面按鈕"
+  },
+  "openFromToolbar": {
+    "message": "Click the ListenLoop icon in the browser toolbar to open the side panel.",
+    "description": "側邊欄無法自動打開時"
+  },
+  "reload": {
+    "message": "Reload",
+    "description": "側邊欄：依目前分頁重新載入"
+  },
+  "microphone": {
+    "message": "Allow microphone",
+    "description": "側邊欄：跟讀需要麥克風"
+  },
+  "otherVideoNotice": {
+    "message": "This tab shows another video.",
+    "description": "側邊欄提示"
+  },
+  "practiceThisVideo": {
+    "message": "Practice this video",
+    "description": "側邊欄按鈕"
+  },
+  "openVideoNotice": {
+    "message": "No tab in this window shows this practice's video.",
+    "description": "側邊欄提示"
+  },
+  "openVideo": {
+    "message": "Open on YouTube",
+    "description": "側邊欄按鈕"
+  },
+  "reloadYouTube": {
+    "message": "The YouTube tab was open before the extension was installed. Reload it once.",
+    "description": "側邊欄提示"
+  },
+  "reloadYouTubeAction": {
+    "message": "Reload the YouTube tab",
+    "description": "側邊欄按鈕"
+  },
+  "adPlaying": {
+    "message": "YouTube is playing an ad. Press Play when it's over.",
+    "description": "側邊欄提示"
+  },
+  "playBlocked": {
+    "message": "The browser blocked autoplay. Click the video in the YouTube tab once, then press Play.",
+    "description": "側邊欄提示"
+  },
+  "micTitle": {
+    "message": "Allow ListenLoop to use the microphone",
+    "description": "權限頁標題"
+  },
+  "micBody": {
+    "message": "Shadowing listens to you read each sentence. The side panel can't ask for the microphone itself, so allow it here once and the side panel can use it.",
+    "description": "權限頁說明"
+  },
+  "micAllow": {
+    "message": "Allow the microphone",
+    "description": "權限頁按鈕"
+  },
+  "micGranted": {
+    "message": "Done! Close this tab and go back to the side panel to shadow.",
+    "description": "權限頁結果"
+  },
+  "micDenied": {
+    "message": "The microphone wasn't allowed. Click the icon at the left of the address bar, set the microphone to Allow, and try again.",
+    "description": "權限頁結果"
+  }
+}
