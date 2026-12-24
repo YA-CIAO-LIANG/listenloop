@@ -47,7 +47,7 @@ export function manifestFor(
   { site, store }: BuildOptions,
 ): Record<string, unknown> {
   const hosts = (manifest.host_permissions as string[]).filter(
-    (host) => !host.startsWith(PRODUCTION_SITE),
+    (host) => host !== `${PRODUCTION_SITE}/*`,
   );
   const result: Record<string, unknown> = {
     ...manifest,

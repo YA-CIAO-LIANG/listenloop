@@ -55,6 +55,8 @@ test.beforeEach(async () => {
       `--load-extension=${EXTENSION}`,
       // Silent, and the stand-in video may play without a click.
       "--mute-audio",
+      // The extension's own text follows the browser's language.
+      "--lang=zh-TW",
       "--autoplay-policy=no-user-gesture-required",
     ],
   });
@@ -80,8 +82,13 @@ test.beforeEach(async () => {
     }
     return route.fulfill({ status: 404, body: "" });
   });
+  // YouTube's other hosts: nothing loads from the network.
+  const youtubeHosts = ["youtube-nocookie.com", "ytimg.com", "googlevideo.com"];
   await context.route(
-    /youtube-nocookie\.com|ytimg\.com|googlevideo\.com/,
+    (url) =>
+      youtubeHosts.some(
+        (host) => url.hostname === host || url.hostname.endsWith(`.${host}`),
+      ),
     (route) => route.abort(),
   );
   await context.route("https://news.example/**", (route) =>
