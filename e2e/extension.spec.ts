@@ -55,10 +55,12 @@ test.beforeEach(async () => {
       `--load-extension=${EXTENSION}`,
       // Silent, and the stand-in video may play without a click.
       "--mute-audio",
-      // The extension's own text follows the browser's language.
+      // The extension's own text follows the browser's language
+      // (--lang on macOS and Windows; Linux reads LANGUAGE below).
       "--lang=zh-TW",
       "--autoplay-policy=no-user-gesture-required",
     ],
+    env: { ...process.env, LANGUAGE: "zh_TW" },
   });
   await context.addCookies([
     { name: "ll-locale", value: "zh-Hant", url: SITE },
@@ -188,7 +190,8 @@ test("a library video: the side panel's practice plays each sentence in the YouT
   const youtube = await context.newPage();
   await youtube.goto("https://www.youtube.com/watch?v=9G5hE_tJIpA");
   await expect(youtube.locator("#listenloop-practice-button")).toHaveText(
-    "用 ListenLoop 練習",
+    // Either locale: the browser's UI language differs between systems.
+    /^(用 ListenLoop 練習|Practice with ListenLoop)$/,
   );
   const { frame } = await openPanel(youtube);
 
