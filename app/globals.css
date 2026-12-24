@@ -1,6 +1,12 @@
 @import "tailwindcss";
 
 /*
+ * `ext:` — inside the extension's side panel (D281): lib/theme.ts marks
+ * <html data-frame="extension"> before the first paint.
+ */
+@custom-variant ext (&:where([data-frame="extension"] *));
+
+/*
  * ListenLoop design tokens. Source of truth: docs/design-system.md.
  * Components must use these tokens only; never hard-code colors.
  */

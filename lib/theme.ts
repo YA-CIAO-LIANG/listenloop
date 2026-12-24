@@ -31,7 +31,9 @@ export function themeAttribute(
 /**
  * Inline script for <head>. Runs before first paint so a saved light/dark
  * choice (or accent color, D93, or background, D121) never flashes the
- * default. Kept
+ * default. In the extension's side panel (the only page allowed to frame
+ * the site, CSP frame-ancestors) it marks data-frame="extension", so the
+ * header is compact from the first paint (D281). Kept
  * dependency-free because it is serialized into HTML.
  */
 export const themeInitScript = `(function(){try{var d=document.documentElement,t=localStorage.getItem(${JSON.stringify(
@@ -44,4 +46,4 @@ export const themeInitScript = `(function(){try{var d=document.documentElement,t
   BACKGROUND_STORAGE_KEY,
 )});if(${JSON.stringify(
   BACKGROUND_IDS.filter((id) => id !== DEFAULT_BACKGROUND),
-)}.indexOf(b)>=0)d.setAttribute("data-bg",b)}catch(e){}})()`;
+)}.indexOf(b)>=0)d.setAttribute("data-bg",b);if(window.parent!==window){var o=location.ancestorOrigins;if(o&&o.length&&o[0].indexOf("chrome-extension://")===0)d.setAttribute("data-frame","extension")}}catch(e){}})()`;
