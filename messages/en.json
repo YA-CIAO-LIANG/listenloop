@@ -2850,7 +2850,7 @@
   },
   "stats": {
     "title": "Stats",
-    "intro": "Listening and writing are counted apart: each has its own practice time, streak, accuracy, and progress, from the records synced between this device and your account.",
+    "intro": "Your listening practice time, streak, accuracy, and progress, from the records synced between this device and your account. Writing’s stats are under Stats in the Writing area.",
     "loading": "Loading…",
     "unknownMaterial": "(Removed material)",
     "streak": "Listening streak",
@@ -2862,7 +2862,7 @@
     "started": "Materials started",
     "passed": "Materials passed",
     "timeTitle": "Listening time a day",
-    "timeSummary": "{total} minutes of listening over the last {days} days, practiced on {active} of them. Only time with the page in front and activity in the last 2 minutes counts; writing’s time is in the Writing section below.",
+    "timeSummary": "{total} minutes of listening over the last {days} days, practiced on {active} of them. Only time with the page in front and activity in the last 2 minutes counts.",
     "range": "Period",
     "ranges": {
       "week": "Week",
@@ -3077,6 +3077,18 @@
     "shadowingMinNone": "Lowest shadowing coverage per sentence (Days 1–7)",
     "finishDay7": "Finishing it passes",
     "noDictation": "This practice has no dictation: finishing all seven days of shadowing passes, and the dictation rules don’t apply."
+  },
+  "passTarget": {
+    "shadowing": "A sentence counts as read at {min} or more",
+    "dictationAny": "Answer every sentence to finish",
+    "dictationMin": "Reach {min} this time to finish",
+    "weekImprove": "Week passes: beat Day 1’s accuracy",
+    "weekScore": "Week passes: reach {score} accuracy",
+    "weekFinish": "Week passes: finish Day 7",
+    "separator": " · ",
+    "adjust": "Adjust",
+    "adjustLabel": "Adjust pass rules",
+    "coverage": "Coverage {score} (target {min})"
   },
   "score": {
     "title": "Score",
@@ -4232,11 +4244,8 @@
       "keepGoing": "Your rhythm is steady. Keep the same pace this week."
     },
     "dismiss": "Got it",
-    "listening": "Listening",
-    "listeningNone": "No listening practice last week.",
     "summaryListening": "Listening {minutes} min · {days} days · {tasks} tasks",
     "summaryAccuracy": " · dictation {accuracy}",
-    "summaryListeningNone": "Listening: no practice last week",
     "summaryWriting": "Writing {minutes} min · {days} days · {tasks} tasks",
     "details": "See details"
   },
@@ -4914,7 +4923,8 @@
     "removed": "Removed your writing progress for “{title}”."
   },
   "writingStats": {
-    "title": "Writing",
+    "pageTitle": "Writing stats",
+    "pageIntro": "Your writing practice time, streak, scores, and most common mistakes, counted apart from listening, from the records synced between this device and your account.",
     "empty": "No writing yet. Pick a prompt under Writing to start Day 1.",
     "weeks": "Weeks finished",
     "passed": "Weeks passed",
@@ -4973,10 +4983,8 @@
     "range": "Writing time period"
   },
   "writingReport": {
-    "heading": "Writing",
     "line": "{essays, plural, one {# essay} other {# essays}}, {drills, plural, one {# day} other {# days}} of memory practice",
-    "improvement": "Prompts finished this week improved by {n} points on average",
-    "none": "No writing practice last week."
+    "improvement": "Prompts finished this week improved by {n} points on average"
   },
   "writingSettings": {
     "settingsTitle": "Writing settings",

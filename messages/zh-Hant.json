@@ -2848,7 +2848,7 @@
   },
   "stats": {
     "title": "學習分析",
-    "intro": "聽力和寫作分開計算：各自的練習時間、連續天數、正確率和進步，都從這台裝置與帳號同步的紀錄計算。",
+    "intro": "聽力的練習時間、連續天數、正確率和進步，都從這台裝置與帳號同步的紀錄計算。寫作的分析在寫作區的「學習分析」。",
     "loading": "載入中…",
     "unknownMaterial": "（已移除的教材）",
     "streak": "聽力連續練習",
@@ -2860,7 +2860,7 @@
     "started": "開始過的教材",
     "passed": "通過的教材",
     "timeTitle": "每日聽力練習時間",
-    "timeSummary": "近 {days} 天共練習聽力 {total} 分鐘，其中 {active} 天有練習。只計算畫面在前景、2 分鐘內有操作的時間；寫作的時間在下面的寫作區。",
+    "timeSummary": "近 {days} 天共練習聽力 {total} 分鐘，其中 {active} 天有練習。只計算畫面在前景、2 分鐘內有操作的時間。",
     "range": "期間",
     "ranges": {
       "week": "週",
@@ -3075,6 +3075,18 @@
     "shadowingMinNone": "跟讀每句最低涵蓋率（第 1～7 天）",
     "finishDay7": "完成就通過",
     "noDictation": "這份練習不聽寫：7 天的跟讀都完成就通過，聽寫的條件不適用。"
+  },
+  "passTarget": {
+    "shadowing": "每句念到 {min} 以上算念完",
+    "dictationAny": "每句都作答即完成",
+    "dictationMin": "這次要達到 {min} 才算完成",
+    "weekImprove": "本週通過：正確率比第 1 天進步",
+    "weekScore": "本週通過：正確率達到 {score}",
+    "weekFinish": "本週通過：完成第 7 天",
+    "separator": " · ",
+    "adjust": "調整",
+    "adjustLabel": "調整通關條件",
+    "coverage": "涵蓋率 {score}（門檻 {min}）"
   },
   "score": {
     "title": "分數",
@@ -4230,11 +4242,8 @@
       "keepGoing": "節奏很穩定，這週照這個步調繼續。"
     },
     "dismiss": "知道了",
-    "listening": "聽力",
-    "listeningNone": "上週沒有練習聽力。",
     "summaryListening": "聽力 {minutes} 分鐘・{days} 天・{tasks} 個任務",
     "summaryAccuracy": "・聽寫 {accuracy}",
-    "summaryListeningNone": "聽力：上週沒有練習",
     "summaryWriting": "寫作 {minutes} 分鐘・{days} 天・{tasks} 個任務",
     "details": "看細節"
   },
@@ -4912,7 +4921,8 @@
     "removed": "已移除「{title}」的寫作進度。"
   },
   "writingStats": {
-    "title": "寫作",
+    "pageTitle": "寫作學習分析",
+    "pageIntro": "寫作的練習時間、連續天數、分數和常犯的錯誤，和聽力分開計算，都從這台裝置與帳號同步的紀錄計算。",
     "empty": "還沒有寫作紀錄。到「寫作」挑一個題目開始第 1 天。",
     "weeks": "完成的週數",
     "passed": "通過的週數",
@@ -4971,10 +4981,8 @@
     "range": "寫作時間的期間"
   },
   "writingReport": {
-    "heading": "寫作",
     "line": "寫了 {essays} 篇、完成 {drills} 天的記憶練習",
-    "improvement": "這週完成的題目平均進步 {n} 分",
-    "none": "上週沒有練習寫作。"
+    "improvement": "這週完成的題目平均進步 {n} 分"
   },
   "writingSettings": {
     "settingsTitle": "寫作設定",

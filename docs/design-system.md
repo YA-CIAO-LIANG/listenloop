@@ -43,7 +43,7 @@
     - 2 小時以上：82%，10px、3px；
     - 3 小時以上：100%，12px、4px。
   - 門檻在 `lib/practice-rings.ts`，各階的數值在 `components/practice-rings.ts`（`GLOW`）。
-- **聽力與寫作的日曆分開**（D214，取代 D201 的「全部｜聽力｜寫作」切換）：首頁是「聽力日曆」，只算聽力的任務與時間（`w-` 開頭以外的教材）；`/writing` 是寫作日曆，只算寫作。寫作日曆在標題列下方顯示寫作的連續天數（`data-testid="writing-streak"`，text-supporting，次要文字用 ink-muted），樣式和首頁今日任務的聽力連續天數相同。上週學習報告在聽力日曆下方（D261）：Card 只有一行 font-medium 標題（日期範圍 supporting、ink-muted，同一行；右邊 ghost sm「知道了」）和一行 supporting 摘要；細節收在原生 `<details>`「看細節」（accent-ink，同圖表的「查看資料表」），展開後分成「聽力」「寫作」兩部分，各自用 StatTile 顯示，小標題用 font-medium。學習分析頁分成「聽力」「寫作」兩個 h2 區塊。
+- **聽力與寫作的日曆分開**（D214，取代 D201 的「全部｜聽力｜寫作」切換）：首頁是「聽力日曆」，只算聽力的任務與時間（`w-` 開頭以外的教材）；`/writing` 是寫作日曆，只算寫作。寫作日曆在標題列下方顯示寫作的連續天數（`data-testid="writing-streak"`，text-supporting，次要文字用 ink-muted），樣式和首頁今日任務的聽力連續天數相同。上週學習報告在聽力日曆下方（D261）：Card 只有一行 font-medium 標題（日期範圍 supporting、ink-muted，同一行；右邊 ghost sm「知道了」）和一行 supporting 摘要；細節收在原生 `<details>`「看細節」（accent-ink，同圖表的「查看資料表」），展開後用 StatTile 顯示。週報一張卡片只有一個區（D271）：聽力的在首頁聽力日曆下方，寫作的在 `/writing` 寫作日曆下方，樣式相同。學習分析也分成兩頁（D271）：`/stats` 只有聽力（h2「聽力」區塊），`/writing/stats` 只有寫作（h1「寫作學習分析」，沒有另外的區塊標題）。
 - **寫作日曆**（`/writing`，D201）：
   - 格子和練習日曆一樣：28px 圓點、熱度色、光暈、今天加底線；按鈕最大 48px 寬，觸控最小 44px 高。
   - 圓點下方有一排 12px 的線條圖示（accent-ink），分別是寫文章（`PenIcon`）、聊天練習（`ChatIcon`）、額外練習（`RepeatIcon`），沒有就留空。
@@ -57,7 +57,7 @@
     - 光暈的等級也用文字說出來（D217，`components/RingLevel.tsx`）：提示與選取日期的內容多一行「縮小的光暈圓點＋光暈第 2 級：30 分鐘以上」（沒有光暈時是「練習未滿 15 分鐘，沒有光暈」），日期按鈕的 `aria-label` 也加上同一句。聽力與寫作日曆都一樣。
 - **寫作區的主題色：藍綠色**（D217）：
   - 任何元素加上 `data-area="writing"`，裡面的 `--ll-accent`、`--ll-accent-ink`、`--ll-focus`、熱度色階 `--ll-heat-1～4`、`--ll-heat-ink-strong`、光暈 `--ll-glow` 都換成藍綠色，蓋過網站的主題色與背景主題的強調色。
-  - 套用的地方：`/writing` 的所有頁面（`app/writing/layout.tsx` 的外框）、頁首「寫作」分頁、首頁的寫作區（今日寫作＋寫作日曆，`components/writing/HomeWriting.tsx`）、學習分析的寫作區、寫作日曆與今日寫作元件本身。
+  - 套用的地方：`/writing` 的所有頁面（`app/writing/layout.tsx` 的外框）、頁首「寫作」分頁、寫作日曆與今日寫作元件本身。首頁只有聽力（D271），沒有寫作區。
   - 寫作頁的 h1 用 accent-ink（藍綠色）。按鈕、進度條、連結、焦點框、日曆熱度與光暈都自動跟著變。
   - 淺色：accent `#0d9488`、accent-ink `#0a665d`；熱度 `#c4e6e1`、`#8dcdc5`、`#4db0a6`、`#0d9488`；光暈 `#14b8a6`。深色：accent `#2dd4bf`、accent-ink `#5eead4`；熱度 `#173b37`、`#1d635b`、`#24998b`、`#2dd4bf`；光暈 `#2dd4bf`。accent 與使用者可選的「藍綠」主題色相同，所以既有的主題對比測試已涵蓋每個背景主題。
   - 頁首「聽力｜寫作」：目前所在的分頁用該區的顏色（accent 14% 底色、accent-ink 文字、2px accent 底線，font-medium），另一個是 ink-muted。聽力用網站的主題色（預設橘色）。
@@ -791,6 +791,14 @@ CardLink，內容由上到下：
 - 只出現在音檔教材的聽寫與跟讀頁，播放區正下方：supporting、ink-muted「播放速度」＋ SegmentedControl「0.75× / 1× / 1.25×」（原生 radio，名稱「播放速度」，每個選項最小寬 56px）。
 - 聽寫頁同一行（可換行）再加 metadata、ink-muted 的「慢速作答以 90% 計分，快速以 105% 計分（最高 100%）」，跟讀頁不顯示（沒有分數）。
 - 結果畫面（聽寫完成、第 7 天週結果）：ScoreBadge 顯示加權分數；下方一行 `Tag`「慢速完成」或「快速完成」＋ supporting、ink-muted「原始正確率 100%」（和加權不同時才顯示）。全程 1× 時不顯示這一行。
+
+## 練習時的通關門檻 `PassTarget`（D272）
+
+- 聽寫與跟讀頁（正式與「再練一次」都有），進度條正下方一行：supporting、ink-muted，內容依這份練習的通關條件與聽寫安排：
+  - 跟讀：「每句念到 60% 以上算念完」。
+  - 聽寫：「這次要達到 70% 才算完成」，沒設最低正確率時「每句都作答即完成」；第 7 天再接「 · 本週通過：正確率比第 1 天進步／正確率達到 N%／完成第 7 天」。
+- 行尾接文字連結「調整」（accent-ink、底線，`tap` 觸控範圍；名稱「調整通關條件」），連到影片頁 `#pass-rules`。免費方案也看得到連結，到影片頁再看「付費方案功能」的說明。
+- 跟讀每次念完的結果寫成「涵蓋率 72%（門檻 60%）」，讓分數和門檻放在一起比。
 
 ## 學習分析 `/stats` 與圖表（D75）
 

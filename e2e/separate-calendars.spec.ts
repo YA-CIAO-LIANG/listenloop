@@ -4,8 +4,8 @@ import { expect, setToday, signInWithEmail, test } from "./fixtures";
 /**
  * Listening and writing are counted apart (D214): practicing one leaves
  * the other's calendar, practice time, and streak empty. Listening's
- * calendar and streak are on the home page; writing's on /writing and,
- * apart and in teal, on the home page too (D217).
+ * calendar and streak are on the home page; writing's only on /writing,
+ * in teal (D217, D271).
  */
 const PROMPT = "daily-perfect-weekend";
 
@@ -141,6 +141,21 @@ test("writing only: listening's calendar and streak stay empty", async ({
     .getByRole("link", { name: "寫作" });
   await expect(writingTab).toHaveAttribute("aria-current", "page");
   await expect(writingTab).toHaveCSS("color", "rgb(10, 102, 93)");
+  // Writing's calendar wears teal; a day's tip says its time (D217).
+  expect(
+    await calendar.evaluate((el) =>
+      getComputedStyle(el).getPropertyValue("--ll-accent").trim(),
+    ),
+  ).toBe("#0d9488");
+  await calendar.getByRole("button", { name: /^11月18日 · 今天：/ }).hover();
+  const tip = page.getByTestId("writing-calendar-tip");
+  await expect(tip).toContainText("寫作練習 10 分");
+  await expect(tip).toContainText("練習未滿 15 分鐘，沒有光暈");
+  await expect(tip).toContainText(/第 2 天 記憶練習/);
+  // Glow level 1 on the day before (15 min), said in words.
+  await expect(
+    calendar.getByRole("button", { name: /^11月17日：/ }),
+  ).toHaveAttribute("aria-label", /光暈第 1 級：15 分鐘以上/);
 
   // Home: listening's calendar has none of it, and no listening streak.
   await page.goto("/");
@@ -158,23 +173,6 @@ test("writing only: listening's calendar and streak stay empty", async ({
   ).toBeVisible();
   await expect(page.getByTestId("streak")).toHaveCount(0);
 
-  // Home also shows writing's own calendar, apart and in teal (D217).
-  const homeWriting = page.getByTestId("writing-calendar");
-  await expect(homeWriting.getByTestId("writing-streak")).toContainText(
-    "寫作連續練習 2 天",
-  );
-  expect(
-    await homeWriting.evaluate((el) =>
-      getComputedStyle(el).getPropertyValue("--ll-accent").trim(),
-    ),
-  ).toBe("#0d9488");
-  await homeWriting.getByRole("button", { name: /^11月18日 · 今天：/ }).hover();
-  const tip = page.getByTestId("writing-calendar-tip");
-  await expect(tip).toContainText("寫作練習 10 分");
-  await expect(tip).toContainText("練習未滿 15 分鐘，沒有光暈");
-  await expect(tip).toContainText(/第 2 天 記憶練習/);
-  // Glow level 1 on the day before (15 min), said in words.
-  await expect(
-    homeWriting.getByRole("button", { name: /^11月17日：/ }),
-  ).toHaveAttribute("aria-label", /光暈第 1 級：15 分鐘以上/);
+  // Writing's calendar and tasks are not on the home page (D271).
+  await expect(page.getByTestId("writing-calendar")).toHaveCount(0);
 });

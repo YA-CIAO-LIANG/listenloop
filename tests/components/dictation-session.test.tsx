@@ -12,7 +12,9 @@ import {
 } from "@/lib/hands-free";
 import { startDictation, submitAnswer } from "@/lib/dictation";
 import { LOOP_GAP_MS, LOOP_STORAGE_KEY } from "@/lib/player/loop";
-import type { Progress } from "@/lib/progress";
+import { createProgress, type Progress } from "@/lib/progress";
+import type { PassRules } from "@/lib/pass-rules";
+import type { DictationPlan } from "@/lib/dictation-plan";
 import type { ProgressStore } from "@/lib/storage/progress-store";
 import type { Video } from "@/lib/videos";
 import { renderWithIntl } from "../render";
@@ -763,5 +765,59 @@ describe("DictationSession auto mode (D271)", () => {
     expect(screen.queryByRole("button", { name: "開始練習" })).toBeNull();
     fireEvent.click(toggle);
     expect(localStorage.getItem(DICTATION_AUTO_KEY)).toBe("on");
+  });
+});
+
+describe("DictationSession pass target (D272)", () => {
+  async function renderDay(
+    day: 1 | 7,
+    dictation: DictationPlan,
+    rules?: PassRules,
+  ) {
+    const progress: Progress = {
+      ...createProgress(video.id, "2026-10-20", dictation),
+      ...(rules && { rules }),
+    };
+    renderWithIntl(
+      <DictationSession
+        video={video}
+        day={day}
+        title="聽寫"
+        store={memoryStore(progress)}
+      />,
+    );
+    await act(async () => {});
+    return screen.getByTestId("pass-target").textContent;
+  }
+
+  const custom: PassRules = {
+    dictationMin: 0.7,
+    shadowingMin: 0.6,
+    day7: { kind: "score", min: 0.9 },
+  };
+
+  it("Day 1 by default: answering every sentence finishes", async () => {
+    const text = await renderDay(1, "both");
+    expect(text).toContain("每句都作答即完成");
+    expect(text).not.toContain("本週通過");
+    expect(
+      screen.getByRole("link", { name: "調整通關條件" }).getAttribute("href"),
+    ).toBe("/videos/test-video#pass-rules");
+  });
+
+  it("Day 7 after a Day 1 dictation: beat Day 1", async () => {
+    expect(await renderDay(7, "both")).toContain(
+      "每句都作答即完成 · 本週通過：正確率比第 1 天進步",
+    );
+  });
+
+  it("Day 7 as the only dictation: finishing passes", async () => {
+    expect(await renderDay(7, "last")).toContain("本週通過：完成第 7 天");
+  });
+
+  it("custom rules: the minimum and the score to reach", async () => {
+    expect(await renderDay(7, "last", custom)).toContain(
+      "這次要達到 70% 才算完成 · 本週通過：正確率達到 90%",
+    );
   });
 });
