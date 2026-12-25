@@ -194,7 +194,7 @@
 - **c3 涵蓋的情境**：
   1. 用畫面完成 Sintel 第 1 天聽寫，隔天第 2 天開放；
   2. 同時有兩支練習時，各自顯示自己的天數；移除其中一支後，另一支的進度不受影響。
-- **限制**：目前只有 Sintel 一支正式影片，所以第二支練習是用 localStorage 放入一筆「已下架影片」的進度。等 Tears of Steel 上架（內容工作恢復後），再改成兩支正式影片。
+- **限制**：目前只有 Sintel 一支正式影片，所以第二支練習是用 localStorage 放入一筆「已下架影片」的進度。等 Tears of Steel 上架（內容工作恢復後），再改成兩支正式影片。（2026-12-25 已改：第二支用 Tears of Steel · Part 1；「已下架的影片」改由單元測試 `tests/components/my-practices.test.tsx` 檢查。）
 - **CI**：E2E 加在 `check` job 的 build 之後，job 名稱不變。失敗時會上傳 trace，保留 7 天。
 - **要改時**：`e2e/`、`playwright.config.ts`、`.github/workflows/ci.yml`。
 
