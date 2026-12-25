@@ -1,0 +1,610 @@
+{
+  "slug": "x-cap-science-project-partner",
+  "series": "exam",
+  "title": "My Science Project Partner Is Sick",
+  "titleZh": "我的專題組員生病了",
+  "subtitle": "國中會考風格對話：組員請假一週，學生和老師討論怎麼完成專題",
+  "format": "dialogue",
+  "accent": "au",
+  "meta": {
+    "category": "exam",
+    "scenario": "cap-discourse-dialogue",
+    "level": "intermediate",
+    "exam": "cap",
+    "examTarget": "cap-proficient"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Excuse me, Ms Lee. Do you have a minute?",
+      "zh": "不好意思，李老師，您有空嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "Do you have a minute?",
+            "inSentence": "Do you have a minute?",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "你有空嗎？（想找人說話時）",
+            "ipa": "/du ju hæv ə ˈmɪnɪt/",
+            "collocations": ["Have you got a minute?"],
+            "examples": [
+              {
+                "en": "Do you have a minute? I need some help.",
+                "zh": "你有空嗎？我需要幫忙。"
+              }
+            ]
+          },
+          {
+            "term": "excuse me",
+            "inSentence": "Excuse me",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "不好意思（引起注意）",
+            "ipa": "/ɪkˈskjuz mi/",
+            "collocations": ["Excuse me, ..."],
+            "examples": [
+              {
+                "en": "Excuse me, where is the library?",
+                "zh": "不好意思，圖書館在哪裡？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Sure, Jason. What's up?",
+      "zh": "當然，傑森。怎麼了？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "What's up?",
+            "inSentence": "What's up?",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "怎麼了？有什麼事？",
+            "ipa": "/wʌts ʌp/",
+            "collocations": ["Hey, what's up?"],
+            "examples": [
+              {
+                "en": "You look worried. What's up?",
+                "zh": "你看起來很擔心，怎麼了？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "It's about the science project. My partner is sick, and she's going to miss school all week.",
+      "zh": "是關於自然科專題。我的組員生病了，這整個星期都不能來上學。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "she's going to miss school all week",
+            "note": "問題：組員整週請假。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "partner",
+            "inSentence": "partner",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "（一起做作業的）夥伴、組員",
+            "ipa": "/ˈpɑrtnər/",
+            "collocations": ["work with a partner"],
+            "examples": [
+              {
+                "en": "Find a partner and practice the dialogue.",
+                "zh": "找一個夥伴練習這段對話。"
+              }
+            ]
+          },
+          {
+            "term": "miss",
+            "inSentence": "miss",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "錯過、缺席",
+            "ipa": "/mɪs/",
+            "collocations": ["miss school", "miss a class"],
+            "examples": [
+              {
+                "en": "I missed the bus this morning.",
+                "zh": "我今天早上錯過公車。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "going to miss",
+            "soundsLike": "gonna miss",
+            "note": "going to 後面接動詞 miss，說成 gonna。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Oh, I'm sorry to hear that. The project is due next Friday, right?",
+      "zh": "喔，真遺憾。專題是下星期五要交，對吧？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "sorry to hear that",
+            "inSentence": "sorry to hear that",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "聽到這件事很遺憾",
+            "ipa": "/ˈsɑri tu hɪr ðæt/",
+            "collocations": ["I'm sorry to hear that"],
+            "examples": [
+              {
+                "en": "Your dog is sick? I'm sorry to hear that.",
+                "zh": "你的狗生病了？真遺憾。"
+              }
+            ]
+          },
+          {
+            "term": "due",
+            "inSentence": "due",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "到期的、應交的",
+            "ipa": "/du/",
+            "collocations": ["due next Friday"],
+            "examples": [
+              {
+                "en": "The homework is due tomorrow.",
+                "zh": "作業明天要交。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Yes. I'm worried I can't finish the poster and the experiment by myself.",
+      "zh": "對。我擔心我一個人做不完海報和實驗。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "experiment",
+            "inSentence": "experiment",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "實驗",
+            "ipa": "/ɪkˈspɛrəmənt/",
+            "collocations": ["do an experiment", "science experiment"],
+            "examples": [
+              {
+                "en": "We did an experiment with ice and salt.",
+                "zh": "我們做了冰和鹽的實驗。"
+              }
+            ]
+          },
+          {
+            "term": "by myself",
+            "inSentence": "by myself",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "我自己一個人",
+            "ipa": "/baɪ maɪˈsɛlf/",
+            "collocations": ["do it by myself"],
+            "examples": [
+              {
+                "en": "I cleaned the whole room by myself.",
+                "zh": "我自己一個人打掃了整個房間。"
+              }
+            ]
+          },
+          {
+            "term": "poster",
+            "inSentence": "poster",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "海報",
+            "ipa": "/ˈpoʊstər/",
+            "collocations": ["make a poster"],
+            "examples": [
+              {
+                "en": "Our group made a poster about the ocean.",
+                "zh": "我們這組做了一張關於海洋的海報。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Don't worry. You can have one more week.",
+      "zh": "別擔心，你可以多一個星期。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "one more week",
+            "note": "老師提出的第一個辦法：延後一週。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "one more",
+            "inSentence": "one more",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "再一個、多一個",
+            "ipa": "/wʌn mɔr/",
+            "collocations": ["one more day", "one more time"],
+            "examples": [
+              {
+                "en": "Can I have one more cookie?",
+                "zh": "我可以再吃一塊餅乾嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Or, if you like, you can join Mia and Tom's group.",
+      "zh": "或者如果你願意，也可以加入米亞和湯姆那組。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "join Mia and Tom's group",
+            "note": "第二個辦法：加入別組。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "if you like",
+            "inSentence": "if you like",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "如果你願意的話",
+            "ipa": "/ɪf ju laɪk/",
+            "collocations": ["We can go now, if you like."],
+            "examples": [
+              {
+                "en": "You can sit here if you like.",
+                "zh": "如果你願意，可以坐這裡。"
+              }
+            ]
+          },
+          {
+            "term": "group",
+            "inSentence": "group",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "組、小組",
+            "ipa": "/ɡrup/",
+            "collocations": ["join a group", "in groups"],
+            "examples": [
+              {
+                "en": "We worked in groups of four.",
+                "zh": "我們四人一組做。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Their topic is plants too, right?",
+      "zh": "他們的主題也是植物，對吧？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "topic",
+            "inSentence": "topic",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "主題、題目",
+            "ipa": "/ˈtɑpɪk/",
+            "collocations": ["choose a topic"],
+            "examples": [
+              {
+                "en": "What's the topic of your report?",
+                "zh": "你報告的主題是什麼？"
+              }
+            ]
+          },
+          {
+            "term": "plant",
+            "inSentence": "plants",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "植物",
+            "ipa": "/plænt/",
+            "collocations": ["water the plants"],
+            "examples": [
+              {
+                "en": "Plants need sunlight to grow.",
+                "zh": "植物需要陽光才能生長。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "That's right. They're testing how music affects plant growth.",
+      "zh": "沒錯。他們在測試音樂怎麼影響植物生長。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "affect",
+            "inSentence": "affects",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "影響",
+            "ipa": "/əˈfɛkt/",
+            "collocations": ["affect someone"],
+            "examples": [
+              {
+                "en": "Weather can affect your mood.",
+                "zh": "天氣會影響你的心情。"
+              }
+            ]
+          },
+          {
+            "term": "growth",
+            "inSentence": "growth",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "生長、成長",
+            "ipa": "/ɡroʊθ/",
+            "collocations": ["plant growth"],
+            "examples": [
+              {
+                "en": "Sunlight helps plant growth.",
+                "zh": "陽光有助於植物生長。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "間接問句 how music affects",
+            "quote": "how music affects plant growth",
+            "explanation": "how 開頭的問句放在句子中間時，用直述句語序，不用 does。",
+            "examples": [
+              {
+                "en": "I want to know how bees make honey.",
+                "zh": "我想知道蜜蜂怎麼做蜂蜜。"
+              }
+            ],
+            "pitfall": "不要說 how does music affect plant growth 放在句子中間。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "That sounds fun, but I'd like to wait for my partner. We've already started growing our beans.",
+      "zh": "聽起來很有趣，但我想等我的組員。我們已經開始種豆子了。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [
+          {
+            "text": "I'd like to wait for my partner",
+            "note": "傑森的決定：不換組，等組員回來。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "wait for",
+            "inSentence": "wait for",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "等待（某人）",
+            "ipa": "/weɪt fɔr/",
+            "collocations": ["wait for me"],
+            "examples": [
+              {
+                "en": "Please wait for me at the gate.",
+                "zh": "請在門口等我。"
+              }
+            ]
+          },
+          {
+            "term": "grow",
+            "inSentence": "growing",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "種植",
+            "ipa": "/ɡroʊ/",
+            "collocations": ["grow vegetables"],
+            "examples": [
+              {
+                "en": "My grandpa grows tomatoes.",
+                "zh": "我爺爺種番茄。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "現在完成式 + already",
+            "quote": "We've already started",
+            "explanation": "have + already + 過去分詞，表示事情「已經」做了。",
+            "examples": [
+              {
+                "en": "I've already eaten lunch.",
+                "zh": "我已經吃過午餐了。"
+              }
+            ],
+            "pitfall": "already 放在 have 和過去分詞中間。"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "That sounds fun,",
+            "role": "main",
+            "zh": "聽起來很有趣"
+          },
+          {
+            "text": "but I'd like to wait for my partner.",
+            "role": "main",
+            "zh": "但我想等我的組員。"
+          },
+          {
+            "text": "We've already started growing our beans.",
+            "role": "main",
+            "zh": "我們已經開始種豆子了。"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "OK, then I'll give you both an extra week. Just send me a short update on Monday.",
+      "zh": "好，那我給你們兩個多一個星期。星期一傳一份簡短的進度給我就好。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "send me a short update on Monday",
+            "note": "老師的要求：星期一交進度。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "update",
+            "inSentence": "update",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "最新進度、最新消息",
+            "ipa": "/ˈʌpˌdeɪt/",
+            "collocations": ["a short update"],
+            "examples": [
+              {
+                "en": "Please give me an update next week.",
+                "zh": "請下週告訴我最新進度。"
+              }
+            ]
+          },
+          {
+            "term": "both",
+            "inSentence": "both",
+            "kind": "word",
+            "pos": "pron.",
+            "zh": "兩個都",
+            "ipa": "/boʊθ/",
+            "collocations": ["you both", "both of us"],
+            "examples": [
+              {
+                "en": "You both did a great job.",
+                "zh": "你們兩個都做得很好。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Thank you, Ms Lee. I'll tell her tonight.",
+      "zh": "謝謝李老師。我今晚會告訴她。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "tonight",
+            "inSentence": "tonight",
+            "kind": "word",
+            "pos": "adv.",
+            "zh": "今晚",
+            "ipa": "/təˈnaɪt/",
+            "collocations": ["see you tonight"],
+            "examples": [
+              {
+                "en": "I'll call you tonight.",
+                "zh": "我今晚打給你。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "tell her",
+            "soundsLike": "tel-ler",
+            "note": "her 的 h 省略，和 tell 連在一起。"
+          }
+        ]
+      }
+    }
+  ]
+}

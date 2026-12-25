@@ -1,0 +1,461 @@
+{
+  "slug": "x-cap-forgot-my-gym-clothes",
+  "series": "exam",
+  "title": "I Forgot My Gym Clothes",
+  "titleZh": "我忘了帶體育服",
+  "subtitle": "國中會考風格對話：忘了帶體育服，同學怎麼幫忙？",
+  "format": "dialogue",
+  "accent": "us",
+  "meta": {
+    "category": "exam",
+    "scenario": "cap-discourse-dialogue",
+    "level": "beginner",
+    "exam": "cap",
+    "examTarget": "cap-basic"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Oh no, I left my gym clothes at home.",
+      "zh": "糟糕，我把體育服忘在家裡了。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "I left my gym clothes at home",
+            "note": "對話一開始就說出問題。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "gym clothes",
+            "inSentence": "gym clothes",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "體育服、運動服",
+            "ipa": "/dʒɪm kloʊz/",
+            "collocations": ["bring gym clothes"],
+            "examples": [
+              {
+                "en": "Don't forget your gym clothes tomorrow.",
+                "zh": "明天別忘了帶體育服。"
+              }
+            ]
+          },
+          {
+            "term": "leave",
+            "inSentence": "left",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "遺忘、留下（過去式 left）",
+            "ipa": "/liv/",
+            "collocations": ["leave something at home"],
+            "examples": [
+              {
+                "en": "I left my umbrella on the bus.",
+                "zh": "我把傘忘在公車上了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Do we have gym class today?",
+      "zh": "我們今天有體育課嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "gym class",
+            "inSentence": "gym class",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "體育課（美式）",
+            "ipa": "/dʒɪm klæs/",
+            "collocations": ["have gym class"],
+            "examples": [
+              {
+                "en": "We have gym class on Tuesday.",
+                "zh": "我們星期二有體育課。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Yes, it's the third class, right after math.",
+      "zh": "有，是第三節，就在數學課後面。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "the third class, right after math",
+            "note": "第幾節課是常考細節。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "right after",
+            "inSentence": "right after",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "緊接在……之後",
+            "ipa": "/raɪt ˈæftər/",
+            "collocations": ["right after school"],
+            "examples": [
+              {
+                "en": "I'll call you right after dinner.",
+                "zh": "我吃完晚餐馬上打給你。"
+              }
+            ]
+          },
+          {
+            "term": "math",
+            "inSentence": "math",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "數學（美式）",
+            "ipa": "/mæθ/",
+            "collocations": ["math class", "math test"],
+            "examples": [
+              {
+                "en": "I have a math test tomorrow.",
+                "zh": "我明天有數學考試。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Can your mom bring them to school?",
+      "zh": "你媽媽可以幫你送到學校嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "bring",
+            "inSentence": "bring",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "帶來、拿來",
+            "ipa": "/brɪŋ/",
+            "collocations": ["bring it to school"],
+            "examples": [
+              {
+                "en": "Can you bring your camera tomorrow?",
+                "zh": "你明天可以帶相機來嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "No, she's at work. She works in a hospital.",
+      "zh": "不行，她在上班。她在醫院工作。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "at work",
+            "inSentence": "at work",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "在上班",
+            "ipa": "/æt wɜrk/",
+            "collocations": ["be at work"],
+            "examples": [
+              {
+                "en": "My dad is at work now.",
+                "zh": "我爸爸現在在上班。"
+              }
+            ]
+          },
+          {
+            "term": "hospital",
+            "inSentence": "hospital",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "醫院",
+            "ipa": "/ˈhɑspɪtl/",
+            "collocations": ["in a hospital", "go to the hospital"],
+            "examples": [
+              {
+                "en": "My aunt is a nurse at the hospital.",
+                "zh": "我阿姨是醫院的護理師。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I have an extra shirt in my locker.",
+      "zh": "我的置物櫃裡有一件多的上衣。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "an extra shirt",
+            "note": "同學提出的第一個幫忙：借上衣。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "locker",
+            "inSentence": "locker",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "置物櫃",
+            "ipa": "/ˈlɑkər/",
+            "collocations": ["school locker"],
+            "examples": [
+              {
+                "en": "I keep my books in my locker.",
+                "zh": "我把書放在置物櫃裡。"
+              }
+            ]
+          },
+          {
+            "term": "extra",
+            "inSentence": "extra",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "多的、額外的",
+            "ipa": "/ˈɛkstrə/",
+            "collocations": ["an extra pen"],
+            "examples": [
+              {
+                "en": "Do you have an extra pencil?",
+                "zh": "你有多的鉛筆嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "It's a little big, but you can wear it.",
+      "zh": "有點大，不過你可以穿。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "a little",
+            "inSentence": "a little",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "有一點",
+            "ipa": "/ə ˈlɪtl/",
+            "collocations": ["a little big", "a little tired"],
+            "examples": [
+              {
+                "en": "The soup is a little hot.",
+                "zh": "湯有一點燙。"
+              }
+            ]
+          },
+          {
+            "term": "wear",
+            "inSentence": "wear",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "穿、戴",
+            "ipa": "/wɛr/",
+            "collocations": ["wear a shirt", "wear glasses"],
+            "examples": [
+              {
+                "en": "You should wear a coat today.",
+                "zh": "你今天應該穿外套。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Thank you so much! What about shorts?",
+      "zh": "太謝謝你了！那短褲呢？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "shorts",
+            "inSentence": "shorts",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "短褲（複數形）",
+            "ipa": "/ʃɔrts/",
+            "collocations": ["a pair of shorts"],
+            "examples": [
+              {
+                "en": "It's hot, so I'm wearing shorts.",
+                "zh": "天氣很熱，所以我穿短褲。"
+              }
+            ]
+          },
+          {
+            "term": "what about",
+            "inSentence": "What about",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "……呢？那……怎麼辦？",
+            "ipa": "/wʌt əˈbaʊt/",
+            "collocations": ["What about you?"],
+            "examples": [
+              {
+                "en": "I'm hungry. What about you?",
+                "zh": "我餓了，你呢？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Ask Kevin. He always brings two pairs.",
+      "zh": "問凱文，他總是帶兩條。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "Ask Kevin",
+            "note": "短褲要找凱文借，會考常問「誰可以幫忙」。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "pair",
+            "inSentence": "pairs",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "一雙、一條（成對的東西）",
+            "ipa": "/pɛr/",
+            "collocations": ["a pair of shoes", "two pairs"],
+            "examples": [
+              {
+                "en": "I bought two pairs of socks.",
+                "zh": "我買了兩雙襪子。"
+              }
+            ]
+          },
+          {
+            "term": "always",
+            "inSentence": "always",
+            "kind": "word",
+            "pos": "adv.",
+            "zh": "總是",
+            "ipa": "/ˈɔlweɪz/",
+            "collocations": ["always late"],
+            "examples": [
+              {
+                "en": "She always walks to school.",
+                "zh": "她總是走路上學。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Good idea. I'll find him at break.",
+      "zh": "好主意。我下課時去找他。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "break",
+            "inSentence": "break",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "下課時間",
+            "ipa": "/breɪk/",
+            "collocations": ["at break", "lunch break"],
+            "examples": [
+              {
+                "en": "Let's play basketball at break.",
+                "zh": "下課我們去打籃球吧。"
+              }
+            ]
+          },
+          {
+            "term": "find",
+            "inSentence": "find",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "找到",
+            "ipa": "/faɪnd/",
+            "collocations": ["find someone"],
+            "examples": [
+              {
+                "en": "I can't find my pencil case.",
+                "zh": "我找不到我的鉛筆盒。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

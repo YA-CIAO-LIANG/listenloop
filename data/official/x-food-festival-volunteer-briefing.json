@@ -1,0 +1,746 @@
+{
+  "slug": "x-food-festival-volunteer-briefing",
+  "series": "exam",
+  "title": "Volunteer Briefing at the Food Festival",
+  "titleZh": "美食節志工說明會",
+  "subtitle": "雅思風格 Part 2 獨白：聽懂場地配置、集合時間和回收規則",
+  "format": "monologue",
+  "accent": "au",
+  "meta": {
+    "category": "exam",
+    "scenario": "ielts-part2",
+    "level": "intermediate",
+    "exam": "ielts",
+    "examTarget": "ielts-6.5"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Good morning, everyone, and thank you for volunteering at this year's Harbour Food Festival.",
+      "zh": "大家早安，謝謝各位來今年的港灣美食節當志工。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "volunteer",
+            "inSentence": "volunteering",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "自願服務、當志工",
+            "ipa": "/ˌvɑlənˈtɪr/",
+            "collocations": ["volunteer at", "volunteer for"],
+            "examples": [
+              {
+                "en": "She volunteers at an animal shelter.",
+                "zh": "她在動物收容所當志工。"
+              }
+            ]
+          },
+          {
+            "term": "festival",
+            "inSentence": "Festival",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "節慶、活動",
+            "ipa": "/ˈfɛstəvəl/",
+            "collocations": ["food festival", "music festival"],
+            "examples": [
+              {
+                "en": "The town holds a music festival every summer.",
+                "zh": "這個小鎮每年夏天都辦音樂節。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I'll quickly explain how the day will run and where you'll be working.",
+      "zh": "我會很快說明今天的流程，還有各位要在哪裡工作。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "how the day will run",
+            "note": "講者預告兩個重點：流程和工作地點。雅思 Part 2 常照這個順序出題。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "run",
+            "inSentence": "run",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "（活動）進行、運作",
+            "ipa": "/rʌn/",
+            "collocations": ["run smoothly", "how it runs"],
+            "examples": [
+              {
+                "en": "The event ran from ten to four.",
+                "zh": "活動從十點進行到四點。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "間接問句的語序",
+            "quote": "how the day will run and where you'll be working",
+            "explanation": "how、where 開頭的問句放進句子裡當受詞時，用直述句的語序（主詞＋動詞），不倒裝。",
+            "examples": [
+              {
+                "en": "Can you tell me where the toilets are?",
+                "zh": "可以告訴我廁所在哪裡嗎？"
+              }
+            ],
+            "pitfall": "不要說 explain where will you be working。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The festival opens to the public at ten, but please be at your station by half past nine.",
+      "zh": "美食節十點開放給民眾入場，但請大家九點半前到自己的崗位。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "by half past nine",
+            "note": "兩個時間要分清楚：十點是開放時間，九點半是志工報到時間。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "the public",
+            "inSentence": "the public",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "大眾、一般民眾",
+            "ipa": "/ðə ˈpʌblɪk/",
+            "collocations": ["open to the public"],
+            "examples": [
+              {
+                "en": "The garden is open to the public on Sundays.",
+                "zh": "這座花園星期日開放給民眾參觀。"
+              }
+            ]
+          },
+          {
+            "term": "station",
+            "inSentence": "station",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "工作崗位、站點",
+            "ipa": "/ˈsteɪʃən/",
+            "collocations": ["your station", "water station"],
+            "examples": [
+              {
+                "en": "Each runner passes three water stations.",
+                "zh": "每位跑者會經過三個補水站。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "opens to the public",
+            "soundsLike": "open-zuh-the-public",
+            "note": "opens 的 s 和 to 連在一起，to 弱讀。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "If you look at the map in your pack, you'll see the site is divided into three zones.",
+      "zh": "看一下資料袋裡的地圖，會看到場地分成三個區域。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "site",
+            "inSentence": "site",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "場地、地點",
+            "ipa": "/saɪt/",
+            "collocations": ["festival site", "building site"],
+            "examples": [
+              {
+                "en": "There's no parking on the site.",
+                "zh": "場地內不能停車。"
+              }
+            ]
+          },
+          {
+            "term": "be divided into",
+            "inSentence": "is divided into",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "被分成",
+            "ipa": "/dɪˈvaɪdɪd ˈɪntu/",
+            "collocations": ["divided into groups"],
+            "examples": [
+              {
+                "en": "The class is divided into four groups.",
+                "zh": "全班分成四組。"
+              }
+            ]
+          },
+          {
+            "term": "pack",
+            "inSentence": "pack",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "一套資料、資料袋",
+            "ipa": "/pæk/",
+            "collocations": ["information pack", "welcome pack"],
+            "examples": [
+              {
+                "en": "Everything is in your welcome pack.",
+                "zh": "所有東西都在你的迎新資料袋裡。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The main stage is at the northern end, right next to the car park.",
+      "zh": "主舞台在北端，就在停車場旁邊。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "at the northern end",
+            "note": "雅思地圖題重點：方位與相對位置。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "car park",
+            "inSentence": "car park",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "（英式）停車場；美式說 parking lot",
+            "ipa": "/kɑr pɑrk/",
+            "collocations": ["a multi-storey car park"],
+            "examples": [
+              {
+                "en": "The car park is full on weekends.",
+                "zh": "停車場週末都是滿的。"
+              }
+            ]
+          },
+          {
+            "term": "stage",
+            "inSentence": "stage",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "舞台",
+            "ipa": "/steɪdʒ/",
+            "collocations": ["main stage", "on stage"],
+            "examples": [
+              {
+                "en": "The band is on the main stage at eight.",
+                "zh": "樂團八點在主舞台表演。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Food stalls run along the waterfront, and the children's area is in the middle, near the fountain.",
+      "zh": "美食攤位沿著海濱排開，兒童區在中間，靠近噴水池。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "stall",
+            "inSentence": "stalls",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "攤位",
+            "ipa": "/stɔl/",
+            "collocations": ["food stall", "market stall"],
+            "examples": [
+              {
+                "en": "She runs a noodle stall at the night market.",
+                "zh": "她在夜市經營一個麵攤。"
+              }
+            ]
+          },
+          {
+            "term": "waterfront",
+            "inSentence": "waterfront",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "水岸、海濱地區",
+            "ipa": "/ˈwɔtərˌfrʌnt/",
+            "collocations": ["along the waterfront"],
+            "examples": [
+              {
+                "en": "There are many cafes on the waterfront.",
+                "zh": "海濱有很多咖啡館。"
+              }
+            ]
+          },
+          {
+            "term": "fountain",
+            "inSentence": "fountain",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "噴水池",
+            "ipa": "/ˈfaʊntən/",
+            "collocations": ["near the fountain"],
+            "examples": [
+              {
+                "en": "Let's meet by the fountain.",
+                "zh": "我們在噴水池旁碰面。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "run along 表示延伸",
+            "quote": "Food stalls run along the waterfront",
+            "explanation": "run 除了「跑」，也可以表示道路、攤位等「沿著……延伸、排列」。",
+            "examples": [
+              {
+                "en": "A path runs along the river.",
+                "zh": "一條小路沿著河延伸。"
+              }
+            ],
+            "pitfall": "這裡的 run 不是攤位在跑，而是排列的位置。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Most of you will be on the information desk or helping with recycling.",
+      "zh": "你們大部分人會在服務台，或是協助資源回收。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "information desk",
+            "inSentence": "information desk",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "服務台、詢問處",
+            "ipa": "/ˌɪnfərˈmeɪʃən dɛsk/",
+            "collocations": ["at the information desk"],
+            "examples": [
+              {
+                "en": "Ask at the information desk for a map.",
+                "zh": "到服務台索取地圖。"
+              }
+            ]
+          },
+          {
+            "term": "recycling",
+            "inSentence": "recycling",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "資源回收",
+            "ipa": "/riˈsaɪklɪŋ/",
+            "collocations": ["recycling bin", "help with recycling"],
+            "examples": [
+              {
+                "en": "Recycling is collected on Tuesdays.",
+                "zh": "資源回收是星期二收。"
+              }
+            ]
+          },
+          {
+            "term": "help with",
+            "inSentence": "helping with",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "協助（某工作）",
+            "ipa": "/hɛlp wɪð/",
+            "collocations": ["help with homework"],
+            "examples": [
+              {
+                "en": "Can you help with the dishes?",
+                "zh": "你可以幫忙洗碗嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The recycling team is important this year, because we've stopped using plastic plates completely.",
+      "zh": "今年回收小組特別重要，因為我們已經完全不用塑膠盤子了。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "stopped using plastic plates",
+            "note": "這是今年改變的原因，常出「為什麼」的題目。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "plastic",
+            "inSentence": "plastic",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "塑膠的",
+            "ipa": "/ˈplæstɪk/",
+            "collocations": ["plastic bag", "plastic plate"],
+            "examples": [
+              {
+                "en": "Bring your own cup instead of a plastic one.",
+                "zh": "自備杯子，不要用塑膠杯。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "stop + V-ing 和 stop + to V",
+            "quote": "stopped using plastic plates",
+            "explanation": "stop + V-ing 是「停止做某事」；stop + to V 是「停下來（去做另一件事）」。這裡是不再使用塑膠盤。",
+            "examples": [
+              {
+                "en": "He stopped to buy some water.",
+                "zh": "他停下來去買水。"
+              }
+            ],
+            "pitfall": "不要說 stopped to use plastic plates 表示不再使用。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "All plates and cups can be composted, so they go in the green bins, not the yellow ones.",
+      "zh": "所有的盤子和杯子都可以堆肥，所以要丟綠色的桶子，不是黃色的。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "the green bins, not the yellow ones",
+            "note": "顏色對比是陷阱：答案是綠色。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "compost",
+            "inSentence": "composted",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "做成堆肥",
+            "ipa": "/ˈkɑmpoʊst/",
+            "collocations": ["compost food waste"],
+            "examples": [
+              {
+                "en": "We compost our vegetable scraps.",
+                "zh": "我們把菜渣做成堆肥。"
+              }
+            ]
+          },
+          {
+            "term": "bin",
+            "inSentence": "bins",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "（英式）垃圾桶、回收桶",
+            "ipa": "/bɪn/",
+            "collocations": ["rubbish bin", "recycling bin"],
+            "examples": [
+              {
+                "en": "Put the bottles in the blue bin.",
+                "zh": "把瓶子丟進藍色的桶子。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "You'll each get a one-hour break, and lunch is provided in the volunteers' tent behind the main stage.",
+      "zh": "每個人都有一小時的休息時間，午餐在主舞台後面的志工帳篷提供。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "provide",
+            "inSentence": "provided",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "提供",
+            "ipa": "/prəˈvaɪd/",
+            "collocations": ["be provided", "provide food"],
+            "examples": [
+              {
+                "en": "Drinks will be provided.",
+                "zh": "會提供飲料。"
+              }
+            ]
+          },
+          {
+            "term": "tent",
+            "inSentence": "tent",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "帳篷",
+            "ipa": "/tɛnt/",
+            "collocations": ["put up a tent"],
+            "examples": [
+              {
+                "en": "We slept in a tent by the lake.",
+                "zh": "我們睡在湖邊的帳篷裡。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "each 放在主詞後面",
+            "quote": "You'll each get",
+            "explanation": "each 可以放在複數主詞後面，強調「每一個人都」。",
+            "examples": [
+              {
+                "en": "We each paid ten dollars.",
+                "zh": "我們每個人各付了十美元。"
+              }
+            ],
+            "pitfall": "each 放在主詞後面時，動詞仍跟著複數主詞，不說 You each gets。"
+          }
+        ],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "one-hour break",
+            "soundsLike": "wun-nour-break",
+            "note": "hour 的 h 不發音，one 的 n 直接連到 hour。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Please wear your orange volunteer shirt at all times, so visitors can find you easily.",
+      "zh": "請全程穿著橘色的志工上衣，讓遊客容易找到你們。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "at all times",
+            "inSentence": "at all times",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "隨時、一直",
+            "ipa": "/æt ɔl taɪmz/",
+            "collocations": ["keep it with you at all times"],
+            "examples": [
+              {
+                "en": "Keep your ticket with you at all times.",
+                "zh": "請隨時帶著你的票。"
+              }
+            ]
+          },
+          {
+            "term": "visitor",
+            "inSentence": "visitors",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "遊客、來訪者",
+            "ipa": "/ˈvɪzɪtər/",
+            "collocations": ["museum visitors"],
+            "examples": [
+              {
+                "en": "The park gets many visitors in spring.",
+                "zh": "這座公園春天有很多遊客。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "And finally, if there's an emergency, call the number on the back of your badge, not the general enquiry line.",
+      "zh": "最後，如果發生緊急狀況，請打識別證背面的電話，不要打一般詢問專線。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "emergency",
+            "inSentence": "emergency",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "緊急狀況",
+            "ipa": "/ɪˈmɜrdʒənsi/",
+            "collocations": ["in an emergency", "emergency exit"],
+            "examples": [
+              {
+                "en": "Call this number in an emergency.",
+                "zh": "緊急時打這個號碼。"
+              }
+            ]
+          },
+          {
+            "term": "badge",
+            "inSentence": "badge",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "識別證、名牌",
+            "ipa": "/bædʒ/",
+            "collocations": ["name badge", "wear a badge"],
+            "examples": [
+              {
+                "en": "Please show your badge at the gate.",
+                "zh": "請在門口出示識別證。"
+              }
+            ]
+          },
+          {
+            "term": "enquiry",
+            "inSentence": "enquiry",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "（英式拼法）詢問；美式拼 inquiry",
+            "ipa": "/ɪnˈkwaɪəri/",
+            "collocations": ["enquiry line", "make an enquiry"],
+            "examples": [
+              {
+                "en": "For enquiries, please call our office.",
+                "zh": "如有疑問請致電辦公室。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [
+          {
+            "text": "And finally,",
+            "role": "connector",
+            "zh": "最後"
+          },
+          {
+            "text": "if there's an emergency,",
+            "role": "subordinate",
+            "zh": "如果發生緊急狀況"
+          },
+          {
+            "text": "call the number on the back of your badge,",
+            "role": "main",
+            "zh": "打識別證背面的電話"
+          },
+          {
+            "text": "not the general enquiry line.",
+            "role": "modifier",
+            "zh": "不要打一般詢問專線"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "Right, let's split into teams and I'll show you around the site.",
+      "zh": "好，我們分組，我帶大家看一下場地。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "split into",
+            "inSentence": "split into",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "分成（幾組）",
+            "ipa": "/splɪt ˈɪntu/",
+            "collocations": ["split into groups", "split into pairs"],
+            "examples": [
+              {
+                "en": "Let's split into pairs for this task.",
+                "zh": "這個活動我們兩人一組。"
+              }
+            ]
+          },
+          {
+            "term": "show around",
+            "inSentence": "show you around",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "帶（某人）參觀",
+            "ipa": "/ʃoʊ əˈraʊnd/",
+            "collocations": ["show someone around"],
+            "examples": [
+              {
+                "en": "Can you show me around the office?",
+                "zh": "你可以帶我參觀辦公室嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

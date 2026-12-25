@@ -1,0 +1,509 @@
+{
+  "slug": "x-cap-class-trip-message",
+  "series": "exam",
+  "title": "A Message About the Class Trip",
+  "titleZh": "導師的校外教學通知",
+  "subtitle": "國中會考風格短文：導師說明校外教學的日期、集合時間和注意事項",
+  "format": "monologue",
+  "accent": "gb",
+  "meta": {
+    "category": "exam",
+    "scenario": "cap-discourse-talk",
+    "level": "intermediate",
+    "exam": "cap",
+    "examTarget": "cap-proficient"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Hello, everyone. This is Mr Chen, your homeroom teacher, with some information about next week's class trip.",
+      "zh": "大家好，我是你們的導師陳老師，要告訴大家下星期校外教學的事。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "next week's class trip",
+            "note": "主題：校外教學。會考常問「這段話主要在說什麼」。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "homeroom teacher",
+            "inSentence": "homeroom teacher",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "導師、班導",
+            "ipa": "/ˈhoʊmˌrum ˈtitʃər/",
+            "collocations": ["our homeroom teacher"],
+            "examples": [
+              {
+                "en": "Our homeroom teacher is very kind.",
+                "zh": "我們的導師人很好。"
+              }
+            ]
+          },
+          {
+            "term": "information",
+            "inSentence": "information",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "資訊、消息（不可數）",
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "collocations": ["some information"],
+            "examples": [
+              {
+                "en": "I need some information about the test.",
+                "zh": "我需要一些考試的資訊。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "We're going to the science museum on Wednesday, not Tuesday as I said before.",
+      "zh": "我們星期三去科學博物館，不是我之前說的星期二。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "on Wednesday, not Tuesday",
+            "note": "日期改了，答案是星期三。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "museum",
+            "inSentence": "museum",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "博物館",
+            "ipa": "/mjuˈziəm/",
+            "collocations": ["science museum", "visit a museum"],
+            "examples": [
+              {
+                "en": "The museum is closed on Mondays.",
+                "zh": "博物館星期一休館。"
+              }
+            ]
+          },
+          {
+            "term": "as I said",
+            "inSentence": "as I said",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "如我所說",
+            "ipa": "/æz aɪ sɛd/",
+            "collocations": ["as I said before"],
+            "examples": [
+              {
+                "en": "As I said, the test is on Friday.",
+                "zh": "我說過，考試在星期五。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The bus leaves the school gate at eight, so please arrive by a quarter to eight.",
+      "zh": "遊覽車八點從校門口出發，所以請在七點四十五分前到。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "by a quarter to eight",
+            "note": "a quarter to eight 是差十五分八點，也就是七點四十五分。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "a quarter to",
+            "inSentence": "a quarter to eight",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "差十五分（幾點）",
+            "ipa": "/ə ˈkwɔrtər tu/",
+            "collocations": ["a quarter to five"],
+            "examples": [
+              {
+                "en": "The film starts at a quarter to seven.",
+                "zh": "電影六點四十五分開始。"
+              }
+            ]
+          },
+          {
+            "term": "gate",
+            "inSentence": "gate",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "大門、校門",
+            "ipa": "/ɡeɪt/",
+            "collocations": ["school gate"],
+            "examples": [
+              {
+                "en": "I'll wait for you at the school gate.",
+                "zh": "我在校門口等你。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "by 表示期限",
+            "quote": "by a quarter to eight",
+            "explanation": "by + 時間表示「在……之前（最晚）」。",
+            "examples": [
+              {
+                "en": "Please hand in your homework by Friday.",
+                "zh": "請在星期五前交作業。"
+              }
+            ],
+            "pitfall": "by 是期限，until 是一直持續到那時，兩者不同。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "You don't need to wear your school uniform, but please wear comfortable shoes.",
+      "zh": "不用穿制服，但請穿好走的鞋子。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "uniform",
+            "inSentence": "uniform",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "制服",
+            "ipa": "/ˈjunəˌfɔrm/",
+            "collocations": ["school uniform"],
+            "examples": [
+              {
+                "en": "We wear our uniforms on Mondays.",
+                "zh": "我們星期一穿制服。"
+              }
+            ]
+          },
+          {
+            "term": "comfortable",
+            "inSentence": "comfortable",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "舒服的",
+            "ipa": "/ˈkʌmftərbəl/",
+            "collocations": ["comfortable shoes"],
+            "examples": [
+              {
+                "en": "This chair is very comfortable.",
+                "zh": "這張椅子很舒服。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Lunch is not included, so bring your own or about two hundred dollars to buy something there.",
+      "zh": "不包含午餐，所以請自備，或帶大約兩百元在那裡買。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [
+          {
+            "text": "Lunch is not included",
+            "note": "午餐要自己準備，會考常考這類注意事項。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "include",
+            "inSentence": "included",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "包含",
+            "ipa": "/ɪnˈklud/",
+            "collocations": ["be included"],
+            "examples": [
+              {
+                "en": "Is lunch included in the price?",
+                "zh": "價格有包含午餐嗎？"
+              }
+            ]
+          },
+          {
+            "term": "your own",
+            "inSentence": "your own",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "你自己的",
+            "ipa": "/jʊr oʊn/",
+            "collocations": ["bring your own"],
+            "examples": [
+              {
+                "en": "Please bring your own cup.",
+                "zh": "請自備杯子。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [
+          {
+            "text": "Lunch is not included,",
+            "role": "main",
+            "zh": "不包含午餐"
+          },
+          {
+            "text": "so bring your own",
+            "role": "main",
+            "zh": "所以請自備"
+          },
+          {
+            "text": "or about two hundred dollars to buy something there.",
+            "role": "modifier",
+            "zh": "或帶大約兩百元在那裡買"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "Remember, the museum doesn't allow food in the exhibition rooms.",
+      "zh": "記得，博物館的展覽室不能吃東西。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "allow",
+            "inSentence": "allow",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "允許",
+            "ipa": "/əˈlaʊ/",
+            "collocations": ["allow food", "be allowed"],
+            "examples": [
+              {
+                "en": "Dogs are not allowed in the park.",
+                "zh": "公園裡不准帶狗。"
+              }
+            ]
+          },
+          {
+            "term": "exhibition",
+            "inSentence": "exhibition",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "展覽",
+            "ipa": "/ˌɛksəˈbɪʃən/",
+            "collocations": ["exhibition room", "art exhibition"],
+            "examples": [
+              {
+                "en": "We saw a dinosaur exhibition.",
+                "zh": "我們看了恐龍展。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "If you haven't returned the form signed by your parents, please give it to me by Friday.",
+      "zh": "如果你還沒交回家長簽名的同意書，請在星期五前交給我。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [
+          {
+            "text": "by Friday",
+            "note": "交同意書的期限是星期五。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "form",
+            "inSentence": "form",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "表格、（家長）同意書",
+            "ipa": "/fɔrm/",
+            "collocations": ["fill in a form", "sign a form"],
+            "examples": [
+              {
+                "en": "Please sign this form.",
+                "zh": "請在這張表格上簽名。"
+              }
+            ]
+          },
+          {
+            "term": "sign",
+            "inSentence": "signed",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "簽名",
+            "ipa": "/saɪn/",
+            "collocations": ["sign a form", "signed by"],
+            "examples": [
+              {
+                "en": "My mum signed my report card.",
+                "zh": "我媽媽在我的成績單上簽了名。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "過去分詞修飾名詞",
+            "quote": "the form signed by your parents",
+            "explanation": "signed by your parents 放在 form 後面，表示「被家長簽名的」同意書。",
+            "examples": [
+              {
+                "en": "I have a book written by my uncle.",
+                "zh": "我有一本我舅舅寫的書。"
+              }
+            ],
+            "pitfall": "不要說 the form signing by your parents。"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "If you haven't returned the form",
+            "role": "subordinate",
+            "zh": "如果你還沒交回同意書"
+          },
+          {
+            "text": "signed by your parents,",
+            "role": "modifier",
+            "zh": "家長簽名的"
+          },
+          {
+            "text": "please give it to me by Friday.",
+            "role": "main",
+            "zh": "請在星期五前交給我"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "Without it, you can't join the trip.",
+      "zh": "沒有同意書就不能參加校外教學。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "without",
+            "inSentence": "Without",
+            "kind": "word",
+            "pos": "prep.",
+            "zh": "沒有……",
+            "ipa": "/wɪˈðaʊt/",
+            "collocations": ["without it", "without money"],
+            "examples": [
+              {
+                "en": "You can't enter without a ticket.",
+                "zh": "沒有票不能進去。"
+              }
+            ]
+          },
+          {
+            "term": "join",
+            "inSentence": "join",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "參加",
+            "ipa": "/dʒɔɪn/",
+            "collocations": ["join a trip", "join a club"],
+            "examples": [
+              {
+                "en": "Do you want to join the music club?",
+                "zh": "你想參加音樂社嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "If you have any questions, you can find me in the teachers' office at lunchtime.",
+      "zh": "如果有任何問題，午休時間可以到教師辦公室找我。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "lunchtime",
+            "inSentence": "lunchtime",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "午餐時間、午休時間",
+            "ipa": "/ˈlʌntʃˌtaɪm/",
+            "collocations": ["at lunchtime"],
+            "examples": [
+              {
+                "en": "The library is busy at lunchtime.",
+                "zh": "圖書館午休時間人很多。"
+              }
+            ]
+          },
+          {
+            "term": "teachers' office",
+            "inSentence": "teachers' office",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "教師辦公室",
+            "ipa": "/ˈtitʃərz ˈɔfɪs/",
+            "collocations": ["in the teachers' office"],
+            "examples": [
+              {
+                "en": "Take this to the teachers' office.",
+                "zh": "把這個拿到教師辦公室。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}
