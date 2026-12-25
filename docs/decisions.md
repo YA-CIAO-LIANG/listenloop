@@ -4875,3 +4875,13 @@ Joe 在正式站用擴充功能時發現的問題，一次修正：
 - **文章螢光筆**：用右鍵選取文字建立的練習，聆聽與跟讀時在原文章頁標出正在播放的句子。用右鍵選單點擊時 Chrome 給的 `activeTab` 權限（只限那個分頁、到換頁為止），**不加** `<all_urls>` 這種會讓使用者害怕的權限；用 CSS Custom Highlight API，不改網頁的 DOM 結構。比對時忽略大小寫、空白與彎引號；句子被改寫時用前 40 個字找，再延伸到那句的句號。聽寫不標（會洩漏答案）。Safari 18 以上支援 Highlight API；不支援的瀏覽器就不標。
 - **官方教材每類 20 份**：內容工作（找授權素材、逐句翻譯講解、校正時間點）量很大，依 CLAUDE.md 內容工作暫停到功能完成；已向 Joe 確認做法。
 - 要改：跟讀按鈕在 `components/ShadowingSession.tsx` 的 `attempt`（`listenOnly`）；講義在 `lib/handout-prefs.ts`、`components/Handout.tsx`；螢光筆在 `extension/src/highlight.js`、`extension/src/sidepanel.js` 的 `highlightPage`、`components/useSentencePlayer.ts` 的 `markOnPage`。
+
+## D308 講義「輸出 PDF」在插件與 App 內建瀏覽器也能用（2026-12-26，Joe 回報）
+
+- **問題**：Joe 回報下載講義有問題。按鈕只呼叫 `window.print()`，但瀏覽器在**框架內**（插件的側邊欄就是框架）和 **App 內建的瀏覽器**（LINE、Facebook、Instagram、WeChat、KakaoTalk）都不開列印視窗，按了沒有反應。
+- **做法**（業界常見：偵測環境、換一條走得通的路，而不是讓按鈕失效）：
+  - 一般瀏覽器：照舊開列印視窗。
+  - 在框架內：用新分頁打開講義並帶 `?print=1`，講義載入後自動開列印視窗，再把網址的 `print` 拿掉，重新整理不會又印一次。
+  - App 內建瀏覽器（用 User-Agent 判斷）：顯示「請用 Chrome 或 Safari 開啟」並提供「複製網址」。App 內建瀏覽器不能由網頁強制跳到外部瀏覽器，所以只能請使用者自己開。
+- 手機的 Chrome、Safari 本來就能「列印 → 儲存為 PDF」（iPhone 在分享選單的「列印」裡，用兩指放大預覽再分享就是 PDF），不需要另外產生 PDF 檔。如果 Joe 回報的是其他情況（例如版面跑掉），再另外修。
+- 要改：判斷在 `lib/print-handout.ts`；按鈕與自動列印在 `components/HandoutGate.tsx`。

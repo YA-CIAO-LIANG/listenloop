@@ -10,6 +10,7 @@ import {
 } from "react";
 import { isHandoutUnlocked } from "@/lib/cycle";
 import { toLocalDate } from "@/lib/dates";
+import { PRINT_PARAM, printRoute } from "@/lib/print-handout";
 import type { ProgressStore } from "@/lib/storage/progress-store";
 import { Button } from "./Button";
 import { ButtonLink } from "./ButtonLink";
@@ -67,6 +68,41 @@ export function HandoutGate({ videoId, children, store }: HandoutGateProps) {
     };
   }, [progressStore, videoId]);
 
+  const [inAppHint, setInAppHint] = useState(false);
+  const [copied, setCopied] = useState(false);
+
+  // Opened from a frame to print (D308): the dialog opens on arrival,
+  // and the query is dropped so a reload doesn't print again.
+  useEffect(() => {
+    if (state !== "open") return;
+    const url = new URL(window.location.href);
+    if (!url.searchParams.has(PRINT_PARAM)) return;
+    url.searchParams.delete(PRINT_PARAM);
+    window.history.replaceState(window.history.state, "", url);
+    const timer = window.setTimeout(() => window.print(), 300);
+    return () => window.clearTimeout(timer);
+  }, [state]);
+
+  const savePdf = () => {
+    const route = printRoute(navigator.userAgent, window.self !== window.top);
+    if (route === "print") {
+      window.print();
+    } else if (route === "newTab") {
+      const url = new URL(window.location.href);
+      url.searchParams.set(PRINT_PARAM, "1");
+      window.open(url, "_blank", "noopener");
+    } else {
+      setInAppHint(true);
+    }
+  };
+
+  const copyLink = () => {
+    navigator.clipboard
+      ?.writeText(window.location.href)
+      .then(() => setCopied(true))
+      .catch(() => {});
+  };
+
   if (state === "loading") {
     return (
       <p role="status" className="text-ink-muted">
@@ -89,11 +125,22 @@ export function HandoutGate({ videoId, children, store }: HandoutGateProps) {
   return (
     <div className="space-y-8 print:space-y-6">
       <div className="flex flex-wrap items-center gap-x-4 gap-y-2 print:hidden">
-        <Button variant="primary" onClick={() => window.print()}>
+        <Button variant="primary" onClick={savePdf}>
           {t("print")}
         </Button>
         <span className="text-supporting text-ink-muted">{t("printHint")}</span>
       </div>
+      {inAppHint && (
+        <div
+          role="status"
+          className="flex flex-wrap items-center gap-x-4 gap-y-2 print:hidden"
+        >
+          <p className="max-w-reading text-supporting">{t("inAppHint")}</p>
+          <Button variant="secondary" onClick={copyLink}>
+            {copied ? t("copied") : t("copyLink")}
+          </Button>
+        </div>
+      )}
       <p className="text-metadata text-ink-muted">
         {t("generated", { date: toLocalDate(new Date()) })}
       </p>

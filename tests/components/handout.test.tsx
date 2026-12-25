@@ -100,6 +100,42 @@ describe("HandoutGate", () => {
     print.mockRestore();
   });
 
+  it("asks for a real browser inside LINE, which can't print (D308)", async () => {
+    const print = vi.spyOn(window, "print").mockImplementation(() => {});
+    const ua = vi
+      .spyOn(navigator, "userAgent", "get")
+      .mockReturnValue("Mozilla/5.0 (iPhone) Safari/604.1 Line/14.19.0");
+    renderWithIntl(
+      <HandoutGate videoId="sintel" store={storeWith(day1Done())}>
+        <p>Handout content</p>
+      </HandoutGate>,
+    );
+    await userEvent.click(
+      await screen.findByRole("button", { name: "輸出 PDF" }),
+    );
+    expect(print).not.toHaveBeenCalled();
+    expect(screen.getByText(/請用 Chrome 或 Safari 開啟/)).toBeDefined();
+    ua.mockRestore();
+    print.mockRestore();
+  });
+
+  it("prints on arrival when opened to print from a frame (D308)", async () => {
+    vi.useFakeTimers({ shouldAdvanceTime: true });
+    const print = vi.spyOn(window, "print").mockImplementation(() => {});
+    window.history.replaceState(null, "", "/videos/sintel/handout?print=1");
+    renderWithIntl(
+      <HandoutGate videoId="sintel" store={storeWith(day1Done())}>
+        <p>Handout content</p>
+      </HandoutGate>,
+    );
+    await screen.findByText("Handout content");
+    await act(() => vi.advanceTimersByTimeAsync(400));
+    expect(print).toHaveBeenCalledTimes(1);
+    expect(window.location.search).toBe("");
+    print.mockRestore();
+    vi.useRealTimers();
+  });
+
   it("stays open after repeating a week (Day 1 not redone yet)", async () => {
     const repeating: Progress = {
       ...day1Done(),

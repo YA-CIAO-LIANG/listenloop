@@ -600,7 +600,10 @@
         "examples": "例句",
         "ipa": "音標"
       }
-    }
+    },
+    "inAppHint": "請用 Chrome 或 Safari 開啟這一頁才能輸出 PDF：App 內建的瀏覽器不能列印。",
+    "copyLink": "複製網址",
+    "copied": "已複製"
   },
   "shadowing": {
     "title": "第 {day} 天：跟讀",

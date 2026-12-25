@@ -600,7 +600,10 @@
         "examples": "Examples",
         "ipa": "IPA"
       }
-    }
+    },
+    "inAppHint": "Open this page in Chrome or Safari to save it as a PDF: this app's built-in browser can't print.",
+    "copyLink": "Copy link",
+    "copied": "Copied"
   },
   "shadowing": {
     "title": "Day {day}: Shadowing",
