@@ -171,7 +171,9 @@ describe("ProgressBar motion", () => {
     renderWithIntl(<ProgressBar value={5} max={12} label="今日進度" />);
     expect(dot().dataset.hop).toBeUndefined();
     expect(dot().className).not.toContain("animate-dot-hop");
-    expect(dot().style.left).toBe(`${(5 / 12) * 100}%`);
+    // Compare the number: CSSOM rounds percentages (jsdom 31 like browsers).
+    expect(dot().style.left).toMatch(/%$/);
+    expect(parseFloat(dot().style.left)).toBeCloseTo((5 / 12) * 100, 3);
     expect(check()).toBeNull();
   });
 
