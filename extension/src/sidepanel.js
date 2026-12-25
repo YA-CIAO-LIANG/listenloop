@@ -262,6 +262,20 @@
     }, WATCH_MS);
   }
 
+  /** The captions on the video (D300): to the tab that shows it. */
+  async function sendCaptions({ youtubeId, lines }) {
+    const tab = await tabWith(youtubeId);
+    if (!tab) return;
+    await chrome.tabs
+      .sendMessage(tab.id, {
+        mark: MARK,
+        type: "tab:captions",
+        youtubeId,
+        lines,
+      })
+      .catch(() => {});
+  }
+
   async function seek({ youtubeId, time }) {
     const tab = await tabWith(youtubeId);
     if (!tab) {
@@ -322,6 +336,9 @@
         return;
       case "player:seek":
         void seek(message);
+        return;
+      case "captions:set":
+        void sendCaptions(message);
         return;
       case "player:stop":
         if (playingTab !== null) {

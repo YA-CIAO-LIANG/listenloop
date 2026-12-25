@@ -4762,3 +4762,11 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **決定**：跟讀說明、「一直辨識不出來」的提示和常見問題，不再只說「建議使用電腦版 Chrome」，改成「Chrome（電腦或 Android），iPhone 用 Safari」，並提醒 LINE 等 App 內開的網頁通常辨識不到。
 - **理由**：iOS 14.5 起 Safari 支援 Web Speech API 的語音辨識（`webkitSpeechRecognition`），iPhone 上的 Chrome 用的是同一個 WebKit；「不支援時」的說明早就這樣寫（`shadowing.unsupported`）。在 iPhone 上叫使用者改用電腦會誤導。文字對所有裝置都正確，所以不需要判斷裝置。
 - **要改時**：`messages/*.json` 的 `shadowing.intro`、`shadowing.introLast`、`shadowing.trouble.tips.chrome` 與常見問題的跟讀答案。
+
+## D300 擴充功能在 YouTube 影片畫面上顯示雙語字幕（2026-12-25，Joe 指定）
+
+- **決定**：側邊欄的「雙語字幕」頁打開時，YouTube 分頁的影片畫面下方也顯示目前這句的英文和中文（類似沉浸式翻譯）。側邊欄有「收起影片上的字幕／影片上顯示雙語字幕」開關，記在這台裝置（`ll-ext-captions:v1`）；「只看英文」也同時套用到影片上。
+- **練習時自動收起**：離開雙語字幕頁（進到影片頁、聽寫、跟讀）就把影片上的字幕拿掉，避免直接看到答案。廣告時、換到別支影片時也不顯示。
+- **和 YouTube 條款的關係**：CLAUDE.md「不可在播放器上加覆蓋元素」是 YouTube IFrame Player API 的條款，針對網站內嵌的播放器。這裡是使用者自己安裝的擴充功能修改 youtube.com 頁面的顯示，沒有用 API；沉浸式翻譯、Language Reactor 也是同樣做法。字幕框 `pointer-events: none`、`aria-hidden`，不擋播放器的按鈕。網站內嵌的播放器仍然不加任何覆蓋。
+- **怎麼做**：頁面送 `captions:set {youtubeId, lines}`（最多 3,000 句、每句 500 字）給側邊欄，側邊欄轉給 YouTube 分頁的內容腳本，內容腳本每 0.2 秒依影片時間畫出那一句（兩句之間停頓超過 0.6 秒時不顯示）。
+- **要改時看**：`extension/src/youtube.js`（`setCaptions`、樣式）、`extension/src/sidepanel.js`（`sendCaptions`）、`extension/src/shared.js`、`components/extension/WatchTranscript.tsx`；測試 `e2e/extension.spec.ts`、`tests/extension-watch.test.ts`。擴充功能要在 `chrome://extensions` 重新載入才會生效。

@@ -5431,7 +5431,9 @@
       "reading": "正在讀取 YouTube 的字幕…",
       "noTranscript": "讀不到這支影片的字幕。請確認 YouTube 分頁還開著這支影片，而且影片有英文字幕。",
       "retry": "再讀一次",
-      "open": "看這支影片的雙語字幕"
+      "open": "看這支影片的雙語字幕",
+      "showOnVideo": "影片上顯示雙語字幕",
+      "hideOnVideo": "收起影片上的字幕"
     }
   },
   "share": {

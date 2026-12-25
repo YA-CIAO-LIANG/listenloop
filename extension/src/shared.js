@@ -79,6 +79,27 @@
       case "player:unwatch":
       case "selection:get":
         return { type: data.type };
+      case "captions:set": {
+        if (!isId(data.youtubeId) || !Array.isArray(data.lines)) return null;
+        const text = (value, max) =>
+          typeof value === "string" ? value.slice(0, max) : null;
+        const lines = data.lines
+          .slice(0, 3000)
+          .filter(
+            (line) =>
+              line &&
+              isTime(line.start) &&
+              isTime(line.end) &&
+              typeof line.en === "string",
+          )
+          .map((line) => ({
+            start: line.start,
+            end: line.end,
+            en: text(line.en, 500),
+            zh: text(line.zh, 500),
+          }));
+        return { type: data.type, youtubeId: data.youtubeId, lines };
+      }
       case "player:seek":
         return isId(data.youtubeId) && isTime(data.time)
           ? { type: data.type, youtubeId: data.youtubeId, time: data.time }
