@@ -4744,6 +4744,14 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **做了什麼**：更新 lockfile，處理 GitHub 列出的 7 個 Dependabot 警示（critical：vite、cross-spawn；high：cross-spawn；medium：semver、minimatch），以及 `npm audit` 另外發現的 parse5（high）。都是間接依賴，只更新 lockfile，`npm audit` 0 個漏洞。
 - **vite 用 `overrides` 固定在 `~8.3.7`**：vite 8.4.x 讓 vitest 無法解析位在點開頭資料夾（`app/.well-known/`）裡的 `@/` 路徑，`tests/twa.test.ts` 會失敗。8.3.7 已修補安全問題，所以先固定在 8.3.x，之後 vite 修好再拿掉。Dependabot 的 #306（升到 8.4.4）因此不合併。
 - **要改時看**：`package.json` 的 `overrides`；拿掉後要確認 `tests/twa.test.ts` 通過。
+- **後續**（2026-12-25）：原因找到了，不是 vite 的錯誤，見 D290；`overrides` 已拿掉，vite 升到 8.4.6。
+
+## D290 vite 升到 8.4：`tsconfig.json` 明確包含 `app/.well-known/`，拿掉 D287 的 `overrides`（2026-12-25）
+
+- **原因**：vite 8.4 的 `resolve.tsconfigPaths` 開始照 TypeScript 的規則，只對 `tsconfig.json` `include` 涵蓋的檔案套用 `@/` 路徑。TypeScript 的 `**` 本來就不會比對 `.` 開頭的資料夾，所以 `app/.well-known/assetlinks.json/route.ts` 不在範圍內，`@/lib/twa` 解析失敗（D287、Dependabot #306 的 CI 都是這樣紅的）。這是 vite 變得更貼近 TypeScript，不是 vite 的錯誤，等 vite「修好」不會有結果。
+- **做法**：`tsconfig.json` 的 `include` 加上 `"app/.well-known/**/*.ts"`，拿掉 `package.json` 的 `overrides`，vite 升到 8.4.6（lockfile 只動到 vite 與它的打包器 rolldown）。附帶的好處：這個檔案以前其實沒有被 `tsc` 型別檢查，現在有了。業界做法是讓 `overrides` 只當暫時的止血，找到原因就拿掉，避免 lockfile 長期和上層套件宣告的範圍脫鉤。
+- **以後新增 `.` 開頭的資料夾**（例如 `app/.something/`）要一樣加進 `include`，不然 vitest 解析不到 `@/`、`tsc` 也不會檢查。
+- **要改時看**：`tsconfig.json`、`tests/twa.test.ts`。
 
 ## D297 寫作第 7 天的分享卡改用寫作區的藍綠色（2026-12-25）
 
