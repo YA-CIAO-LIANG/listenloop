@@ -1,0 +1,430 @@
+{
+  "slug": "x-cap-buying-school-supplies",
+  "series": "exam",
+  "title": "Buying School Supplies",
+  "titleZh": "買文具",
+  "subtitle": "國中會考風格對話：在文具店買筆記本、尺和筆，算算總共多少錢",
+  "format": "dialogue",
+  "accent": "gb",
+  "meta": {
+    "category": "exam",
+    "scenario": "cap-discourse-dialogue",
+    "level": "beginner",
+    "exam": "cap",
+    "examTarget": "cap-basic"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Excuse me, how much is this notebook?",
+      "zh": "不好意思，這本筆記本多少錢？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "notebook",
+            "inSentence": "notebook",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "筆記本",
+            "ipa": "/ˈnoʊtˌbʊk/",
+            "collocations": ["a new notebook"],
+            "examples": [
+              {
+                "en": "I need a new notebook for English.",
+                "zh": "我英文課需要一本新的筆記本。"
+              }
+            ]
+          },
+          {
+            "term": "how much",
+            "inSentence": "how much",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "多少錢",
+            "ipa": "/haʊ mʌtʃ/",
+            "collocations": ["How much is it?"],
+            "examples": [
+              {
+                "en": "How much are these apples?",
+                "zh": "這些蘋果多少錢？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "It's forty dollars. The blue ones are on sale for thirty.",
+      "zh": "四十元。藍色的特價三十元。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "on sale for thirty",
+            "note": "藍色的特價，一本三十元。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "on sale",
+            "inSentence": "on sale",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "特價中",
+            "ipa": "/ɑn seɪl/",
+            "collocations": ["be on sale"],
+            "examples": [
+              {
+                "en": "These shoes are on sale today.",
+                "zh": "這雙鞋今天特價。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I'll take two blue ones, please.",
+      "zh": "我要兩本藍色的。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "take",
+            "inSentence": "take",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "（購物時）買、要",
+            "ipa": "/teɪk/",
+            "collocations": ["I'll take it"],
+            "examples": [
+              {
+                "en": "This shirt is nice. I'll take it.",
+                "zh": "這件襯衫不錯，我要買。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Anything else?",
+      "zh": "還需要什麼嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "anything else",
+            "inSentence": "Anything else",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "還要別的嗎？",
+            "ipa": "/ˈɛniˌθɪŋ ɛls/",
+            "collocations": ["Anything else?"],
+            "examples": [
+              {
+                "en": "Anything else for you today?",
+                "zh": "今天還需要別的嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Yes, I need a ruler and some pens for school.",
+      "zh": "要，我上學需要一把尺和幾支筆。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "ruler",
+            "inSentence": "ruler",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "尺",
+            "ipa": "/ˈrulər/",
+            "collocations": ["a long ruler"],
+            "examples": [
+              {
+                "en": "Can I borrow your ruler?",
+                "zh": "我可以借你的尺嗎？"
+              }
+            ]
+          },
+          {
+            "term": "pen",
+            "inSentence": "pens",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "筆",
+            "ipa": "/pɛn/",
+            "collocations": ["a black pen"],
+            "examples": [
+              {
+                "en": "Please write with a black pen.",
+                "zh": "請用黑筆寫。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The rulers are over there, next to the erasers.",
+      "zh": "尺在那邊，橡皮擦旁邊。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "eraser",
+            "inSentence": "erasers",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "橡皮擦",
+            "ipa": "/ɪˈreɪsər/",
+            "collocations": ["a pencil and an eraser"],
+            "examples": [
+              {
+                "en": "I lost my eraser again.",
+                "zh": "我又把橡皮擦弄丟了。"
+              }
+            ]
+          },
+          {
+            "term": "over there",
+            "inSentence": "over there",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "在那裡",
+            "ipa": "/ˈoʊvər ðɛr/",
+            "collocations": ["right over there"],
+            "examples": [
+              {
+                "en": "The toilets are over there.",
+                "zh": "廁所在那裡。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "They're thirty dollars each.",
+      "zh": "一把三十元。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "each",
+            "inSentence": "each",
+            "kind": "word",
+            "pos": "adv.",
+            "zh": "每個",
+            "ipa": "/itʃ/",
+            "collocations": ["ten dollars each"],
+            "examples": [
+              {
+                "en": "The cookies are five dollars each.",
+                "zh": "餅乾一塊五元。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "And the pens are three for fifty dollars.",
+      "zh": "筆是三支五十元。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "three for fifty dollars",
+            "note": "三支一起賣五十元，不是一支五十元。"
+          }
+        ],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Great. Three black pens, then.",
+      "zh": "太好了，那我要三支黑色的。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "then",
+            "inSentence": "then",
+            "kind": "word",
+            "pos": "adv.",
+            "zh": "那麼、那樣的話",
+            "ipa": "/ðɛn/",
+            "collocations": ["OK, then"],
+            "examples": [
+              {
+                "en": "You're tired? Let's go home, then.",
+                "zh": "你累了？那我們回家吧。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "So that's two notebooks, one ruler and three pens. One hundred and forty dollars, please.",
+      "zh": "所以是兩本筆記本、一把尺和三支筆，一共一百四十元。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "One hundred and forty dollars",
+            "note": "60 + 30 + 50 = 140 元。會考常考計算總價。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "hundred",
+            "inSentence": "hundred",
+            "kind": "word",
+            "pos": "num.",
+            "zh": "百",
+            "ipa": "/ˈhʌndrəd/",
+            "collocations": ["one hundred", "two hundred"],
+            "examples": [
+              {
+                "en": "There are three hundred students in our school.",
+                "zh": "我們學校有三百個學生。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Here's two hundred dollars.",
+      "zh": "這是兩百元。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "here's",
+            "inSentence": "Here's",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "這是……（遞東西給對方時）",
+            "ipa": "/hɪrz/",
+            "collocations": ["Here's your change."],
+            "examples": [
+              {
+                "en": "Here's your ticket.",
+                "zh": "這是你的票。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Thank you. Here's your change, sixty dollars.",
+      "zh": "謝謝，找你六十元。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "sixty dollars",
+            "note": "200 − 140 = 60 元。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "change",
+            "inSentence": "change",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "找的零錢",
+            "ipa": "/tʃeɪndʒ/",
+            "collocations": ["your change", "keep the change"],
+            "examples": [
+              {
+                "en": "Don't forget your change.",
+                "zh": "別忘了你的零錢。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

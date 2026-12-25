@@ -1,0 +1,693 @@
+{
+  "slug": "x-cutting-food-waste-at-home",
+  "series": "exam",
+  "title": "Cutting Food Waste at Home",
+  "titleZh": "在家減少食物浪費",
+  "subtitle": "全民英檢中高級風格短講：社區工作坊的四個減少剩食訣竅",
+  "format": "monologue",
+  "accent": "in",
+  "meta": {
+    "category": "exam",
+    "scenario": "gept-short-talk",
+    "level": "advanced",
+    "exam": "gept",
+    "examTarget": "gept-high-intermediate"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Good evening, and thank you for coming to tonight's community workshop on reducing food waste.",
+      "zh": "晚安，謝謝大家來參加今晚的社區減少食物浪費工作坊。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "reducing food waste",
+            "note": "開頭就說出主題，全民英檢常問「這段談話的主題是什麼」。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "workshop",
+            "inSentence": "workshop",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "工作坊、研習會",
+            "ipa": "/ˈwɜrkˌʃɑp/",
+            "collocations": ["a writing workshop", "attend a workshop"],
+            "examples": [
+              {
+                "en": "I joined a cooking workshop last week.",
+                "zh": "我上週參加了一場烹飪工作坊。"
+              }
+            ]
+          },
+          {
+            "term": "food waste",
+            "inSentence": "food waste",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "食物浪費、剩食",
+            "ipa": "/fud weɪst/",
+            "collocations": ["reduce food waste"],
+            "examples": [
+              {
+                "en": "Restaurants produce a lot of food waste.",
+                "zh": "餐廳製造很多剩食。"
+              }
+            ]
+          },
+          {
+            "term": "community",
+            "inSentence": "community",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "社區",
+            "ipa": "/kəˈmjunəti/",
+            "collocations": ["community center", "local community"],
+            "examples": [
+              {
+                "en": "The community center offers free classes.",
+                "zh": "社區活動中心提供免費課程。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Most of us don't think we waste much food, but if you check your fridge at the end of the week, you might be surprised.",
+      "zh": "我們大多數人都不覺得自己浪費很多食物，但如果你在週末檢查冰箱，可能會嚇一跳。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "fridge",
+            "inSentence": "fridge",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "冰箱（refrigerator 的口語）",
+            "ipa": "/frɪdʒ/",
+            "collocations": ["in the fridge"],
+            "examples": [
+              {
+                "en": "Put the milk back in the fridge.",
+                "zh": "把牛奶放回冰箱。"
+              }
+            ]
+          },
+          {
+            "term": "waste",
+            "inSentence": "waste",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "浪費",
+            "ipa": "/weɪst/",
+            "collocations": ["waste time", "waste food"],
+            "examples": [
+              {
+                "en": "Don't waste your money on that.",
+                "zh": "別把錢浪費在那上面。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "否定詞放在 think 前面",
+            "quote": "don't think we waste much food",
+            "explanation": "英文習慣說 I don't think + 肯定句，而不是 I think + 否定句。",
+            "examples": [
+              {
+                "en": "I don't think it will rain.",
+                "zh": "我覺得不會下雨。"
+              }
+            ],
+            "pitfall": "比較少說 I think it won't rain。"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "Most of us don't think we waste much food,",
+            "role": "main",
+            "zh": "我們大多數人都不覺得自己浪費很多食物"
+          },
+          {
+            "text": "but if you check your fridge",
+            "role": "subordinate",
+            "zh": "但如果你檢查冰箱"
+          },
+          {
+            "text": "at the end of the week,",
+            "role": "modifier",
+            "zh": "在週末"
+          },
+          {
+            "text": "you might be surprised.",
+            "role": "main",
+            "zh": "你可能會嚇一跳"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "The first tip is simple: plan your meals before you go shopping.",
+      "zh": "第一個訣竅很簡單：去買東西之前先規劃好要煮什麼。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "plan your meals",
+            "note": "第一個訣竅。聽到 first、second、third 要分開記。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "tip",
+            "inSentence": "tip",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "訣竅、建議",
+            "ipa": "/tɪp/",
+            "collocations": ["a useful tip", "tips for"],
+            "examples": [
+              {
+                "en": "Here are some tips for saving money.",
+                "zh": "這裡有一些省錢的訣竅。"
+              }
+            ]
+          },
+          {
+            "term": "meal",
+            "inSentence": "meals",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "一餐、餐點",
+            "ipa": "/mil/",
+            "collocations": ["plan meals", "a hot meal"],
+            "examples": [
+              {
+                "en": "We eat three meals a day.",
+                "zh": "我們一天吃三餐。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Make a list, and try not to buy extra just because something is on sale.",
+      "zh": "列一張清單，盡量不要只因為東西在特價就多買。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "on sale",
+            "inSentence": "on sale",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "特價中",
+            "ipa": "/ɑn seɪl/",
+            "collocations": ["be on sale"],
+            "examples": [
+              {
+                "en": "These shoes are on sale this week.",
+                "zh": "這雙鞋這週特價。"
+              }
+            ]
+          },
+          {
+            "term": "extra",
+            "inSentence": "extra",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "額外的東西、多出來的量",
+            "ipa": "/ˈɛkstrə/",
+            "collocations": ["buy extra", "make extra"],
+            "examples": [
+              {
+                "en": "I cooked extra so we can eat it tomorrow.",
+                "zh": "我多煮了一些，明天可以吃。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "try not to + 原形動詞",
+            "quote": "try not to buy extra",
+            "explanation": "try to 的否定是 try not to，not 放在 to 前面。",
+            "examples": [
+              {
+                "en": "Try not to be late tomorrow.",
+                "zh": "明天盡量不要遲到。"
+              }
+            ],
+            "pitfall": "不要說 try to not buy 或 don't try to buy（意思不同）。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Second, learn the difference between a best-before date and a use-by date.",
+      "zh": "第二，學會分辨「最佳賞味期限」和「有效期限」。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "best-before date",
+            "inSentence": "best-before date",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "最佳賞味期限",
+            "ipa": "/bɛst bɪˈfɔr deɪt/",
+            "collocations": ["past its best-before date"],
+            "examples": [
+              {
+                "en": "Check the best-before date on the box.",
+                "zh": "看一下盒子上的最佳賞味期限。"
+              }
+            ]
+          },
+          {
+            "term": "use-by date",
+            "inSentence": "use-by date",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "有效期限（過期就不要吃）",
+            "ipa": "/ˈjuz baɪ deɪt/",
+            "collocations": ["after the use-by date"],
+            "examples": [
+              {
+                "en": "Never eat meat after its use-by date.",
+                "zh": "肉過了有效期限就絕對不要吃。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "the difference between A and B",
+            "quote": "the difference between a best-before date and a use-by date",
+            "explanation": "比較兩者的差別用 the difference between A and B。",
+            "examples": [
+              {
+                "en": "What's the difference between these two phones?",
+                "zh": "這兩支手機有什麼差別？"
+              }
+            ],
+            "pitfall": "不要說 the difference of A and B。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Food past its best-before date is often still safe to eat, though it may not taste as fresh.",
+      "zh": "過了最佳賞味期限的食物通常還是可以安全食用，只是可能沒那麼新鮮。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [
+          {
+            "text": "still safe to eat",
+            "note": "重點：過了最佳賞味期限不等於壞掉。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "past",
+            "inSentence": "past",
+            "kind": "word",
+            "pos": "prep.",
+            "zh": "超過、過了（時間）",
+            "ipa": "/pæst/",
+            "collocations": ["past its date", "past midnight"],
+            "examples": [
+              {
+                "en": "It's already past ten o'clock.",
+                "zh": "已經過十點了。"
+              }
+            ]
+          },
+          {
+            "term": "safe",
+            "inSentence": "safe",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "安全的",
+            "ipa": "/seɪf/",
+            "collocations": ["safe to eat", "keep safe"],
+            "examples": [
+              {
+                "en": "Is the water safe to drink?",
+                "zh": "這水可以安全飲用嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "though 引導讓步子句",
+            "quote": "though it may not taste as fresh",
+            "explanation": "though（雖然、不過）放在句子後半，補充一個相反的情況。",
+            "examples": [
+              {
+                "en": "The room is small, though it's very clean.",
+                "zh": "房間很小，不過很乾淨。"
+              }
+            ],
+            "pitfall": "though 和 but 不要在同一句一起用。"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "Food past its best-before date",
+            "role": "main",
+            "zh": "過了最佳賞味期限的食物"
+          },
+          {
+            "text": "is often still safe to eat,",
+            "role": "main",
+            "zh": "通常還是可以安全食用"
+          },
+          {
+            "text": "though it may not taste as fresh.",
+            "role": "subordinate",
+            "zh": "只是可能沒那麼新鮮"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "A use-by date is about safety, so you should take it seriously.",
+      "zh": "有效期限關係到安全，所以要認真看待。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "take seriously",
+            "inSentence": "take it seriously",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "認真看待",
+            "ipa": "/teɪk ˈsɪriəsli/",
+            "collocations": ["take it seriously"],
+            "examples": [
+              {
+                "en": "Please take this warning seriously.",
+                "zh": "請認真看待這個警告。"
+              }
+            ]
+          },
+          {
+            "term": "safety",
+            "inSentence": "safety",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "安全",
+            "ipa": "/ˈseɪfti/",
+            "collocations": ["food safety", "for your safety"],
+            "examples": [
+              {
+                "en": "For your safety, please wear a seatbelt.",
+                "zh": "為了您的安全，請繫上安全帶。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Third, store things properly. For example, keep bread in a cool, dry place, and freeze what you can't finish in time.",
+      "zh": "第三，正確保存食物。例如麵包放在陰涼乾燥的地方，來不及吃完的就冷凍起來。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "store",
+            "inSentence": "store",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "儲存、保存",
+            "ipa": "/stɔr/",
+            "collocations": ["store food", "store in a cool place"],
+            "examples": [
+              {
+                "en": "Store the rice in a sealed box.",
+                "zh": "把米存放在密封盒裡。"
+              }
+            ]
+          },
+          {
+            "term": "freeze",
+            "inSentence": "freeze",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "冷凍",
+            "ipa": "/friz/",
+            "collocations": ["freeze meat", "freeze leftovers"],
+            "examples": [
+              {
+                "en": "You can freeze the soup for later.",
+                "zh": "湯可以冷凍起來之後再吃。"
+              }
+            ]
+          },
+          {
+            "term": "in time",
+            "inSentence": "in time",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "及時、來得及",
+            "ipa": "/ɪn taɪm/",
+            "collocations": ["finish in time", "just in time"],
+            "examples": [
+              {
+                "en": "We got to the station just in time.",
+                "zh": "我們剛好及時趕到車站。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "what 引導名詞子句",
+            "quote": "what you can't finish in time",
+            "explanation": "what 等於 the things that，what you can't finish 是「你吃不完的東西」，當 freeze 的受詞。",
+            "examples": [
+              {
+                "en": "I'll buy what we need for dinner.",
+                "zh": "我會買晚餐需要的東西。"
+              }
+            ],
+            "pitfall": "不要說 freeze the things what you can't finish。"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "Third, store things properly.",
+            "role": "main",
+            "zh": "第三，正確保存食物。"
+          },
+          {
+            "text": "For example, keep bread in a cool, dry place,",
+            "role": "main",
+            "zh": "例如麵包放在陰涼乾燥的地方"
+          },
+          {
+            "text": "and freeze what you can't finish in time.",
+            "role": "main",
+            "zh": "來不及吃完的就冷凍起來"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "And finally, get creative with leftovers. Yesterday's rice can become tomorrow's fried rice.",
+      "zh": "最後，剩菜可以發揮創意。昨天的白飯可以變成明天的炒飯。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "Yesterday's rice can become tomorrow's fried rice",
+            "note": "用台灣人熟悉的例子說明怎麼利用剩菜。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "leftovers",
+            "inSentence": "leftovers",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "剩菜、剩飯",
+            "ipa": "/ˈlɛftˌoʊvərz/",
+            "collocations": ["eat leftovers", "pack the leftovers"],
+            "examples": [
+              {
+                "en": "We had leftovers for lunch.",
+                "zh": "我們午餐吃剩菜。"
+              }
+            ]
+          },
+          {
+            "term": "get creative",
+            "inSentence": "get creative",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "發揮創意",
+            "ipa": "/ɡɛt kriˈeɪtɪv/",
+            "collocations": ["get creative with"],
+            "examples": [
+              {
+                "en": "Get creative with what's in your fridge.",
+                "zh": "用冰箱裡的東西發揮創意。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "get creative",
+            "soundsLike": "ge-creative",
+            "note": "get 的 t 幾乎不發音，直接接 creative。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Small changes like these can save a family a surprising amount of money every month.",
+      "zh": "像這樣的小改變，每個月可以幫一個家庭省下驚人的錢。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "a surprising amount of",
+            "inSentence": "a surprising amount of",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "驚人的大量……",
+            "ipa": "/ə sərˈpraɪzɪŋ əˈmaʊnt əv/",
+            "collocations": ["a surprising amount of time"],
+            "examples": [
+              {
+                "en": "The job takes a surprising amount of time.",
+                "zh": "這份工作要花的時間多得驚人。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "save + 人 + 東西",
+            "quote": "save a family a surprising amount of money",
+            "explanation": "save 可以接兩個受詞：save someone something，表示「幫某人省下某物」。",
+            "examples": [
+              {
+                "en": "Taking the train saves me an hour.",
+                "zh": "搭火車幫我省下一小時。"
+              }
+            ],
+            "pitfall": "不要說 save money to a family。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "After a short break, we'll share some easy recipes, so please stay and join us.",
+      "zh": "短暫休息之後，我們會分享一些簡單的食譜，請留下來一起參加。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "we'll share some easy recipes",
+            "note": "休息後的活動，常考「接下來會發生什麼事」。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "recipe",
+            "inSentence": "recipes",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "食譜",
+            "ipa": "/ˈrɛsəpi/",
+            "collocations": ["an easy recipe", "follow a recipe"],
+            "examples": [
+              {
+                "en": "Can you give me the recipe for this cake?",
+                "zh": "可以給我這個蛋糕的食譜嗎？"
+              }
+            ]
+          },
+          {
+            "term": "join",
+            "inSentence": "join",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "加入、參加",
+            "ipa": "/dʒɔɪn/",
+            "collocations": ["join us", "join a club"],
+            "examples": [
+              {
+                "en": "Would you like to join us for lunch?",
+                "zh": "你要和我們一起吃午餐嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

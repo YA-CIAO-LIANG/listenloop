@@ -1,0 +1,656 @@
+{
+  "slug": "x-conference-catering-voicemail",
+  "series": "exam",
+  "title": "Changes to Our Conference Catering",
+  "titleZh": "研討會餐點變更",
+  "subtitle": "多益風格 Part 4 語音留言：人數增加、菜單要改，還要對方回電確認",
+  "format": "monologue",
+  "accent": "gb",
+  "meta": {
+    "category": "exam",
+    "scenario": "toeic-voicemail",
+    "level": "advanced",
+    "exam": "toeic",
+    "examTarget": "toeic-900"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Hello, this is Helen Ward from Northgate Consulting, calling about the conference we've booked at your hotel for the fourteenth.",
+      "zh": "您好，我是北門顧問公司的海倫・沃德，打來是關於我們在貴飯店預訂的十四號研討會。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [
+          {
+            "text": "calling about the conference",
+            "note": "語音留言開頭會說明身分與來電目的。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "consulting",
+            "inSentence": "Consulting",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "顧問（業）",
+            "ipa": "/kənˈsʌltɪŋ/",
+            "collocations": ["a consulting firm"],
+            "examples": [
+              {
+                "en": "He works for a consulting firm.",
+                "zh": "他在一家顧問公司上班。"
+              }
+            ]
+          },
+          {
+            "term": "conference",
+            "inSentence": "conference",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "研討會、會議",
+            "ipa": "/ˈkɑnfərəns/",
+            "collocations": ["attend a conference", "conference room"],
+            "examples": [
+              {
+                "en": "The conference lasts three days.",
+                "zh": "研討會為期三天。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [
+          {
+            "text": "Hello, this is Helen Ward from Northgate Consulting,",
+            "role": "main",
+            "zh": "您好，我是北門顧問公司的海倫・沃德"
+          },
+          {
+            "text": "calling about the conference",
+            "role": "modifier",
+            "zh": "打來是關於研討會"
+          },
+          {
+            "text": "we've booked at your hotel for the fourteenth.",
+            "role": "subordinate",
+            "zh": "我們在貴飯店預訂的十四號那場"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "I'm afraid there are a few changes to the catering, so I'd be grateful if you could pass this on to your events team.",
+      "zh": "恐怕餐點有幾項變更，如果您能轉告活動團隊，我會很感激。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "catering",
+            "inSentence": "catering",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "（活動的）餐飲服務",
+            "ipa": "/ˈkeɪtərɪŋ/",
+            "collocations": ["catering company", "catering for a wedding"],
+            "examples": [
+              {
+                "en": "The hotel handles all the catering.",
+                "zh": "所有餐點都由飯店負責。"
+              }
+            ]
+          },
+          {
+            "term": "pass on",
+            "inSentence": "pass this on",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "轉告、轉交",
+            "ipa": "/pæs ɑn/",
+            "collocations": ["pass on a message"],
+            "examples": [
+              {
+                "en": "Could you pass on my thanks to her?",
+                "zh": "可以幫我轉達對她的謝意嗎？"
+              }
+            ]
+          },
+          {
+            "term": "grateful",
+            "inSentence": "grateful",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "感激的",
+            "ipa": "/ˈɡreɪtfəl/",
+            "collocations": ["I'd be grateful if"],
+            "examples": [
+              {
+                "en": "I'd be grateful if you could reply soon.",
+                "zh": "如果您能盡快回覆，我會很感激。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "I'd be grateful if you could",
+            "quote": "I'd be grateful if you could pass this on",
+            "explanation": "很正式、很客氣的請求說法，商務電話和電子郵件常用。",
+            "examples": [
+              {
+                "en": "I'd be grateful if you could send me the invoice.",
+                "zh": "如果您能寄發票給我，我會很感激。"
+              }
+            ],
+            "pitfall": "if 後面用 could，不說 if you can 搭配 I'd。"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "I'm afraid there are a few changes to the catering,",
+            "role": "main",
+            "zh": "恐怕餐點有幾項變更"
+          },
+          {
+            "text": "so I'd be grateful",
+            "role": "main",
+            "zh": "所以我會很感激"
+          },
+          {
+            "text": "if you could pass this on to your events team.",
+            "role": "subordinate",
+            "zh": "如果您能轉告活動團隊"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "First, the number of guests has gone up from sixty to seventy-five, as several of our partners have now confirmed.",
+      "zh": "第一，來賓人數從六十人增加到七十五人，因為我們有幾位合作夥伴已經確認出席。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [
+          {
+            "text": "from sixty to seventy-five",
+            "note": "數字變化題：新的人數是 75。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "confirm",
+            "inSentence": "confirmed",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "確認",
+            "ipa": "/kənˈfɜrm/",
+            "collocations": ["confirm a booking"],
+            "examples": [
+              {
+                "en": "Please confirm your attendance by Friday.",
+                "zh": "請在星期五前確認是否出席。"
+              }
+            ]
+          },
+          {
+            "term": "partner",
+            "inSentence": "partners",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "合作夥伴",
+            "ipa": "/ˈpɑrtnər/",
+            "collocations": ["business partner"],
+            "examples": [
+              {
+                "en": "We are meeting our partners from Japan.",
+                "zh": "我們要和日本的合作夥伴開會。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "the number of + 複數名詞 + 單數動詞",
+            "quote": "the number of guests has gone up",
+            "explanation": "the number of（……的數量）是單數，動詞用 has；a number of（許多）才接複數動詞。",
+            "examples": [
+              {
+                "en": "A number of guests have arrived.",
+                "zh": "有許多客人已經到了。"
+              }
+            ],
+            "pitfall": "不要說 the number of guests have gone up。"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "First,",
+            "role": "connector",
+            "zh": "第一"
+          },
+          {
+            "text": "the number of guests has gone up from sixty to seventy-five,",
+            "role": "main",
+            "zh": "來賓人數從六十增加到七十五"
+          },
+          {
+            "text": "as several of our partners have now confirmed.",
+            "role": "subordinate",
+            "zh": "因為有幾位合作夥伴已經確認"
+          }
+        ],
+        "connected": [
+          {
+            "text": "gone up",
+            "soundsLike": "gaw-nup",
+            "note": "gone 的 n 和 up 連在一起。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Second, we'd like to replace the morning pastries with fresh fruit and yoghurt, since a lot of people asked for lighter options last year.",
+      "zh": "第二，我們想把早上的糕點換成新鮮水果和優格，因為去年很多人要求清淡一點的選擇。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [
+          {
+            "text": "replace the morning pastries with fresh fruit",
+            "note": "replace A with B：A 是被換掉的，B 是新的。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "replace A with B",
+            "inSentence": "replace the morning pastries with",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "用 B 取代 A",
+            "ipa": "/rɪˈpleɪs/",
+            "collocations": ["replace it with"],
+            "examples": [
+              {
+                "en": "We replaced the old sofa with a new one.",
+                "zh": "我們把舊沙發換成新的。"
+              }
+            ]
+          },
+          {
+            "term": "pastry",
+            "inSentence": "pastries",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "糕點、酥皮點心",
+            "ipa": "/ˈpeɪstri/",
+            "collocations": ["fresh pastries"],
+            "examples": [
+              {
+                "en": "The cafe sells coffee and pastries.",
+                "zh": "這家咖啡館賣咖啡和糕點。"
+              }
+            ]
+          },
+          {
+            "term": "yoghurt",
+            "inSentence": "yoghurt",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "優格（英式拼法；美式 yogurt）",
+            "ipa": "/ˈjoʊɡərt/",
+            "collocations": ["fruit and yoghurt"],
+            "examples": [
+              {
+                "en": "I have yoghurt for breakfast.",
+                "zh": "我早餐吃優格。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [
+          {
+            "text": "Second,",
+            "role": "connector",
+            "zh": "第二"
+          },
+          {
+            "text": "we'd like to replace the morning pastries with fresh fruit and yoghurt,",
+            "role": "main",
+            "zh": "我們想把早上的糕點換成新鮮水果和優格"
+          },
+          {
+            "text": "since a lot of people asked for lighter options last year.",
+            "role": "subordinate",
+            "zh": "因為去年很多人要求清淡一點的選擇"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "And for lunch, could you make sure at least ten of the meals are vegetarian?",
+      "zh": "還有午餐，能不能確保至少有十份是素食？",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "at least ten",
+            "note": "at least 是「至少」，數字 10 是常考細節。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "vegetarian",
+            "inSentence": "vegetarian",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "素食的",
+            "ipa": "/ˌvɛdʒəˈtɛriən/",
+            "collocations": ["vegetarian meal", "vegetarian option"],
+            "examples": [
+              {
+                "en": "Is there a vegetarian option on the menu?",
+                "zh": "菜單上有素食選項嗎？"
+              }
+            ]
+          },
+          {
+            "term": "make sure",
+            "inSentence": "make sure",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "確保、確定",
+            "ipa": "/meɪk ʃʊr/",
+            "collocations": ["make sure that"],
+            "examples": [
+              {
+                "en": "Make sure you lock the door.",
+                "zh": "記得確定門有鎖好。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I realise this may affect the price, so please send me a revised quote before you make any changes.",
+      "zh": "我知道這可能會影響價格，所以在做任何變更之前，請先寄一份修改後的報價單給我。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [
+          {
+            "text": "send me a revised quote",
+            "note": "說話者要對方做的事：先寄新報價。多益常問「說話者要求聽者做什麼」。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "revised",
+            "inSentence": "revised",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "修改過的、修訂的",
+            "ipa": "/rɪˈvaɪzd/",
+            "collocations": ["a revised plan", "revised version"],
+            "examples": [
+              {
+                "en": "Here is the revised schedule.",
+                "zh": "這是修改後的時間表。"
+              }
+            ]
+          },
+          {
+            "term": "quote",
+            "inSentence": "quote",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "報價（單）",
+            "ipa": "/kwoʊt/",
+            "collocations": ["get a quote", "send a quote"],
+            "examples": [
+              {
+                "en": "We got three quotes for the repair.",
+                "zh": "我們拿到三家的維修報價。"
+              }
+            ]
+          },
+          {
+            "term": "realise",
+            "inSentence": "realise",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "了解、意識到（英式拼法；美式 realize）",
+            "ipa": "/ˈriəˌlaɪz/",
+            "collocations": ["I realise that"],
+            "examples": [
+              {
+                "en": "I didn't realise it was so late.",
+                "zh": "我沒發現已經這麼晚了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [
+          {
+            "text": "I realise this may affect the price,",
+            "role": "main",
+            "zh": "我知道這可能會影響價格"
+          },
+          {
+            "text": "so please send me a revised quote",
+            "role": "main",
+            "zh": "所以請寄修改後的報價給我"
+          },
+          {
+            "text": "before you make any changes.",
+            "role": "subordinate",
+            "zh": "在做任何變更之前"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "Our budget is fairly tight, and I'll need my director's approval for anything over the original amount.",
+      "zh": "我們的預算相當緊，超過原本金額的部分都需要我的主管核准。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "budget",
+            "inSentence": "budget",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "預算",
+            "ipa": "/ˈbʌdʒɪt/",
+            "collocations": ["a tight budget", "over budget"],
+            "examples": [
+              {
+                "en": "We're working on a small budget.",
+                "zh": "我們的預算很少。"
+              }
+            ]
+          },
+          {
+            "term": "approval",
+            "inSentence": "approval",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "核准、批准",
+            "ipa": "/əˈpruvəl/",
+            "collocations": ["get approval", "need approval"],
+            "examples": [
+              {
+                "en": "You need your manager's approval to work from home.",
+                "zh": "在家工作需要主管核准。"
+              }
+            ]
+          },
+          {
+            "term": "tight",
+            "inSentence": "tight",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "（預算、時間）緊的",
+            "ipa": "/taɪt/",
+            "collocations": ["a tight schedule", "money is tight"],
+            "examples": [
+              {
+                "en": "Our schedule is very tight this week.",
+                "zh": "我們這週的行程很緊。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [
+          {
+            "text": "Our budget is fairly tight,",
+            "role": "main",
+            "zh": "我們的預算相當緊"
+          },
+          {
+            "text": "and I'll need my director's approval",
+            "role": "main",
+            "zh": "我需要主管核准"
+          },
+          {
+            "text": "for anything over the original amount.",
+            "role": "modifier",
+            "zh": "超過原本金額的任何部分"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "You can reach me on my mobile until about six this evening.",
+      "zh": "今天傍晚六點左右前都可以打我的手機找到我。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "until about six this evening",
+            "note": "回電的期限是常考細節。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "reach",
+            "inSentence": "reach",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "聯絡上（某人）",
+            "ipa": "/ritʃ/",
+            "collocations": ["reach me on", "hard to reach"],
+            "examples": [
+              {
+                "en": "I tried to call, but I couldn't reach her.",
+                "zh": "我打過電話，但聯絡不上她。"
+              }
+            ]
+          },
+          {
+            "term": "mobile",
+            "inSentence": "mobile",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "（英式）手機；美式說 cell phone",
+            "ipa": "/ˈmoʊbaɪl/",
+            "collocations": ["on my mobile"],
+            "examples": [
+              {
+                "en": "Call me on my mobile if it's urgent.",
+                "zh": "有急事打我手機。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "reach me on my",
+            "soundsLike": "ree-chmee-on-my",
+            "note": "reach 的 ch 和 me 連在一起，on my 輕輕帶過。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "After that, an email is probably the best way to get hold of me. Thanks very much.",
+      "zh": "在那之後，寄電子郵件大概是最好的聯絡方式。非常感謝。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "get hold of",
+            "inSentence": "get hold of",
+            "kind": "idiom",
+            "pos": "idiom",
+            "zh": "聯絡上（某人）",
+            "ipa": "/ɡɛt hoʊld əv/",
+            "collocations": ["hard to get hold of"],
+            "examples": [
+              {
+                "en": "I couldn't get hold of anyone at the office.",
+                "zh": "我聯絡不上辦公室的任何人。"
+              }
+            ]
+          },
+          {
+            "term": "probably",
+            "inSentence": "probably",
+            "kind": "word",
+            "pos": "adv.",
+            "zh": "大概、可能",
+            "ipa": "/ˈprɑbəbli/",
+            "collocations": ["probably the best"],
+            "examples": [
+              {
+                "en": "It will probably rain tomorrow.",
+                "zh": "明天大概會下雨。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "get hold of me",
+            "soundsLike": "ge-thol-duv-me",
+            "note": "get 的 t 輕輕帶過，hold 的 d 和弱讀的 of 連在一起。"
+          }
+        ]
+      }
+    }
+  ]
+}

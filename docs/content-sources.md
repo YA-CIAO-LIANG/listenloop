@@ -215,3 +215,21 @@
 - **但**試題中引用的文章、圖片、對話如果取自他人的著作（例如報章雜誌、書籍、網站文章），那些被引用的著作**仍然受原著作權人保護**，不因被放進試題而變成公有領域。英文科的閱讀測驗與聽力題常改寫或引用外部文章，個別題目的出處通常沒有標示，無法逐題確認。
 - 錄音（聽力測驗的音檔）是另外的錄音著作，是否屬於「試題」的一部分有爭議。
 - **結論**：依規則「不確定的一律不用」，這次**沒有使用任何真實的學測、分科測驗或會考試題**；學測風格的 3 份聽力與 2 份寫作都是原創，只模仿題型與難度。日後若要收錄真實試題，只考慮大考中心公布、確定沒有引用外部文章的題目（例如自行撰寫的短對話），並逐題記錄在這份文件。
+
+## 2026-12-25 補充（D286，考試聽力補到每種 8 份）
+
+全部原創，只模仿各考試的題型（托福藝術史講課、雅思 Part 2 獨白、多益 Part 4 語音留言、全民英檢短講、高中英聽對答、會考基本問答與言談理解），沒有使用任何官方題目、教科書課文或其他受著作權保護的內容。英文、中文、講解都由 Claude Code 直接撰寫。高中英聽與國中會考 7 份等資料庫套用 `20261205000000_exam_tracks.sql` 後才發布。
+
+| 教材                                                        | 考試／題型                       | 程度         | 口音 | 長度   | 來源            | 授權依據 |
+| ----------------------------------------------------------- | -------------------------------- | ------------ | ---- | ------ | --------------- | -------- |
+| Buying School Supplies（買文具）                            | cap／cap-discourse-dialogue      | beginner     | gb   | 88 字  | ListenLoop 原創 | 原創     |
+| A Message About the Class Trip（導師的校外教學通知）        | cap／cap-discourse-talk          | intermediate | gb   | 126 字 | ListenLoop 原創 | 原創     |
+| I Forgot My Gym Clothes（我忘了帶體育服）                   | cap／cap-discourse-dialogue      | beginner     | us   | 77 字  | ListenLoop 原創 | 原創     |
+| Quick Questions After School（放學後的問與答）              | cap／cap-response                | intermediate | gb   | 99 字  | ListenLoop 原創 | 原創     |
+| A Rainy Day Announcement（下雨天的廣播）                    | cap／cap-discourse-talk          | beginner     | in   | 82 字  | ListenLoop 原創 | 原創     |
+| My Science Project Partner Is Sick（我的專題組員生病了）    | cap／cap-discourse-dialogue      | intermediate | au   | 132 字 | ListenLoop 原創 | 原創     |
+| Changes to Our Conference Catering（研討會餐點變更）        | toeic／toeic-voicemail           | advanced     | gb   | 168 字 | ListenLoop 原創 | 原創     |
+| Cutting Food Waste at Home（在家減少食物浪費）              | gept／gept-short-talk            | advanced     | in   | 173 字 | ListenLoop 原創 | 原創     |
+| From Egg Tempera to Oil Paint（從蛋彩到油畫）               | toefl／toefl-lecture-art-history | advanced     | us   | 222 字 | ListenLoop 原創 | 原創     |
+| Volunteer Briefing at the Food Festival（美食節志工說明會） | ielts／ielts-part2               | intermediate | au   | 204 字 | ListenLoop 原創 | 原創     |
+| Quick Replies at School（學校裡的快速回應）                 | hs-listening／hs-response        | intermediate | gb   | 110 字 | ListenLoop 原創 | 原創     |

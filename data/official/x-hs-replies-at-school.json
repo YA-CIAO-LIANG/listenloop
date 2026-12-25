@@ -1,0 +1,607 @@
+{
+  "slug": "x-hs-replies-at-school",
+  "series": "exam",
+  "title": "Quick Replies at School",
+  "titleZh": "學校裡的快速回應",
+  "subtitle": "高中英聽風格對答：六組校園對話，選出最自然的回應",
+  "format": "dialogue",
+  "accent": "gb",
+  "meta": {
+    "category": "exam",
+    "scenario": "hs-response",
+    "level": "intermediate",
+    "exam": "hs-listening",
+    "examTarget": "hs-b"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Do you mind if I borrow your notes from yesterday's chemistry class?",
+      "zh": "你介意我借你昨天化學課的筆記嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "Do you mind if",
+            "note": "Do you mind 問「介意嗎」，答應時要說 No 或 Not at all。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "do you mind if",
+            "inSentence": "Do you mind if",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "你介意……嗎？（客氣的請求）",
+            "ipa": "/du ju maɪnd ɪf/",
+            "collocations": ["Do you mind if I sit here?"],
+            "examples": [
+              {
+                "en": "Do you mind if I open the window?",
+                "zh": "你介意我開窗嗎？"
+              }
+            ]
+          },
+          {
+            "term": "chemistry",
+            "inSentence": "chemistry",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "化學",
+            "ipa": "/ˈkɛməstri/",
+            "collocations": ["chemistry class", "chemistry teacher"],
+            "examples": [
+              {
+                "en": "We have a chemistry test on Friday.",
+                "zh": "我們星期五有化學考試。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "Do you mind if I",
+            "soundsLike": "d'you-mine-di-fai",
+            "note": "do you 連讀，mind 的 d 和 if 連在一起。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Not at all. I'll bring them tomorrow morning.",
+      "zh": "一點也不。我明天早上帶來。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "Not at all",
+            "note": "表示「不介意」，也就是答應。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "not at all",
+            "inSentence": "Not at all",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "一點也不（回答 Do you mind 時表示同意）",
+            "ipa": "/nɑt æt ɔl/",
+            "collocations": ["not at all"],
+            "examples": [
+              {
+                "en": "Do you mind waiting? Not at all.",
+                "zh": "你介意等一下嗎？一點也不。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I can't believe the school trip has been cancelled again.",
+      "zh": "真不敢相信校外教學又取消了。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "cancel",
+            "inSentence": "cancelled",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "取消（英式拼法 cancelled；美式 canceled）",
+            "ipa": "/ˈkænsəl/",
+            "collocations": ["be cancelled", "cancel a trip"],
+            "examples": [
+              {
+                "en": "The game was cancelled because of rain.",
+                "zh": "比賽因為下雨取消了。"
+              }
+            ]
+          },
+          {
+            "term": "school trip",
+            "inSentence": "school trip",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "校外教學",
+            "ipa": "/skul trɪp/",
+            "collocations": ["go on a school trip"],
+            "examples": [
+              {
+                "en": "We went to Tainan on a school trip.",
+                "zh": "我們校外教學去台南。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "現在完成被動 has been cancelled",
+            "quote": "has been cancelled",
+            "explanation": "has been + 過去分詞表示「已經被……」，強調結果到現在仍然存在。",
+            "examples": [
+              {
+                "en": "My bike has been stolen.",
+                "zh": "我的腳踏車被偷了。"
+              }
+            ],
+            "pitfall": "不要說 has cancelled，校外教學是被取消的。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Me neither. That's the second time this term.",
+      "zh": "我也是。這學期已經第二次了。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "Me neither",
+            "note": "對方說 can't believe（否定句），附和時用 Me neither，不用 Me too。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "me neither",
+            "inSentence": "Me neither",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "我也不（附和否定句）",
+            "ipa": "/mi ˈniðər/",
+            "collocations": ["me neither"],
+            "examples": [
+              {
+                "en": "I don't like horror films. Me neither.",
+                "zh": "我不喜歡恐怖片。我也不喜歡。"
+              }
+            ]
+          },
+          {
+            "term": "term",
+            "inSentence": "term",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "學期",
+            "ipa": "/tɜrm/",
+            "collocations": ["this term", "next term"],
+            "examples": [
+              {
+                "en": "Exams start at the end of term.",
+                "zh": "期末開始考試。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "How did your speech go in the competition?",
+      "zh": "你的比賽演講表現得怎麼樣？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "competition",
+            "inSentence": "competition",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "比賽、競賽",
+            "ipa": "/ˌkɑmpəˈtɪʃən/",
+            "collocations": ["speech competition", "win a competition"],
+            "examples": [
+              {
+                "en": "She entered a singing competition.",
+                "zh": "她參加了歌唱比賽。"
+              }
+            ]
+          },
+          {
+            "term": "go",
+            "inSentence": "go",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "（事情）進行、結果如何",
+            "ipa": "/ɡoʊ/",
+            "collocations": ["how did it go", "go well"],
+            "examples": [
+              {
+                "en": "How did your interview go?",
+                "zh": "你的面試結果怎麼樣？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Better than I expected. I came third.",
+      "zh": "比我預期的好，我得了第三名。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "I came third",
+            "note": "英式說法 came third 就是「得到第三名」。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "expect",
+            "inSentence": "expected",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "預期、料想",
+            "ipa": "/ɪkˈspɛkt/",
+            "collocations": ["better than expected"],
+            "examples": [
+              {
+                "en": "The test was easier than I expected.",
+                "zh": "考試比我預期的簡單。"
+              }
+            ]
+          },
+          {
+            "term": "come third",
+            "inSentence": "came third",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "得到第三名（英式說法）",
+            "ipa": "/kʌm θɜrd/",
+            "collocations": ["come first", "come second"],
+            "examples": [
+              {
+                "en": "Our team came first in the race.",
+                "zh": "我們隊在比賽中得到第一名。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Could you turn the music down a little? I'm trying to study.",
+      "zh": "你可以把音樂關小聲一點嗎？我在念書。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "turn down",
+            "inSentence": "turn the music down",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "把（音量）調小",
+            "ipa": "/tɜrn daʊn/",
+            "collocations": ["turn down the TV"],
+            "examples": [
+              {
+                "en": "Please turn the TV down.",
+                "zh": "請把電視關小聲。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "could you + 原形動詞",
+            "quote": "Could you turn the music down",
+            "explanation": "Could you 比 Can you 更客氣，用來請別人幫忙。",
+            "examples": [
+              {
+                "en": "Could you close the door, please?",
+                "zh": "可以請你關門嗎？"
+              }
+            ],
+            "pitfall": "不要說 Could you turning。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Sorry, I didn't realise it was so loud.",
+      "zh": "抱歉，我沒發現這麼大聲。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "realise",
+            "inSentence": "realise",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "發覺、意識到（英式拼法）",
+            "ipa": "/ˈriəˌlaɪz/",
+            "collocations": ["didn't realise"],
+            "examples": [
+              {
+                "en": "I didn't realise you were here.",
+                "zh": "我沒發現你在這裡。"
+              }
+            ]
+          },
+          {
+            "term": "loud",
+            "inSentence": "loud",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "大聲的",
+            "ipa": "/laʊd/",
+            "collocations": ["too loud", "a loud noise"],
+            "examples": [
+              {
+                "en": "The music at the party was too loud.",
+                "zh": "派對的音樂太大聲了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Why don't we take the bus instead of walking? It's going to rain.",
+      "zh": "我們何不搭公車，不要走路？快下雨了。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "Why don't we",
+            "note": "Why don't we 不是問原因，而是提出建議。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "why don't we",
+            "inSentence": "Why don't we",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "我們何不……？（提出建議）",
+            "ipa": "/waɪ doʊnt wi/",
+            "collocations": ["Why don't we go?"],
+            "examples": [
+              {
+                "en": "Why don't we eat out tonight?",
+                "zh": "我們今晚何不去外面吃？"
+              }
+            ]
+          },
+          {
+            "term": "instead of",
+            "inSentence": "instead of",
+            "kind": "phrase",
+            "pos": "prep.",
+            "zh": "而不是",
+            "ipa": "/ɪnˈstɛd əv/",
+            "collocations": ["instead of walking"],
+            "examples": [
+              {
+                "en": "Drink water instead of soda.",
+                "zh": "喝水，不要喝汽水。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "Why don't we",
+            "soundsLike": "why-don-we",
+            "note": "don't 的 t 不發音。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Good idea. There's one coming in five minutes.",
+      "zh": "好主意。五分鐘後就有一班。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "good idea",
+            "inSentence": "Good idea",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "好主意",
+            "ipa": "/ɡʊd aɪˈdiə/",
+            "collocations": ["that's a good idea"],
+            "examples": [
+              {
+                "en": "Let's take a break. Good idea.",
+                "zh": "我們休息一下吧。好主意。"
+              }
+            ]
+          },
+          {
+            "term": "in five minutes",
+            "inSentence": "in five minutes",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "五分鐘後",
+            "ipa": "/ɪn faɪv ˈmɪnɪts/",
+            "collocations": ["in a few minutes"],
+            "examples": [
+              {
+                "en": "The film starts in five minutes.",
+                "zh": "電影五分鐘後開始。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Have you decided which university you're applying to?",
+      "zh": "你決定要申請哪一所大學了嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "apply to",
+            "inSentence": "applying to",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "申請（學校、公司）",
+            "ipa": "/əˈplaɪ tu/",
+            "collocations": ["apply to a university"],
+            "examples": [
+              {
+                "en": "She's applying to three universities.",
+                "zh": "她要申請三所大學。"
+              }
+            ]
+          },
+          {
+            "term": "decide",
+            "inSentence": "decided",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "決定",
+            "ipa": "/dɪˈsaɪd/",
+            "collocations": ["decide which", "decide to"],
+            "examples": [
+              {
+                "en": "Have you decided what to order?",
+                "zh": "你決定要點什麼了嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "間接問句 which university you're applying to",
+            "quote": "which university you're applying to",
+            "explanation": "which 開頭的問句放進句子裡當受詞時，後面用直述句語序（主詞＋動詞）。",
+            "examples": [
+              {
+                "en": "I don't know which bus goes there.",
+                "zh": "我不知道哪一班公車到那裡。"
+              }
+            ],
+            "pitfall": "不要說 decided which university are you applying to。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Not yet. I'm still comparing a few programmes.",
+      "zh": "還沒。我還在比較幾個科系。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "compare",
+            "inSentence": "comparing",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "比較",
+            "ipa": "/kəmˈpɛr/",
+            "collocations": ["compare prices", "compare A with B"],
+            "examples": [
+              {
+                "en": "Compare the two answers carefully.",
+                "zh": "仔細比較這兩個答案。"
+              }
+            ]
+          },
+          {
+            "term": "programme",
+            "inSentence": "programmes",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "（大學的）學程、科系（英式拼法）",
+            "ipa": "/ˈproʊɡræm/",
+            "collocations": ["a degree programme"],
+            "examples": [
+              {
+                "en": "The programme takes four years.",
+                "zh": "這個學程要讀四年。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

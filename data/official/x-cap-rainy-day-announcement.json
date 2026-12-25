@@ -1,0 +1,366 @@
+{
+  "slug": "x-cap-rainy-day-announcement",
+  "series": "exam",
+  "title": "A Rainy Day Announcement",
+  "titleZh": "下雨天的廣播",
+  "subtitle": "國中會考風格短文：雨天的學校廣播，早操、體育課和校車有什麼改變",
+  "format": "monologue",
+  "accent": "in",
+  "meta": {
+    "category": "exam",
+    "scenario": "cap-discourse-talk",
+    "level": "beginner",
+    "exam": "cap",
+    "examTarget": "cap-basic"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Good morning, students. This is an announcement from the school office.",
+      "zh": "各位同學早安，這是學務處的廣播。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "announcement",
+            "inSentence": "announcement",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "廣播、宣布事項",
+            "ipa": "/əˈnaʊnsmənt/",
+            "collocations": ["make an announcement"],
+            "examples": [
+              {
+                "en": "Please listen to this announcement.",
+                "zh": "請注意聽這則廣播。"
+              }
+            ]
+          },
+          {
+            "term": "student",
+            "inSentence": "students",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "學生",
+            "ipa": "/ˈstudənt/",
+            "collocations": ["junior high students"],
+            "examples": [
+              {
+                "en": "All students must wear a uniform.",
+                "zh": "所有學生都要穿制服。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "It's raining hard this morning, so there will be no morning exercise on the field.",
+      "zh": "今天早上雨下得很大，所以操場上的早操取消。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "no morning exercise",
+            "note": "因為下雨，早操取消。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "hard",
+            "inSentence": "hard",
+            "kind": "word",
+            "pos": "adv.",
+            "zh": "（雨）大大地、猛烈地",
+            "ipa": "/hɑrd/",
+            "collocations": ["rain hard"],
+            "examples": [
+              {
+                "en": "It rained hard all night.",
+                "zh": "整晚雨都下得很大。"
+              }
+            ]
+          },
+          {
+            "term": "field",
+            "inSentence": "field",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "操場、運動場",
+            "ipa": "/fild/",
+            "collocations": ["sports field", "on the field"],
+            "examples": [
+              {
+                "en": "The boys are playing soccer on the field.",
+                "zh": "男生在操場上踢足球。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Please stay in your classrooms until the bell rings.",
+      "zh": "請留在教室裡直到鐘響。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "until",
+            "inSentence": "until",
+            "kind": "word",
+            "pos": "conj.",
+            "zh": "直到",
+            "ipa": "/ənˈtɪl/",
+            "collocations": ["wait until"],
+            "examples": [
+              {
+                "en": "Wait here until I come back.",
+                "zh": "在這裡等到我回來。"
+              }
+            ]
+          },
+          {
+            "term": "bell",
+            "inSentence": "bell",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "鐘、鈴聲",
+            "ipa": "/bɛl/",
+            "collocations": ["the bell rings"],
+            "examples": [
+              {
+                "en": "Class starts when the bell rings.",
+                "zh": "鐘響就開始上課。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Also, all sports classes today will be in the gym, not outside.",
+      "zh": "另外，今天所有的體育課都在體育館上，不在戶外。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "in the gym, not outside",
+            "note": "地點從戶外改到體育館。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "gym",
+            "inSentence": "gym",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "體育館",
+            "ipa": "/dʒɪm/",
+            "collocations": ["in the gym"],
+            "examples": [
+              {
+                "en": "We play volleyball in the gym.",
+                "zh": "我們在體育館打排球。"
+              }
+            ]
+          },
+          {
+            "term": "outside",
+            "inSentence": "outside",
+            "kind": "word",
+            "pos": "adv.",
+            "zh": "在戶外、在外面",
+            "ipa": "/ˌaʊtˈsaɪd/",
+            "collocations": ["play outside"],
+            "examples": [
+              {
+                "en": "Let's eat lunch outside.",
+                "zh": "我們去外面吃午餐吧。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Please bring your indoor shoes.",
+      "zh": "請帶室內鞋。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "indoor",
+            "inSentence": "indoor",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "室內的",
+            "ipa": "/ˈɪnˌdɔr/",
+            "collocations": ["indoor shoes", "indoor pool"],
+            "examples": [
+              {
+                "en": "The school has an indoor pool.",
+                "zh": "學校有室內游泳池。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The school bus will leave at four thirty, fifteen minutes later than usual.",
+      "zh": "校車四點半出發，比平常晚十五分鐘。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "fifteen minutes later than usual",
+            "note": "校車時間變了：四點半，比平常晚十五分鐘，所以平常是四點十五分。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "than usual",
+            "inSentence": "than usual",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "比平常",
+            "ipa": "/ðæn ˈjuʒuəl/",
+            "collocations": ["later than usual", "earlier than usual"],
+            "examples": [
+              {
+                "en": "I got up earlier than usual today.",
+                "zh": "我今天比平常早起。"
+              }
+            ]
+          },
+          {
+            "term": "leave",
+            "inSentence": "leave",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "出發、離開",
+            "ipa": "/liv/",
+            "collocations": ["leave at five"],
+            "examples": [
+              {
+                "en": "The train leaves at six.",
+                "zh": "火車六點出發。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Be careful on the stairs, because the floors are wet.",
+      "zh": "走樓梯要小心，因為地板很濕。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "stairs",
+            "inSentence": "stairs",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "樓梯",
+            "ipa": "/stɛrz/",
+            "collocations": ["go up the stairs", "on the stairs"],
+            "examples": [
+              {
+                "en": "Don't run on the stairs.",
+                "zh": "不要在樓梯上跑。"
+              }
+            ]
+          },
+          {
+            "term": "careful",
+            "inSentence": "careful",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "小心的",
+            "ipa": "/ˈkɛrfəl/",
+            "collocations": ["be careful"],
+            "examples": [
+              {
+                "en": "Be careful with the hot water.",
+                "zh": "熱水要小心。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Thank you, and have a good day.",
+      "zh": "謝謝，祝大家有美好的一天。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "have a good day",
+            "inSentence": "have a good day",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "祝你有美好的一天",
+            "ipa": "/hæv ə ɡʊd deɪ/",
+            "collocations": ["Have a nice day."],
+            "examples": [
+              {
+                "en": "Thanks for coming. Have a good day.",
+                "zh": "謝謝你來，祝你有美好的一天。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}
