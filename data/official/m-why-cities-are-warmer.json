@@ -1,0 +1,510 @@
+{
+  "slug": "m-why-cities-are-warmer",
+  "series": "exam",
+  "title": "Why Cities Are Warmer at Night",
+  "titleZh": "為什麼城市的夜晚比較熱",
+  "subtitle": "雅思 Part 4 風格講課：都市熱島效應的成因與對策",
+  "format": "monologue",
+  "accent": "us",
+  "meta": {
+    "category": "exam",
+    "scenario": "ielts-part4",
+    "level": "advanced",
+    "exam": "ielts",
+    "examTarget": "ielts-7.5"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Today's lecture is about a problem that affects almost every large city: the urban heat island effect.",
+      "zh": "今天的課要談一個幾乎每座大城市都有的問題：都市熱島效應。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "urban heat island",
+            "inSentence": "urban heat island",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "都市熱島（效應）",
+            "ipa": "/ˈɜrbən hit ˈaɪlənd/",
+            "collocations": ["the urban heat island effect"],
+            "examples": [
+              {
+                "en": "Trees can reduce the urban heat island effect.",
+                "zh": "樹木可以減輕都市熱島效應。"
+              }
+            ]
+          },
+          {
+            "term": "affect",
+            "inSentence": "affects",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "影響",
+            "ipa": "/əˈfɛkt/",
+            "collocations": ["affect your health"],
+            "examples": [
+              {
+                "en": "The weather affects my mood.",
+                "zh": "天氣會影響我的心情。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Put simply, cities tend to be warmer than the countryside around them, especially at night.",
+      "zh": "簡單來說，城市往往比周圍的鄉村溫暖，尤其是在夜間。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "especially at night",
+            "note": "雅思填空常考這種補充細節：是白天還是夜晚要聽清楚。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "put simply",
+            "inSentence": "Put simply",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "簡單來說",
+            "ipa": "/pʊt ˈsɪmpli/",
+            "collocations": ["to put it simply"],
+            "examples": [
+              {
+                "en": "Put simply, we need more money.",
+                "zh": "簡單來說，我們需要更多錢。"
+              }
+            ]
+          },
+          {
+            "term": "tend to",
+            "inSentence": "tend to",
+            "kind": "phrase",
+            "pos": "v.",
+            "zh": "往往；傾向於",
+            "ipa": "/tɛnd tu/",
+            "collocations": ["tend to be"],
+            "examples": [
+              {
+                "en": "Prices tend to rise in winter.",
+                "zh": "冬天價格往往會上漲。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "There are several reasons for this.",
+      "zh": "這有幾個原因。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "several",
+            "inSentence": "several",
+            "kind": "word",
+            "pos": "det.",
+            "zh": "幾個；數個",
+            "ipa": "/ˈsɛvərəl/",
+            "collocations": ["several times"],
+            "examples": [
+              {
+                "en": "I've been there several times.",
+                "zh": "我去過那裡好幾次。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "First, roads, roofs, and parking lots absorb sunlight during the day and release it slowly after dark.",
+      "zh": "第一，道路、屋頂和停車場白天吸收陽光，天黑後再慢慢釋放熱量。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [
+          {
+            "text": "First,",
+            "note": "講課用 First、Second、Third 列點，筆記可以照這個順序記。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "absorb",
+            "inSentence": "absorb",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "吸收",
+            "ipa": "/əbˈzɔrb/",
+            "collocations": ["absorb water", "absorb heat"],
+            "examples": [
+              {
+                "en": "Dark clothes absorb more heat.",
+                "zh": "深色衣服吸收較多熱。"
+              }
+            ]
+          },
+          {
+            "term": "release",
+            "inSentence": "release",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "釋放",
+            "ipa": "/rɪˈlis/",
+            "collocations": ["release heat", "release energy"],
+            "examples": [
+              {
+                "en": "The plant releases oxygen.",
+                "zh": "植物會釋放氧氣。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Second, cities have fewer trees and less open soil, so there is less evaporation to cool the air.",
+      "zh": "第二，城市裡的樹木和裸露土壤較少，所以能讓空氣降溫的蒸發作用也較少。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "evaporation",
+            "inSentence": "evaporation",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "蒸發",
+            "ipa": "/ɪˌvæpəˈreɪʃən/",
+            "collocations": ["water evaporation"],
+            "examples": [
+              {
+                "en": "Evaporation is faster on hot days.",
+                "zh": "大熱天蒸發得比較快。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "fewer 與 less",
+            "quote": "fewer trees and less open soil",
+            "explanation": "fewer 接可數名詞複數（trees），less 接不可數名詞（soil、evaporation）。",
+            "examples": [
+              {
+                "en": "There are fewer cars and less noise here.",
+                "zh": "這裡車比較少，噪音也比較少。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Third, air conditioners, vehicles, and factories all give off waste heat.",
+      "zh": "第三，冷氣機、車輛和工廠都會排放廢熱。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "give off",
+            "inSentence": "give off",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "散發；排放",
+            "ipa": "/ɡɪv ɔf/",
+            "collocations": ["give off heat", "give off a smell"],
+            "examples": [
+              {
+                "en": "The heater gives off a lot of heat.",
+                "zh": "暖氣機散發很多熱。"
+              }
+            ]
+          },
+          {
+            "term": "waste heat",
+            "inSentence": "waste heat",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "廢熱",
+            "ipa": "/weɪst hit/",
+            "collocations": ["use waste heat"],
+            "examples": [
+              {
+                "en": "Some factories reuse their waste heat.",
+                "zh": "有些工廠會再利用廢熱。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Why does this matter? During heat waves, higher night-time temperatures mean people's bodies never get a chance to recover.",
+      "zh": "這為什麼重要？熱浪期間，夜間溫度較高，代表人體一直沒有機會恢復。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [
+          {
+            "text": "Why does this matter?",
+            "note": "講者自問自答，後面就是重點。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "heat wave",
+            "inSentence": "heat waves",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "熱浪",
+            "ipa": "/hit weɪv/",
+            "collocations": ["a summer heat wave"],
+            "examples": [
+              {
+                "en": "The city had a heat wave last July.",
+                "zh": "這座城市去年七月遇到熱浪。"
+              }
+            ]
+          },
+          {
+            "term": "recover",
+            "inSentence": "recover",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "恢復",
+            "ipa": "/rɪˈkʌvər/",
+            "collocations": ["recover from an illness"],
+            "examples": [
+              {
+                "en": "She needs time to recover.",
+                "zh": "她需要時間恢復。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Cities are responding in a number of ways.",
+      "zh": "各城市正以多種方式因應。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "respond",
+            "inSentence": "responding",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "回應；因應",
+            "ipa": "/rɪˈspɑnd/",
+            "collocations": ["respond to a problem"],
+            "examples": [
+              {
+                "en": "The school responded quickly.",
+                "zh": "學校很快做出回應。"
+              }
+            ]
+          },
+          {
+            "term": "a number of",
+            "inSentence": "a number of",
+            "kind": "phrase",
+            "pos": "det.",
+            "zh": "一些；若干",
+            "ipa": "/ə ˈnʌmbər əv/",
+            "collocations": ["a number of reasons"],
+            "examples": [
+              {
+                "en": "A number of students were late.",
+                "zh": "有一些學生遲到。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Some are painting roofs white or light gray so that they reflect more sunlight.",
+      "zh": "有些城市把屋頂漆成白色或淺灰色，好反射更多陽光。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "reflect",
+            "inSentence": "reflect",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "反射",
+            "ipa": "/rɪˈflɛkt/",
+            "collocations": ["reflect light"],
+            "examples": [
+              {
+                "en": "Snow reflects most sunlight.",
+                "zh": "雪會反射大部分陽光。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "paint + 受詞 + 顏色",
+            "quote": "painting roofs white",
+            "explanation": "paint something + 顏色形容詞，表示「把……漆成某個顏色」。",
+            "examples": [
+              {
+                "en": "They painted the door blue.",
+                "zh": "他們把門漆成藍色。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Others are planting street trees and building green roofs covered with plants.",
+      "zh": "有些則在街道種樹，並建造覆滿植物的綠屋頂。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "green roof",
+            "inSentence": "green roofs",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "綠屋頂（屋頂種植物）",
+            "ipa": "/ɡrin ruf/",
+            "collocations": ["install a green roof"],
+            "examples": [
+              {
+                "en": "The library has a green roof.",
+                "zh": "這座圖書館有綠屋頂。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "Some … Others …",
+            "quote": "Others are planting",
+            "explanation": "Some … Others … 用來列舉兩群不同的做法：「有些……，有些……」。",
+            "examples": [
+              {
+                "en": "Some students walk; others take the bus.",
+                "zh": "有些學生走路，有些搭公車。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "For your assignment, I'd like you to compare two of these strategies in terms of cost and effectiveness.",
+      "zh": "作業部分，我要你們從成本和成效兩方面比較其中兩種策略。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "in terms of",
+            "inSentence": "in terms of",
+            "kind": "phrase",
+            "pos": "prep.",
+            "zh": "就……而言；從……方面",
+            "ipa": "/ɪn tɜrmz əv/",
+            "collocations": ["in terms of money"],
+            "examples": [
+              {
+                "en": "In terms of price, this one is better.",
+                "zh": "就價格而言，這個比較好。"
+              }
+            ]
+          },
+          {
+            "term": "effectiveness",
+            "inSentence": "effectiveness",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "成效；效果",
+            "ipa": "/ɪˈfɛktɪvnəs/",
+            "collocations": ["the effectiveness of a plan"],
+            "examples": [
+              {
+                "en": "We measured the effectiveness of the program.",
+                "zh": "我們評估了這個計畫的成效。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

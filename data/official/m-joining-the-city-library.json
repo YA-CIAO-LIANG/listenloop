@@ -1,0 +1,497 @@
+{
+  "slug": "m-joining-the-city-library",
+  "series": "exam",
+  "title": "Getting a Library Card",
+  "titleZh": "申請借書證",
+  "subtitle": "雅思 Part 1 風格對話：辦借書證要帶什麼？可以借幾本、借多久？",
+  "format": "dialogue",
+  "accent": "au",
+  "meta": {
+    "category": "exam",
+    "scenario": "ielts-part1",
+    "level": "intermediate",
+    "exam": "ielts",
+    "examTarget": "ielts-5.5"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Good morning, Riverside Library. How can I help?",
+      "zh": "早安，這裡是河畔圖書館。有什麼需要幫忙的嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "How can I help?",
+            "inSentence": "How can I help",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "有什麼需要幫忙的嗎？（服務用語）",
+            "ipa": "/haʊ kæn aɪ hɛlp/",
+            "collocations": ["How can I help you?"],
+            "examples": [
+              {
+                "en": "Hello, how can I help?",
+                "zh": "您好，有什麼需要幫忙的嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Hi, I've just moved to the area, and I'd like to get a library card.",
+      "zh": "你好，我剛搬來這一區，想辦一張借書證。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "library card",
+            "inSentence": "library card",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "借書證",
+            "ipa": "/ˈlaɪˌbrɛri kɑrd/",
+            "collocations": ["apply for a library card"],
+            "examples": [
+              {
+                "en": "Don't forget your library card.",
+                "zh": "別忘了帶借書證。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "現在完成式 + just",
+            "quote": "I've just moved",
+            "explanation": "have just + p.p. 表示「剛剛」完成，和現在有關（所以現在需要辦卡）。",
+            "examples": [
+              {
+                "en": "I've just finished lunch.",
+                "zh": "我剛吃完午餐。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Sure. Can I have your full name, please?",
+      "zh": "好的。請問您的全名是？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "full name",
+            "inSentence": "full name",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "全名",
+            "ipa": "/fʊl neɪm/",
+            "collocations": ["write your full name"],
+            "examples": [
+              {
+                "en": "Please print your full name.",
+                "zh": "請用正楷寫下全名。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "It's Mia Chen.",
+      "zh": "我叫 Mia Chen。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "And what's your address?",
+      "zh": "那您的地址是？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "address",
+            "inSentence": "address",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "地址",
+            "ipa": "/ˈæˌdrɛs/",
+            "collocations": ["home address", "email address"],
+            "examples": [
+              {
+                "en": "What's your email address?",
+                "zh": "你的電子郵件地址是什麼？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Forty-two Harbour Street, apartment five.",
+      "zh": "港灣街 42 號 5 室。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "Forty-two",
+            "note": "雅思 Part 1 常考填寫門牌號碼，數字要聽清楚 forty 和 fourteen。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "apartment",
+            "inSentence": "apartment",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "公寓（的一戶）",
+            "ipa": "/əˈpɑrtmənt/",
+            "collocations": ["a two-bedroom apartment"],
+            "examples": [
+              {
+                "en": "She lives in apartment ten.",
+                "zh": "她住在 10 號室。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Great. You'll also need to show some proof of address, like a recent bill.",
+      "zh": "好的。您也需要出示地址證明，例如最近的帳單。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "proof of address",
+            "inSentence": "proof of address",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "地址證明",
+            "ipa": "/pruf əv ˈæˌdrɛs/",
+            "collocations": ["show proof of address"],
+            "examples": [
+              {
+                "en": "A phone bill can be proof of address.",
+                "zh": "電話帳單可以當作地址證明。"
+              }
+            ]
+          },
+          {
+            "term": "bill",
+            "inSentence": "bill",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "帳單",
+            "ipa": "/bɪl/",
+            "collocations": ["an electricity bill", "pay a bill"],
+            "examples": [
+              {
+                "en": "I paid the water bill online.",
+                "zh": "我上網繳了水費。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Would a bank statement be OK?",
+      "zh": "銀行對帳單可以嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "bank statement",
+            "inSentence": "bank statement",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "銀行對帳單",
+            "ipa": "/bæŋk ˈsteɪtmənt/",
+            "collocations": ["a monthly bank statement"],
+            "examples": [
+              {
+                "en": "I check my bank statement every month.",
+                "zh": "我每個月都會看銀行對帳單。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Yes, as long as it's less than three months old.",
+      "zh": "可以，只要是三個月內的就行。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "as long as",
+            "inSentence": "as long as",
+            "kind": "phrase",
+            "pos": "conj.",
+            "zh": "只要",
+            "ipa": "/æz lɔŋ æz/",
+            "collocations": ["as long as you like"],
+            "examples": [
+              {
+                "en": "You can stay as long as you're quiet.",
+                "zh": "只要你安靜就可以留下。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "as long as + 條件",
+            "quote": "as long as it's less than three months old",
+            "explanation": "as long as 引導條件子句，意思是「只要……就」，語氣比 if 更強調條件。",
+            "examples": [
+              {
+                "en": "You can borrow it as long as you return it.",
+                "zh": "只要你會還，就可以借。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "How many books can I borrow at once?",
+      "zh": "我一次可以借幾本書？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "at once",
+            "inSentence": "at once",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "一次；同時",
+            "ipa": "/æt wʌns/",
+            "collocations": ["all at once"],
+            "examples": [
+              {
+                "en": "Don't eat everything at once.",
+                "zh": "別一次全部吃掉。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Up to eight, for three weeks. You can renew them online twice, unless someone else has reserved them.",
+      "zh": "最多八本，借期三週。可以上網續借兩次，除非有人預約了。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "renew",
+            "inSentence": "renew",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "續借；更新",
+            "ipa": "/rɪˈnu/",
+            "collocations": ["renew a book", "renew a passport"],
+            "examples": [
+              {
+                "en": "I need to renew my passport.",
+                "zh": "我需要更新護照。"
+              }
+            ]
+          },
+          {
+            "term": "reserve",
+            "inSentence": "reserved",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "預約；保留",
+            "ipa": "/rɪˈzɜrv/",
+            "collocations": ["reserve a table"],
+            "examples": [
+              {
+                "en": "I reserved a table for two.",
+                "zh": "我訂了兩人的位子。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "unless = if not",
+            "quote": "unless someone else has reserved them",
+            "explanation": "unless 表示「除非」，等於 if … not。",
+            "examples": [
+              {
+                "en": "We'll go unless it rains.",
+                "zh": "除非下雨，不然我們會去。"
+              }
+            ],
+            "pitfall": "unless 後面不要再加 not。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Perfect. And is there a fee for the card?",
+      "zh": "太好了。辦卡要付費嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "fee",
+            "inSentence": "fee",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "費用",
+            "ipa": "/fi/",
+            "collocations": ["an entry fee", "a late fee"],
+            "examples": [
+              {
+                "en": "There is a small fee for parking.",
+                "zh": "停車要付一點費用。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "No, it's free for local residents, but replacing a lost card costs five dollars.",
+      "zh": "不用，本地居民免費，但補辦遺失的卡要五元。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "resident",
+            "inSentence": "residents",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "居民",
+            "ipa": "/ˈrɛzɪdənt/",
+            "collocations": ["local residents"],
+            "examples": [
+              {
+                "en": "The park is open to residents only.",
+                "zh": "這座公園只開放給居民。"
+              }
+            ]
+          },
+          {
+            "term": "replace",
+            "inSentence": "replacing",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "更換；補發",
+            "ipa": "/rɪˈpleɪs/",
+            "collocations": ["replace a card"],
+            "examples": [
+              {
+                "en": "I need to replace my phone.",
+                "zh": "我得換手機了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "動名詞當主詞",
+            "quote": "replacing a lost card costs five dollars",
+            "explanation": "V-ing 片語可以當主詞，動詞用單數（costs）。",
+            "examples": [
+              {
+                "en": "Swimming is good exercise.",
+                "zh": "游泳是很好的運動。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

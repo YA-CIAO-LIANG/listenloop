@@ -1,0 +1,459 @@
+{
+  "slug": "m-part-time-job-or-grades",
+  "series": "exam",
+  "title": "Work Hours or Exam Time?",
+  "titleZh": "打工時數還是考試時間？",
+  "subtitle": "全民英檢中高級風格對話：期中考快到了，打工要不要減少？",
+  "format": "dialogue",
+  "accent": "au",
+  "meta": {
+    "category": "exam",
+    "scenario": "gept-conversation",
+    "level": "advanced",
+    "exam": "gept",
+    "examTarget": "gept-high-intermediate"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "You look exhausted. Did you work late at the bubble tea shop again?",
+      "zh": "你看起來累壞了。又在手搖飲店工作到很晚嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "exhausted",
+            "inSentence": "exhausted",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "精疲力竭的",
+            "ipa": "/ɪɡˈzɔstɪd/",
+            "collocations": ["feel exhausted"],
+            "examples": [
+              {
+                "en": "I was exhausted after the trip.",
+                "zh": "旅行後我累壞了。"
+              }
+            ]
+          },
+          {
+            "term": "bubble tea",
+            "inSentence": "bubble tea",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "珍珠奶茶；手搖飲",
+            "ipa": "/ˈbʌbəl ti/",
+            "collocations": ["a cup of bubble tea"],
+            "examples": [
+              {
+                "en": "Let's get some bubble tea.",
+                "zh": "我們去買珍奶吧。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Yeah, until eleven. My manager keeps asking me to cover extra shifts.",
+      "zh": "對，到十一點。店長一直要我幫忙多排班。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "cover a shift",
+            "inSentence": "cover extra shifts",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "代班；多排班",
+            "ipa": "/ˈkʌvər ə ʃɪft/",
+            "collocations": ["cover someone's shift"],
+            "examples": [
+              {
+                "en": "Can you cover my shift on Sunday?",
+                "zh": "你星期天能幫我代班嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "keep + V-ing",
+            "quote": "keeps asking",
+            "explanation": "keep + 動名詞表示「一直、不斷地做」，常帶有抱怨的語氣。",
+            "examples": [
+              {
+                "en": "He keeps calling me.",
+                "zh": "他一直打電話給我。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "But the midterms start next week. Are you managing to keep up with your classes?",
+      "zh": "可是期中考下週就開始了。你的課業跟得上嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "keep up with",
+            "inSentence": "keep up with",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "跟上",
+            "ipa": "/kip ʌp wɪð/",
+            "collocations": ["keep up with the news"],
+            "examples": [
+              {
+                "en": "It's hard to keep up with him.",
+                "zh": "很難跟上他。"
+              }
+            ]
+          },
+          {
+            "term": "midterm",
+            "inSentence": "midterms",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "期中考",
+            "ipa": "/ˈmɪdˌtɜrm/",
+            "collocations": ["study for midterms"],
+            "examples": [
+              {
+                "en": "Midterms are next week.",
+                "zh": "期中考在下週。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "manage to + 原形動詞",
+            "quote": "managing to keep up",
+            "explanation": "manage to do 表示「（設法）成功做到」，強調不容易但做到了。",
+            "examples": [
+              {
+                "en": "I managed to finish on time.",
+                "zh": "我設法準時完成了。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Honestly, not really. I fell asleep in chemistry yesterday.",
+      "zh": "老實說，不太行。我昨天化學課睡著了。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "fall asleep",
+            "inSentence": "fell asleep",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "睡著",
+            "ipa": "/fɔl əˈslip/",
+            "collocations": ["fall asleep in class"],
+            "examples": [
+              {
+                "en": "I fell asleep on the train.",
+                "zh": "我在火車上睡著了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Then maybe you should cut back your hours, at least until exams are over.",
+      "zh": "那也許你應該減少工時，至少到考完試為止。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "cut back",
+            "inSentence": "cut back",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "減少；削減",
+            "ipa": "/kʌt bæk/",
+            "collocations": ["cut back on sugar"],
+            "examples": [
+              {
+                "en": "I'm trying to cut back on coffee.",
+                "zh": "我在試著少喝咖啡。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "until 子句用現在式表示未來",
+            "quote": "until exams are over",
+            "explanation": "until、when 等時間子句用現在式（are over）表示未來的事。",
+            "examples": [
+              {
+                "en": "Wait until I come back.",
+                "zh": "等我回來。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I've thought about it, but I'm saving up for a trip to Japan with my cousins this summer.",
+      "zh": "我想過，可是我在存錢，今年暑假要和表兄弟姊妹去日本玩。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "save up for",
+            "inSentence": "saving up for",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "為了……存錢",
+            "ipa": "/seɪv ʌp fɔr/",
+            "collocations": ["save up for a car"],
+            "examples": [
+              {
+                "en": "She's saving up for a new laptop.",
+                "zh": "她在存錢買新筆電。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "That makes sense, but if your grades drop, your parents might not let you go at all.",
+      "zh": "這可以理解，但如果你成績退步，你爸媽可能根本不讓你去。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "make sense",
+            "inSentence": "makes sense",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "合理；說得通",
+            "ipa": "/meɪk sɛns/",
+            "collocations": ["it makes sense"],
+            "examples": [
+              {
+                "en": "Your plan makes sense.",
+                "zh": "你的計畫很合理。"
+              }
+            ]
+          },
+          {
+            "term": "drop",
+            "inSentence": "drop",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "下降",
+            "ipa": "/drɑp/",
+            "collocations": ["prices drop"],
+            "examples": [
+              {
+                "en": "The temperature dropped at night.",
+                "zh": "晚上氣溫下降了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "not … at all",
+            "quote": "might not let you go at all",
+            "explanation": "not … at all 表示「完全不；根本不」，加強否定。",
+            "examples": [
+              {
+                "en": "I don't like it at all.",
+                "zh": "我一點都不喜歡。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Good point. I hadn't looked at it that way.",
+      "zh": "說得也是。我之前沒從這個角度想過。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "look at it that way",
+            "inSentence": "looked at it that way",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "從那個角度看",
+            "ipa": "/lʊk æt ɪt ðæt weɪ/",
+            "collocations": ["I never looked at it that way"],
+            "examples": [
+              {
+                "en": "If you look at it that way, it's not so bad.",
+                "zh": "從那個角度看，其實沒那麼糟。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "過去完成式 had not + p.p.",
+            "quote": "I hadn't looked at it that way",
+            "explanation": "表示在對方說話之前，自己一直沒有這樣想過。",
+            "examples": [
+              {
+                "en": "I hadn't heard the news until today.",
+                "zh": "我直到今天才聽說這消息。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Why not ask your manager for weekend shifts only? That way you'd still earn something.",
+      "zh": "何不請店長只排你週末的班？這樣你還是有些收入。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "earn",
+            "inSentence": "earn",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "賺（錢）",
+            "ipa": "/ɜrn/",
+            "collocations": ["earn money", "earn a living"],
+            "examples": [
+              {
+                "en": "He earns a lot of money.",
+                "zh": "他賺很多錢。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "Why not + 原形動詞？",
+            "quote": "Why not ask",
+            "explanation": "Why not + 原形動詞 是提出建議：「何不……？」，不加 to，也不加主詞。",
+            "examples": [
+              {
+                "en": "Why not try again?",
+                "zh": "何不再試一次？"
+              }
+            ],
+            "pitfall": "說 Why not ask，不是 Why not to ask。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "That's a reasonable compromise. I'll talk to her before my shift tomorrow.",
+      "zh": "這是個合理的折衷辦法。我明天上班前會跟她談。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "compromise",
+            "inSentence": "compromise",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "折衷；妥協",
+            "ipa": "/ˈkɑmprəˌmaɪz/",
+            "collocations": ["reach a compromise"],
+            "examples": [
+              {
+                "en": "We reached a compromise.",
+                "zh": "我們達成了折衷方案。"
+              }
+            ]
+          },
+          {
+            "term": "reasonable",
+            "inSentence": "reasonable",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "合理的",
+            "ipa": "/ˈrizənəbəl/",
+            "collocations": ["a reasonable price"],
+            "examples": [
+              {
+                "en": "That's a reasonable price.",
+                "zh": "那是合理的價格。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

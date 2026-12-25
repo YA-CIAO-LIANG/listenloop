@@ -112,6 +112,21 @@
 | Why Mars Is Red（火星為什麼是紅色的）                             | science／space                         | intermediate | in   | ListenLoop 原創                                                                                                       | 原創                                                                                                                                       |
 | Can I Work on a Student Visa?（拿學生簽證可以打工嗎？）           | study-abroad／international-office     | intermediate | us   | ListenLoop 原創                                                                                                       | 原創                                                                                                                                       |
 
+## 2026-12-25 補充：考試類聽力各加 2 份（D285，代理人 E2）
+
+全部原創，只模仿托福、雅思、多益、全民英檢的題型，沒有使用任何官方題目。燈塔透鏡那份的史實（1822 年菲涅耳提出環狀稜鏡透鏡、之後數十年各國燈塔改用）是一般歷史常識，內容為自行撰寫。
+
+| 教材                                                                   | 類別／情境                   | 程度         | 口音 | 來源            | 授權 |
+| ---------------------------------------------------------------------- | ---------------------------- | ------------ | ---- | --------------- | ---- |
+| Withdrawing from a Course After the Deadline（過了退選期限還能停修嗎） | toefl／toefl-campus          | intermediate | in   | ListenLoop 原創 | 原創 |
+| The Lens That Made Lighthouses Brighter（讓燈塔變亮的透鏡）            | toefl／toefl-lecture-history | advanced     | gb   | ListenLoop 原創 | 原創 |
+| Getting a Library Card（申請借書證）                                   | ielts／ielts-part1           | intermediate | au   | ListenLoop 原創 | 原創 |
+| Why Cities Are Warmer at Night（為什麼城市的夜晚比較熱）               | ielts／ielts-part4           | advanced     | us   | ListenLoop 原創 | 原創 |
+| Fire Drill This Thursday（本週四消防演習）                             | toeic／toeic-announcement    | intermediate | us   | ListenLoop 原創 | 原創 |
+| Booking a Room for the Training（幫培訓課程訂會議室）                  | toeic／toeic-conversation    | beginner     | gb   | ListenLoop 原創 | 原創 |
+| Work Hours or Exam Time?（打工時數還是考試時間？）                     | gept／gept-conversation      | advanced     | au   | ListenLoop 原創 | 原創 |
+| Sports Day Announcement（運動會宣布事項）                              | gept／gept-short-talk        | beginner     | in   | ListenLoop 原創 | 原創 |
+
 ## 2026-12-23 補充：審過後發布的 D99 批次草稿（D244、D251）
 
 這 8 份只存在資料庫（沒有 `data/official/` 檔案），英文由 D99 批次用語言模型撰寫，內容是原創情境，沒有引用外部文章；2026-12-23 由代理人 E 審過後發布，代理人 H 再逐句校對（D251）。要修改時在後台 `/admin/official` 改。

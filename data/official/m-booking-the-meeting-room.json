@@ -1,0 +1,425 @@
+{
+  "slug": "m-booking-the-meeting-room",
+  "series": "exam",
+  "title": "Booking a Room for the Training",
+  "titleZh": "幫培訓課程訂會議室",
+  "subtitle": "多益風格對話：哪間會議室夠大？還要準備什麼？",
+  "format": "dialogue",
+  "accent": "gb",
+  "meta": {
+    "category": "exam",
+    "scenario": "toeic-conversation",
+    "level": "beginner",
+    "exam": "toeic",
+    "examTarget": "toeic-550"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Hi Tom, have you booked the meeting room for Monday's training session?",
+      "zh": "嗨，Tom，你訂好星期一培訓課程要用的會議室了嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "book",
+            "inSentence": "booked",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "預訂",
+            "ipa": "/bʊk/",
+            "collocations": ["book a room", "book a ticket"],
+            "examples": [
+              {
+                "en": "I booked a table for six.",
+                "zh": "我訂了六人的位子。"
+              }
+            ]
+          },
+          {
+            "term": "training session",
+            "inSentence": "training session",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "培訓課程",
+            "ipa": "/ˈtreɪnɪŋ ˈsɛʃən/",
+            "collocations": ["a training session for new staff"],
+            "examples": [
+              {
+                "en": "The training session starts at nine.",
+                "zh": "培訓課程九點開始。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Not yet. Room A is free in the morning, but it only holds ten people.",
+      "zh": "還沒。A 會議室早上有空，但只能容納十個人。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "hold",
+            "inSentence": "holds",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "容納",
+            "ipa": "/hoʊld/",
+            "collocations": ["hold fifty people"],
+            "examples": [
+              {
+                "en": "This bus holds forty people.",
+                "zh": "這輛巴士可以坐四十人。"
+              }
+            ]
+          },
+          {
+            "term": "free",
+            "inSentence": "free",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "有空的；沒被占用的",
+            "ipa": "/fri/",
+            "collocations": ["Are you free tonight?"],
+            "examples": [
+              {
+                "en": "Is this seat free?",
+                "zh": "這個位子有人坐嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Hmm, we're expecting about fifteen.",
+      "zh": "嗯，我們預計大約有十五個人。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "expect",
+            "inSentence": "expecting",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "預計；預期（會有）",
+            "ipa": "/ɪkˈspɛkt/",
+            "collocations": ["expect guests"],
+            "examples": [
+              {
+                "en": "We're expecting rain tomorrow.",
+                "zh": "預計明天會下雨。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Then Room C would be better. It has a projector, too.",
+      "zh": "那 C 會議室比較好，它也有投影機。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "projector",
+            "inSentence": "projector",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "投影機",
+            "ipa": "/prəˈdʒɛktər/",
+            "collocations": ["turn on the projector"],
+            "examples": [
+              {
+                "en": "The projector isn't working.",
+                "zh": "投影機壞了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Is it available from nine to twelve?",
+      "zh": "九點到十二點有空嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "available",
+            "inSentence": "available",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "有空的；可使用的",
+            "ipa": "/əˈveɪləbəl/",
+            "collocations": ["available now"],
+            "examples": [
+              {
+                "en": "Is the manager available?",
+                "zh": "經理現在有空嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Let me check. Yes, it is. I'll book it now.",
+      "zh": "我查一下。有，我現在就訂。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "check",
+            "inSentence": "check",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "查看；確認",
+            "ipa": "/tʃɛk/",
+            "collocations": ["check the time"],
+            "examples": [
+              {
+                "en": "Let me check my calendar.",
+                "zh": "我看一下行事曆。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "Let me + 原形動詞",
+            "quote": "Let me check",
+            "explanation": "Let me + 原形動詞表示「讓我來……」，很自然的提議說法。",
+            "examples": [
+              {
+                "en": "Let me help you.",
+                "zh": "我來幫你。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Great. Could you also order some coffee and sandwiches for the break?",
+      "zh": "太好了。你也能幫忙訂一些休息時間要吃的咖啡和三明治嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "break",
+            "inSentence": "break",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "休息時間",
+            "ipa": "/breɪk/",
+            "collocations": ["a coffee break", "take a break"],
+            "examples": [
+              {
+                "en": "Let's take a ten-minute break.",
+                "zh": "我們休息十分鐘。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "Could you …? 禮貌請求",
+            "quote": "Could you also order",
+            "explanation": "Could you + 原形動詞 是禮貌地請別人幫忙，比 Can you 客氣。",
+            "examples": [
+              {
+                "en": "Could you open the window?",
+                "zh": "可以請你開窗嗎？"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Sure. Should I ask the café on the ground floor?",
+      "zh": "好。要找一樓的咖啡店嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "ground floor",
+            "note": "英式英語的 ground floor 是一樓，first floor 是二樓。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "ground floor",
+            "inSentence": "ground floor",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "（英式）一樓",
+            "ipa": "/ɡraʊnd flɔr/",
+            "collocations": ["on the ground floor"],
+            "examples": [
+              {
+                "en": "The shop is on the ground floor.",
+                "zh": "店在一樓。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Yes, they're quick, and they gave us a discount last time.",
+      "zh": "對，他們動作很快，上次還給我們打折。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "discount",
+            "inSentence": "discount",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "折扣",
+            "ipa": "/ˈdɪskaʊnt/",
+            "collocations": ["get a discount", "a ten percent discount"],
+            "examples": [
+              {
+                "en": "Students get a discount.",
+                "zh": "學生有折扣。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "OK. I'll send you the booking details by email this afternoon.",
+      "zh": "好，我今天下午用電子郵件把預訂資料寄給你。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "details",
+            "inSentence": "details",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "細節；詳細資料",
+            "ipa": "/ˈdiˌteɪlz/",
+            "collocations": ["contact details"],
+            "examples": [
+              {
+                "en": "Please check the details.",
+                "zh": "請確認細節。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "send + 人 + 物",
+            "quote": "send you the booking details",
+            "explanation": "send 可以接兩個受詞：send someone something，也可以說 send something to someone。",
+            "examples": [
+              {
+                "en": "I'll send you a photo.",
+                "zh": "我會傳一張照片給你。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Thanks, Tom. That's a big help.",
+      "zh": "謝了，Tom，幫了大忙。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "a big help",
+            "inSentence": "a big help",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "很大的幫助",
+            "ipa": "/ə bɪɡ hɛlp/",
+            "collocations": ["be a big help"],
+            "examples": [
+              {
+                "en": "Your notes were a big help.",
+                "zh": "你的筆記幫了大忙。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

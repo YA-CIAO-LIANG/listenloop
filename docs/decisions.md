@@ -4710,6 +4710,13 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **限制**：iPhone 的 Safari 不支援 Web Share Target；iPhone 要另做 Safari 擴充功能或原生 App（需要 Mac 的 Xcode 與每年 US$99 的 Apple 開發者帳號），列在 roadmap 等 Joe 決定。Android 要先「安裝」ListenLoop（Chrome 選單 →「安裝應用程式」，或之後上架的 Google Play 版）才會出現在分享選單。
 - **要改時看**：`lib/share.ts`、`app/share/page.tsx`、`app/manifest.ts`、`components/YouTubeCreate.tsx`（`shared`）、`components/CreatePracticeForm.tsx`（`sharedYouTubeId`）；測試 `tests/share.test.ts`、`e2e/share.spec.ts`。
 
+## D285 考試類聽力每種加 2 份（2026-12-25，代理人 E2）
+
+- **問題**：AI 模擬使用者測試 F5（嚴重度 2）——托福、雅思、多益、全民英檢的聽力教材每種只有 5 份，一週練一份的話約一個月就沒有新教材。
+- **決定**：每種考試再加 2 份原創模擬題（共 8 份，`data/official/m-*.json`），程度與口音分散：托福 intermediate／in（校園對話）、advanced／gb（歷史講課）；雅思 intermediate／au（Part 1）、advanced／us（Part 4）；多益 intermediate／us（公告）、beginner／gb（對話）；全民英檢 advanced／au（中高級對話）、beginner／in（初級短講）。每份 107～163 字。
+- **理由**：只模仿題型、內容自寫，避免官方題目的著作權問題；英文、翻譯、單字、文法都手寫，不呼叫付費 AI；語音用 Azure F0（本次上限 15,000 字元），保留 Beta 額度。學測、高中英聽、會考要等 `exam_tracks` migration 套用，這次不做。
+- **要改時看**：`data/official/m-*.json`、`docs/content-sources.md`（2026-12-25 補充）、`scripts/official-written.record.ts`。
+
 ## D293 跟讀說明照這份練習的門檻顯示（2026-12-25，全站檢查嚴重度 1）
 
 - **問題**：跟讀頁下方的說明寫「念出七成以上的字就算完成」，但預設門檻是 60%（D92），而且每份練習可以自己調（50%～90%）。
