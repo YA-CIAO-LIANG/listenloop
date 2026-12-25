@@ -83,6 +83,10 @@
         if (!isId(data.youtubeId) || !Array.isArray(data.lines)) return null;
         const text = (value, max) =>
           typeof value === "string" ? value.slice(0, max) : null;
+        const list = (value, max, each) =>
+          Array.isArray(value)
+            ? value.slice(0, max).map(each).filter(Boolean)
+            : undefined;
         const lines = data.lines
           .slice(0, 3000)
           .filter(
@@ -90,15 +94,26 @@
               line &&
               isTime(line.start) &&
               isTime(line.end) &&
-              typeof line.en === "string",
+              (typeof line.en === "string" || typeof line.zh === "string"),
           )
           .map((line) => ({
             start: line.start,
             end: line.end,
             en: text(line.en, 500),
             zh: text(line.zh, 500),
+            // A word with its Chinese over it (D305).
+            parts: list(line.parts, 80, (part) =>
+              part && typeof part.text === "string"
+                ? { text: part.text.slice(0, 200), gloss: text(part.gloss, 60) }
+                : null,
+            ),
+            // Its words explained (D305).
+            notes: list(line.notes, 12, (note) => text(note, 200)),
           }));
-        return { type: data.type, youtubeId: data.youtubeId, lines };
+        const size = ["small", "medium", "large"].includes(data.size)
+          ? data.size
+          : "medium";
+        return { type: data.type, youtubeId: data.youtubeId, lines, size };
       }
       case "player:seek":
         return isId(data.youtubeId) && isTime(data.time)

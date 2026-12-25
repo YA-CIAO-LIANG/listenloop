@@ -4856,3 +4856,12 @@ Joe 在正式站用擴充功能時發現的問題，一次修正：
 - **安裝**：Safari 18 以上可以不用 Xcode，從「開發」選單「加入暫時延伸功能…」載入同一個建置資料夾（步驟見 `docs/extension.md`）。永久安裝要 Xcode 包成 Mac App；上架給別人用要 Apple 開發者帳號（US$99/年），等 Joe 決定。
 - **測試**：自動測試只能跑 Chrome（Playwright 不能載入 Safari 擴充功能）；Safari 版要 Joe 手動試。單元測試涵蓋 Safari 來源的判斷與 CSP。
 - **要改時看**：`extension/src/background.js`（`openPanelWindow`）、`lib/extension.ts`（`SAFARI_EXTENSION_SCHEME`、`isExtensionOrigin`）、`lib/security/csp.ts`、`lib/theme.ts`、`docs/extension.md`。
+
+## D305 擴充功能：在 YouTube 手動暫停不出錯；影片上的字幕可選顯示方式（2026-12-25，Joe 回報與要求）
+
+- **問題**：跟讀時在左邊 YouTube 自己按暫停，側邊欄會出錯。原因是內容腳本把「使用者暫停」當成「播放失敗」回報，跟讀頁一直停在「播放中」（按鈕不能按），聽寫則失去這句的追蹤，之後按播放會一路播下去不停。
+- **決定**：暫停不算結束。內容腳本回報 `tab:paused`／`tab:resumed`，網站的 `useRemotePlayer` 記住 `paused`；使用者在 YouTube 按播放（還在這句範圍內）就繼續、播到句尾照常暫停並進入跟讀的聆聽。影片被拖到這句範圍外再播放才算中斷（`player:stopped`），跟讀頁回到可以重播的狀態。暫停時跟讀頁顯示「已暫停」提示與「重播這句」按鈕。
+- **影片上的字幕**（Joe 指定「跟沉浸式翻譯一樣」）：顯示方式做成和沉浸式翻譯字幕設定相同的概念——雙語、只有英文（不翻譯）、只有中文、單字翻譯（ruby 把中文標在單字上方）、單字解釋（多一行列出單字、詞性、中文）、關閉，加上字級小／中／大，在側邊欄切換，存在裝置（`ll-ext-captions:v2`）。規則集中在 `lib/caption-modes.ts`（純函式、有單元測試），內容腳本只負責畫。
+- **為什麼單字只用講義**：單字與詞性來自練習建立時已產生的講義，不另外呼叫 AI，所以沒有額外費用；沒有練習的影片選單字模式時，提示先建立練習。沉浸式翻譯那種「任何影片都即時翻譯單字」需要每支影片呼叫 AI，要另外估費用、經 Joe 同意。
+- **側邊欄的「只看英文」**只影響側邊欄的字幕列表，影片上的字幕改由新的設定控制（兩者分開，像沉浸式翻譯的影片字幕與側邊欄各自設定）。
+- 要改：顯示方式與單字比對在 `lib/caption-modes.ts`；畫法在 `extension/src/youtube.js` 的 `line`／`drawCaptions`；暫停處理在 `extension/src/youtube.js` 的 `onPause`／`onPlay` 與 `components/extension/useRemotePlayer.ts`。

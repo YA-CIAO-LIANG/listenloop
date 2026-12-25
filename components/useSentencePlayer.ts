@@ -19,8 +19,16 @@ export type SentencePlayer = {
   status: PlayerStatus;
   error: PlayerError | null;
   isPlaying: boolean;
-  /** Plays sentence `index`, then calls `onEnd` (not if stopped first). */
-  playSentence: (index: number, onEnd?: () => void) => void;
+  /**
+   * Plays sentence `index`, then calls `onEnd` (not if stopped first).
+   * `onStop`: in the extension (D305), the learner took the video in the
+   * tab elsewhere, so it won't end.
+   */
+  playSentence: (
+    index: number,
+    onEnd?: () => void,
+    onStop?: () => void,
+  ) => void;
   stop: () => void;
   /** The YouTube player's mount point; unused for audio. */
   containerRef: (element: HTMLDivElement | null) => void;
@@ -30,6 +38,8 @@ export type SentencePlayer = {
    * on the site, where the video plays in the page.
    */
   remote?: RemotePlayerStatus | null;
+  /** In the extension: the learner paused the sentence in the tab (D305). */
+  paused?: boolean;
 };
 
 /**
@@ -60,14 +70,16 @@ export function useSentencePlayer(
   const youtube = useYouTubePlayer(remoteId ? "" : (material.youtubeId ?? ""));
   const remote = useRemotePlayer(remoteId);
   const audio = useAudioPlayer(material.audioUrls ?? NO_URLS, rate, clips);
-  const playSegment = remoteId ? remote.playSegment : youtube.playSegment;
+  const remotePlay = remote.playSegment;
+  const localPlay = youtube.playSegment;
 
   const playYouTubeSentence = useCallback(
-    (index: number, onEnd?: () => void) => {
+    (index: number, onEnd?: () => void, onStop?: () => void) => {
       const { start, end } = paddedSegment(sentences, index, DEFAULT_PADDING);
-      playSegment(start, end, onEnd);
+      if (remoteId) remotePlay(start, end, onEnd, onStop);
+      else localPlay(start, end, onEnd);
     },
-    [playSegment, sentences],
+    [remoteId, remotePlay, localPlay, sentences],
   );
 
   if (material.audioUrls) {
@@ -85,6 +97,7 @@ export function useSentencePlayer(
       stop: remote.stop,
       containerRef: noop,
       remote: remote.status,
+      paused: remote.paused,
     };
   }
   return {

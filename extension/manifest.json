@@ -3,7 +3,7 @@
   "name": "__MSG_extensionName__",
   "short_name": "ListenLoop",
   "description": "__MSG_extensionDescription__",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "default_locale": "zh_TW",
   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5uI3Lhr1H1iRgmDAqNsbOInbr2jCdao97ag7KZbrvLkL080zUC7ktxHCXRciFFjYDaxR1EH6OH4Ixqir1grT2Wu71PMYuVK6zfON83NW8gPuhIovwxijpJT0ALLwZBT192Ec5b0LEIgzBRHWzXwcx477mV9kkYdWpNb3o4MMxwzwtXlPdGTQY9InBWxJLu/1OQA00n5Xa95/dUW9Mu7wSmJaItxsbIp8dCJUon6ZdPa8x+1nhP4x/mZGrvZ/7jZguN0KbKWzMZLjLu6TASKa0vs2ryQ1K9q9BEw/l7ZHIVGJ50EID4q8RO/hpISVaDIK/h24GZoMgER96LzbSficwIDAQAB",
   "minimum_chrome_version": "116",
