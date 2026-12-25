@@ -69,6 +69,7 @@ export function YouTubeCreate({
   generate = generatePracticeAudio,
   record = recordIntent,
   fromExtension,
+  shared,
   readTranscript = readTabTranscript,
 }: {
   /**
@@ -76,6 +77,8 @@ export function YouTubeCreate({
    * once, and its transcript can be read from the learner's YouTube tab.
    */
   fromExtension?: string;
+  /** A video shared from the phone's share menu (D282): looked up on load. */
+  shared?: string;
   readTranscript?: (youtubeId: string) => Promise<string | null>;
   /** Injected in tests; the Server Actions otherwise. */
   lookup?: (url: string) => Promise<LookupYouTubeResult>;
@@ -90,8 +93,10 @@ export function YouTubeCreate({
   const plan = usePlan();
   const ids = { url: useId(), transcript: useId(), hint: useId() };
   const tExtension = useTranslations("extension.create");
+  // The video to start from: the side panel's tab (D280) or a share (D282).
+  const prefill = fromExtension ?? shared;
   const [url, setUrl] = useState(() =>
-    fromExtension ? `https://www.youtube.com/watch?v=${fromExtension}` : "",
+    prefill ? `https://www.youtube.com/watch?v=${prefill}` : "",
   );
   const [video, setVideo] = useState<YouTubeVideoInfo | null>(null);
   const [transcript, setTranscript] = useState("");
@@ -118,12 +123,12 @@ export function YouTubeCreate({
       source: "youtube",
     }).catch(() => {});
   }, [allowed, record]);
-  // Opened from the side panel on a video: look it up right away (D280).
+  // Opened on a video (the side panel, D280; a share, D282): look it up.
   const autoRead = useRef(false);
   useEffect(() => {
-    if (!fromExtension || !allowed || autoRead.current) return;
+    if (!prefill || !allowed || autoRead.current) return;
     autoRead.current = true;
-    void lookup(fromExtension)
+    void lookup(prefill)
       .catch((): LookupYouTubeResult => ({ ok: false, reason: "failed" }))
       .then((result) => {
         if (!result.ok) {
@@ -133,7 +138,7 @@ export function YouTubeCreate({
         setVideo(result.video);
         setTitleEn(result.video.title.slice(0, 100));
       });
-  }, [fromExtension, allowed, lookup, t]);
+  }, [prefill, allowed, lookup, t]);
 
   if (!allowed) {
     return (

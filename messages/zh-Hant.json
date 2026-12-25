@@ -5431,5 +5431,15 @@
       "retry": "再讀一次",
       "open": "看這支影片的雙語字幕"
     }
+  },
+  "share": {
+    "title": "從分享打開練習",
+    "notYouTube": "分享的內容裡沒有 YouTube 影片連結。在 YouTube App 的影片下方按「分享」，選 ListenLoop，就會打開那支影片的練習。",
+    "home": "回到首頁",
+    "several": "這支影片有好幾份練習，選一份開始：",
+    "noneSignedOut": "這支影片還沒有練習。登入後可以用它建立一份，練習紀錄會存在你的帳號。",
+    "noneCannotCreate": "這支影片還沒有練習。用 YouTube 影片建立練習是付費方案的功能；也可以先練官方教材。",
+    "signIn": "登入",
+    "seePlans": "看方案"
   }
 }

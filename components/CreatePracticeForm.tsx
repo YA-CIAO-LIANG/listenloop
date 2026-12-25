@@ -140,6 +140,8 @@ type CreatePracticeFormProps = {
    * YouTube video, or from the text the learner selected on a page.
    */
   fromExtension?: ExtensionCreateSource;
+  /** A video shared to the app from the phone's share menu (D282). */
+  sharedYouTubeId?: string | null;
   /** Injected in tests; asks the side panel otherwise. */
   readSelection?: () => Promise<TabSelection | null>;
 };
@@ -189,6 +191,7 @@ export function CreatePracticeForm({
   allowance = null,
   planChars = null,
   fromExtension = null,
+  sharedYouTubeId = null,
   readSelection = readTabSelection,
 }: CreatePracticeFormProps) {
   const tPlans = useTranslations("plans");
@@ -200,7 +203,9 @@ export function CreatePracticeForm({
   const tCategories = useTranslations("categories");
   // Paste or upload text, or have it written (e+ 5).
   const [source, setSource] = useState<"text" | "ai" | "youtube" | "upload">(
-    fromExtension?.kind === "youtube" && youtube === true ? "youtube" : "text",
+    (fromExtension?.kind === "youtube" || sharedYouTubeId) && youtube === true
+      ? "youtube"
+      : "text",
   );
   const tExtension = useTranslations("extension.create");
   // Both titles and the subtitle (D83): typed ones are kept exactly.
@@ -1040,6 +1045,7 @@ export function CreatePracticeForm({
                 ? fromExtension.youtubeId
                 : undefined
             }
+            shared={sharedYouTubeId ?? undefined}
           />
         )
       ) : source === "ai" ? (

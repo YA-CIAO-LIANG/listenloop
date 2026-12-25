@@ -5433,5 +5433,15 @@
       "retry": "Try again",
       "open": "See this video's bilingual transcript"
     }
+  },
+  "share": {
+    "title": "Open from a share",
+    "notYouTube": "There's no YouTube video link in what was shared. In the YouTube app, tap Share under a video and choose ListenLoop to open its practice.",
+    "home": "Back to home",
+    "several": "This video has several practices. Choose one to start:",
+    "noneSignedOut": "This video has no practice yet. Sign in to make one; your progress is saved to your account.",
+    "noneCannotCreate": "This video has no practice yet. Making practices from YouTube videos is a paid-plan feature; you can practice the library's videos meanwhile.",
+    "signIn": "Sign in",
+    "seePlans": "See plans"
   }
 }

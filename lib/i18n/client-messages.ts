@@ -18,6 +18,7 @@ export const SERVER_ONLY_NAMESPACES = [
   "checkout",
   "collections",
   "redictation",
+  "share",
 ] as const;
 
 /** Used by Client Components in one part of the site only. */
