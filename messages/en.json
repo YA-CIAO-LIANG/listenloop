@@ -3619,7 +3619,32 @@
     "saveTime": "Save the time",
     "turnOff": "Turn off",
     "saved": "Saved.",
-    "failed": "That didn't work; please try again."
+    "failed": "That didn't work; please try again.",
+    "push": {
+      "titles": [
+        "Time for today's listening",
+        "Five minutes of English?",
+        "Your ears are waiting",
+        "Let's practice a little today"
+      ],
+      "bodies": [
+        "A few minutes keeps your 7-day loop going.",
+        "Hear a few more words clearly each day, and in a week you'll notice.",
+        "No need for much: one sentence counts.",
+        "Today you'll understand a little more than yesterday.",
+        "Take it slow. Keeping at it beats being perfect.",
+        "Finish today's part and you're one step closer to passing."
+      ],
+      "streakBodies": [
+        "{n} days in a row. Don't break it today!",
+        "{n} days running: your ears are getting sharper.",
+        "{n} days of keeping at it. Keep going today."
+      ],
+      "comebackBodies": [
+        "A break is fine. Come back for five minutes today.",
+        "Welcome back! Start again with one sentence today."
+      ]
+    }
   },
   "sentenceReport": {
     "open": "Report a problem with this sentence",

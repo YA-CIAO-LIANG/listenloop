@@ -83,20 +83,65 @@ export function dueReminderDay(
 }
 
 /** The notification, in the learner's interface language. */
-export function reminderMessage(locale: string): {
-  title: string;
-  body: string;
-  url: string;
-} {
-  return locale === "en"
-    ? {
-        title: "Time for today's listening",
-        body: "A few minutes keeps your 7-day loop going.",
-        url: "/",
-      }
-    : {
-        title: "今天的聽力練習時間到了",
-        body: "花幾分鐘，讓你的 7 天循環繼續前進。",
-        url: "/",
-      };
+/** The reminder's words (messages/*.json, `reminders.push`, D310). */
+export type ReminderTexts = {
+  titles: readonly string[];
+  bodies: readonly string[];
+  /** For a streak of 2 days or more; `{n}` is the number of days. */
+  streakBodies: readonly string[];
+  /** For someone who practiced before but not yesterday. */
+  comebackBodies: readonly string[];
+};
+
+type PracticeDays = Record<string, { official?: boolean }> | undefined;
+
+/** `day` (YYYY-MM-DD) moved by `by` calendar days. */
+function shiftDay(day: string, by: number): string {
+  const date = new Date(`${day}T00:00:00Z`);
+  date.setUTCDate(date.getUTCDate() + by);
+  return date.toISOString().slice(0, 10);
+}
+
+/**
+ * The days in a row up to yesterday with an official task, and whether
+ * the learner is coming back (practiced before, but not yesterday).
+ */
+export function reminderStreak(
+  days: PracticeDays,
+  today: string,
+): { streak: number; comeback: boolean } {
+  let streak = 0;
+  for (let day = shiftDay(today, -1); days?.[day]?.official;) {
+    streak += 1;
+    day = shiftDay(day, -1);
+  }
+  const before = Object.entries(days ?? {}).some(
+    ([day, value]) => day < today && value?.official,
+  );
+  return { streak, comeback: streak === 0 && before };
+}
+
+/** The same choice all day, a different one most days (no randomness). */
+function pick<T>(list: readonly T[], day: string, salt: number): T {
+  let hash = salt;
+  for (const c of day) hash = (hash * 31 + c.charCodeAt(0)) >>> 0;
+  return list[hash % list.length];
+}
+
+/**
+ * Today's encouraging reminder (D310): a rotating title and line, the
+ * streak when there is one (2 days or more), or a welcome back after a
+ * break.
+ */
+export function reminderMessage(
+  texts: ReminderTexts,
+  { day, streak, comeback }: { day: string; streak: number; comeback: boolean },
+): { title: string; body: string; url: string } {
+  const body =
+    streak >= 2
+      ? pick(texts.streakBodies, day, 7).replaceAll("{n}", String(streak))
+      : comeback
+        ? pick(texts.comebackBodies, day, 11)
+        : pick(texts.bodies, day, 13);
+  return { title: pick(texts.titles, day, 3), body, url: "/" };
 }

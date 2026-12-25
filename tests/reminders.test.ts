@@ -1,3 +1,5 @@
+import en from "@/messages/en.json";
+import zh from "@/messages/zh-Hant.json";
 import { describe, expect, it, vi } from "vitest";
 import {
   dueReminderDay,
@@ -6,6 +8,7 @@ import {
   localClock,
   REMINDER_WINDOW_MINUTES,
   reminderMessage,
+  reminderStreak,
 } from "@/lib/reminders";
 
 vi.mock("@/auth/session", () => ({
@@ -97,9 +100,69 @@ describe("checking input", () => {
     expect(isTimeZone("Nowhere/Land")).toBe(false);
   });
 
-  it("speaks the learner's language", () => {
-    expect(reminderMessage("en").title).toMatch(/listening/);
-    expect(reminderMessage("zh-Hant").title).toMatch(/聽力/);
+  it("encourages, changing its words from day to day (D310)", () => {
+    const texts = zh.reminders.push;
+    const plain = { streak: 0, comeback: false };
+    const bodies = new Set(
+      [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+      ].map((day) => reminderMessage(texts, { day, ...plain }).body),
+    );
+    expect(bodies.size).toBeGreaterThan(1);
+    for (const body of bodies) expect(texts.bodies).toContain(body);
+    // The same day always says the same thing.
+    expect(reminderMessage(texts, { day: "2026-12-01", ...plain })).toEqual(
+      reminderMessage(texts, { day: "2026-12-01", ...plain }),
+    );
+    expect(
+      reminderMessage(en.reminders.push, { day: "2026-12-01", ...plain }).url,
+    ).toBe("/");
+  });
+
+  it("names the streak, or welcomes the learner back (D310)", () => {
+    const texts = zh.reminders.push;
+    const streak = reminderMessage(texts, {
+      day: "2026-12-10",
+      streak: 4,
+      comeback: false,
+    });
+    expect(streak.body).toContain("4 天");
+    expect(streak.body).not.toContain("{n}");
+    const back = reminderMessage(texts, {
+      day: "2026-12-10",
+      streak: 0,
+      comeback: true,
+    });
+    expect(texts.comebackBodies).toContain(back.body);
+  });
+
+  it("counts the days in a row up to yesterday", () => {
+    const days = {
+      "2026-12-07": { official: true },
+      "2026-12-08": { official: true },
+      "2026-12-09": { official: true },
+      "2026-12-03": { official: true },
+    };
+    expect(reminderStreak(days, "2026-12-10")).toEqual({
+      streak: 3,
+      comeback: false,
+    });
+    expect(reminderStreak(days, "2026-12-12")).toEqual({
+      streak: 0,
+      comeback: true,
+    });
+    expect(reminderStreak(undefined, "2026-12-12")).toEqual({
+      streak: 0,
+      comeback: false,
+    });
+    // Across a month's end.
+    expect(
+      reminderStreak({ "2026-11-30": { official: true } }, "2026-12-01"),
+    ).toEqual({ streak: 1, comeback: false });
   });
 
   it("saves only a real push subscription", async () => {
