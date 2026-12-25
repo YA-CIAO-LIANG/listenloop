@@ -13,6 +13,7 @@ import { RUBRICS } from "@/lib/writing/rubrics";
 import type { WritingPrompt } from "@/lib/writing/types";
 import { Button } from "../Button";
 import { Card } from "../Card";
+import { SHARE_CARD_WRITING_ACCENT } from "@/lib/share-card";
 import { ShareCard } from "../ShareCard";
 import { useWritingData } from "./WritingProvider";
 
@@ -239,6 +240,7 @@ export function WeekResult({
           improved: shareChange > 0,
           title: prompt.title.en,
           titleZh: prompt.title.zh,
+          accent: SHARE_CARD_WRITING_ACCENT,
         }}
       />
       {progress.status !== "in-progress" && (

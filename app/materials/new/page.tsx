@@ -134,7 +134,12 @@ export default async function NewMaterialPage({
       </p>
       <div className="mt-12 max-w-practice space-y-6">
         {/* The free plan's minutes this week (D143). */}
-        {week && !official && <WeekAllowanceNote week={week} />}
+        {week && !official && (
+          <WeekAllowanceNote
+            week={week}
+            blocked={!allowed.ok && allowed.limit === "wordsPerWeek"}
+          />
+        )}
         {/* Features paused by an emergency switch (D155). */}
         {pausedNames.length > 0 && (
           <p role="note" className="text-supporting text-ink-muted">

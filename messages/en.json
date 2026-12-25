@@ -560,7 +560,7 @@
   },
   "redictation": {
     "title": "Day 7: Re-dictation",
-    "intro": "Dictate the whole video once more. You’ll compare with Day 1; meeting this practice’s pass rule (by default, beating Day 1) passes the week."
+    "intro": "Dictate the whole material once more. You’ll compare with Day 1; meeting this practice’s pass rule (by default, beating Day 1) passes the week."
   },
   "handout": {
     "title": "Bilingual handout",
@@ -586,7 +586,7 @@
   },
   "shadowing": {
     "title": "Day {day}: Shadowing",
-    "intro": "Listen to a sentence, then say it. Saying at least {min}% of the words completes it; finish every sentence each day. Chrome on a computer works best.",
+    "intro": "Listen to a sentence, then say it. Saying at least {min}% of the words completes it; finish every sentence each day. Use Chrome (computer or Android), or Safari on iPhone.",
     "loading": "Loading your progress…",
     "position": "Sentence {n} / {total}",
     "playAndShadow": "Play and shadow",
@@ -643,14 +643,14 @@
       "tips": {
         "mic": "Check that the browser uses the right microphone, and speak a little closer to it.",
         "quiet": "Move somewhere quieter, and turn off background music or video sound.",
-        "chrome": "Use Chrome on a computer; its speech recognition is the most reliable.",
+        "chrome": "Try another browser: Chrome on a computer or Android, Safari on iPhone. Pages opened inside apps like LINE usually can't recognize speech.",
         "pace": "Listen to the whole sentence before you start, then speak at a natural pace."
       },
       "retry": "Try again",
       "skip": "Skip this sentence and report it",
       "note": "A skipped sentence counts as done and doesn’t affect today’s task. The report includes only the coverage and the recognized text, never a recording."
     },
-    "introLast": "The last day: listen to a sentence, then say it. Finish every sentence to pass the week. Chrome on a computer works best."
+    "introLast": "The last day: listen to a sentence, then say it. Finish every sentence to pass the week. Use Chrome (computer or Android), or Safari on iPhone."
   },
   "account": {
     "signIn": "Sign in",
@@ -740,7 +740,7 @@
           "Feedback: what you send us, and (if signed in) your account.",
           "Practice reminders (optional): if you turn on reminders on the account page, we keep the push subscription your browser provides (the push service address and encryption keys) and the time you chose, to send one reminder a day; turning reminders off deletes it.",
           "Satisfaction survey: if you answer the survey after Day 7, we keep the score (0–10), your optional comment, the material's code, and the week.",
-          "Referrals: when you sign up through a friend's link, we record who invited whom, when, whether Day 1 was finished, and the minutes each side got; to tell whether both are the same person we compare the sign-up IP hashes and the practice device codes, and never show these to the other person. A referrer sees only counts, not the accounts they brought.",
+          "Referrals: when you sign up through a friend's link, we record who invited whom, when, whether Day 1 was finished, and the words each side got; to tell whether both are the same person we compare the sign-up IP hashes and the practice device codes, and never show these to the other person. A referrer sees only counts, not the accounts they brought.",
           "Abuse prevention: sign-up and some actions record a hash of the connection's IP address (it can't be turned back into the IP) to limit bursts of requests and spot many sign-ups from one source.",
           "Interest in paying and price tests: your steps on the pricing page and upgrade prompts (viewed, switched monthly or yearly, pressed subscribe, joined the waiting list), and which price-test group you're in. The same account (or browser) always sees the same test price. When you join the waiting list, we note the plan, period, and price you saw, so the early-bird offer can use that price when paying opens.",
           "Price survey (optional): if you answer the 4 price questions after Day 7 or a while on the pricing page, we keep the 4 amounts and where you answered (Day 7 or the pricing page)."
@@ -1548,6 +1548,7 @@
     },
     "week": "The free plan makes {total, number} words of materials a week (about {minutes} minutes of audio). Left this week: {left, number} words; resets {reset}.",
     "weekUsed": "The free plan makes {total, number} words of materials a week. This week's are used up; they reset {reset}.",
+    "weekResets": "This week's allowance resets {reset}.",
     "seePractices": "See your progress",
     "paid": {
       "perMonth": "{max, number} words of your own practices a month",
@@ -3345,7 +3346,7 @@
     "uploadSize": "✓ ({mb} MB a file)",
     "popular": "Most popular",
     "setsPerWeek": "{n} sets a week",
-    "words": "{n} words",
+    "words": "{n, number} words",
     "messagesPerWeek": "{n} messages a week",
     "lineLegend": "Plan",
     "lineIntro": {
@@ -3945,10 +3946,11 @@
   },
   "quiz": {
     "title": "Vocabulary quiz",
-    "intro": "After dictation, check this material's key words: spell each one from its sound, then choose its Chinese. The words you misheard come first. Quiz scores are kept apart and never change your dictation score or pass rules.",
+    "intro": "After dictation, check this material's key words: spell each one from its sound, then choose its Chinese. If you dictated, the words you misheard come first. Quiz scores are kept apart and never change your dictation score or pass rules.",
     "open": "Vocabulary quiz",
     "cardTitle": "Vocabulary quiz (about 3 minutes)",
     "cardBody": "Spell each word from its sound, then choose its meaning; the words you just misheard come first. You can skip it.",
+    "cardBodyNoDictation": "Spell each word from its sound, then choose its meaning, to check this material's key words. You can skip it.",
     "start": "Start the quiz",
     "skip": "Skip",
     "loading": "Loading your progress…",
@@ -4186,7 +4188,7 @@
       },
       "shadowing": {
         "question": "What does shadowing need? What if I can't use a microphone?",
-        "answer": "Shadowing uses the browser's built-in speech recognition; Chrome on a computer or Android works best, with microphone access allowed. If the browser has no speech recognition, or the microphone is blocked or missing, you can still repeat each sentence and press \"I said it\" to mark it yourself."
+        "answer": "Shadowing uses the browser's built-in speech recognition; Chrome on a computer or Android, or Safari on iPhone, works best, with microphone access allowed. If the browser has no speech recognition, or the microphone is blocked or missing, you can still repeat each sentence and press \"I said it\" to mark it yourself."
       },
       "materials": {
         "question": "Where do the materials come from?",

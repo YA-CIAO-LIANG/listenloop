@@ -1,6 +1,8 @@
 import { describe, expect, it } from "vitest";
 import {
   drawShareCard,
+  SHARE_CARD_COLORS,
+  SHARE_CARD_WRITING_ACCENT,
   wrapText,
   type CardContext,
   type ShareCardText,
@@ -39,6 +41,31 @@ const card: ShareCardText = {
   titleZh: "在忙碌的咖啡店點餐",
   site: "listenloop-three.vercel.app",
 };
+
+/** Every fillStyle the card sets, in order. */
+function fills(text: ShareCardText): string[] {
+  const seen: string[] = [];
+  const { ctx } = fakeContext();
+  const spy = new Proxy(ctx, {
+    set(target, prop, value) {
+      if (prop === "fillStyle") seen.push(String(value));
+      return Reflect.set(target, prop, value);
+    },
+  });
+  drawShareCard(spy, text);
+  return seen;
+}
+
+describe("the share card's accent (D297)", () => {
+  it("is listening's orange by default", () => {
+    expect(fills(card)).toContain(SHARE_CARD_COLORS.accent);
+  });
+  it("is WritingLoop's teal when asked, with no orange left", () => {
+    const seen = fills({ ...card, accent: SHARE_CARD_WRITING_ACCENT });
+    expect(seen).toContain(SHARE_CARD_WRITING_ACCENT);
+    expect(seen).not.toContain(SHARE_CARD_COLORS.accent);
+  });
+});
 
 describe("the share card", () => {
   it("has the scores, the change, the titles, and the site", () => {

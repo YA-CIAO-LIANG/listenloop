@@ -184,7 +184,11 @@ export function WeekResult({ video, progress, store }: WeekResultProps) {
               : t("repeatImprove")}
         </p>
         {/* Did the words stick? The Day 7 quiz (D136). */}
-        <QuizInvite videoId={video.id} day={7} />
+        <QuizInvite
+          videoId={video.id}
+          day={7}
+          dictated={day7Score !== undefined}
+        />
         <div className="flex flex-wrap items-center gap-3">
           {passed ? (
             <>

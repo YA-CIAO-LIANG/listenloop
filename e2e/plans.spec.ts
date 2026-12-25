@@ -16,9 +16,11 @@ test("past this week's free minutes, the create page offers the paid plan's wait
 }) => {
   await signInAsAuthor(page);
   await page.goto("/materials/new");
+  // Only when it comes back: the card below says it's used up (D298).
   await expect(page.getByTestId("week-allowance")).toContainText(
-    /本週的已經用完，\d+\/\d+（週一）\s?00:00 重設/,
+    /本週的額度會在 \d+\/\d+（週一）\s?00:00 重設/,
   );
+  await expect(page.getByTestId("week-allowance")).not.toContainText("用完");
   // Free: Plus listening is offered (D210).
   const card = page.getByRole("region", { name: "Plus・聽力" });
   await expect(card).toContainText(

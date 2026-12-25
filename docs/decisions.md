@@ -4737,3 +4737,28 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **做了什麼**：更新 lockfile，處理 GitHub 列出的 7 個 Dependabot 警示（critical：vite、cross-spawn；high：cross-spawn；medium：semver、minimatch），以及 `npm audit` 另外發現的 parse5（high）。都是間接依賴，只更新 lockfile，`npm audit` 0 個漏洞。
 - **vite 用 `overrides` 固定在 `~8.3.7`**：vite 8.4.x 讓 vitest 無法解析位在點開頭資料夾（`app/.well-known/`）裡的 `@/` 路徑，`tests/twa.test.ts` 會失敗。8.3.7 已修補安全問題，所以先固定在 8.3.x，之後 vite 修好再拿掉。Dependabot 的 #306（升到 8.4.4）因此不合併。
 - **要改時看**：`package.json` 的 `overrides`；拿掉後要確認 `tests/twa.test.ts` 通過。
+
+## D297 寫作第 7 天的分享卡改用寫作區的藍綠色（2026-12-25）
+
+- **決定**：分享卡（`lib/share-card.ts`）多一個選填的 `accent`；WritingLoop 的第 7 天結果（`components/writing/WeekResult.tsx`）傳 `SHARE_CARD_WRITING_ACCENT`（`#0d9488`，和 `app/globals.css` 的 `[data-area="writing"]` 淺色 accent 相同）。聽力的卡片不變，仍是橘色。
+- **理由**：D217 讓寫作區一律用藍綠色，但分享卡是畫在 canvas 上、不吃 CSS 變數，所以一直是橘色。卡片固定用淺色主題，所以只需要淺色的值。
+- **要改時**：`lib/share-card.ts` 的 `SHARE_CARD_WRITING_ACCENT`；寫作區的顏色改了要一起改。測試在 `tests/share-card.test.ts`。
+
+## D298 全站檢查的嚴重度 1 文字與間距修正（2026-12-25）
+
+- **決定**：
+  - 首頁 Beta 須知：粗體「Beta 測試中」後面不再多一個空格（翻譯的 body 自己以「：」開頭，`components/BetaNote.tsx`）。
+  - `/materials/new` 免費額度用完時，下方的付費方案卡已經說「本週已經用完」，上方的額度說明只說什麼時候重設（`plans.weekResets`）；沒有被擋時照舊。
+  - `/review`：說明段落和「今天的複習」之間用區塊間距 `mt-12`（design-system 的 section 間距）。
+  - 定價比較表的寫作字數用 ICU `{n, number}`（Intl 千分位）。
+  - 第 7 天重新聽寫的說明改成「整份教材」（影片和音檔都適用）。
+  - 不聽寫的一週（D260），週結果的單字測驗卡改用不提「剛才聽錯的字」的說法（`quiz.cardBodyNoDictation`）；測驗頁說明改成「有聽寫的話，優先考你聽錯的字」。
+  - 英文隱私權政策：推薦好友記錄的是雙方得到的字數（words），不是 minutes。
+- **理由**：都是全站檢查列出的嚴重度 1 問題，改動小、不影響功能。
+- **要改時**：上面列出的檔案與翻譯 key。
+
+## D299 跟讀頁的瀏覽器建議包含 iPhone Safari（2026-12-25）
+
+- **決定**：跟讀說明、「一直辨識不出來」的提示和常見問題，不再只說「建議使用電腦版 Chrome」，改成「Chrome（電腦或 Android），iPhone 用 Safari」，並提醒 LINE 等 App 內開的網頁通常辨識不到。
+- **理由**：iOS 14.5 起 Safari 支援 Web Speech API 的語音辨識（`webkitSpeechRecognition`），iPhone 上的 Chrome 用的是同一個 WebKit；「不支援時」的說明早就這樣寫（`shadowing.unsupported`）。在 iPhone 上叫使用者改用電腦會誤導。文字對所有裝置都正確，所以不需要判斷裝置。
+- **要改時**：`messages/*.json` 的 `shadowing.intro`、`shadowing.introLast`、`shadowing.trouble.tips.chrome` 與常見問題的跟讀答案。
