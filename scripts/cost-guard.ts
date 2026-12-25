@@ -35,15 +35,22 @@ export function guardedMeter(
   inner: UsageMeter,
   tally: { current: Tally; total: Tally },
   budgetUsd: number,
+  {
+    /**
+     * Whether speech's logged cost counts toward the budget. Free speech
+     * (Azure F0) logs nothing anyway; a run capped by characters instead
+     * (D307) leaves it out.
+     */
+    speechInBudget = true,
+  }: { speechInBudget?: boolean } = {},
 ): UsageMeter {
   let reservedOpen = 0;
+  let speechMicros = 0;
   const budget = toMicros(budgetUsd);
   return {
     async reserve(kind, amount) {
-      if (
-        kind === "cost" &&
-        tally.total.micros + reservedOpen + amount > budget
-      ) {
+      const spent = tally.total.micros - (speechInBudget ? 0 : speechMicros);
+      if (kind === "cost" && spent + reservedOpen + amount > budget) {
         console.log(
           `  ✋ budget: ${usd(tally.total.micros)} spent; this call could cost ${usd(amount)}`,
         );
@@ -59,6 +66,7 @@ export function guardedMeter(
     async log(entry: UsageLogEntry) {
       await inner.log(entry);
       if (entry.operation !== "speech") reservedOpen = 0;
+      else speechMicros += entry.costMicros;
       for (const t of [tally.current, tally.total]) {
         t.inputTokens += entry.inputTokens;
         t.outputTokens += entry.outputTokens;

@@ -4876,6 +4876,20 @@ Joe 在正式站用擴充功能時發現的問題，一次修正：
 - **官方教材每類 20 份**：內容工作（找授權素材、逐句翻譯講解、校正時間點）量很大，依 CLAUDE.md 內容工作暫停到功能完成；已向 Joe 確認做法。
 - 要改：跟讀按鈕在 `components/ShadowingSession.tsx` 的 `attempt`（`listenOnly`）；講義在 `lib/handout-prefs.ts`、`components/Handout.tsx`；螢光筆在 `extension/src/highlight.js`、`extension/src/sidepanel.js` 的 `highlightPage`、`components/useSentencePlayer.ts` 的 `markOnPage`。
 
+## D307 官方教材每類補到 20 份：一個晚上的批次（2026-12-26，Joe 同意 US$8）
+
+- **需求**：Joe 要「官網教材每一個類別至少 20 份」，同意一個晚上花 US$8。
+- **做法**：
+  - `scripts/official-night-specs.ts`：每個一般類別缺多少就寫多少個題目（情境＋主題，共 260 個），考試類別各補 12（TOEFL、IELTS、TOEIC、全民英檢）或 20（高中英聽、國中會考），共 88 個。程度、長度、口音輪流分配。
+  - `scripts/official-night.record.ts`（`npm run official:night`）：沿用官方教材流程（D99：寫稿 → 斷句 → 翻譯 → 講解 → 存草稿 → 配音 → 檢查 → 上架）。不加 `OFFICIAL_YES=1` 只印計畫與預估；`SHARD=k/n` 分 4 條同時跑；做完的記在 `.local/official-night-done.jsonl`，重跑會跳過。
+  - **費用上限**：每次語言呼叫先預留最壞情況，4 條合計超過 US$8 就停（`cost-guard.ts` 的 `guardedMeter`；這次配音是免費額度，不算進金額，`speechInBudget: false`）。
+  - **配音上限**：Azure F0 今晚最多用 20 萬字元，12 月剩下的留給使用者。超過的教材存成草稿，1 月 1 日額度重置後用 `FINISH=1 OFFICIAL_YES=1 npm run official:night` 補配音並上架（只呼叫語音，不呼叫語言模型）。補配音的步驟抽成 `official-pipeline.ts` 的 `finishOfficial`。
+  - 暫時性的失敗（連線中斷）每份最多重試 3 次；守護腳本在某條停下時重開（最多 5 次）。
+- **結果**：348 份做了 308 份：173 份已上架，135 份是等配音的草稿。實際花費 US$6.77（輸入 182 萬、輸出 307 萬 token，5,762 次呼叫）。
+- **沒做到的 40 份（高中英聽、國中會考）**：存檔被資料庫擋下，因為 D215 放寬考試類別的 migration（`20261205000000_exam_tracks.sql`）**一直沒有套用到雲端**。這也表示正式站目前不能存這兩種考試的教材。Joe 同意套用 migration 後，重跑同一個指令就會補上（做完的會跳過）。
+  - 教訓：migration 合併後要確認雲端已套用（`npx supabase migration list --remote`）；之後在里程碑檢查加這一步。
+- 要改：題目在 `scripts/official-night-specs.ts`；預算與配音上限在 `scripts/official-night.record.ts` 開頭。
+
 ## D308 講義「輸出 PDF」在插件與 App 內建瀏覽器也能用（2026-12-26，Joe 回報）
 
 - **問題**：Joe 回報下載講義有問題。按鈕只呼叫 `window.print()`，但瀏覽器在**框架內**（插件的側邊欄就是框架）和 **App 內建的瀏覽器**（LINE、Facebook、Instagram、WeChat、KakaoTalk）都不開列印視窗，按了沒有反應。

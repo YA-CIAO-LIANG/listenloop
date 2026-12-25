@@ -149,14 +149,57 @@ export async function buildOfficial(
     return { ok: false, stage: "save", reason: sentencesError.message };
   }
 
+  const finished = await finishOfficial(admin, deps, practice.id);
+  if (!finished.ok) return finished;
+  return {
+    ok: true,
+    id: practice.id,
+    published: finished.published,
+    problems: finished.problems,
+    sentences: sentences.length,
+  };
+}
+
+/**
+ * Steps 5–6 for a saved draft: voice every sentence still without audio
+ * (waiting out F0's per-minute limit when it's busy), then publish it if
+ * nothing is missing. Also finishes a draft whose voicing stopped at the
+ * speech limit, once the free characters are back (D307).
+ */
+export async function finishOfficial(
+  admin: SupabaseClient<Database>,
+  deps: PipelineDeps,
+  practiceId: string,
+): Promise<
+  | { ok: true; published: boolean; problems: OfficialProblem[] }
+  | { ok: false; stage: string; reason: string }
+> {
+  const { data: practice } = await admin
+    .from("practices")
+    .select("title_en, title_zh, subtitle, voice, voice_b, published")
+    .eq("id", practiceId)
+    .maybeSingle();
+  if (!practice) return { ok: false, stage: "finish", reason: "no row" };
+  const read = async () =>
+    (
+      await admin
+        .from("practice_sentences")
+        .select("i, en, zh, audio_path, notes, speaker")
+        .eq("practice_id", practiceId)
+        .order("i")
+    ).data ?? [];
+
   // 5. Audio, waiting out F0's per-minute limit when it's busy.
-  const primary = parseVoiceId(voice)!;
-  const secondary = voiceB ? parseVoiceId(voiceB) : null;
-  let todo = sentences.map((en, i) => ({
-    i,
-    en,
-    ...(speakers[i] === 1 && secondary ? { voice: secondary } : {}),
-  }));
+  const primary = parseVoiceId(practice.voice ?? "");
+  if (!primary) return { ok: false, stage: "finish", reason: "no voice" };
+  const secondary = practice.voice_b ? parseVoiceId(practice.voice_b) : null;
+  let todo = (await read())
+    .filter((s) => !s.audio_path)
+    .map((s) => ({
+      i: s.i,
+      en: s.en,
+      ...(s.speaker === 1 && secondary ? { voice: secondary } : {}),
+    }));
   let waits = 0;
   while (todo.length > 0) {
     const batch = await voiceSentences(deps, primary, todo.slice(0, 8));
@@ -164,7 +207,7 @@ export async function buildOfficial(
       await admin
         .from("practice_sentences")
         .update({ audio_path: path })
-        .eq("practice_id", practice.id)
+        .eq("practice_id", practiceId)
         .eq("i", i);
     }
     const done = new Set(batch.done.map((d) => d.i));
@@ -178,33 +221,22 @@ export async function buildOfficial(
   }
 
   // 6. Publish it if everything is there; otherwise it stays a draft.
-  const { data: saved } = await admin
-    .from("practice_sentences")
-    .select("i, en, zh, audio_path, notes")
-    .eq("practice_id", practice.id)
-    .order("i");
   const problems = officialProblems({
-    titleEn: written.title,
-    titleZh: written.titleZh,
-    subtitle: written.subtitle,
-    sentences: (saved ?? []).map((s) => ({
+    titleEn: practice.title_en ?? "",
+    titleZh: practice.title_zh ?? "",
+    subtitle: practice.subtitle ?? "",
+    sentences: (await read()).map((s) => ({
       en: s.en,
       zh: s.zh,
       audioPath: s.audio_path,
       notes: s.notes,
     })),
   });
-  if (problems.length === 0) {
+  if (problems.length === 0 && !practice.published) {
     await admin
       .from("practices")
       .update(officialColumns("published"))
-      .eq("id", practice.id);
+      .eq("id", practiceId);
   }
-  return {
-    ok: true,
-    id: practice.id,
-    published: problems.length === 0,
-    problems,
-    sentences: sentences.length,
-  };
+  return { ok: true, published: problems.length === 0, problems };
 }
