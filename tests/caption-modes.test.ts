@@ -4,6 +4,7 @@ import {
   glossParts,
   hasWords,
   parseCaptionPrefs,
+  serializeCaptionPrefs,
 } from "@/lib/caption-modes";
 import type { WatchLine } from "@/lib/extension-watch";
 
@@ -88,6 +89,19 @@ describe("parseCaptionPrefs", () => {
       size: "medium",
     });
     expect(parseCaptionPrefs("{bad")).toEqual({
+      mode: "bilingual",
+      size: "medium",
+    });
+  });
+
+  it("saves each value as its place in the list, and reads it back", () => {
+    const saved = serializeCaptionPrefs({ mode: "explain", size: "small" });
+    expect(saved).toBe('{"mode":4,"size":0}');
+    expect(parseCaptionPrefs(saved)).toEqual({
+      mode: "explain",
+      size: "small",
+    });
+    expect(parseCaptionPrefs('{"mode":99,"size":-1}')).toEqual({
       mode: "bilingual",
       size: "medium",
     });

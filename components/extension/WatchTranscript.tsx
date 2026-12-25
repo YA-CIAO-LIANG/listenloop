@@ -17,6 +17,7 @@ import {
   captionLines,
   hasWords,
   parseCaptionPrefs,
+  serializeCaptionPrefs,
   type CaptionPrefs,
 } from "@/lib/caption-modes";
 import { MAX_CAPTION_LINES } from "@/lib/extension";
@@ -55,7 +56,10 @@ function subscribePrefs(changed: () => void) {
 
 function writePrefs(prefs: CaptionPrefs) {
   try {
-    window.localStorage.setItem(CAPTION_PREFS_KEY, JSON.stringify(prefs));
+    window.localStorage.setItem(
+      CAPTION_PREFS_KEY,
+      serializeCaptionPrefs(prefs),
+    );
   } catch {
     // Private mode: nothing kept, so the default stays.
   }

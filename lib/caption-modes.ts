@@ -47,6 +47,23 @@ function isSize(value: unknown): value is CaptionSize {
   return CAPTION_SIZES.includes(value as CaptionSize);
 }
 
+/**
+ * The choice as saved: each value's place in its list, so only numbers
+ * this module makes are stored.
+ */
+export function serializeCaptionPrefs({ mode, size }: CaptionPrefs): string {
+  return JSON.stringify({
+    mode: Math.max(0, CAPTION_MODES.indexOf(mode)),
+    size: Math.max(0, CAPTION_SIZES.indexOf(size)),
+  });
+}
+
+function pick<V>(list: readonly V[], value: unknown, fallback: V): V {
+  return typeof value === "number" && Number.isInteger(value) && list[value]
+    ? list[value]
+    : fallback;
+}
+
 /** The saved choice, or the default; an old "off" stays off. */
 export function parseCaptionPrefs(
   saved: string | null,
@@ -58,8 +75,12 @@ export function parseCaptionPrefs(
       if (data && typeof data === "object") {
         const { mode, size } = data as Record<string, unknown>;
         return {
-          mode: isMode(mode) ? mode : DEFAULT_CAPTION_PREFS.mode,
-          size: isSize(size) ? size : DEFAULT_CAPTION_PREFS.size,
+          mode: isMode(mode)
+            ? mode
+            : pick(CAPTION_MODES, mode, DEFAULT_CAPTION_PREFS.mode),
+          size: isSize(size)
+            ? size
+            : pick(CAPTION_SIZES, size, DEFAULT_CAPTION_PREFS.size),
         };
       }
     } catch {
