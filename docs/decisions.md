@@ -4846,3 +4846,13 @@ Joe 在正式站用擴充功能時發現的問題，一次修正：
 - **和 D302 的關係**：D302 的規則檢查先擋明顯的亂碼（不花錢、不呼叫 AI）；AI 再抓規則抓不到的（自動字幕聽錯的無意義句子、湊不成意思的字）。口語、語助詞、沒有標點、全小寫、俚語、人名、[Music] 都要正常翻譯，不可以標。
 - **費用**：每份練習幾乎不增加（只多幾十個輸出 token）。eval 錄製：10 個新案例（6 個要標、4 個不可以標），20 次呼叫（答案＋評分），6,503 輸入／957 輸出 token，**US$0.0035**（上限 US$0.10）。10 個案例都 100 分；總分 96.93，main 96.37。
 - **要改時看**：`lib/ai/prompts.ts`（`TRANSLATE_INSTRUCTIONS` 的 `flagUnclear`、`UNCLEAR_LINE`）、`lib/ai/azure-openai.ts`、`lib/ai/gemini.ts`、`lib/ai/fake.ts`（`zzz` 開頭的句子當成看不懂）、`lib/custom-practice/notes.ts`（`translateCached`）、`app/materials/actions.ts`（`translateSentences` 的 `captions`）、`components/YouTubeCreate.tsx`、`app/materials/youtube-actions.ts`；eval 案例在 `lib/evals/golden.ts` 的 `CAPTIONS`，規則 `unclearLines`。
+
+## D304 擴充功能支援 Safari（Mac）（2026-12-25，Joe 要求）
+
+- **差異與做法**：
+  - Safari 沒有側邊欄 API（`chrome.sidePanel`）：背景程式偵測不到時，點工具列圖示（或 YouTube 頁面的按鈕、右鍵選單）改開一個 440 px 寬、貼在瀏覽器視窗右邊的小視窗，內容就是 `sidepanel.html?window=<瀏覽器視窗 id>`（原本給 E2E 用的參數），控制那個視窗的分頁。同一個瀏覽器視窗只開一個，再按一次會切回它（`storage.session` 的 `panels`）。
+  - Safari 擴充功能的網址是 `safari-web-extension://<每次安裝都不同的 UUID>`，沒有固定 id：CSP `frame-ancestors` 加上 `safari-web-extension:` 整個 scheme；網站接受任何 Safari 擴充功能頁的訊息（`isExtensionOrigin`），主題腳本也把它當成擴充功能（精簡頁首等）。
+  - 風險：其他 Safari 擴充功能也能嵌入 ListenLoop。擴充功能本來就是使用者自己安裝、權限比網頁大得多；嵌入的頁面只會收到播放、字幕、選取文字這些練習訊息，不會給出帳號資料，所以可以接受。
+- **安裝**：Safari 18 以上可以不用 Xcode，從「開發」選單「加入暫時延伸功能…」載入同一個建置資料夾（步驟見 `docs/extension.md`）。永久安裝要 Xcode 包成 Mac App；上架給別人用要 Apple 開發者帳號（US$99/年），等 Joe 決定。
+- **測試**：自動測試只能跑 Chrome（Playwright 不能載入 Safari 擴充功能）；Safari 版要 Joe 手動試。單元測試涵蓋 Safari 來源的判斷與 CSP。
+- **要改時看**：`extension/src/background.js`（`openPanelWindow`）、`lib/extension.ts`（`SAFARI_EXTENSION_SCHEME`、`isExtensionOrigin`）、`lib/security/csp.ts`、`lib/theme.ts`、`docs/extension.md`。

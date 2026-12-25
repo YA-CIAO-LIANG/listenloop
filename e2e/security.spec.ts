@@ -14,7 +14,7 @@ test("pages send the security headers and a per-request nonce", async ({
   expect(csp(first)).toContain("'strict-dynamic'");
   // Only the extension's side panel may frame the site (D280).
   expect(csp(first)).toMatch(
-    /frame-ancestors chrome-extension:\/\/[a-p]{32}(;|$)/,
+    /frame-ancestors chrome-extension:\/\/[a-p]{32} safari-web-extension:(;|$)/,
   );
   const nonce = (policy: string) => /'nonce-([^']+)'/.exec(policy)?.[1];
   expect(nonce(csp(first))).toBeTruthy();

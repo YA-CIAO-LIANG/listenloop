@@ -54,6 +54,15 @@ describe("the site's half", () => {
     expect(isExtensionOrigin("https://listenloop-three.vercel.app")).toBe(
       false,
     );
+    // Safari (D304): its extension pages, whatever the install's id.
+    expect(
+      isExtensionOrigin(
+        "safari-web-extension://3F2504E0-4F89-11D3-9A0C-0305E82C3301",
+      ),
+    ).toBe(true);
+    expect(isExtensionOrigin("safari-web-extension://evil.example")).toBe(
+      false,
+    );
   });
 
   it("reads only the panel's own, well-formed messages", () => {
