@@ -1959,7 +1959,7 @@ launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.listenloop.auto-cont
 ## 上線前待辦
 
 - [ ] **開放建立練習給一般使用者之前**（D28）：Gemini API 條款要求使用者年滿 18 歲（付費方案也適用），也不能用在主要給未滿 18 歲的人使用的服務。要另外處理年齡，再更新隱私權政策。另外要重新估算 Chirp 3 HD 的聲音費用：免費額度每月 100 萬字元，是整個帳單帳戶共用的，使用者一多就會超過（D29）。
-- [ ] **E2E 改成兩支正式影片**：Tears of Steel 上架後，把 `e2e/multi-video.spec.ts` 第二支練習改用正式影片（D18）。
+- [x] **E2E 改成兩支正式影片**（2026-12-25 完成）：`e2e/multi-video.spec.ts` 的第二支練習改用 Tears of Steel · Part 1（D18）；「已下架的影片」標籤由 `tests/components/my-practices.test.tsx` 檢查。
 
 - [x] **隱私權政策頁 `/privacy`**（b4 完成）：中英文版本，在 b4 製作。內容包括收集哪些資料（Google 帳號的 email、名稱和頭像，以及練習進度）、用途、存放位置（Supabase）、怎麼刪除帳號，以及聯絡方式。
 - [ ] **隱私聯絡方式**（Joe 決定）：目前暫用 GitHub Issues（D17）。建議提供一個專用的聯絡 email，例如另外申請一個 Gmail，告訴 Claude 後替換。

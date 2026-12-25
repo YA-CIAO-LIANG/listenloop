@@ -1,19 +1,33 @@
 import sintel from "../data/videos/sintel.json";
+import tearsOfSteel from "../data/videos/tears-of-steel-1.json";
 import { expect, setToday, signInAsAuthor, test } from "./fixtures";
 
 const PROGRESS_KEY = (videoId: string) => `ll-progress:v1:${videoId}`;
 
-/** Another practice already on this device, a few days in. */
+/**
+ * Another official video already practiced on this device, a few days in
+ * (D18: two real library videos, now that Tears of Steel is published).
+ * The retired-video label is covered by tests/components/my-practices.
+ */
+const otherSentences = tearsOfSteel.sentences.length;
 const otherPractice = {
-  videoId: "retired-video",
+  videoId: tearsOfSteel.id,
   week: 1,
   startedAt: "2026-10-28",
   days: {
-    "1": { done: true, date: "2026-10-28", score: 0.7, answers: ["hello"] },
+    "1": {
+      done: true,
+      date: "2026-10-28",
+      score: 0.7,
+      answers: tearsOfSteel.sentences.map((s) => s.en),
+    },
     "2": {
       done: true,
       date: "2026-10-29",
-      sentences: [{ done: true, coverage: 0.9 }],
+      sentences: Array.from({ length: otherSentences }, () => ({
+        done: true,
+        coverage: 0.9,
+      })),
     },
   },
   status: "in-progress",
@@ -85,14 +99,14 @@ test("two practices keep their own cycles; removing one leaves the other", async
     .filter({ hasText: "Sintel" });
   const otherRow = inProgress
     .getByRole("listitem")
-    .filter({ hasText: "（已下架的影片）" });
+    .filter({ hasText: "Tears of Steel" });
   await expect(sintelRow.getByText(/第 1 天/)).toBeVisible();
   await expect(otherRow.getByText(/第 3 天/)).toBeVisible();
 
   await otherRow.getByRole("button", { name: "移除…" }).click();
   await otherRow.getByRole("button", { name: "移除進度" }).click();
   await expect(
-    page.getByText("已移除「（已下架的影片）」的練習進度。"),
+    page.getByText(/^已移除「.*Tears of Steel.*」的練習進度。$/),
   ).toBeVisible();
   await expect(inProgress.getByRole("listitem")).toHaveCount(1);
 
@@ -129,7 +143,9 @@ test("signed out, the home page and /practices ask to sign in instead of showing
   await expect(
     page.getByRole("heading", { name: "登入後查看學習進度" }),
   ).toBeVisible();
-  await expect(page.getByText("（已下架的影片）")).toHaveCount(0);
+  await expect(page.getByRole("main").getByText(/Tears of Steel/)).toHaveCount(
+    0,
+  );
 
   // Practicing itself stays open.
   await page.goto("/videos/sintel/day/1");
