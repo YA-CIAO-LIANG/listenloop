@@ -4770,3 +4770,20 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **和 YouTube 條款的關係**：CLAUDE.md「不可在播放器上加覆蓋元素」是 YouTube IFrame Player API 的條款，針對網站內嵌的播放器。這裡是使用者自己安裝的擴充功能修改 youtube.com 頁面的顯示，沒有用 API；沉浸式翻譯、Language Reactor 也是同樣做法。字幕框 `pointer-events: none`、`aria-hidden`，不擋播放器的按鈕。網站內嵌的播放器仍然不加任何覆蓋。
 - **怎麼做**：頁面送 `captions:set {youtubeId, lines}`（最多 3,000 句、每句 500 字）給側邊欄，側邊欄轉給 YouTube 分頁的內容腳本，內容腳本每 0.2 秒依影片時間畫出那一句（兩句之間停頓超過 0.6 秒時不顯示）。
 - **要改時看**：`extension/src/youtube.js`（`setCaptions`、樣式）、`extension/src/sidepanel.js`（`sendCaptions`）、`extension/src/shared.js`、`components/extension/WatchTranscript.tsx`；測試 `e2e/extension.spec.ts`、`tests/extension-watch.test.ts`。擴充功能要在 `chrome://extensions` 重新載入才會生效。
+
+## D286 考試聽力補到每種至少 8 份；高中英聽與會考先寫好、等 migration（2026-12-25，教材擴充 session）
+
+- **問題**：AI 模擬使用者測試 F5（嚴重度 2）——每種考試的聽力只有約 5 份，一週練一份大約一個月就沒有新教材。D285（#338）托福、雅思、多益、全民英檢各加 2 份（到 7 份），這次各再補 1 份到 8 份，並補齊高中英聽與會考。
+- **選題避開 D285 的主題與題型**（照 D213 的流程，`data/official/x-*.json`，全部原創）：
+  - 托福：藝術史講課（蛋彩到油畫；D285 是校園對話與歷史講課）。
+  - 雅思：Part 2 獨白（美食節志工說明會；D285 是 Part 1 與 Part 4）。
+  - 多益：Part 4 語音留言，900 分程度（研討會餐點變更；D285 是對話與公告）。
+  - 全民英檢：中高級短講（在家減少食物浪費；D285 是中高級對話與初級短講）。
+  - 高中英聽 +1（對答，B 級）、國中會考 +6（基本問答、言談理解對話與短文，基礎與精熟都有）。
+  - 另外寫好、但和 D285 題型重疊而沒有放進來的 7 份（托福校園與歷史、雅思 Part 1、多益應答與公告、全民英檢初級與中高級對話），留在協作筆記資料夾，日後要再擴充時可以用。
+- **程度、口音、長度**：初級 3、中級 5、高級 3；美 2、英 5、澳 2、印 2；77～222 字（約 30 秒～1 分半）。
+- **學測**：學測英文沒有聽力（D215），學測英聽就是「高中英聽」，所以「學測」這一類用高中英聽補。
+- **還沒發布的 7 份**：正式資料庫還沒套用 `20261205000000_exam_tracks.sql`（12/25 用 `supabase migration list --remote` 確認），`practices.exam` 不接受 `hs-listening`、`cap`。Joe 執行 `npm run db:push` 後，再跑 `OFFICIAL_WRITTEN_YES=1 SPEECH_BUDGET=… NODE_OPTIONS=--tls-max-v1.2 npm run official:written`（不帶 `ONLY` 會一併處理 D243 留下的 6 份）。屆時高中英聽 3+4+1=8、會考 2+6=8。
+- **語音**：發布的 4 份英文共 4,272 字元以內（Azure F0；Joe 預先核准這次上限 6 萬字元，和 D285 的 1.5 萬合計後仍保留至少 15 萬給 Beta 使用者）。待發布 7 份約 3,800 字元。
+- **校對**：逐句對照英文、中文與講解；查證蛋彩與油畫（范艾克是改良者而非發明者、義大利畫家有一段時間兩種並用）、最佳賞味期限與有效期限的差別。產生 JSON 時用和 `cleanRichNotes` 相同的難度規則檢查數量上限，`tests/official-written.test.ts` 全部通過。
+- **要改時**：內容改 `data/official/x-*.json`；已發布的用 `ONLY=<slug> SYNC=1 OFFICIAL_WRITTEN_YES=1 npm run official:written` 同步（D251）；來源在 `docs/content-sources.md`。

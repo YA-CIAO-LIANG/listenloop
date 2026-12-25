@@ -1,0 +1,924 @@
+{
+  "slug": "x-egg-tempera-to-oil-paint",
+  "series": "exam",
+  "title": "From Egg Tempera to Oil Paint",
+  "titleZh": "從蛋彩到油畫",
+  "subtitle": "托福風格藝術史講課：油畫顏料為什麼讓畫作像在發光？",
+  "format": "monologue",
+  "accent": "us",
+  "meta": {
+    "category": "exam",
+    "scenario": "toefl-lecture-art-history",
+    "level": "advanced",
+    "exam": "toefl",
+    "examTarget": "toefl-100"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Last time, we looked at how painters prepared their wooden panels. Today, let's talk about the paint itself.",
+      "zh": "上次我們看了畫家怎麼準備木板，今天來談顏料本身。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "let's talk about the paint itself",
+            "note": "講課開頭說出今天的主題：顏料。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "panel",
+            "inSentence": "panels",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "（作畫用的）木板、畫板",
+            "ipa": "/ˈpænl/",
+            "collocations": ["wooden panel", "painted panel"],
+            "examples": [
+              {
+                "en": "The picture was painted on an oak panel.",
+                "zh": "這幅畫畫在一塊橡木板上。"
+              }
+            ]
+          },
+          {
+            "term": "prepare",
+            "inSentence": "prepared",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "準備、處理（材料）",
+            "ipa": "/prɪˈpɛr/",
+            "collocations": ["prepare a surface", "prepare for"],
+            "examples": [
+              {
+                "en": "She prepared the wall before painting it.",
+                "zh": "她在油漆之前先處理牆面。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "For much of the Middle Ages, the standard paint for these panels was egg tempera.",
+      "zh": "中世紀大部分的時間裡，畫這種木板畫的標準顏料是蛋彩。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "egg tempera",
+            "inSentence": "egg tempera",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "蛋彩（用蛋黃調和的顏料）",
+            "ipa": "/ɛɡ ˈtɛmpərə/",
+            "collocations": ["paint in egg tempera"],
+            "examples": [
+              {
+                "en": "This small picture is in egg tempera.",
+                "zh": "這幅小畫是用蛋彩畫的。"
+              }
+            ]
+          },
+          {
+            "term": "standard",
+            "inSentence": "standard",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "標準的、普遍使用的",
+            "ipa": "/ˈstændərd/",
+            "collocations": ["standard practice", "the standard method"],
+            "examples": [
+              {
+                "en": "That was the standard method at the time.",
+                "zh": "那是當時的標準做法。"
+              }
+            ]
+          },
+          {
+            "term": "the Middle Ages",
+            "inSentence": "the Middle Ages",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "中世紀（約西元 500～1500 年）",
+            "ipa": "/ðə ˈmɪdl ˈeɪdʒɪz/",
+            "collocations": ["in the Middle Ages"],
+            "examples": [
+              {
+                "en": "Many castles were built in the Middle Ages.",
+                "zh": "很多城堡是在中世紀建造的。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Painters ground colored minerals into a powder and mixed it with egg yolk, which acted as the glue.",
+      "zh": "畫家把有顏色的礦物磨成粉，和蛋黃混在一起，蛋黃就像膠水一樣。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "grind",
+            "inSentence": "ground",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "磨碎（過去式 ground）",
+            "ipa": "/ɡraɪnd/",
+            "collocations": ["grind into a powder", "grind coffee"],
+            "examples": [
+              {
+                "en": "She ground the beans into a fine powder.",
+                "zh": "她把豆子磨成細粉。"
+              }
+            ]
+          },
+          {
+            "term": "yolk",
+            "inSentence": "yolk",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "蛋黃",
+            "ipa": "/joʊk/",
+            "collocations": ["egg yolk"],
+            "examples": [
+              {
+                "en": "Separate the yolk from the white.",
+                "zh": "把蛋黃和蛋白分開。"
+              }
+            ]
+          },
+          {
+            "term": "act as",
+            "inSentence": "acted as",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "充當、起……的作用",
+            "ipa": "/ækt æz/",
+            "collocations": ["act as a guide"],
+            "examples": [
+              {
+                "en": "The oil acts as a barrier against water.",
+                "zh": "油可以當作防水的屏障。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "ground 是 grind 的過去式",
+            "quote": "ground colored minerals",
+            "explanation": "ground 在這裡不是名詞「地面」，而是 grind（磨碎）的過去式，聽到後面接受詞 colored minerals 就知道是動詞。",
+            "examples": [
+              {
+                "en": "He ground some pepper over the soup.",
+                "zh": "他在湯上磨了一些胡椒。"
+              }
+            ],
+            "pitfall": "不要把 grind 的過去式寫成 grinded。"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "Painters ground colored minerals into a powder",
+            "role": "main",
+            "zh": "畫家把有顏色的礦物磨成粉"
+          },
+          {
+            "text": "and mixed it with egg yolk,",
+            "role": "main",
+            "zh": "再和蛋黃混在一起"
+          },
+          {
+            "text": "which acted as the glue.",
+            "role": "subordinate",
+            "zh": "蛋黃的作用就像膠水"
+          }
+        ],
+        "connected": [
+          {
+            "text": "mixed it with",
+            "soundsLike": "mix-ti-twith",
+            "note": "mixed 的 t 連到 it，it 的 t 又連到 with。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Tempera had real advantages: the colors were bright, and they lasted for centuries.",
+      "zh": "蛋彩有很實在的優點：顏色鮮豔，而且可以保存好幾百年。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "real advantages",
+            "note": "先講優點，後面一定會有 but 或 problem 講缺點。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "advantage",
+            "inSentence": "advantages",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "優點、好處",
+            "ipa": "/ədˈvæntɪdʒ/",
+            "collocations": ["a big advantage", "advantages and disadvantages"],
+            "examples": [
+              {
+                "en": "Living near school has many advantages.",
+                "zh": "住在學校附近有很多好處。"
+              }
+            ]
+          },
+          {
+            "term": "last",
+            "inSentence": "lasted",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "持續、保存（一段時間）",
+            "ipa": "/læst/",
+            "collocations": ["last for years", "last a long time"],
+            "examples": [
+              {
+                "en": "These shoes lasted five years.",
+                "zh": "這雙鞋穿了五年。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The problem was that it dried within minutes, so you couldn't blend one color smoothly into another.",
+      "zh": "問題是它幾分鐘內就乾了，所以沒辦法把一種顏色平順地融進另一種顏色。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "dried within minutes",
+            "note": "缺點的原因：乾得太快。托福常問「為什麼」。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "blend",
+            "inSentence": "blend",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "混合、使（顏色）融合",
+            "ipa": "/blɛnd/",
+            "collocations": ["blend colors", "blend into"],
+            "examples": [
+              {
+                "en": "Blend the two colors with a soft brush.",
+                "zh": "用軟毛刷把兩種顏色混開。"
+              }
+            ]
+          },
+          {
+            "term": "smoothly",
+            "inSentence": "smoothly",
+            "kind": "word",
+            "pos": "adv.",
+            "zh": "平順地、流暢地",
+            "ipa": "/ˈsmuðli/",
+            "collocations": ["go smoothly", "run smoothly"],
+            "examples": [
+              {
+                "en": "The meeting went smoothly.",
+                "zh": "會議進行得很順利。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "The problem was that + 子句",
+            "quote": "The problem was that it dried within minutes",
+            "explanation": "The problem / The reason / The point is that ... 後面接完整的子句，用來說明問題是什麼。",
+            "examples": [
+              {
+                "en": "The problem is that the bus doesn't stop here.",
+                "zh": "問題是公車不停這裡。"
+              }
+            ],
+            "pitfall": "that 後面要接完整的句子，不要接名詞片語。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Instead, artists built up shadows with thousands of tiny lines, which took enormous patience.",
+      "zh": "畫家只好用成千上萬條細線一層層畫出陰影，非常需要耐心。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "build up",
+            "inSentence": "built up",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "逐漸累積、一層層建立",
+            "ipa": "/bɪld ʌp/",
+            "collocations": ["build up layers", "build up slowly"],
+            "examples": [
+              {
+                "en": "She built up the color in thin layers.",
+                "zh": "她用薄薄的一層層把顏色堆疊上去。"
+              }
+            ]
+          },
+          {
+            "term": "enormous",
+            "inSentence": "enormous",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "巨大的、極大的",
+            "ipa": "/ɪˈnɔrməs/",
+            "collocations": ["enormous patience", "an enormous amount"],
+            "examples": [
+              {
+                "en": "It took an enormous effort.",
+                "zh": "這花了極大的心力。"
+              }
+            ]
+          },
+          {
+            "term": "patience",
+            "inSentence": "patience",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "耐心",
+            "ipa": "/ˈpeɪʃəns/",
+            "collocations": ["take patience", "lose patience"],
+            "examples": [
+              {
+                "en": "Learning a language takes patience.",
+                "zh": "學語言需要耐心。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "built up",
+            "soundsLike": "bil-tup",
+            "note": "built 的 t 和 up 連在一起。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Oil paint changed that. Because oil dries slowly, sometimes over several days, painters could keep working on wet paint.",
+      "zh": "油畫顏料改變了這一點。因為油乾得很慢，有時要好幾天，畫家可以在顏料還沒乾時繼續畫。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [
+          {
+            "text": "Oil paint changed that",
+            "note": "轉折句：新技術解決了前面的問題。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "keep doing",
+            "inSentence": "keep working",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "持續做某事",
+            "ipa": "/kip ˈduɪŋ/",
+            "collocations": ["keep working", "keep trying"],
+            "examples": [
+              {
+                "en": "Keep practicing and you'll improve.",
+                "zh": "持續練習就會進步。"
+              }
+            ]
+          },
+          {
+            "term": "wet",
+            "inSentence": "wet",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "濕的、未乾的",
+            "ipa": "/wɛt/",
+            "collocations": ["wet paint", "get wet"],
+            "examples": [
+              {
+                "en": "Don't touch the wall. The paint is still wet.",
+                "zh": "別碰牆，油漆還沒乾。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "over + 一段時間",
+            "quote": "over several days",
+            "explanation": "over 接一段時間，表示「在這段期間內持續」。",
+            "examples": [
+              {
+                "en": "Prices rose over the past year.",
+                "zh": "過去一年價格持續上漲。"
+              }
+            ],
+            "pitfall": "over several days 不是「超過幾天」，而是「在幾天的時間裡」。"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "Oil paint changed that.",
+            "role": "main",
+            "zh": "油畫顏料改變了這一點。"
+          },
+          {
+            "text": "Because oil dries slowly,",
+            "role": "subordinate",
+            "zh": "因為油乾得很慢"
+          },
+          {
+            "text": "sometimes over several days,",
+            "role": "modifier",
+            "zh": "有時要好幾天"
+          },
+          {
+            "text": "painters could keep working on wet paint.",
+            "role": "main",
+            "zh": "畫家可以在顏料未乾時繼續畫"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "They could also apply thin, transparent layers called glazes, which let light pass through and bounce back.",
+      "zh": "他們也可以塗上一層層稱為「罩染」的薄透明顏料，讓光線穿透再反射回來。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "transparent",
+            "inSentence": "transparent",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "透明的",
+            "ipa": "/trænsˈpɛrənt/",
+            "collocations": ["transparent glass", "almost transparent"],
+            "examples": [
+              {
+                "en": "The bag is made of transparent plastic.",
+                "zh": "這個袋子是透明塑膠做的。"
+              }
+            ]
+          },
+          {
+            "term": "glaze",
+            "inSentence": "glazes",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "（繪畫）罩染，薄而透明的顏料層",
+            "ipa": "/ɡleɪz/",
+            "collocations": ["a thin glaze", "apply a glaze"],
+            "examples": [
+              {
+                "en": "The painter added a red glaze over the blue.",
+                "zh": "畫家在藍色上加了一層紅色罩染。"
+              }
+            ]
+          },
+          {
+            "term": "bounce back",
+            "inSentence": "bounce back",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "反彈、反射回來",
+            "ipa": "/baʊns bæk/",
+            "collocations": ["light bounces back"],
+            "examples": [
+              {
+                "en": "Sound bounces back from the walls.",
+                "zh": "聲音從牆壁反彈回來。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "過去分詞修飾名詞 called",
+            "quote": "layers called glazes",
+            "explanation": "called glazes 是 which are called glazes 的省略，用過去分詞片語直接放在名詞後面修飾。",
+            "examples": [
+              {
+                "en": "She has a cat called Mochi.",
+                "zh": "她有一隻叫麻糬的貓。"
+              }
+            ],
+            "pitfall": "不要說 layers calling glazes，名詞是「被叫做」，要用過去分詞。"
+          },
+          {
+            "point": "let + 受詞 + 原形動詞",
+            "quote": "let light pass through",
+            "explanation": "let 後面的動詞用原形，不加 to。",
+            "examples": [
+              {
+                "en": "My parents let me stay up late on Fridays.",
+                "zh": "我爸媽星期五讓我晚睡。"
+              }
+            ],
+            "pitfall": "不要說 let light to pass through。"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "They could also apply thin, transparent layers",
+            "role": "main",
+            "zh": "他們也可以塗上薄而透明的顏料層"
+          },
+          {
+            "text": "called glazes,",
+            "role": "modifier",
+            "zh": "稱為罩染"
+          },
+          {
+            "text": "which let light pass through and bounce back.",
+            "role": "subordinate",
+            "zh": "讓光線穿透再反射回來"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "That's why the best oil paintings from this period seem to glow from within.",
+      "zh": "這就是為什麼這個時期最好的油畫看起來像是從裡面發光。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "glow",
+            "inSentence": "glow",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "發出柔和的光、發亮",
+            "ipa": "/ɡloʊ/",
+            "collocations": ["glow in the dark", "glow from within"],
+            "examples": [
+              {
+                "en": "The lamps glowed softly in the garden.",
+                "zh": "燈在花園裡發出柔和的光。"
+              }
+            ]
+          },
+          {
+            "term": "period",
+            "inSentence": "period",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "時期、時代",
+            "ipa": "/ˈpɪriəd/",
+            "collocations": ["this period", "a short period"],
+            "examples": [
+              {
+                "en": "Many artists were active in this period.",
+                "zh": "這個時期有很多藝術家很活躍。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "That's why + 結果",
+            "quote": "That's why",
+            "explanation": "That's why 後面接結果，前面說的是原因；That's because 則相反，後面接原因。",
+            "examples": [
+              {
+                "en": "I missed the bus. That's why I'm late.",
+                "zh": "我錯過公車，所以才遲到。"
+              }
+            ],
+            "pitfall": "不要把 That's why 和 That's because 用反。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "You'll often read that the Flemish painter Jan van Eyck invented oil painting in the fifteenth century.",
+      "zh": "你常會讀到法蘭德斯畫家揚・范艾克在十五世紀發明了油畫。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "You'll often read that",
+            "note": "講者先引用常見的說法，下一句通常會反駁，要特別注意。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "Flemish",
+            "inSentence": "Flemish",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "法蘭德斯的（今比利時一帶）",
+            "ipa": "/ˈflɛmɪʃ/",
+            "collocations": ["Flemish painter", "Flemish art"],
+            "examples": [
+              {
+                "en": "The museum has a room of Flemish art.",
+                "zh": "這間博物館有一間法蘭德斯藝術展廳。"
+              }
+            ]
+          },
+          {
+            "term": "invent",
+            "inSentence": "invented",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "發明",
+            "ipa": "/ɪnˈvɛnt/",
+            "collocations": ["invent a machine"],
+            "examples": [
+              {
+                "en": "Who invented the telephone?",
+                "zh": "電話是誰發明的？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "That's not quite true. Oil had been used before, but he refined the technique so well that others copied him.",
+      "zh": "這不完全正確。油在之前就有人用過，但他把技法改良得非常好，其他人都跟著學。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [
+          {
+            "text": "That's not quite true",
+            "note": "講者修正一般說法：他不是發明者，而是改良者。這類「誤解與事實」是托福常考的態度題。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "refine",
+            "inSentence": "refined",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "改良、使精進",
+            "ipa": "/rɪˈfaɪn/",
+            "collocations": ["refine a method", "refine a skill"],
+            "examples": [
+              {
+                "en": "She refined her design after the test.",
+                "zh": "測試之後她改良了設計。"
+              }
+            ]
+          },
+          {
+            "term": "technique",
+            "inSentence": "technique",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "技巧、技法",
+            "ipa": "/tɛkˈnik/",
+            "collocations": ["painting technique", "a new technique"],
+            "examples": [
+              {
+                "en": "This technique takes years to learn.",
+                "zh": "這種技法要學好幾年。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "so + 形容詞／副詞 + that",
+            "quote": "so well that others copied him",
+            "explanation": "so ... that 表示「如此……以至於」，that 後面接結果。",
+            "examples": [
+              {
+                "en": "The test was so hard that nobody finished it.",
+                "zh": "考試難到沒有人寫完。"
+              }
+            ],
+            "pitfall": "不要說 very well that，要用 so。"
+          },
+          {
+            "point": "過去完成被動 had been used",
+            "quote": "Oil had been used before",
+            "explanation": "在范艾克之前油就已經被使用，所以用過去完成式 had been + 過去分詞，表示比過去某時間點更早、而且是被動。",
+            "examples": [
+              {
+                "en": "The house had been sold before we saw it.",
+                "zh": "我們看到之前房子就已經賣掉了。"
+              }
+            ],
+            "pitfall": "不要寫成 had used，油是「被使用」。"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "That's not quite true.",
+            "role": "main",
+            "zh": "這不完全正確。"
+          },
+          {
+            "text": "Oil had been used before,",
+            "role": "main",
+            "zh": "油在之前就有人用過"
+          },
+          {
+            "text": "but he refined the technique so well",
+            "role": "main",
+            "zh": "但他把技法改良得非常好"
+          },
+          {
+            "text": "that others copied him.",
+            "role": "subordinate",
+            "zh": "好到其他人都跟著學"
+          }
+        ],
+        "connected": []
+      }
+    },
+    {
+      "en": "Italian painters were slower to switch, and for a few decades many of them actually combined the two.",
+      "zh": "義大利畫家轉換得比較慢，有幾十年的時間，很多人其實是兩種一起用。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "switch",
+            "inSentence": "switch",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "轉換、改用",
+            "ipa": "/swɪtʃ/",
+            "collocations": ["switch to", "switch over"],
+            "examples": [
+              {
+                "en": "We switched to a new phone plan.",
+                "zh": "我們改用新的手機方案。"
+              }
+            ]
+          },
+          {
+            "term": "decade",
+            "inSentence": "decades",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "十年",
+            "ipa": "/ˈdɛkeɪd/",
+            "collocations": ["for decades", "a few decades"],
+            "examples": [
+              {
+                "en": "The shop has been here for decades.",
+                "zh": "這家店在這裡好幾十年了。"
+              }
+            ]
+          },
+          {
+            "term": "combine",
+            "inSentence": "combined",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "結合、兼用",
+            "ipa": "/kəmˈbaɪn/",
+            "collocations": ["combine A with B", "combine the two"],
+            "examples": [
+              {
+                "en": "The recipe combines rice and beans.",
+                "zh": "這道食譜把米和豆子結合在一起。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "many of them",
+            "soundsLike": "meni-uv-em",
+            "note": "of 和 them 都弱讀，連成一串。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "So as you look at the slides, try to guess which technique was used, and we'll check your answers at the end.",
+      "zh": "所以等一下看投影片時，試著猜猜看用的是哪一種技法，最後我們再來對答案。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "slide",
+            "inSentence": "slides",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "投影片",
+            "ipa": "/slaɪd/",
+            "collocations": ["look at the slides", "next slide"],
+            "examples": [
+              {
+                "en": "Let's move on to the next slide.",
+                "zh": "我們看下一張投影片。"
+              }
+            ]
+          },
+          {
+            "term": "guess",
+            "inSentence": "guess",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "猜測",
+            "ipa": "/ɡɛs/",
+            "collocations": ["guess which", "take a guess"],
+            "examples": [
+              {
+                "en": "Can you guess how old this building is?",
+                "zh": "你猜得到這棟建築有多老嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "間接問句 which technique was used",
+            "quote": "which technique was used",
+            "explanation": "疑問詞放在句子中間當受詞時，後面用直述句的語序（主詞＋動詞），不倒裝。",
+            "examples": [
+              {
+                "en": "Do you know where the station is?",
+                "zh": "你知道車站在哪裡嗎？"
+              }
+            ],
+            "pitfall": "不要說 guess which technique was it used。"
+          }
+        ],
+        "chunks": [],
+        "connected": [
+          {
+            "text": "check your answers",
+            "soundsLike": "chek-yer-answers",
+            "note": "your 弱讀成 /jər/。"
+          }
+        ]
+      }
+    }
+  ]
+}

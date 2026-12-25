@@ -1,0 +1,556 @@
+{
+  "slug": "x-cap-quick-questions-after-school",
+  "series": "exam",
+  "title": "Quick Questions After School",
+  "titleZh": "放學後的問與答",
+  "subtitle": "國中會考風格基本問答：六組問句，練習聽懂問的是頻率、原因還是時間",
+  "format": "dialogue",
+  "accent": "gb",
+  "meta": {
+    "category": "exam",
+    "scenario": "cap-response",
+    "level": "intermediate",
+    "exam": "cap",
+    "examTarget": "cap-proficient"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "How often do you go swimming?",
+      "zh": "你多久去游泳一次？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "How often",
+            "note": "How often 問頻率，回答會有 once、twice、every day 這類詞。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "how often",
+            "inSentence": "How often",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "多久一次",
+            "ipa": "/haʊ ˈɔfən/",
+            "collocations": ["How often do you ...?"],
+            "examples": [
+              {
+                "en": "How often do you visit your grandma?",
+                "zh": "你多久去看奶奶一次？"
+              }
+            ]
+          },
+          {
+            "term": "go swimming",
+            "inSentence": "go swimming",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "去游泳",
+            "ipa": "/ɡoʊ ˈswɪmɪŋ/",
+            "collocations": ["go swimming in the sea"],
+            "examples": [
+              {
+                "en": "We go swimming every summer.",
+                "zh": "我們每年夏天都去游泳。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "About twice a week, usually on weekends.",
+      "zh": "大概一週兩次，通常是週末。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "twice",
+            "inSentence": "twice",
+            "kind": "word",
+            "pos": "adv.",
+            "zh": "兩次",
+            "ipa": "/twaɪs/",
+            "collocations": ["twice a week", "twice a day"],
+            "examples": [
+              {
+                "en": "Brush your teeth twice a day.",
+                "zh": "一天刷兩次牙。"
+              }
+            ]
+          },
+          {
+            "term": "weekend",
+            "inSentence": "weekends",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "週末",
+            "ipa": "/ˈwikˌɛnd/",
+            "collocations": ["on weekends", "this weekend"],
+            "examples": [
+              {
+                "en": "I sleep late on weekends.",
+                "zh": "我週末會睡晚一點。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "What's wrong with your bike?",
+      "zh": "你的腳踏車怎麼了？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "what's wrong with",
+            "inSentence": "What's wrong with",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "……怎麼了？出了什麼問題？",
+            "ipa": "/wɑts rɔŋ wɪð/",
+            "collocations": ["What's wrong with you?"],
+            "examples": [
+              {
+                "en": "What's wrong with your phone?",
+                "zh": "你的手機怎麼了？"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The back tyre is flat, so I have to walk today.",
+      "zh": "後輪沒氣了，所以我今天得走路。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "The back tyre is flat",
+            "note": "回答說出問題所在：輪胎沒氣。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "tyre",
+            "inSentence": "tyre",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "輪胎（英式拼法；美式 tire）",
+            "ipa": "/ˈtaɪər/",
+            "collocations": ["a flat tyre"],
+            "examples": [
+              {
+                "en": "We had a flat tyre on the way home.",
+                "zh": "我們回家路上爆胎了。"
+              }
+            ]
+          },
+          {
+            "term": "flat",
+            "inSentence": "flat",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "（輪胎）沒氣的",
+            "ipa": "/flæt/",
+            "collocations": ["a flat tyre", "go flat"],
+            "examples": [
+              {
+                "en": "My bike tyre went flat again.",
+                "zh": "我的腳踏車輪胎又沒氣了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Would you like to come to my birthday party on Sunday?",
+      "zh": "你星期天要來參加我的生日派對嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "would you like to",
+            "inSentence": "Would you like to",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "你想要……嗎？（邀請）",
+            "ipa": "/wʊd ju laɪk tu/",
+            "collocations": ["Would you like to come?"],
+            "examples": [
+              {
+                "en": "Would you like to join us?",
+                "zh": "你要加入我們嗎？"
+              }
+            ]
+          },
+          {
+            "term": "party",
+            "inSentence": "party",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "派對",
+            "ipa": "/ˈpɑrti/",
+            "collocations": ["birthday party", "have a party"],
+            "examples": [
+              {
+                "en": "We're having a party on Friday.",
+                "zh": "我們星期五要辦派對。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I'd love to, but I'm visiting my grandparents.",
+      "zh": "我很想去，但我要去看我的爺爺奶奶。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "I'd love to, but",
+            "note": "先說想去，再用 but 說不能去：這是委婉的拒絕。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "I'd love to",
+            "inSentence": "I'd love to",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "我很樂意、我很想",
+            "ipa": "/aɪd lʌv tu/",
+            "collocations": ["I'd love to, but ..."],
+            "examples": [
+              {
+                "en": "I'd love to help, but I'm busy.",
+                "zh": "我很想幫忙，可是我很忙。"
+              }
+            ]
+          },
+          {
+            "term": "grandparents",
+            "inSentence": "grandparents",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "祖父母、外祖父母",
+            "ipa": "/ˈɡrænˌpɛrənts/",
+            "collocations": ["visit my grandparents"],
+            "examples": [
+              {
+                "en": "My grandparents live in the country.",
+                "zh": "我的祖父母住在鄉下。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "How long have you lived in this town?",
+      "zh": "你住在這個鎮上多久了？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "How long have you",
+            "note": "How long 加現在完成式，問「到現在多久了」。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "how long",
+            "inSentence": "How long",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "多久",
+            "ipa": "/haʊ lɔŋ/",
+            "collocations": ["How long have you ...?"],
+            "examples": [
+              {
+                "en": "How long have you known him?",
+                "zh": "你認識他多久了？"
+              }
+            ]
+          },
+          {
+            "term": "town",
+            "inSentence": "town",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "城鎮",
+            "ipa": "/taʊn/",
+            "collocations": ["a small town", "in town"],
+            "examples": [
+              {
+                "en": "I grew up in a small town.",
+                "zh": "我在一個小鎮長大。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Since I was five, so almost ten years.",
+      "zh": "從我五歲開始，所以快十年了。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "since",
+            "inSentence": "Since",
+            "kind": "word",
+            "pos": "prep.",
+            "zh": "自從",
+            "ipa": "/sɪns/",
+            "collocations": ["since 2020", "since I was young"],
+            "examples": [
+              {
+                "en": "I've played tennis since I was eight.",
+                "zh": "我從八歲就開始打網球。"
+              }
+            ]
+          },
+          {
+            "term": "almost",
+            "inSentence": "almost",
+            "kind": "word",
+            "pos": "adv.",
+            "zh": "幾乎、快要",
+            "ipa": "/ˈɔlˌmoʊst/",
+            "collocations": ["almost ten", "almost ready"],
+            "examples": [
+              {
+                "en": "It's almost time for dinner.",
+                "zh": "快到吃晚餐的時間了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Which do you like better, cats or dogs?",
+      "zh": "貓和狗你比較喜歡哪一個？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "like better",
+            "inSentence": "like better",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "比較喜歡",
+            "ipa": "/laɪk ˈbɛtər/",
+            "collocations": ["Which do you like better?"],
+            "examples": [
+              {
+                "en": "I like tea better than coffee.",
+                "zh": "我比較喜歡茶，不喜歡咖啡。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Dogs, because they're more fun to play with.",
+      "zh": "狗，因為和牠們玩比較好玩。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "fun",
+            "inSentence": "fun",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "好玩的、有趣的",
+            "ipa": "/fʌn/",
+            "collocations": ["more fun", "have fun"],
+            "examples": [
+              {
+                "en": "The game was a lot of fun.",
+                "zh": "這個遊戲很好玩。"
+              }
+            ]
+          },
+          {
+            "term": "play with",
+            "inSentence": "play with",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "和……一起玩",
+            "ipa": "/pleɪ wɪð/",
+            "collocations": ["play with friends"],
+            "examples": [
+              {
+                "en": "My little brother likes to play with blocks.",
+                "zh": "我弟弟喜歡玩積木。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Can you tell me the way to the post office?",
+      "zh": "你可以告訴我去郵局怎麼走嗎？",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "the way to",
+            "inSentence": "the way to",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "去……的路",
+            "ipa": "/ðə weɪ tu/",
+            "collocations": ["the way to the station"],
+            "examples": [
+              {
+                "en": "Is this the way to the museum?",
+                "zh": "這是去博物館的路嗎？"
+              }
+            ]
+          },
+          {
+            "term": "post office",
+            "inSentence": "post office",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "郵局",
+            "ipa": "/poʊst ˈɔfɪs/",
+            "collocations": ["go to the post office"],
+            "examples": [
+              {
+                "en": "The post office closes at five.",
+                "zh": "郵局五點關門。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Go straight and turn right at the second corner.",
+      "zh": "直走，在第二個路口右轉。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "turn right at the second corner",
+            "note": "方向和第幾個路口都要聽清楚。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "go straight",
+            "inSentence": "Go straight",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "直走",
+            "ipa": "/ɡoʊ streɪt/",
+            "collocations": ["go straight ahead"],
+            "examples": [
+              {
+                "en": "Go straight for two blocks.",
+                "zh": "直走兩個路口。"
+              }
+            ]
+          },
+          {
+            "term": "corner",
+            "inSentence": "corner",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "轉角、路口",
+            "ipa": "/ˈkɔrnər/",
+            "collocations": ["at the corner", "turn the corner"],
+            "examples": [
+              {
+                "en": "There's a bakery on the corner.",
+                "zh": "轉角有一家麵包店。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}
