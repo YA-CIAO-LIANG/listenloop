@@ -79,7 +79,12 @@ export interface LanguageProvider {
   /** Translates each text; the result has the same length and order. */
   translate(
     texts: readonly string[],
-    languages: { from: TextLanguage; to: TextLanguage },
+    languages: {
+      from: TextLanguage;
+      to: TextLanguage;
+      /** YouTube captions (D303): a line that isn't language is UNCLEAR_LINE. */
+      flagUnclear?: boolean;
+    },
   ): Promise<Billed<string[]>>;
   /**
    * Vocabulary and grammar notes for English `sentences`, shaped like a

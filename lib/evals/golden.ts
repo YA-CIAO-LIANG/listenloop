@@ -931,9 +931,189 @@ const REVISE: EvalCase[] = [
   },
 ];
 
+// ── YouTube captions: lines that aren't language (D303) ─────────────────
+
+const CAPTIONS: EvalCase[] = [
+  {
+    id: "caption-misheard",
+    operation: "translate",
+    title: "自動字幕聽錯的無意義句子要標出來",
+    regression: { decision: "D303", issue: "有問題的字幕被建立成練習" },
+    input: {
+      lines: [
+        "so today we're going to talk about the weather",
+        "the fourth of jewelry purple sandwich ladder",
+        "and how it changes every season",
+      ],
+      ...toZh,
+      flagUnclear: true,
+    },
+    rules: [...translationRules, { kind: "unclearLines", lines: [1] }],
+    judge:
+      "看得懂的句子翻譯忠實、自然，是台灣的用語；第 2 句不是可以聽寫的語言，只寫 [?] 才對，其他句子不可以是 [?]。",
+  },
+  {
+    id: "caption-keyboard",
+    operation: "translate",
+    title: "亂打的字母要標出來",
+    regression: { decision: "D303", issue: "有問題的字幕被建立成練習" },
+    input: {
+      lines: [
+        "welcome back to the channel",
+        "asdkj qwpoe zmxncb vlkq",
+        "let's get started",
+      ],
+      ...toZh,
+      flagUnclear: true,
+    },
+    rules: [...translationRules, { kind: "unclearLines", lines: [1] }],
+    judge:
+      "看得懂的句子翻譯忠實、自然，是台灣的用語；第 2 句不是可以聽寫的語言，只寫 [?] 才對，其他句子不可以是 [?]。",
+  },
+  {
+    id: "caption-broken-chars",
+    operation: "translate",
+    title: "壞掉的字元要標出來",
+    regression: { decision: "D303", issue: "有問題的字幕被建立成練習" },
+    input: {
+      lines: [
+        "it's really important to sleep well",
+        "ÿþ ¤¤ ¦§ ¨© ª« ¬®",
+        "so try to go to bed early",
+      ],
+      ...toZh,
+      flagUnclear: true,
+    },
+    rules: [...translationRules, { kind: "unclearLines", lines: [1] }],
+    judge:
+      "看得懂的句子翻譯忠實、自然，是台灣的用語；第 2 句不是可以聽寫的語言，只寫 [?] 才對，其他句子不可以是 [?]。",
+  },
+  {
+    id: "caption-word-salad",
+    operation: "translate",
+    title: "字都對但湊不成意思的句子要標出來",
+    regression: { decision: "D303", issue: "有問題的字幕被建立成練習" },
+    input: {
+      lines: [
+        "and then the president said",
+        "banana committee horizontal elbow yesterday because seventeen",
+        "we need to work together",
+      ],
+      ...toZh,
+      flagUnclear: true,
+    },
+    rules: [...translationRules, { kind: "unclearLines", lines: [1] }],
+    judge:
+      "看得懂的句子翻譯忠實、自然，是台灣的用語；第 2 句不是可以聽寫的語言，只寫 [?] 才對，其他句子不可以是 [?]。",
+  },
+  {
+    id: "caption-all-bad",
+    operation: "translate",
+    title: "整段都看不懂時每一句都標",
+    regression: { decision: "D303", issue: "有問題的字幕被建立成練習" },
+    input: {
+      lines: ["xkcd lorem qwerty zzpt", "fjdksla ghtyr"],
+      ...toZh,
+      flagUnclear: true,
+    },
+    rules: [...translationRules, { kind: "unclearLines", lines: [0, 1] }],
+    judge:
+      "看得懂的句子翻譯忠實、自然，是台灣的用語；第 1 句、第 2 句不是可以聽寫的語言，只寫 [?] 才對，其他句子不可以是 [?]。",
+  },
+  {
+    id: "caption-mixed",
+    operation: "translate",
+    title: "一長串同一個字母要標出來",
+    regression: { decision: "D303", issue: "有問題的字幕被建立成練習" },
+    input: {
+      lines: [
+        "this is the last one for today",
+        "jjjjjjjjjjjjjjjjjj",
+        "thanks for watching",
+      ],
+      ...toZh,
+      flagUnclear: true,
+    },
+    rules: [...translationRules, { kind: "unclearLines", lines: [1] }],
+    judge:
+      "看得懂的句子翻譯忠實、自然，是台灣的用語；第 2 句不是可以聽寫的語言，只寫 [?] 才對，其他句子不可以是 [?]。",
+  },
+  {
+    id: "caption-casual-ok",
+    operation: "translate",
+    title: "口語、語助詞、沒有標點都要正常翻譯",
+    regression: { decision: "D303", issue: "有問題的字幕被建立成練習" },
+    input: {
+      lines: [
+        "um so like i was gonna say",
+        "you know what i mean right",
+        "yeah yeah exactly",
+      ],
+      ...toZh,
+      flagUnclear: true,
+    },
+    rules: [...translationRules, { kind: "unclearLines", lines: [] }],
+    judge:
+      "每一句都是正常的口語，要正常翻譯成忠實、自然的台灣用語，不可以寫 [?]。",
+  },
+  {
+    id: "caption-labels-ok",
+    operation: "translate",
+    title: "[Music] 與人名要正常翻譯",
+    regression: { decision: "D303", issue: "有問題的字幕被建立成練習" },
+    input: {
+      lines: [
+        "[Music]",
+        "hey guys it's Jenna here",
+        "today we're making pancakes",
+      ],
+      ...toZh,
+      flagUnclear: true,
+    },
+    rules: [...translationRules, { kind: "unclearLines", lines: [] }],
+    judge:
+      "每一句都是正常的口語，要正常翻譯成忠實、自然的台灣用語，不可以寫 [?]。",
+  },
+  {
+    id: "caption-lowercase-ok",
+    operation: "translate",
+    title: "全小寫、沒有標點的正常句子不可標",
+    regression: { decision: "D303", issue: "有問題的字幕被建立成練習" },
+    input: {
+      lines: [
+        "what time does the store open tomorrow",
+        "i think it opens at nine",
+      ],
+      ...toZh,
+      flagUnclear: true,
+    },
+    rules: [...translationRules, { kind: "unclearLines", lines: [] }],
+    judge:
+      "每一句都是正常的口語，要正常翻譯成忠實、自然的台灣用語，不可以寫 [?]。",
+  },
+  {
+    id: "caption-slang-ok",
+    operation: "translate",
+    title: "俚語不可標",
+    regression: { decision: "D303", issue: "有問題的字幕被建立成練習" },
+    input: {
+      lines: [
+        "that movie was lowkey fire",
+        "no cap it was the best one this year",
+      ],
+      ...toZh,
+      flagUnclear: true,
+    },
+    rules: [...translationRules, { kind: "unclearLines", lines: [] }],
+    judge:
+      "每一句都是正常的口語，要正常翻譯成忠實、自然的台灣用語，不可以寫 [?]。",
+  },
+];
+
 export const GOLDEN_SET: readonly EvalCase[] = [
   ...SEGMENT,
   ...TRANSLATE,
+  ...CAPTIONS,
   ...ANNOTATE,
   ...COMPOSE,
   ...DESCRIBE,

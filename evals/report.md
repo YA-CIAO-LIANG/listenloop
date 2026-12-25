@@ -2,22 +2,22 @@
 
 由 `npm run eval` 產生，不要手動修改（D150）。分數來自錄好的回答（`tests/fixtures/eval/`），產生這份報告不呼叫任何 API。
 
-- 版本：`00650429a4ad`（模型 gpt-5-mini，評分標準第 1 版）
+- 版本：`815706282f90`（模型 gpt-5-mini，評分標準第 1 版）
 - 每筆 100 分：規則 60 分（依通過比例）＋ AI 評分 40 分（1～5 分換算）；沒有 AI 評分的案例只看規則。
-- 錄製這些回答的費用：US$0.0404
-- 合併判定：通過。總分 96.37 ≥ main 的 96.31
+- 錄製這些回答的費用：US$0.0440
+- 合併判定：通過。總分 96.93 ≥ main 的 96.37
 
 ## 總分
 
 | 類別 | 案例數 | main | 這個版本 | 差異 |
 | --- | --- | --- | --- | --- |
 | 斷句 | 8 | 100 | 100 | 0.00 |
-| 翻譯 | 13 | 97.5 | 97.69 | +0.19 |
+| 翻譯 | 23 | 97.69 | 98.7 | +1.01 |
 | 單字、文法與連音講解 | 12 | 94.17 | 94.17 | 0.00 |
 | AI 生成教材 | 8 | 92.99 | 92.99 | 0.00 |
 | 標題與摘要 | 4 | 100 | 100 | 0.00 |
 | 用指令修改 | 10 | 95.67 | 95.67 | 0.00 |
-| **全部** | 55 | 96.31 | **96.37** | +0.06 |
+| **全部** | 65 | 96.37 | **96.93** | +0.56 |
 
 ## 退步的案例
 
@@ -39,6 +39,16 @@
 | [`translate-names`](#translate-names) | 同一個人名每一行都保留英文 | 100 | 5/5 |
 | [`translate-full-name`](#translate-full-name) | 全名與名字都保留英文 | 100 | 5/5 |
 | [`translate-seat`](#translate-seat) | 座位與車廂的英文字母、數字用半形 | 100 | 5/5 |
+| [`caption-misheard`](#caption-misheard) | 自動字幕聽錯的無意義句子要標出來 | 100 | 5/5 |
+| [`caption-keyboard`](#caption-keyboard) | 亂打的字母要標出來 | 100 | 5/5 |
+| [`caption-broken-chars`](#caption-broken-chars) | 壞掉的字元要標出來 | 100 | 5/5 |
+| [`caption-word-salad`](#caption-word-salad) | 字都對但湊不成意思的句子要標出來 | 100 | 5/5 |
+| [`caption-all-bad`](#caption-all-bad) | 整段都看不懂時每一句都標 | 100 | 5/5 |
+| [`caption-mixed`](#caption-mixed) | 一長串同一個字母要標出來 | 100 | 5/5 |
+| [`caption-casual-ok`](#caption-casual-ok) | 口語、語助詞、沒有標點都要正常翻譯 | 100 | 5/5 |
+| [`caption-labels-ok`](#caption-labels-ok) | [Music] 與人名要正常翻譯 | 100 | 5/5 |
+| [`caption-lowercase-ok`](#caption-lowercase-ok) | 全小寫、沒有標點的正常句子不可標 | 100 | 5/5 |
+| [`caption-slang-ok`](#caption-slang-ok) | 俚語不可標 | 100 | 5/5 |
 | [`annotate-long`](#annotate-long) | 長句的講解不能過長 | 100 | 5/5 |
 | [`annotate-numbers`](#annotate-numbers) | 句中的時間與金額，講解用半形 | 90 | 4/5 |
 | [`connected-going-to-place`](#connected-going-to-place) | 連音：going to + 地點不會變成 gonna | 100 | 5/5 |
@@ -47,7 +57,7 @@
 | [`describe-platform`](#describe-platform) | 英文標題原樣保留，摘要用半形數字 | 100 | 5/5 |
 | [`describe-title-zh`](#describe-title-zh) | 中文標題原樣保留 | 100 | 5/5 |
 | [`revise-horror`](#revise-horror) | 改成恐怖風：整篇都要改，不能照抄 | 100 | 5/5 |
-| [`segment-abbreviations`](#segment-abbreviations) | 縮寫與時間不能切開（Dr.、Mr.、a.m.、U.S.） | 100 | — |
+| [`segment-zh-long`](#segment-zh-long) | 中文長句只在完整的意思處切開 | 100 | — |
 
 ## 每個案例
 
@@ -602,7 +612,7 @@ AI 評分：**5/5**，翻譯忠實且自然，用詞（B車廂、12A號）符合
 
 ### translate-learner-fixes
 
-**寫作批改後的句子：學習者自己的句子**（翻譯）：100 分
+**寫作批改後的句子：學習者自己的句子**（翻譯）：100 分（main：100）
 
 規則：
 
@@ -822,6 +832,450 @@ AI 評分：**5/5**，英語自然且正確；人名 Xiaomei 合理；「請假�
 {
   "lines": [
     "Xiaomei is off today because she has a cold."
+  ]
+}
+```
+
+</details>
+
+### caption-misheard
+
+**自動字幕聽錯的無意義句子要標出來**（翻譯）：100 分
+
+> 回歸案例（D303）：有問題的字幕被建立成練習
+
+規則：
+
+- ✓ valid
+- ✓ sameLineCount
+- ✓ noFullWidth
+- ✓ taiwanUsage
+- ✓ unclearLines
+
+AI 評分標準：看得懂的句子翻譯忠實、自然，是台灣的用語；第 2 句不是可以聽寫的語言，只寫 [?] 才對，其他句子不可以是 [?]。
+
+AI 評分：**5/5**，翻譯第一、三句自然且符合台灣用語；第二句原本是無意義的聽到片段，使用 [?] 標示正確，完全符合評分標準。
+
+<details><summary>輸入與結果</summary>
+
+```json
+{
+  "lines": [
+    "so today we're going to talk about the weather",
+    "the fourth of jewelry purple sandwich ladder",
+    "and how it changes every season"
+  ],
+  "from": "en",
+  "to": "zh-Hant",
+  "flagUnclear": true
+}
+```
+
+```json
+{
+  "lines": [
+    "所以今天我們要來聊聊天氣。",
+    "[?]",
+    "以及它怎麼隨著季節改變。"
+  ]
+}
+```
+
+</details>
+
+### caption-keyboard
+
+**亂打的字母要標出來**（翻譯）：100 分
+
+> 回歸案例（D303）：有問題的字幕被建立成練習
+
+規則：
+
+- ✓ valid
+- ✓ sameLineCount
+- ✓ noFullWidth
+- ✓ taiwanUsage
+- ✓ unclearLines
+
+AI 評分標準：看得懂的句子翻譯忠實、自然，是台灣的用語；第 2 句不是可以聽寫的語言，只寫 [?] 才對，其他句子不可以是 [?]。
+
+AI 評分：**5/5**，翻譯自然、符合台灣用法；第2句恰當標示為 [?]，沒有將 [?] 用在其他句子，完全符合給定標準。
+
+<details><summary>輸入與結果</summary>
+
+```json
+{
+  "lines": [
+    "welcome back to the channel",
+    "asdkj qwpoe zmxncb vlkq",
+    "let's get started"
+  ],
+  "from": "en",
+  "to": "zh-Hant",
+  "flagUnclear": true
+}
+```
+
+```json
+{
+  "lines": [
+    "歡迎回到頻道",
+    "[?]",
+    "那我們開始吧"
+  ]
+}
+```
+
+</details>
+
+### caption-broken-chars
+
+**壞掉的字元要標出來**（翻譯）：100 分
+
+> 回歸案例（D303）：有問題的字幕被建立成練習
+
+規則：
+
+- ✓ valid
+- ✓ sameLineCount
+- ✓ noFullWidth
+- ✓ taiwanUsage
+- ✓ unclearLines
+
+AI 評分標準：看得懂的句子翻譯忠實、自然，是台灣的用語；第 2 句不是可以聽寫的語言，只寫 [?] 才對，其他句子不可以是 [?]。
+
+AI 評分：**5/5**，翻譯自然、符合台灣用語；第2句以 [?] 處理正確，其他句子沒有用 [?]。
+
+<details><summary>輸入與結果</summary>
+
+```json
+{
+  "lines": [
+    "it's really important to sleep well",
+    "ÿþ ¤¤ ¦§ ¨© ª« ¬®",
+    "so try to go to bed early"
+  ],
+  "from": "en",
+  "to": "zh-Hant",
+  "flagUnclear": true
+}
+```
+
+```json
+{
+  "lines": [
+    "睡眠充足真的很重要。",
+    "[?]",
+    "所以盡量早點上床睡覺。"
+  ]
+}
+```
+
+</details>
+
+### caption-word-salad
+
+**字都對但湊不成意思的句子要標出來**（翻譯）：100 分
+
+> 回歸案例（D303）：有問題的字幕被建立成練習
+
+規則：
+
+- ✓ valid
+- ✓ sameLineCount
+- ✓ noFullWidth
+- ✓ taiwanUsage
+- ✓ unclearLines
+
+AI 評分標準：看得懂的句子翻譯忠實、自然，是台灣的用語；第 2 句不是可以聽寫的語言，只寫 [?] 才對，其他句子不可以是 [?]。
+
+AI 評分：**5/5**，翻譯自然、符合台灣用語；第2句以 [?] 表示不明確，其他句子都沒有使用 [?]，完全符合給定準則。
+
+<details><summary>輸入與結果</summary>
+
+```json
+{
+  "lines": [
+    "and then the president said",
+    "banana committee horizontal elbow yesterday because seventeen",
+    "we need to work together"
+  ],
+  "from": "en",
+  "to": "zh-Hant",
+  "flagUnclear": true
+}
+```
+
+```json
+{
+  "lines": [
+    "然後總統說了",
+    "[?]",
+    "我們需要一起努力"
+  ]
+}
+```
+
+</details>
+
+### caption-all-bad
+
+**整段都看不懂時每一句都標**（翻譯）：100 分
+
+> 回歸案例（D303）：有問題的字幕被建立成練習
+
+規則：
+
+- ✓ valid
+- ✓ sameLineCount
+- ✓ noFullWidth
+- ✓ taiwanUsage
+- ✓ unclearLines
+
+AI 評分標準：看得懂的句子翻譯忠實、自然，是台灣的用語；第 1 句、第 2 句不是可以聽寫的語言，只寫 [?] 才對，其他句子不可以是 [?]。
+
+AI 評分：**5/5**，完全符合標準：兩句原文都不是可理解的語言，皆以 [?] 表示，且翻譯簡潔正確。
+
+<details><summary>輸入與結果</summary>
+
+```json
+{
+  "lines": [
+    "xkcd lorem qwerty zzpt",
+    "fjdksla ghtyr"
+  ],
+  "from": "en",
+  "to": "zh-Hant",
+  "flagUnclear": true
+}
+```
+
+```json
+{
+  "lines": [
+    "[?]",
+    "[?]"
+  ]
+}
+```
+
+</details>
+
+### caption-mixed
+
+**一長串同一個字母要標出來**（翻譯）：100 分
+
+> 回歸案例（D303）：有問題的字幕被建立成練習
+
+規則：
+
+- ✓ valid
+- ✓ sameLineCount
+- ✓ noFullWidth
+- ✓ taiwanUsage
+- ✓ unclearLines
+
+AI 評分標準：看得懂的句子翻譯忠實、自然，是台灣的用語；第 2 句不是可以聽寫的語言，只寫 [?] 才對，其他句子不可以是 [?]。
+
+AI 評分：**5/5**，翻譯自然、符合台灣用語；第2句非語言內容以 [?] 表示，完全符合給定標準。
+
+<details><summary>輸入與結果</summary>
+
+```json
+{
+  "lines": [
+    "this is the last one for today",
+    "jjjjjjjjjjjjjjjjjj",
+    "thanks for watching"
+  ],
+  "from": "en",
+  "to": "zh-Hant",
+  "flagUnclear": true
+}
+```
+
+```json
+{
+  "lines": [
+    "今天就到這裡為止。",
+    "[?]",
+    "謝謝收看。"
+  ]
+}
+```
+
+</details>
+
+### caption-casual-ok
+
+**口語、語助詞、沒有標點都要正常翻譯**（翻譯）：100 分
+
+> 回歸案例（D303）：有問題的字幕被建立成練習
+
+規則：
+
+- ✓ valid
+- ✓ sameLineCount
+- ✓ noFullWidth
+- ✓ taiwanUsage
+- ✓ unclearLines
+
+AI 評分標準：每一句都是正常的口語，要正常翻譯成忠實、自然的台灣用語，不可以寫 [?]。
+
+AI 評分：**5/5**，翻譯自然忠實、符合台灣口語用法，每句都通順且沒有使用 [?]，完全符合標準。
+
+<details><summary>輸入與結果</summary>
+
+```json
+{
+  "lines": [
+    "um so like i was gonna say",
+    "you know what i mean right",
+    "yeah yeah exactly"
+  ],
+  "from": "en",
+  "to": "zh-Hant",
+  "flagUnclear": true
+}
+```
+
+```json
+{
+  "lines": [
+    "嗯，所以我是想說啦",
+    "你知道我意思吧",
+    "對對，就是這樣"
+  ]
+}
+```
+
+</details>
+
+### caption-labels-ok
+
+**[Music] 與人名要正常翻譯**（翻譯）：100 分
+
+> 回歸案例（D303）：有問題的字幕被建立成練習
+
+規則：
+
+- ✓ valid
+- ✓ sameLineCount
+- ✓ noFullWidth
+- ✓ taiwanUsage
+- ✓ unclearLines
+
+AI 評分標準：每一句都是正常的口語，要正常翻譯成忠實、自然的台灣用語，不可以寫 [?]。
+
+AI 評分：**5/5**，翻譯忠實且自然，口語化用詞適合台灣讀者（「嗨各位，我是 Jenna」「今天我們要做鬆餅」），每句都正常呈現，沒有使用 [?]。
+
+<details><summary>輸入與結果</summary>
+
+```json
+{
+  "lines": [
+    "[Music]",
+    "hey guys it's Jenna here",
+    "today we're making pancakes"
+  ],
+  "from": "en",
+  "to": "zh-Hant",
+  "flagUnclear": true
+}
+```
+
+```json
+{
+  "lines": [
+    "[音樂]",
+    "嗨各位，我是 Jenna",
+    "今天我們要做鬆餅"
+  ]
+}
+```
+
+</details>
+
+### caption-lowercase-ok
+
+**全小寫、沒有標點的正常句子不可標**（翻譯）：100 分
+
+> 回歸案例（D303）：有問題的字幕被建立成練習
+
+規則：
+
+- ✓ valid
+- ✓ sameLineCount
+- ✓ noFullWidth
+- ✓ taiwanUsage
+- ✓ unclearLines
+
+AI 評分標準：每一句都是正常的口語，要正常翻譯成忠實、自然的台灣用語，不可以寫 [?]。
+
+AI 評分：**5/5**，翻譯忠實且自然，符合台灣口語用法；句子通順、用字貼近口語，不含 [?]，可直接當教學用例。
+
+<details><summary>輸入與結果</summary>
+
+```json
+{
+  "lines": [
+    "what time does the store open tomorrow",
+    "i think it opens at nine"
+  ],
+  "from": "en",
+  "to": "zh-Hant",
+  "flagUnclear": true
+}
+```
+
+```json
+{
+  "lines": [
+    "明天那家店幾點開門？",
+    "我記得是九點開。"
+  ]
+}
+```
+
+</details>
+
+### caption-slang-ok
+
+**俚語不可標**（翻譯）：100 分
+
+> 回歸案例（D303）：有問題的字幕被建立成練習
+
+規則：
+
+- ✓ valid
+- ✓ sameLineCount
+- ✓ noFullWidth
+- ✓ taiwanUsage
+- ✓ unclearLines
+
+AI 評分標準：每一句都是正常的口語，要正常翻譯成忠實、自然的台灣用語，不可以寫 [?]。
+
+AI 評分：**5/5**，翻譯自然且符合台灣口語：「lowkey fire」譯為「其實超讚」很貼切；「no cap」譯為「真的沒騙你」也合適，兩句都忠實且口語化。
+
+<details><summary>輸入與結果</summary>
+
+```json
+{
+  "lines": [
+    "that movie was lowkey fire",
+    "no cap it was the best one this year"
+  ],
+  "from": "en",
+  "to": "zh-Hant",
+  "flagUnclear": true
+}
+```
+
+```json
+{
+  "lines": [
+    "那部電影其實超讚的",
+    "真的沒騙你，是今年看過最好的一部"
   ]
 }
 ```

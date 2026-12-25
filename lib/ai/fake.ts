@@ -1,3 +1,4 @@
+import { UNCLEAR_LINE } from "./prompts";
 import { splitLine } from "@/lib/custom-practice/split";
 import { countChars } from "@/lib/usage";
 import { fakeWritingReview } from "@/lib/writing/fake-review";
@@ -179,11 +180,17 @@ export const fakeLanguage: LanguageProvider = {
       lines,
     );
   },
-  async translate(texts, { to }) {
+  async translate(texts, { to, flagUnclear }) {
     return free(
       texts.map((text) =>
-        // Chinese has a Han character, as a real translation does (D206).
-        to === "zh-Hant" ? `[zh-Hant] 譯 ${text}` : `[${to}] ${text}`,
+        // Captions (D303): a line of "zzz…" stands for one that isn't
+        // language, so tests can see a flagged line.
+        flagUnclear && /^zzz/i.test(text)
+          ? UNCLEAR_LINE
+          : // Chinese has a Han character, as a real translation does (D206).
+            to === "zh-Hant"
+            ? `[zh-Hant] 譯 ${text}`
+            : `[${to}] ${text}`,
       ),
       texts,
     );

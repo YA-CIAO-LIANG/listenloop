@@ -4838,3 +4838,11 @@ Joe 在正式站用擴充功能時發現的問題，一次修正：
   - Joe 也希望「AI 先檢查」。用 AI 檢查要新增提示詞與 eval 錄製（真的 API），依規則要先請 Joe 同意次數與費用，所以這一版先用免費的規則檢查；AI 檢查列在 roadmap 等 Joe 決定。
 - 擴充功能版本改成 0.2.0，Joe 要在 `chrome://extensions` 重新載入。
 - **要改時看**：`extension/src/youtube.js`、`extension/src/youtube-main.js`、`extension/src/sidepanel.js`（`stopTab`）、`components/extension/useRemotePlayer.ts`、`components/SiteHeader.tsx`、`app/writing/layout.tsx`、`lib/extension-watch.ts`、`components/extension/WatchTranscript.tsx`、`lib/transcript-check.ts`、`components/YouTubeCreate.tsx`、`app/materials/youtube-actions.ts`。
+
+## D303 AI 檢查 YouTube 字幕：看不懂的句子不建立練習（2026-12-25，Joe 選做法二、同意錄製預算 US$0.10）
+
+- **決定**：建立 YouTube 練習時，翻譯步驟順便請 AI 檢查字幕（做法二：併進翻譯，不另外呼叫）。AI 判斷某句不是可以聽寫的語言（亂碼、亂打的字母、自動字幕聽錯而湊不成意思的句子），那句的翻譯會是固定記號 `[?]`（`UNCLEAR_LINE`）。只要有一句是 `[?]`，就不建立練習，告訴使用者是第幾句；伺服器建立時也再檢查一次。
+- **只對 YouTube 字幕開啟**：`translate` 的 `flagUnclear` 選項，只有 `YouTubeCreate` 傳 `{ captions: true }` 時加上那段指示。其他翻譯（文字建立、新聞、講解）的提示詞一字未改，所以原本的翻譯 eval 不用重錄，快取鍵也不變；字幕的翻譯另外快取。
+- **和 D302 的關係**：D302 的規則檢查先擋明顯的亂碼（不花錢、不呼叫 AI）；AI 再抓規則抓不到的（自動字幕聽錯的無意義句子、湊不成意思的字）。口語、語助詞、沒有標點、全小寫、俚語、人名、[Music] 都要正常翻譯，不可以標。
+- **費用**：每份練習幾乎不增加（只多幾十個輸出 token）。eval 錄製：10 個新案例（6 個要標、4 個不可以標），20 次呼叫（答案＋評分），6,503 輸入／957 輸出 token，**US$0.0035**（上限 US$0.10）。10 個案例都 100 分；總分 96.93，main 96.37。
+- **要改時看**：`lib/ai/prompts.ts`（`TRANSLATE_INSTRUCTIONS` 的 `flagUnclear`、`UNCLEAR_LINE`）、`lib/ai/azure-openai.ts`、`lib/ai/gemini.ts`、`lib/ai/fake.ts`（`zzz` 開頭的句子當成看不懂）、`lib/custom-practice/notes.ts`（`translateCached`）、`app/materials/actions.ts`（`translateSentences` 的 `captions`）、`components/YouTubeCreate.tsx`、`app/materials/youtube-actions.ts`；eval 案例在 `lib/evals/golden.ts` 的 `CAPTIONS`，規則 `unclearLines`。

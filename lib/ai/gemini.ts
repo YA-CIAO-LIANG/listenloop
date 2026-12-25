@@ -259,9 +259,9 @@ export function geminiLanguage(
         (status) => status === 200,
       ),
     price,
-    async translate(texts, { from, to }) {
+    async translate(texts, { from, to, flagUnclear }) {
       const { value, usage } = await generate(
-        TRANSLATE_INSTRUCTIONS(from, to),
+        TRANSLATE_INSTRUCTIONS(from, to, flagUnclear),
         { lines: texts },
         TRANSLATIONS_SCHEMA,
         translateBudget(texts),

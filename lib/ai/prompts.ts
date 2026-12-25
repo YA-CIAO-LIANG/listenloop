@@ -13,7 +13,18 @@ const LANGUAGE_NAMES: Record<TextLanguage, string> = {
   "zh-Hant": "Traditional Chinese as written in Taiwan (臺灣用語)",
 };
 
-export const TRANSLATE_INSTRUCTIONS = (from: TextLanguage, to: TextLanguage) =>
+/**
+ * What a translation says instead for a line that isn't real language
+ * (D303): only asked for YouTube captions (`flagUnclear`), which can be
+ * garbled or misheard by automatic captioning.
+ */
+export const UNCLEAR_LINE = "[?]";
+
+export const TRANSLATE_INSTRUCTIONS = (
+  from: TextLanguage,
+  to: TextLanguage,
+  flagUnclear = false,
+) =>
   [
     `Translate each ${LANGUAGE_NAMES[from]} line into ${LANGUAGE_NAMES[to]}.`,
     "The lines are sentences of one text that a Taiwanese student will use to practice English listening.",
@@ -26,6 +37,10 @@ export const TRANSLATE_INSTRUCTIONS = (from: TextLanguage, to: TextLanguage) =>
     to === "en"
       ? null
       : "Keep people's names in English exactly as in the original (Alex, Mei, Jamie Lin), the same way in every line; a well-known place keeps its usual Chinese name (Taipei → 台北).",
+    // D303: captions are checked before they become a practice.
+    flagUnclear
+      ? `The lines are video captions, some made automatically. If a line is not real language a learner could dictate — garbled or broken characters, random letters or keyboard mashing, or words that make no sense together because the captioning misheard — write exactly ${UNCLEAR_LINE} as its translation instead. Casual speech, fillers (um, you know), missing punctuation, lowercase, slang, names, and sound labels like [Music] are fine: translate those normally.`
+      : null,
   ]
     .filter(Boolean)
     .join("\n");

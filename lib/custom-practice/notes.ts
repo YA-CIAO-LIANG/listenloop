@@ -350,9 +350,15 @@ export function parseSentenceNotes(value: unknown): SentenceNotes | null {
 export async function translateCached(
   deps: LanguageDeps,
   texts: readonly string[],
-  languages: { from: TextLanguage; to: TextLanguage },
+  languages: { from: TextLanguage; to: TextLanguage; flagUnclear?: boolean },
 ): Promise<MeteredResult<string[]>> {
-  const keyOf = (text: string) => JSON.stringify({ ...languages, text });
+  // Captions (D303) are asked differently, so they're cached apart; other
+  // translations keep their keys.
+  const { from, to, flagUnclear } = languages;
+  const keyOf = (text: string) =>
+    JSON.stringify(
+      flagUnclear ? { from, to, flagUnclear, text } : { from, to, text },
+    );
   // Chinese gets half-width digits and letters (D117), cached or new.
   const checkLine = (value: unknown) =>
     typeof value === "string" && value.trim()

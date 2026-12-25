@@ -1,5 +1,6 @@
 "use client";
 
+import { UNCLEAR_LINE } from "@/lib/ai/prompts";
 import { garbledLines } from "@/lib/transcript-check";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -84,7 +85,11 @@ export function YouTubeCreate({
   /** Injected in tests; the Server Actions otherwise. */
   lookup?: (url: string) => Promise<LookupYouTubeResult>;
   create?: (input: unknown) => Promise<CreateYouTubePracticeResult>;
-  translate?: (s: string[], l: "en") => Promise<TranslateResult>;
+  translate?: (
+    s: string[],
+    l: "en",
+    options: { captions: true },
+  ) => Promise<TranslateResult>;
   generateNotes?: typeof generatePracticeNotes;
   generate?: typeof generatePracticeAudio;
   record?: typeof recordIntent;
@@ -236,6 +241,7 @@ export function YouTubeCreate({
       const result = await translate(
         batch.map((s) => s.en),
         "en",
+        { captions: true },
       ).catch((): TranslateResult => ({ ok: false, reason: "failed" }));
       if (!result.ok) {
         setPending(false);
@@ -249,6 +255,19 @@ export function YouTubeCreate({
     }
     setPending(false);
     setProgress(null);
+    // Lines the AI found aren't language (D303): nothing is made.
+    const unclear = translations.flatMap((zh, i) =>
+      zh === UNCLEAR_LINE ? [i + 1] : [],
+    );
+    if (unclear.length > 0) {
+      setError(
+        t("errors.unclear", {
+          lines: unclear.slice(0, 5).join(", "),
+          count: unclear.length,
+        }),
+      );
+      return;
+    }
     setRows(sentences.map((s, i) => ({ ...s, zh: translations[i] ?? "" })));
   }
 
