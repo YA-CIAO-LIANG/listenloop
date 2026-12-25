@@ -5431,7 +5431,9 @@
       "reading": "Reading YouTube's transcript…",
       "noTranscript": "Couldn't read this video's transcript. Check that the YouTube tab still shows this video and that it has English captions.",
       "retry": "Try again",
-      "open": "See this video's bilingual transcript"
+      "open": "See this video's bilingual transcript",
+      "showOnVideo": "Show captions on the video",
+      "hideOnVideo": "Hide captions on the video"
     }
   },
   "share": {

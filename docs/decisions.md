@@ -4737,3 +4737,11 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **做了什麼**：更新 lockfile，處理 GitHub 列出的 7 個 Dependabot 警示（critical：vite、cross-spawn；high：cross-spawn；medium：semver、minimatch），以及 `npm audit` 另外發現的 parse5（high）。都是間接依賴，只更新 lockfile，`npm audit` 0 個漏洞。
 - **vite 用 `overrides` 固定在 `~8.3.7`**：vite 8.4.x 讓 vitest 無法解析位在點開頭資料夾（`app/.well-known/`）裡的 `@/` 路徑，`tests/twa.test.ts` 會失敗。8.3.7 已修補安全問題，所以先固定在 8.3.x，之後 vite 修好再拿掉。Dependabot 的 #306（升到 8.4.4）因此不合併。
 - **要改時看**：`package.json` 的 `overrides`；拿掉後要確認 `tests/twa.test.ts` 通過。
+
+## D297 擴充功能在 YouTube 影片畫面上顯示雙語字幕（2026-12-25，Joe 指定）
+
+- **決定**：側邊欄的「雙語字幕」頁打開時，YouTube 分頁的影片畫面下方也顯示目前這句的英文和中文（類似沉浸式翻譯）。側邊欄有「收起影片上的字幕／影片上顯示雙語字幕」開關，記在這台裝置（`ll-ext-captions:v1`）；「只看英文」也同時套用到影片上。
+- **練習時自動收起**：離開雙語字幕頁（進到影片頁、聽寫、跟讀）就把影片上的字幕拿掉，避免直接看到答案。廣告時、換到別支影片時也不顯示。
+- **和 YouTube 條款的關係**：CLAUDE.md「不可在播放器上加覆蓋元素」是 YouTube IFrame Player API 的條款，針對網站內嵌的播放器。這裡是使用者自己安裝的擴充功能修改 youtube.com 頁面的顯示，沒有用 API；沉浸式翻譯、Language Reactor 也是同樣做法。字幕框 `pointer-events: none`、`aria-hidden`，不擋播放器的按鈕。網站內嵌的播放器仍然不加任何覆蓋。
+- **怎麼做**：頁面送 `captions:set {youtubeId, lines}`（最多 3,000 句、每句 500 字）給側邊欄，側邊欄轉給 YouTube 分頁的內容腳本，內容腳本每 0.2 秒依影片時間畫出那一句（兩句之間停頓超過 0.6 秒時不顯示）。
+- **要改時看**：`extension/src/youtube.js`（`setCaptions`、樣式）、`extension/src/sidepanel.js`（`sendCaptions`）、`extension/src/shared.js`、`components/extension/WatchTranscript.tsx`；測試 `e2e/extension.spec.ts`、`tests/extension-watch.test.ts`。擴充功能要在 `chrome://extensions` 重新載入才會生效。

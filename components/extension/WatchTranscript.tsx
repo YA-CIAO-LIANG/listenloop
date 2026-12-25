@@ -1,10 +1,45 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { useEffect, useMemo, useRef, useState } from "react";
+import {
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  useSyncExternalStore,
+} from "react";
+import { MAX_CAPTION_LINES } from "@/lib/extension";
 import { formatClock, lineAt, type WatchLine } from "@/lib/extension-watch";
+import { sendToPanel } from "./bridge";
 import { usePracticeTimer } from "../usePracticeTimer";
 import { useTabTime } from "./useTabTime";
+
+/** The learner's choice of captions on the video (D297), on this device. */
+const ON_VIDEO_KEY = "ll-ext-captions:v1";
+
+const ON_VIDEO_EVENT = "ll-ext-captions";
+
+function readOnVideo(): boolean {
+  try {
+    return window.localStorage.getItem(ON_VIDEO_KEY) !== "off";
+  } catch {
+    return true;
+  }
+}
+
+function subscribeOnVideo(changed: () => void) {
+  window.addEventListener(ON_VIDEO_EVENT, changed);
+  return () => window.removeEventListener(ON_VIDEO_EVENT, changed);
+}
+
+function writeOnVideo(shown: boolean) {
+  try {
+    window.localStorage.setItem(ON_VIDEO_KEY, shown ? "on" : "off");
+  } catch {
+    // Private mode: nothing kept, so the default stays.
+  }
+  window.dispatchEvent(new Event(ON_VIDEO_EVENT));
+}
 
 /** After the learner scrolls the list, it stops following for this long. */
 const FOLLOW_PAUSE_MS = 4_000;
@@ -30,6 +65,34 @@ export function WatchTranscript({
   const [showZh, setShowZh] = useState(true);
   const hasZh = useMemo(() => lines.some((line) => line.zh), [lines]);
   const current = time === null ? null : lineAt(lines, time);
+
+  // Captions on the video itself (D297), like YouTube's own: on by
+  // default; off once the learner leaves this page (practicing would show
+  // the answer).
+  const onVideo = useSyncExternalStore(
+    subscribeOnVideo,
+    readOnVideo,
+    () => true,
+  );
+  useEffect(() => {
+    const shown = onVideo
+      ? lines.slice(0, MAX_CAPTION_LINES).map(({ start, end, en, zh }) => ({
+          start,
+          end,
+          en,
+          zh: showZh ? zh : null,
+        }))
+      : [];
+    const send = () =>
+      sendToPanel({ type: "captions:set", youtubeId, lines: shown });
+    send();
+    window.addEventListener("focus", send);
+    return () => {
+      window.removeEventListener("focus", send);
+      sendToPanel({ type: "captions:set", youtubeId, lines: [] });
+    };
+  }, [onVideo, showZh, lines, youtubeId]);
+  const toggleOnVideo = () => writeOnVideo(!onVideo);
 
   const listRef = useRef<HTMLOListElement>(null);
   const scrolledAt = useRef(0);
@@ -87,6 +150,14 @@ export function WatchTranscript({
       <p className="text-supporting text-ink-muted">
         {time === null ? t("connecting") : t("hint")}
       </p>
+      <button
+        type="button"
+        aria-pressed={onVideo}
+        onClick={toggleOnVideo}
+        className="tap text-supporting text-ink-muted underline underline-offset-4 hover:text-ink"
+      >
+        {onVideo ? t("hideOnVideo") : t("showOnVideo")}
+      </button>
       <ol ref={listRef} className="divide-y divide-line border-y border-line">
         {lines.map((line, index) => {
           const now = index === current;

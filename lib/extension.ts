@@ -63,6 +63,11 @@ export type FrameMessage =
   /** Report the tab's playing time (the bilingual transcript, D281). */
   | { type: "player:watch"; youtubeId: string }
   | { type: "player:unwatch" }
+  /**
+   * Bilingual captions drawn on the tab's video (D297): the lines, or
+   * none (`lines: []`) to take them off, as practicing does.
+   */
+  | { type: "captions:set"; youtubeId: string; lines: CaptionLine[] }
   /** Jump the tab's video to `time` (seconds) and play on from there. */
   | { type: "player:seek"; youtubeId: string; time: number }
   /** Is the tab showing this video, ready to play? */
@@ -73,6 +78,17 @@ export type FrameMessage =
   | { type: "selection:get" }
   /** Open a page of this site in a new tab (signing in can't be framed). */
   | { type: "open"; path: string };
+
+/** A line of the captions on the video: English, and Chinese if any. */
+export type CaptionLine = {
+  start: number;
+  end: number;
+  en: string;
+  zh: string | null;
+};
+
+/** The most caption lines sent to the tab (a long video has fewer). */
+export const MAX_CAPTION_LINES = 3_000;
 
 /** What the tab's video is doing, as the side panel reports it. */
 export type RemotePlayerStatus =
