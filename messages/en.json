@@ -2661,9 +2661,7 @@
       },
       {
         "title": "3. Rules",
-        "paragraphs": [
-          "When using the Service, don’t:"
-        ],
+        "paragraphs": ["When using the Service, don’t:"],
         "items": [
           "upload or share content that infringes copyright, trademarks, or other rights;",
           "upload personal data, confidential information, or illegal, harassing, hateful, sexual, or violent content;",
