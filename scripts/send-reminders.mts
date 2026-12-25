@@ -10,7 +10,8 @@
  *   node --env-file=.env.local scripts/send-reminders.mts
  */
 import { createClient } from "@supabase/supabase-js";
-import webpush from "web-push";
+// web-push 4 is ESM with named exports only (no default export).
+import * as webpush from "web-push";
 import { dueReminderDay, reminderMessage } from "../lib/reminders.ts";
 
 const env = (name: string) => process.env[name]?.trim() ?? "";
