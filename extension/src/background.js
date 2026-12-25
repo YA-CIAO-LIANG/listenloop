@@ -5,9 +5,60 @@ importScripts("config.js", "shared.js");
 
 const MENU_ID = "practice-selection";
 
+/**
+ * Safari has no side panel (D304): the panel opens as a narrow window at
+ * the right of the browser window instead, showing that window's tabs
+ * (sidepanel.html?window=<id>).
+ */
+const HAS_SIDE_PANEL = typeof chrome.sidePanel?.open === "function";
+const PANEL_WIDTH = 440;
+
+async function openPanelWindow(windowId) {
+  const { panels = {} } = await chrome.storage.session.get("panels");
+  const open = panels[windowId];
+  if (open) {
+    try {
+      await chrome.windows.update(open, { focused: true });
+      return;
+    } catch {
+      // Closed since: make a new one.
+    }
+  }
+  const browser = await chrome.windows.get(windowId).catch(() => null);
+  const height = browser?.height ?? 800;
+  const left =
+    browser?.left !== undefined && browser?.width !== undefined
+      ? Math.max(0, browser.left + browser.width - PANEL_WIDTH)
+      : undefined;
+  const panel = await chrome.windows.create({
+    url: chrome.runtime.getURL(`src/sidepanel.html?window=${windowId}`),
+    type: "popup",
+    width: PANEL_WIDTH,
+    height,
+    ...(left !== undefined ? { left, top: browser?.top ?? 0 } : {}),
+  });
+  await chrome.storage.session.set({
+    panels: { ...panels, [windowId]: panel.id },
+  });
+}
+
+/** The panel for the window `tab` is in: the side panel, or a window. */
+function openPanel(tab) {
+  if (HAS_SIDE_PANEL) {
+    return chrome.sidePanel.open({ tabId: tab.id });
+  }
+  return openPanelWindow(tab.windowId);
+}
+
+if (!HAS_SIDE_PANEL) {
+  chrome.action.onClicked.addListener((tab) => {
+    void openPanelWindow(tab.windowId).catch(() => {});
+  });
+}
+
 function setUp() {
   chrome.sidePanel
-    .setPanelBehavior({ openPanelOnActionClick: true })
+    ?.setPanelBehavior({ openPanelOnActionClick: true })
     .catch(() => {});
   chrome.contextMenus.removeAll(() => {
     chrome.contextMenus.create({
@@ -25,7 +76,11 @@ chrome.contextMenus.onClicked.addListener((info, tab) => {
   if (info.menuItemId !== MENU_ID || !tab) return;
   // Opening must happen right away, while the click still counts as the
   // learner's own action; the text follows through storage.
-  chrome.sidePanel.open({ windowId: tab.windowId }).catch(() => {});
+  if (HAS_SIDE_PANEL) {
+    chrome.sidePanel.open({ windowId: tab.windowId }).catch(() => {});
+  } else {
+    void openPanelWindow(tab.windowId).catch(() => {});
+  }
   void rememberSelection(info, tab);
 });
 
@@ -60,8 +115,7 @@ async function rememberSelection(info, tab) {
 chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
   if (message?.mark !== ListenLoop.MARK) return;
   if (message.type === "panel:open" && sender.tab) {
-    chrome.sidePanel
-      .open({ tabId: sender.tab.id })
+    Promise.resolve(openPanel(sender.tab))
       .then(() => sendResponse({ ok: true }))
       .catch(() => sendResponse({ ok: false }));
     return true;

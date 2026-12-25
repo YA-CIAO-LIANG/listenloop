@@ -25,6 +25,20 @@ npm run extension:build -- --site http://localhost:3000
 
 擴充功能的 id 固定是 `ebnaoggkjalgdocgdpebcphihnnckgcd`（manifest 的 `key`），網站的 CSP 只允許這個 id 嵌入。
 
+## Safari（Mac，D304）
+
+Safari 沒有側邊欄，所以點工具列的 ListenLoop 圖示時，會在瀏覽器視窗右邊開一個窄視窗，內容和 Chrome 的側邊欄一樣（練習、雙語字幕、建立）。
+
+**不用 Xcode 的暫時安裝（Safari 18 以上）**：
+
+1. `npm run extension:build`。
+2. Safari →「設定」→「進階」→ 勾選「顯示網頁開發者功能」。
+3. 選單列「開發」→ 勾選「允許未簽署的延伸功能」（每次重新打開 Safari 都要再勾一次）。
+4. 「開發」→「加入暫時延伸功能…」→ 選 `extension-dist/listenloop-three-vercel-app` 資料夾。
+5. Safari →「設定」→「延伸功能」→ 勾選 ListenLoop，並允許它在 `www.youtube.com` 與 `listenloop-three.vercel.app` 上執行（「一律允許」）。
+
+暫時安裝的延伸功能在關掉 Safari 後（或 24 小時後）會被移除，要再載入一次。要一直保留，需要安裝 Xcode（免費）把它包成 Mac App；要讓別人安裝，需要 Apple 開發者帳號（每年 US$99），列在 roadmap 等 Joe 決定。
+
 ## 上架 Chrome 線上應用程式商店（需要 Joe）
 
 上架需要 Chrome Web Store 開發者帳號，**一次性註冊費 US$5，需要信用卡**，所以要 Joe 同意才做。不上架也可以用「載入未封裝項目」安裝（例如 Beta 測試者）。

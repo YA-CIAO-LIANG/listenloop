@@ -27,12 +27,23 @@ export function extensionIds(
 
 export const extensionOrigin = (id: string) => `chrome-extension://${id}`;
 
+/**
+ * Safari's extension pages (D304): Safari gives each install its own
+ * random id, so there's no fixed one to name; any Safari extension page
+ * is accepted, as frame-ancestors allows the whole scheme.
+ */
+export const SAFARI_EXTENSION_SCHEME = "safari-web-extension:";
+const SAFARI_ORIGIN = /^safari-web-extension:\/\/[0-9A-Fa-f-]{36}$/;
+
 /** Whether a message's origin is one of our extensions' pages. */
 export function isExtensionOrigin(
   origin: string,
   ids: readonly string[] = extensionIds(),
 ): boolean {
-  return ids.some((id) => origin === extensionOrigin(id));
+  return (
+    ids.some((id) => origin === extensionOrigin(id)) ||
+    SAFARI_ORIGIN.test(origin)
+  );
 }
 
 /**

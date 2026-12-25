@@ -1,7 +1,11 @@
 // Relative: next.config.ts imports this file, without the @/ alias.
 import { CLARITY_HOSTS } from "../analytics-consent";
 import { TURNSTILE_ORIGIN } from "../turnstile";
-import { extensionIds, extensionOrigin } from "../extension";
+import {
+  extensionIds,
+  extensionOrigin,
+  SAFARI_EXTENSION_SCHEME,
+} from "../extension";
 
 /**
  * The Content Security Policy (P1, D63): what a page may load and run.
@@ -81,8 +85,11 @@ export function contentSecurityPolicy({
     // Only our browser extension's side panel may frame the site (D280);
     // no other page, not even our own. With frame-ancestors present,
     // browsers ignore X-Frame-Options (still DENY, for older ones).
+    // Safari's extension ids differ per install (D304): its scheme.
     "frame-ancestors":
-      extensions.length > 0 ? extensions.map(extensionOrigin) : ["'none'"],
+      extensions.length > 0
+        ? [...extensions.map(extensionOrigin), SAFARI_EXTENSION_SCHEME]
+        : ["'none'"],
   };
   const policy = Object.entries(directives)
     .map(([name, values]) =>

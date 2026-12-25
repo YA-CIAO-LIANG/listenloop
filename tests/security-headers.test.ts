@@ -33,6 +33,7 @@ describe("contentSecurityPolicy", () => {
     expect(map.get("object-src")).toEqual(["'none'"]);
     expect(map.get("frame-ancestors")).toEqual([
       `chrome-extension://${EXTENSION_ID}`,
+      "safari-web-extension:",
     ]);
     expect(policy).not.toContain("unsafe-eval");
   });
@@ -46,6 +47,8 @@ describe("contentSecurityPolicy", () => {
     expect(framing(extensionIds("abcdefghijklmnopabcdefghijklmnop"))).toEqual([
       `chrome-extension://${EXTENSION_ID}`,
       "chrome-extension://abcdefghijklmnopabcdefghijklmnop",
+      // Safari's ids differ per install (D304).
+      "safari-web-extension:",
     ]);
     // Anything that isn't an extension id is dropped.
     expect(extensionIds("https://evil.example, *, x")).toEqual([EXTENSION_ID]);

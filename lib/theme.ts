@@ -46,4 +46,4 @@ export const themeInitScript = `(function(){try{var d=document.documentElement,t
   BACKGROUND_STORAGE_KEY,
 )});if(${JSON.stringify(
   BACKGROUND_IDS.filter((id) => id !== DEFAULT_BACKGROUND),
-)}.indexOf(b)>=0)d.setAttribute("data-bg",b);if(window.parent!==window){var o=location.ancestorOrigins;if(o&&o.length&&o[0].indexOf("chrome-extension://")===0)d.setAttribute("data-frame","extension")}}catch(e){}})()`;
+)}.indexOf(b)>=0)d.setAttribute("data-bg",b);if(window.parent!==window){var o=location.ancestorOrigins;if(o&&o.length&&/^(chrome|safari-web)-extension:\\/\\//.test(o[0]))d.setAttribute("data-frame","extension")}}catch(e){}})()`;
