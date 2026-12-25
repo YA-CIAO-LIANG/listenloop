@@ -4794,3 +4794,15 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **語音**：發布的 4 份英文共 4,272 字元以內（Azure F0；Joe 預先核准這次上限 6 萬字元，和 D285 的 1.5 萬合計後仍保留至少 15 萬給 Beta 使用者）。待發布 7 份約 3,800 字元。
 - **校對**：逐句對照英文、中文與講解；查證蛋彩與油畫（范艾克是改良者而非發明者、義大利畫家有一段時間兩種並用）、最佳賞味期限與有效期限的差別。產生 JSON 時用和 `cleanRichNotes` 相同的難度規則檢查數量上限，`tests/official-written.test.ts` 全部通過。
 - **要改時**：內容改 `data/official/x-*.json`；已發布的用 `ONLY=<slug> SYNC=1 OFFICIAL_WRITTEN_YES=1 npm run official:written` 同步（D251）；來源在 `docs/content-sources.md`。
+
+## D301 雙語影片：非英文的句子顯示翻譯，但不練習（2026-12-25，Joe 指定）
+
+- **決定**：用 YouTube 影片建立的練習，如果字幕裡有不是英文的句子（例如中文講解、西班牙文對話），那些句子一樣出現在擴充功能的雙語字幕和影片上的字幕（有中文翻譯），但**不放進聽寫和跟讀**：逐句練習時直接跳過，不用聽寫、不用念。
+- **怎麼判斷**（`lib/line-language.ts` `isEnglishLine`，不呼叫 AI、不花錢）：
+  - 非拉丁字母（中、日、韓、俄、阿拉伯、泰文…）比拉丁字母的單字多 → 不是英文。
+  - 拉丁字母：三個字以上、沒有任何常見英文字、而且有重音字母（é、ñ、ü…）→ 不是英文（西、法、德文）。
+  - 其他（短句、不確定、`[Music]`）一律當英文，**寧可多練，不會誤跳英文句**。全部都不是英文時，全部照常練習。
+- **怎麼做**：句子仍完整存在資料庫（不用改資料表）。讀練習時（`lib/practice-material.ts` 的 YouTube 分支）只把英文句子放進 `sentences` 並重新編號，單字與文法跟著換號、非英文句子的講解不顯示；非英文句子放在 `otherLanguage`，字幕列表（`practiceLines`）合併顯示。
+- **翻譯**：建立時的翻譯步驟本來就會翻每一句；非英文句子也會翻成中文。提示詞沒改，所以不用重跑 eval。
+- **已知限制**：已經開始練、而且字幕裡有非英文句子的 YouTube 練習，句子編號會變，進行中那一週的逐句紀錄可能對不上（YouTube 練習是付費功能、剛上線，影響很小）。內建影片不受影響。
+- **要改時看**：`lib/line-language.ts`、`lib/practice-material.ts`、`lib/extension-watch.ts`；測試 `tests/line-language.test.ts`、`tests/practice-material.test.ts`、`tests/extension-watch.test.ts`。

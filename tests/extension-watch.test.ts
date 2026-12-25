@@ -166,3 +166,16 @@ describe("the messages", () => {
     ).toBeNull();
   });
 });
+
+describe("practiceLines with another language (D301)", () => {
+  it("shows the lines that aren't practiced, in time order", () => {
+    expect(
+      practiceLines([
+        {
+          sentences: [{ start: 4, end: 6, en: "Welcome.", zh: "歡迎。" }],
+          otherLanguage: [{ start: 0, end: 2, en: "Hola.", zh: "你好。" }],
+        },
+      ]).map((line) => line.en),
+    ).toEqual(["Hola.", "Welcome."]);
+  });
+});
