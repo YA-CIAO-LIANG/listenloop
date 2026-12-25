@@ -252,6 +252,11 @@ test("a library video: the side panel's practice plays each sentence in the YouT
   expect(
     await youtube.evaluate(() => document.querySelector("video")!.currentTime),
   ).toBeLessThan(5);
+  // The player carrying on by itself right after is undone (D302).
+  await youtube.evaluate(() => document.querySelector("video")!.play());
+  await expect
+    .poll(() => youtube.evaluate(() => document.querySelector("video")!.paused))
+    .toBe(true);
   // Neither "the tab shows another video" nor "no YouTube tab".
   await expect(
     frame.getByText(/YouTube 分頁現在不是|找不到 YouTube 分頁/),
@@ -282,6 +287,9 @@ test("the bilingual transcript follows the YouTube tab, and a tap on a line play
   await expect(frame.locator('[aria-current="true"]')).toContainText(
     "But, before you get to all the fancy ones",
   );
+  // The line being said is explained: its words (D302).
+  await expect(frame.getByRole("heading", { name: "單字" })).toBeVisible();
+  await expect(frame.getByText("fancy", { exact: true })).toBeVisible();
   // The same line, English and Chinese, on the video itself (D300).
   const onVideo = youtube.locator("#movie_player #listenloop-captions");
   await expect(onVideo).toContainText(
@@ -300,10 +308,11 @@ test("the bilingual transcript follows the YouTube tab, and a tap on a line play
     "And there are quite a few of them",
   );
 
-  // The panel's header is compact (D281): progress and the account only.
+  // The panel's header is the site's (D302), listening only: no writing.
   const nav = frame.getByRole("navigation", { name: "主要導覽" });
   await expect(nav.getByRole("link", { name: "學習進度" })).toBeVisible();
-  await expect(nav.getByRole("link", { name: "教材庫" })).toBeHidden();
+  await expect(nav.getByRole("link", { name: "教材庫" })).toBeVisible();
+  await expect(nav.getByText("寫作", { exact: true })).toBeHidden();
 
   // Chinese can be hidden, for listening first.
   await frame.getByRole("button", { name: "只看英文" }).click();
@@ -316,9 +325,14 @@ test("the bilingual transcript follows the YouTube tab, and a tap on a line play
   await frame.getByRole("button", { name: "影片上顯示雙語字幕" }).click();
   await expect(onVideo.locator("div")).toHaveCount(1);
 
-  // Practicing would show the answer: the captions come off the video.
+  // Practicing would show the answer: the captions come off the video,
+  // and the video playing on from the transcript pauses (D302).
+  await youtube.evaluate(() => document.querySelector("video")!.play());
   await frame.getByRole("link", { name: /練習這支影片/ }).click();
   await expect(onVideo.locator("div")).toHaveCount(0);
+  await expect
+    .poll(() => youtube.evaluate(() => document.querySelector("video")!.paused))
+    .toBe(true);
 });
 
 test("signed in, an answer in the side panel is saved to the account", async () => {

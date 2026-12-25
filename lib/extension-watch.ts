@@ -11,6 +11,9 @@ export type WatchLine = {
   end: number;
   en: string;
   zh: string | null;
+  /** A practice's notes on this line (D302): its words and grammar. */
+  vocab?: { word: string; pos: string; zh: string }[];
+  grammar?: { point: string; explanation: string }[];
 };
 
 /**
@@ -66,6 +69,7 @@ export function transcriptLines(text: string): WatchLine[] {
 export function practiceLines(
   practices: readonly {
     sentences: readonly {
+      i?: number;
       start: number;
       end: number;
       en: string;
@@ -77,16 +81,53 @@ export function practiceLines(
       en: string;
       zh?: string | null;
     }[];
+    vocab?: readonly {
+      sentence: number;
+      word: string;
+      pos: string;
+      zh: string;
+    }[];
+    grammar?: readonly {
+      sentence: number;
+      point: string;
+      explanation: string;
+    }[];
   }[],
 ): WatchLine[] {
   const longest = [...practices].sort(
     (a, b) => b.sentences.length - a.sentences.length,
   )[0];
   if (!longest) return [];
+  // Each practiced line with its notes (D302), by its sentence index.
+  const notes = (i: number | undefined) => {
+    if (i === undefined) return {};
+    const vocab = (longest.vocab ?? [])
+      .filter((v) => v.sentence === i)
+      .map(({ word, pos, zh }) => ({ word, pos, zh }));
+    const grammar = (longest.grammar ?? [])
+      .filter((g) => g.sentence === i)
+      .map(({ point, explanation }) => ({ point, explanation }));
+    return {
+      ...(vocab.length > 0 ? { vocab } : {}),
+      ...(grammar.length > 0 ? { grammar } : {}),
+    };
+  };
   // A bilingual video's other language (D301) is shown, not practiced.
-  return [...longest.sentences, ...(longest.otherLanguage ?? [])]
-    .map((s) => ({ start: s.start, end: s.end, en: s.en, zh: s.zh ?? null }))
-    .sort((a, b) => a.start - b.start);
+  return [
+    ...longest.sentences.map((s) => ({
+      start: s.start,
+      end: s.end,
+      en: s.en,
+      zh: s.zh ?? null,
+      ...notes(s.i),
+    })),
+    ...(longest.otherLanguage ?? []).map((s) => ({
+      start: s.start,
+      end: s.end,
+      en: s.en,
+      zh: s.zh ?? null,
+    })),
+  ].sort((a, b) => a.start - b.start);
 }
 
 /** "1:05", or "1:02:03" past an hour: how YouTube writes a line's time. */

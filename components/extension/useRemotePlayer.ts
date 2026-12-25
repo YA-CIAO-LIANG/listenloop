@@ -68,12 +68,17 @@ export function useRemotePlayer(youtubeId: string | null): RemotePlayer {
     });
     const check = () => sendToPanel({ type: "player:check", youtubeId });
     check();
+    // Practicing starts with the video paused (D302): it may be playing
+    // on from the bilingual transcript, or from the learner's own play.
+    sendToPanel({ type: "player:stop" });
     // Coming back to the panel: the learner may have changed the tab.
     window.addEventListener("focus", check);
     return () => {
       stop();
       window.removeEventListener("focus", check);
       clearTimer();
+      // Leaving mid-sentence: the tab doesn't play on by itself.
+      if (current.current) sendToPanel({ type: "player:stop" });
       current.current = null;
     };
   }, [youtubeId]);

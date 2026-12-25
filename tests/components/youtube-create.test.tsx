@@ -137,6 +137,20 @@ describe("YouTubeCreate (D97)", () => {
     expect(screen.queryByRole("alert")).toBeNull();
   });
 
+  it("makes nothing from garbled subtitles, before any translating (D302)", async () => {
+    const { translate } = setup();
+    fireEvent.change(screen.getByLabelText("YouTube 影片連結"), {
+      target: { value: "ccVideo0001" },
+    });
+    await click("讀取影片");
+    fireEvent.change(screen.getByLabelText("字幕記錄（含時間）"), {
+      target: { value: "0:01\nItâ€™s fine.\n0:05\nLet's find out." },
+    });
+    await click(/斷句並翻譯/);
+    expect(screen.getByRole("alert").textContent).toContain("第 1 句");
+    expect(translate).not.toHaveBeenCalled();
+  });
+
   it("is a paid feature: the free plan sees what it is and the plans", () => {
     setup("free");
     expect(screen.queryByLabelText("YouTube 影片連結")).toBeNull();

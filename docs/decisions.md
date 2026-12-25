@@ -4820,3 +4820,21 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **翻譯**：建立時的翻譯步驟本來就會翻每一句；非英文句子也會翻成中文。提示詞沒改，所以不用重跑 eval。
 - **已知限制**：已經開始練、而且字幕裡有非英文句子的 YouTube 練習，句子編號會變，進行中那一週的逐句紀錄可能對不上（YouTube 練習是付費功能、剛上線，影響很小）。內建影片不受影響。
 - **要改時看**：`lib/line-language.ts`、`lib/practice-material.ts`、`lib/extension-watch.ts`；測試 `tests/line-language.test.ts`、`tests/practice-material.test.ts`、`tests/extension-watch.test.ts`。
+
+## D302 擴充功能和網站同步、只有聽力；逐句播完一定暫停；字幕講解；亂碼字幕不建立（2026-12-25，Joe 回報）
+
+Joe 在正式站用擴充功能時發現的問題，一次修正：
+
+- **頁首和網站一樣**：D281 的精簡頁首把「建立練習」和學習分析藏起來，建立完回到首頁就找不到。改成和網站相同，只藏「聽力／寫作」分頁。
+- **擴充功能只有聽力**：寫作頁在側邊欄裡打開時（`app/writing/layout.tsx` 的 `ExtensionListeningOnly`）直接回到聽力首頁，內容也用 `ext:hidden` 藏起。網站上的寫作不受影響。其他聽力功能本來就是同一個網站，自動同步。
+- **逐句播完一定暫停**：原本只對 `<video>` 呼叫 `pause()`，真正的 YouTube 播放器有時會自己恢復播放，句子就一直播下去。現在：
+  - 每 40 毫秒和每次 `timeupdate` 都檢查是否到句尾；
+  - 同時透過頁面本身的 YouTube 播放器暫停（`extension/src/youtube-main.js`，`world: "MAIN"` 的內容腳本，呼叫播放器的 `pauseVideo`）；
+  - 句子結束後 1.5 秒內 YouTube 自己續播，會再停下來；
+  - 進到練習頁（聽寫、跟讀、影片頁）時先暫停影片（例如從雙語字幕點句子後一路播下去的情況）；離開練習頁時如果正在播一句，也停下；關掉側邊欄時暫停。
+  - 其他功能檢查：聽寫、跟讀、聆聽都走同一個逐句播放（`useSentencePlayer` → `useRemotePlayer`），一起修好；雙語字幕頁點句子是「從那句繼續播」，照原設計不暫停。
+- **字幕講解**：雙語字幕的目前那句下面，顯示這份練習對那句的單字與文法（官方教材、已建立的練習都有）。還沒建立練習的影片沒有講解，按「顯示中文（建立練習）」後才有。
+- **亂碼字幕不建立**（`lib/transcript-check.ts`）：有替代字元（�）、控制字元、編碼錯亂（`Ã©`、`â€™`）或大半是符號的句子，就不建立練習，告訴使用者是第幾句。翻譯前在瀏覽器先檢查（不花 AI 費用），伺服器建立時再檢查一次。
+  - Joe 也希望「AI 先檢查」。用 AI 檢查要新增提示詞與 eval 錄製（真的 API），依規則要先請 Joe 同意次數與費用，所以這一版先用免費的規則檢查；AI 檢查列在 roadmap 等 Joe 決定。
+- 擴充功能版本改成 0.2.0，Joe 要在 `chrome://extensions` 重新載入。
+- **要改時看**：`extension/src/youtube.js`、`extension/src/youtube-main.js`、`extension/src/sidepanel.js`（`stopTab`）、`components/extension/useRemotePlayer.ts`、`components/SiteHeader.tsx`、`app/writing/layout.tsx`、`lib/extension-watch.ts`、`components/extension/WatchTranscript.tsx`、`lib/transcript-check.ts`、`components/YouTubeCreate.tsx`、`app/materials/youtube-actions.ts`。

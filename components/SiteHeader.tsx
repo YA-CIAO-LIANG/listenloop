@@ -45,29 +45,28 @@ export function SiteHeader({
             {t("appName")}
           </Link>
           {/* Listening or writing (WritingLoop, D187). */}
-          {/* The side panel (D281): only the wordmark, progress, and the
-              account; it's narrow, and practicing is what it's for. */}
+          {/* The side panel is listening only (D302): no writing tab. */}
           <div className="contents ext:hidden">
             <AreaTabs
               listening={t("listening")}
               writing={t("writing")}
               label={t("practiceArea")}
             />
-            <AreaNavLink
-              listening={{ href: "/#library", label: t("library") }}
-              writing={{
-                href: "/writing#writing-library",
-                label: t("promptLibrary"),
-              }}
-              className="tap text-supporting text-ink-muted underline-offset-4 hover:text-ink hover:underline"
-            />
           </div>
+          <AreaNavLink
+            listening={{ href: "/#library", label: t("library") }}
+            writing={{
+              href: "/writing#writing-library",
+              label: t("promptLibrary"),
+            }}
+            className="tap text-supporting text-ink-muted underline-offset-4 hover:text-ink hover:underline"
+          />
           <AreaNavLink
             listening={{ href: "/practices", label: t("myPractices") }}
             writing={{ href: "/writing/progress", label: t("myPractices") }}
             className="tap text-supporting text-ink-muted underline-offset-4 hover:text-ink hover:underline"
           />
-          <div className="contents ext:hidden">
+          <div className="contents">
             {showMaterials && (
               // Each area's own stats (D271).
               <AreaNavLink
@@ -119,7 +118,7 @@ export function SiteHeader({
         </nav>
         {/* Narrow screens: the controls wrap, without the dividers between. */}
         <div className="flex flex-wrap items-center gap-x-4 gap-y-1 split:gap-x-3">
-          <div className="contents ext:hidden">
+          <div className="contents">
             {showCreate && (
               <ButtonLink href="/materials/new" variant="primary" size="sm">
                 <span aria-hidden="true">+</span>
