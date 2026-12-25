@@ -273,6 +273,76 @@ describe("a practice from the author's own recording (D130)", () => {
   });
 });
 
+describe("a bilingual YouTube practice (D301)", () => {
+  const bilingual = {
+    ...row,
+    youtube_id: "9G5hE_tJIpA",
+    youtube_channel: "Channel",
+    youtube_license: "youtube",
+    vocab: [
+      { sentence: 0, word: "hola", pos: "interj.", zh: "你好", example: "x" },
+      { sentence: 2, word: "welcome", pos: "v.", zh: "歡迎", example: "x" },
+    ],
+    practice_sentences: [
+      {
+        i: 0,
+        en: "¿Cómo estás hoy, mi amigo?",
+        zh: "你今天好嗎，朋友？",
+        audio_path: null,
+        start_sec: 0,
+        end_sec: 2,
+      },
+      {
+        i: 1,
+        en: "今天我們來學英文",
+        zh: "今天我們來學英文",
+        audio_path: null,
+        start_sec: 2,
+        end_sec: 4,
+      },
+      {
+        i: 2,
+        en: "Welcome to the class.",
+        zh: "歡迎來上課。",
+        audio_path: null,
+        start_sec: 4,
+        end_sec: 6,
+      },
+    ],
+  };
+
+  it("practices only the English lines and keeps the others to show", () => {
+    const material = materialFromCustomPractice(bilingual, () => null);
+    expect(material?.sentences).toEqual([
+      {
+        i: 0,
+        start: 4,
+        end: 6,
+        en: "Welcome to the class.",
+        zh: "歡迎來上課。",
+      },
+    ]);
+    // Notes follow their sentence; the other language's are dropped.
+    expect(material?.vocab.map((v) => [v.word, v.sentence])).toEqual([
+      ["welcome", 0],
+    ]);
+    expect(material?.richNotes).toHaveLength(1);
+    expect(material?.otherLanguage?.map((s) => s.start)).toEqual([0, 2]);
+  });
+
+  it("practices every line when none is English", () => {
+    const material = materialFromCustomPractice(
+      {
+        ...bilingual,
+        practice_sentences: bilingual.practice_sentences.slice(0, 2),
+      },
+      () => null,
+    );
+    expect(material?.sentences).toHaveLength(2);
+    expect(material?.otherLanguage).toBeUndefined();
+  });
+});
+
 describe("getPracticeMaterial", () => {
   it("returns built-in videos without touching the database", async () => {
     expect((await getPracticeMaterial("sintel"))?.title).toBe("Sintel");

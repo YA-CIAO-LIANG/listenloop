@@ -71,13 +71,20 @@ export function practiceLines(
       en: string;
       zh?: string | null;
     }[];
+    otherLanguage?: readonly {
+      start: number;
+      end: number;
+      en: string;
+      zh?: string | null;
+    }[];
   }[],
 ): WatchLine[] {
   const longest = [...practices].sort(
     (a, b) => b.sentences.length - a.sentences.length,
   )[0];
   if (!longest) return [];
-  return [...longest.sentences]
+  // A bilingual video's other language (D301) is shown, not practiced.
+  return [...longest.sentences, ...(longest.otherLanguage ?? [])]
     .map((s) => ({ start: s.start, end: s.end, en: s.en, zh: s.zh ?? null }))
     .sort((a, b) => a.start - b.start);
 }

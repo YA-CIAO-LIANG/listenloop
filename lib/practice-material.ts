@@ -1,4 +1,5 @@
 import { storedNotes } from "./custom-practice/notes";
+import { isEnglishLine } from "./line-language";
 import { parseRichNotes, type RichNotes } from "./custom-practice/rich-notes";
 import { isUuid } from "./custom-practice/organize";
 import { parseVoiceId, type VoiceAccent } from "./ai/types";
@@ -55,6 +56,11 @@ export type PracticeMaterial = Pick<
   voice?: string | null;
   /** A built-in video's main accent (D71). */
   accent?: string;
+  /**
+   * A bilingual YouTube practice's lines in another language (D301): in
+   * the transcript, translated, but not practiced (not in `sentences`).
+   */
+  otherLanguage?: { start: number; end: number; en: string; zh: string }[];
 } & (
     | { youtubeId: string; audioUrls?: undefined; audioClips?: undefined }
     | {
@@ -177,22 +183,40 @@ export function materialFromCustomPractice(
       return null;
     }
     const notes = storedNotes(row.vocab, row.grammar, rows.length);
+    const timed = rows.map((s, i) => ({
+      i,
+      start: Number(s.start_sec),
+      end: Number(s.end_sec),
+      en: s.en,
+      zh: s.zh,
+    }));
+    // A bilingual video (D301): the other language's lines are shown in
+    // the transcript, translated, but not practiced.
+    const practiced = timed.filter((s) => isEnglishLine(s.en));
+    const kept = practiced.length > 0 ? practiced : timed;
+    const renumber = new Map(kept.map((s, i) => [s.i, i]));
+    const moved = <T extends { sentence: number }>(items: T[]) =>
+      items.flatMap((item) => {
+        const to = renumber.get(item.sentence);
+        return to === undefined ? [] : [{ ...item, sentence: to }];
+      });
     return {
       id: customPracticeId(row.id),
       title: practiceTitles(row).en,
       titleZh: practiceTitles(row).zh,
       subtitle: row.subtitle ?? null,
       version: row.version ?? 1,
-      sentences: rows.map((s, i) => ({
-        i,
-        start: Number(s.start_sec),
-        end: Number(s.end_sec),
-        en: s.en,
-        zh: s.zh,
-      })),
-      vocab: notes.vocab,
-      grammar: notes.grammar,
-      richNotes: rows.map((s) => parseRichNotes(s.notes, s.en)),
+      sentences: kept.map((s, i) => ({ ...s, i })),
+      vocab: moved(notes.vocab),
+      grammar: moved(notes.grammar),
+      richNotes: kept.map((s) => parseRichNotes(rows[s.i].notes, s.en)),
+      ...(kept.length < timed.length
+        ? {
+            otherLanguage: timed
+              .filter((s) => !renumber.has(s.i))
+              .map(({ start, end, en, zh }) => ({ start, end, en, zh })),
+          }
+        : {}),
       youtubeId: row.youtube_id,
       attribution:
         storedAttribution(row.attribution) ??
