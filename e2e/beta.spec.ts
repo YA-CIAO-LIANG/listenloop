@@ -14,6 +14,10 @@ test("home and sign-in say it's a Beta, with feedback and the terms", async ({
 }) => {
   await page.goto("/");
   await expect(page.getByText("Beta 測試中")).toBeVisible();
+  // No stray space before the colon.
+  await expect(
+    page.locator("p", { hasText: "Beta 測試中" }).first(),
+  ).toContainText("Beta 測試中：功能");
   await expect(
     page.getByRole("link", { name: "意見回饋" }).first(),
   ).toHaveAttribute("href", "/feedback");

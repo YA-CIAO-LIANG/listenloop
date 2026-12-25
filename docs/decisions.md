@@ -4695,3 +4695,14 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **一部片有好幾份練習**（例如切段的官方影片）：字幕用句子最多的那份（通常是完整版）。
 - **要改時看**：`lib/extension-watch.ts`、`components/extension/WatchTranscript.tsx`、`TabTranscript.tsx`、`useTabTime.ts`、`app/ext/youtube/[youtubeId]/page.tsx`、`extension/src/youtube.js`、`sidepanel.js`、`shared.js`；測試 `tests/extension-watch.test.ts`、`e2e/extension.spec.ts`。
 - **側邊欄的精簡頁首**（2026-12-24 補充）：側邊欄很窄，網站導覽列原本佔掉上半部。`lib/theme.ts` 的開頭腳本在網站被擴充功能框住時（只有我們的擴充功能能框住網站，CSP `frame-ancestors`）在 `<html>` 標上 `data-frame="extension"`，第一次繪製前就生效、不會閃動；`app/globals.css` 的 `ext:` 變體依此隱藏頁首其他連結、建立按鈕、語言與主題切換，只留 Logo、學習進度、帳號。頁尾保留：第一版連頁尾一起藏，頁面變短後建立頁最下面的「斷句並翻譯」按鈕點了沒反應（E2E 抓到，原因未完全查清），所以不藏頁尾。要改時看 `components/SiteHeader.tsx`（`ext:hidden` 的包裝）。
+
+## D282 嚴重度 1 文字修正：Beta 提示多一個空格、跟讀門檻與瀏覽器建議、第 7 天說明、單字測驗說明、比較表千分位、英文隱私權政策（2026-12-25，全站檢查報告的嚴重度 1 清單）
+
+- **Beta 提示**：「Beta 測試中 ：」冒號前多一個空格。翻譯的 `beta.note.body` 本來就以冒號開頭，`components/BetaNote.tsx` 拿掉標籤和內文之間的空格（`e2e/beta.spec.ts` 檢查「Beta 測試中：功能」）。
+- **跟讀說明**：寫「念出七成以上」，但預設門檻是 60%（D92，`lib/pass-rules.ts`），而且每份練習可調；改成「念出這份練習的門檻以上的字（預設六成）」。「建議使用電腦版 Chrome」在 iPhone 上看到會以為不能用，改成「語音辨識在 Chrome 最穩定」；辨識不出來時的提示改成「換成最新版的 Chrome 試試」。
+- **第 7 天重新聽寫**：「再聽寫一次整支影片」對音檔教材不正確，改成「整份教材」。
+- **單字測驗卡片**：「優先考你剛才聽錯的字」在不聽寫的那週不成立，改成「有聽寫時，聽錯的字會優先出現」。
+- **定價比較表**：`plansPage.words` 等數字用 `{n, number}`，顯示「1,000 字」（next-intl 依語言加千分位）。
+- **英文隱私權政策**：推薦好友還寫 minutes（D207 後是額度），改成 allowance，和中文一致。
+- **沒有修的嚴重度 1**（需要設計判斷或影響小，保留在報告）：聽寫桌機自動聚焦的 CLS、寫作第 7 天分享卡顏色、日曆提示在窄視窗超出、手機第一個畫面的練習空間。
+- **要改時**：`messages/*.json` 的 `beta.note`、`shadowing.intro`、`shadowing.introLast`、`shadowing.trouble.tips.chrome`、`redictation.intro`、`plansPage.*`、單字測驗的 `cardBody`、隱私權政策的推薦好友段落；`components/BetaNote.tsx`。
