@@ -3202,7 +3202,8 @@
       "range": "Write times as min:sec, like 1:05.",
       "tooLong": "This part is {length}, over your plan’s {max}. Pick a shorter part.",
       "notes": "The practice is saved, but its notes aren’t done; continue in My materials.",
-      "garbled": "The subtitles have garbled text or stray symbols (line {lines}; {count} in all), so no practice was made. Copy them again from YouTube's \"Show transcript\", or delete those lines and try again."
+      "garbled": "The subtitles have garbled text or stray symbols (line {lines}; {count} in all), so no practice was made. Copy them again from YouTube's \"Show transcript\", or delete those lines and try again.",
+      "unclear": "While checking the subtitles, the AI couldn't make sense of line {lines} ({count} in all): automatic captions may have misheard, or the text is garbled. No practice was made. Fix or delete those lines, or try another part, and try again."
     }
   },
   "login": {

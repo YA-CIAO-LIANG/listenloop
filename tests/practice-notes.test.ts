@@ -151,6 +151,24 @@ describe("translateCached", () => {
     expect(d.cache.entries.size).toBe(0);
   });
 
+  it("flags captions that aren't language, cached apart (D303)", async () => {
+    const d = deps();
+    const captions = { from: "en", to: "zh-Hant", flagUnclear: true } as const;
+    const lines = ["Hello there.", "zzz qwpo"];
+    expect(await translateCached(d, lines, captions)).toEqual({
+      ok: true,
+      value: ["[zh-Hant] 譯 Hello there.", "[?]"],
+    });
+    // Translating the same lines without the check asks again.
+    expect(
+      await translateCached(d, lines, { from: "en", to: "zh-Hant" }),
+    ).toEqual({
+      ok: true,
+      value: ["[zh-Hant] 譯 Hello there.", "[zh-Hant] 譯 zzz qwpo"],
+    });
+    expect(d.reserve).toHaveBeenCalledTimes(2);
+  });
+
   it("spends nothing on nothing", async () => {
     const d = deps();
     expect(await translateCached(d, [], zhToEn)).toEqual({

@@ -1,5 +1,6 @@
 "use server";
 
+import { UNCLEAR_LINE } from "@/lib/ai/prompts";
 import { garbledLines } from "@/lib/transcript-check";
 import { revalidatePath } from "next/cache";
 import { creationAllowed } from "@/auth/creation-quota";
@@ -139,7 +140,11 @@ export async function createYouTubePractice(
   const sentences = cleanSentences(raw.sentences, video.durationSeconds);
   if (!sentences) return { ok: false, reason: "invalid" };
   // Garbled subtitles never become a practice (D302).
-  if (garbledLines(sentences.map((s) => s.en)).length > 0) {
+  if (
+    garbledLines(sentences.map((s) => s.en)).length > 0 ||
+    // Lines the AI found aren't language (D303).
+    sentences.some((s) => s.zh === UNCLEAR_LINE)
+  ) {
     return { ok: false, reason: "garbled" };
   }
   const long = can(plan, {

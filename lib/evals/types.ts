@@ -20,6 +20,8 @@ export type Rule =
   | { kind: "namesKept"; names: string[] }
   | { kind: "taiwanUsage" }
   | { kind: "includes"; line: number; anyOf: string[] }
+  /** Exactly these lines (0-based) are flagged as not language (D303). */
+  | { kind: "unclearLines"; lines: number[] }
   // segment
   | { kind: "modelSplitKept" }
   | { kind: "pieceCount"; min: number; max: number }
@@ -71,7 +73,13 @@ type CaseBase = {
 export type EvalCase =
   | (CaseBase & {
       operation: "translate";
-      input: { lines: string[]; from: TextLanguage; to: TextLanguage };
+      input: {
+        lines: string[];
+        from: TextLanguage;
+        to: TextLanguage;
+        /** YouTube captions (D303): unclear lines come back flagged. */
+        flagUnclear?: boolean;
+      };
     })
   | (CaseBase & {
       operation: "segment";

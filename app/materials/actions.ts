@@ -154,6 +154,8 @@ export type TranslateResult =
 export async function translateSentences(
   sentences: unknown,
   language: unknown,
+  /** YouTube captions (D303): lines that aren't language come back flagged. */
+  options?: unknown,
 ): Promise<TranslateResult> {
   const creator = await getCreator();
   if (!creator || !(await creationAllowed(creator)).ok) {
@@ -177,7 +179,13 @@ export async function translateSentences(
     sentences,
     language === "zh"
       ? { from: "zh-Hant", to: "en" }
-      : { from: "en", to: "zh-Hant" },
+      : {
+          from: "en",
+          to: "zh-Hant",
+          ...((options as { captions?: unknown } | undefined)?.captions === true
+            ? { flagUnclear: true }
+            : {}),
+        },
   );
   return translated.ok
     ? { ok: true, translations: translated.value }

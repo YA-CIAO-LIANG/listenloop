@@ -1,3 +1,4 @@
+import { UNCLEAR_LINE } from "@/lib/ai/prompts";
 import { hasFullWidth, textLength } from "@/lib/content-fixes";
 import type { RichNotes } from "@/lib/custom-practice/rich-notes";
 import { shownAnswer, type Processed } from "./pipeline";
@@ -35,7 +36,13 @@ const MAINLAND_WORDS = [
 /** The rules each step's answers can be checked by. */
 export const RULES_FOR: Record<EvalCase["operation"], readonly Rule["kind"][]> =
   {
-    translate: ["sameLineCount", "namesKept", "taiwanUsage", "includes"],
+    translate: [
+      "sameLineCount",
+      "namesKept",
+      "taiwanUsage",
+      "includes",
+      "unclearLines",
+    ],
     segment: ["modelSplitKept", "pieceCount", "keptWhole", "pieceWordsMax"],
     annotate: [
       "notesMaxChars",
@@ -160,6 +167,19 @@ export function checkRule(
         if (simplified) return fail(rule, `有簡體字「${simplified}」`);
         const word = MAINLAND_WORDS.find((w) => text.includes(w));
         return check(rule, !word, `用了大陸用語「${word}」`);
+      }
+      case "unclearLines": {
+        const flagged = lines.flatMap((line, i) =>
+          line === UNCLEAR_LINE ? [i] : [],
+        );
+        const want = [...rule.lines].sort((a, b) => a - b);
+        return check(
+          rule,
+          lines.length > 0 &&
+            flagged.length === want.length &&
+            flagged.every((line, i) => line === want[i]),
+          `標成看不懂的行：${flagged.join(", ") || "無"}，應為 ${want.join(", ") || "無"}`,
+        );
       }
       case "includes": {
         const line = lines[rule.line] ?? "";

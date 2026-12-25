@@ -1,11 +1,11 @@
 {
-  "version": "00650429a4ad",
+  "version": "815706282f90",
   "judgeVersion": 1,
   "model": "gpt-5-mini",
-  "total": 96.37,
+  "total": 96.93,
   "byOperation": {
     "segment": 100,
-    "translate": 97.69,
+    "translate": 98.7,
     "annotate": 94.17,
     "compose": 92.99,
     "describe": 100,
@@ -116,6 +116,56 @@
       "id": "translate-zh-en-name",
       "score": 100,
       "requestHash": "988443712dc53d24:19356f8029d78e69"
+    },
+    {
+      "id": "caption-misheard",
+      "score": 100,
+      "requestHash": "c05ae257a8f0c250:63ca132d4eedbf14"
+    },
+    {
+      "id": "caption-keyboard",
+      "score": 100,
+      "requestHash": "c3bb2b76788d9e34:3d7bf03963b6541a"
+    },
+    {
+      "id": "caption-broken-chars",
+      "score": 100,
+      "requestHash": "833a3a8a74406cf6:fde5d6e090266d04"
+    },
+    {
+      "id": "caption-word-salad",
+      "score": 100,
+      "requestHash": "39bb8711d9a87792:340d6564c3fcb785"
+    },
+    {
+      "id": "caption-all-bad",
+      "score": 100,
+      "requestHash": "829e96af84ed8bbe:7eb21de13cadd8a3"
+    },
+    {
+      "id": "caption-mixed",
+      "score": 100,
+      "requestHash": "db36613304cd9a3e:d82987e754ebfe13"
+    },
+    {
+      "id": "caption-casual-ok",
+      "score": 100,
+      "requestHash": "3932acf38ff6c373:dcb446f18232626a"
+    },
+    {
+      "id": "caption-labels-ok",
+      "score": 100,
+      "requestHash": "6f589ca7c8f8058c:dabaafe13a400a25"
+    },
+    {
+      "id": "caption-lowercase-ok",
+      "score": 100,
+      "requestHash": "74c5116ddfd16aac:d7aeff36e19ffc10"
+    },
+    {
+      "id": "caption-slang-ok",
+      "score": 100,
+      "requestHash": "0ba9735cfb3a23db:c16b539a6748c038"
     },
     {
       "id": "annotate-long",

@@ -109,8 +109,11 @@ async function callProvider(
   const language = provider(fetchImpl, deployment);
   switch (evalCase.operation) {
     case "translate": {
-      const { lines, from, to } = evalCase.input;
-      return language.translate(lines, { from, to });
+      const { lines, from, to, flagUnclear } = evalCase.input;
+      return language.translate(
+        lines,
+        flagUnclear ? { from, to, flagUnclear } : { from, to },
+      );
     }
     case "segment":
       return language.segment(evalCase.input.lines, evalCase.input.language);

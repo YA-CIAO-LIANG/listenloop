@@ -87,6 +87,7 @@ describe("YouTubeCreate (D97)", () => {
     expect(translate).toHaveBeenCalledWith(
       ["so how does sleep work?", "Let's find out."],
       "en",
+      { captions: true },
     );
     expect(screen.getByText("0:01–0:04")).toBeDefined();
     expect((screen.getByLabelText("英文標題") as HTMLInputElement).value).toBe(
@@ -149,6 +150,28 @@ describe("YouTubeCreate (D97)", () => {
     await click(/斷句並翻譯/);
     expect(screen.getByRole("alert").textContent).toContain("第 1 句");
     expect(translate).not.toHaveBeenCalled();
+  });
+
+  it("makes nothing when the AI finds a line isn't language (D303)", async () => {
+    const { translate, create } = setup();
+    translate.mockImplementationOnce(async (lines: string[]) => ({
+      ok: true as const,
+      translations: lines.map((line, i) => (i === 1 ? "[?]" : `中：${line}`)),
+    }));
+    fireEvent.change(screen.getByLabelText("YouTube 影片連結"), {
+      target: { value: "ccVideo0001" },
+    });
+    await click("讀取影片");
+    fireEvent.change(screen.getByLabelText("字幕記錄（含時間）"), {
+      target: {
+        value:
+          "0:01\nSo here we go.\n0:05\nthe fourth of jewelry purple sandwich",
+      },
+    });
+    await click(/斷句並翻譯/);
+    expect(screen.getByRole("alert").textContent).toContain("第 2 句");
+    expect(screen.queryByRole("button", { name: "建立練習" })).toBeNull();
+    expect(create).not.toHaveBeenCalled();
   });
 
   it("is a paid feature: the free plan sees what it is and the plans", () => {

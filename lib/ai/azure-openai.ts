@@ -280,10 +280,10 @@ export function azureOpenAiLanguage(
         fetchImpl,
         (status) => status === 400 || status === 200,
       ),
-    async translate(texts, { from, to }) {
+    async translate(texts, { from, to, flagUnclear }) {
       const { value, usage } = await generate(
         "translations",
-        TRANSLATE_INSTRUCTIONS(from, to),
+        TRANSLATE_INSTRUCTIONS(from, to, flagUnclear),
         { lines: texts },
         translateBudget(texts),
       );
