@@ -56,17 +56,38 @@ if (!HAS_SIDE_PANEL) {
   });
 }
 
+/**
+ * Install and startup can both run this at once: one at a time, so the
+ * menu is made once, and a "duplicate id" left over is read here instead
+ * of showing as the extension's error (Joe, 2026-12-26).
+ */
+let settingUp = Promise.resolve();
+
 function setUp() {
   chrome.sidePanel
     ?.setPanelBehavior({ openPanelOnActionClick: true })
     .catch(() => {});
-  chrome.contextMenus.removeAll(() => {
-    chrome.contextMenus.create({
-      id: MENU_ID,
-      title: chrome.i18n.getMessage("menuPracticeSelection"),
-      contexts: ["selection"],
-    });
-  });
+  settingUp = settingUp
+    .then(
+      () =>
+        new Promise((resolve) => {
+          chrome.contextMenus.removeAll(() => {
+            void chrome.runtime.lastError;
+            chrome.contextMenus.create(
+              {
+                id: MENU_ID,
+                title: chrome.i18n.getMessage("menuPracticeSelection"),
+                contexts: ["selection"],
+              },
+              () => {
+                void chrome.runtime.lastError;
+                resolve();
+              },
+            );
+          });
+        }),
+    )
+    .catch(() => {});
 }
 
 chrome.runtime.onInstalled.addListener(setUp);
