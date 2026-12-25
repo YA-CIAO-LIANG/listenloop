@@ -27,6 +27,8 @@
   let loaded = null;
   /** The text selected for "Practice the selected text". */
   let selection = null;
+  /** The tab whose selected text is being practiced (D306), if any. */
+  let markedTab = null;
   /** The video the frame's practice plays (from its last check or play). */
   let watched = null;
   /** The tab the last sentence was sent to. */
@@ -70,6 +72,7 @@
       return null;
     }
     await chrome.storage.session.remove("selection");
+    if (typeof stored.tabId === "number") markedTab = stored.tabId;
     return { text: stored.text, title: stored.title, url: stored.url };
   }
 
@@ -378,8 +381,48 @@
       case "open":
         void chrome.tabs.create({ url: SITE + message.path, windowId });
         return;
+      case "page:highlight":
+        void highlightPage(message.text);
+        return;
     }
   });
+
+  // ---- The article's highlighter (D306) ----
+  // The page the text was selected on: the context menu's click let the
+  // extension into that tab (activeTab) until it goes to another page, so
+  // its sentences can be marked as they play. No other page is touched.
+
+  async function highlightPage(text) {
+    // Otherwise the tab in front, if the extension may run there (a page
+    // it was let into); YouTube has its own captions.
+    let tabId = markedTab;
+    if (tabId === null) {
+      const tab = await activeTab();
+      if (!tab || videoOf(tab) || tab.url?.startsWith(SITE)) return;
+      tabId = tab.id;
+    }
+    try {
+      // The highlighter once per page, then the sentence (both in the
+      // extension's own world on that page).
+      const [{ result: ready } = {}] = await chrome.scripting.executeScript({
+        target: { tabId },
+        func: () => typeof globalThis.markSentence === "function",
+      });
+      if (!ready) {
+        await chrome.scripting.executeScript({
+          target: { tabId },
+          files: ["src/highlight.js"],
+        });
+      }
+      await chrome.scripting.executeScript({
+        target: { tabId },
+        func: (sentence) => globalThis.markSentence(sentence),
+        args: [text],
+      });
+    } catch {
+      // Not allowed there (another page now), or the tab is gone.
+    }
+  }
 
   // ---- The bar ----
 

@@ -1,11 +1,12 @@
 "use client";
 
-import { useCallback, useMemo } from "react";
+import { useCallback, useEffect, useMemo } from "react";
 import { DEFAULT_PADDING, paddedSegment } from "@/lib/player/padding";
 import type { PracticeMaterial } from "@/lib/practice-material";
 import { useAudioPlayer } from "./audio/useAudioPlayer";
 import { useExtensionMode } from "./extension/useExtensionMode";
 import { useRemotePlayer } from "./extension/useRemotePlayer";
+import { sendToPanel } from "./extension/bridge";
 import type { RemotePlayerStatus } from "@/lib/extension";
 import {
   useYouTubePlayer,
@@ -53,6 +54,16 @@ export function useSentencePlayer(
   material: PracticeMaterial,
   /** Playback speed for audio (D73); YouTube always plays at 1×. */
   rate = 1,
+  {
+    markOnPage = false,
+  }: {
+    /**
+     * In the side panel, mark each sentence as it plays on the page its
+     * text was selected from (D306). Not for dictation: it would show the
+     * answer.
+     */
+    markOnPage?: boolean;
+  } = {},
 ): SentencePlayer {
   const { sentences } = material;
   // A learner's recording plays each sentence's padded times (D130).
@@ -82,8 +93,34 @@ export function useSentencePlayer(
     [remoteId, remotePlay, localPlay, sentences],
   );
 
+  const marking = inExtension && markOnPage && !!material.audioUrls;
+  const audioPlay = audio.playSentence;
+  const playAudioSentence = useCallback(
+    (index: number, onEnd?: () => void) => {
+      if (marking) {
+        sendToPanel({
+          type: "page:highlight",
+          text: sentences[index]?.en ?? null,
+        });
+      }
+      audioPlay(index, onEnd);
+    },
+    [marking, audioPlay, sentences],
+  );
+  useEffect(() => {
+    if (!marking) return;
+    return () => {
+      sendToPanel({ type: "page:highlight", text: null });
+    };
+  }, [marking]);
+
   if (material.audioUrls) {
-    return { kind: "audio", ...audio, containerRef: noop };
+    return {
+      kind: "audio",
+      ...audio,
+      playSentence: playAudioSentence,
+      containerRef: noop,
+    };
   }
   if (remoteId) {
     return {

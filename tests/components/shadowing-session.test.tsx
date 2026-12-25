@@ -264,6 +264,51 @@ describe("ShadowingSession", () => {
     expect(screen.getByText("第 2 / 2 句")).toBeDefined();
   });
 
+  it("just reads, without playing first (Joe, 2026-12-26)", async () => {
+    const store = await renderSession();
+    playSegment.mockClear();
+    fireEvent.click(button("只念（不播放）"));
+    expect(playSegment).not.toHaveBeenCalled();
+    expect(screen.getByText("正在聽你念…")).toBeDefined();
+    say("go home");
+    expect(store.saved()?.days[2]?.sentences?.[0]?.done).toBe(true);
+  });
+
+  it("just listens, without reading after (Joe, 2026-12-26)", async () => {
+    await renderSession();
+    playSegment.mockClear();
+    fireEvent.click(button("只聽這句"));
+    expect(playSegment).toHaveBeenCalledTimes(1);
+    finishPlaying();
+    expect(screen.queryByText("正在聽你念…")).toBeNull();
+    expect(FakeRecognition.last).toBeUndefined();
+  });
+
+  it("shows a YouTube practice's words and grammar too", async () => {
+    renderWithIntl(
+      <ShadowingSession
+        video={{
+          ...video,
+          vocab: [
+            {
+              sentence: 0,
+              word: "home",
+              pos: "n.",
+              zh: "家",
+              example: "Go home.",
+            },
+          ],
+          grammar: [],
+        }}
+        day={2}
+        title="第 2 天：跟讀"
+        store={memoryStore()}
+      />,
+    );
+    await act(async () => {});
+    expect(screen.getByText("家")).toBeDefined();
+  });
+
   it("underlines missed words below 70% and lets the learner try again", async () => {
     const store = await renderSession();
     fireEvent.click(button("播放並跟讀"));

@@ -127,6 +127,8 @@ async function rememberSelection(info, tab) {
       text: text.slice(0, 20_000),
       title: tab.title ?? null,
       url: tab.url ?? null,
+      // The page the text came from, to mark its sentences (D306).
+      tabId: tab.id,
       windowId: tab.windowId,
       at: Date.now(),
     },

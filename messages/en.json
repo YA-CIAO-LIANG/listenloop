@@ -582,7 +582,25 @@
     "lockedShort": "Handout: unlocks after Day 1",
     "open": "Bilingual handout",
     "loading": "Loading…",
-    "marksNote": "Words with the orange highlighter and a solid underline are the ones you misheard or missed on Day 1 this week; give them extra attention."
+    "marksNote": "Words with the orange highlighter and a solid underline are the ones you misheard or missed on Day 1 this week; give them extra attention.",
+    "settings": {
+      "title": "Handout settings",
+      "layoutLegend": "Handout layout",
+      "layouts": {
+        "sections": "Sections",
+        "bySentence": "By sentence"
+      },
+      "fieldsLegend": "Show",
+      "fields": {
+        "zh": "Chinese",
+        "chunks": "Structure",
+        "connected": "Linked sounds",
+        "vocab": "Words",
+        "grammar": "Grammar",
+        "examples": "Examples",
+        "ipa": "IPA"
+      }
+    }
   },
   "shadowing": {
     "title": "Day {day}: Shadowing",
@@ -652,7 +670,9 @@
     },
     "introLast": "The last day: listen to a sentence, then say it. Finish every sentence to pass the week. Use Chrome (computer or Android), or Safari on iPhone.",
     "pausedHint": "Paused: press play in YouTube to go on, or replay the sentence here",
-    "replayPaused": "Replay this sentence"
+    "replayPaused": "Replay this sentence",
+    "hearOnly": "Just listen",
+    "readOnly": "Just read (no audio)"
   },
   "account": {
     "signIn": "Sign in",

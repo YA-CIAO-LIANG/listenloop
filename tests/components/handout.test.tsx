@@ -221,3 +221,34 @@ describe("Handout highlighter (D68)", () => {
     );
   });
 });
+
+describe("Handout layout and parts (D306)", () => {
+  it("puts each sentence's words under it, by sentence", async () => {
+    window.localStorage.clear();
+    renderWithIntl(<Handout video={sintel} />);
+    await userEvent.click(screen.getByRole("radio", { name: "逐句講解" }));
+    const word = sintel.vocab[0];
+    const english = screen.getByText(sintel.sentences[word.sentence].en);
+    const item = english.closest("li")!;
+    expect(within(item).getByText(word.word)).toBeDefined();
+    // No separate vocabulary section any more.
+    expect(screen.queryByRole("heading", { name: "單字" })).toBeNull();
+    window.localStorage.clear();
+  });
+
+  it("hides the parts the learner unticks, and remembers it", async () => {
+    window.localStorage.clear();
+    const { unmount } = renderWithIntl(<Handout video={sintel} />);
+    await userEvent.click(screen.getByRole("checkbox", { name: "中文翻譯" }));
+    await userEvent.click(screen.getByRole("checkbox", { name: "單字" }));
+    expect(screen.queryByText("這把刀有一段黑暗的過去。")).toBeNull();
+    expect(screen.queryByRole("table", { name: "單字" })).toBeNull();
+    unmount();
+    renderWithIntl(<Handout video={sintel} />);
+    expect(
+      (screen.getByRole("checkbox", { name: "中文翻譯" }) as HTMLInputElement)
+        .checked,
+    ).toBe(false);
+    window.localStorage.clear();
+  });
+});

@@ -582,7 +582,25 @@
     "lockedShort": "雙語講義：完成第 1 天後開放",
     "open": "看雙語講義",
     "loading": "載入中…",
-    "marksNote": "用橘色螢光筆、加上實線底線的，是你這週第 1 天聽錯或漏掉的字，複習時特別注意。"
+    "marksNote": "用橘色螢光筆、加上實線底線的，是你這週第 1 天聽錯或漏掉的字，複習時特別注意。",
+    "settings": {
+      "title": "講義設定",
+      "layoutLegend": "講義排版",
+      "layouts": {
+        "sections": "分開列表",
+        "bySentence": "逐句講解"
+      },
+      "fieldsLegend": "顯示的內容",
+      "fields": {
+        "zh": "中文翻譯",
+        "chunks": "句子結構",
+        "connected": "連音",
+        "vocab": "單字",
+        "grammar": "文法",
+        "examples": "例句",
+        "ipa": "音標"
+      }
+    }
   },
   "shadowing": {
     "title": "第 {day} 天：跟讀",
@@ -652,7 +670,9 @@
     },
     "introLast": "最後一天：聽一句，跟著念一句。每句都完成，就通過這一週。建議用 Chrome（電腦或 Android），iPhone 用 Safari。",
     "pausedHint": "已暫停：在 YouTube 按播放繼續，或按這裡重播這句",
-    "replayPaused": "重播這句"
+    "replayPaused": "重播這句",
+    "hearOnly": "只聽這句",
+    "readOnly": "只念（不播放）"
   },
   "account": {
     "signIn": "登入",

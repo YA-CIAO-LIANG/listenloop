@@ -210,6 +210,15 @@ describe("the messages", () => {
         lines: [],
       }),
     ).toMatchObject({ size: "medium" });
+    // The article's highlighter (D306): a sentence, capped, or null.
+    expect(
+      parse({ ...mark, type: "page:highlight", text: "x".repeat(3000) }),
+    ).toEqual({ type: "page:highlight", text: "x".repeat(2000) });
+    expect(parse({ ...mark, type: "page:highlight", text: null })).toEqual({
+      type: "page:highlight",
+      text: null,
+    });
+    expect(parse({ ...mark, type: "page:highlight", text: 5 })).toBeNull();
     expect(
       parse({ ...mark, type: "captions:set", youtubeId: "9G5hE_tJIpA" }),
     ).toBeNull();
