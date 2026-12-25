@@ -1,0 +1,469 @@
+{
+  "slug": "m-the-lighthouse-lens",
+  "series": "exam",
+  "title": "The Lens That Made Lighthouses Brighter",
+  "titleZh": "讓燈塔變亮的透鏡",
+  "subtitle": "托福風格歷史講課：十九世紀一種新透鏡，怎麼讓航海更安全？",
+  "format": "monologue",
+  "accent": "gb",
+  "meta": {
+    "category": "exam",
+    "scenario": "toefl-lecture-history",
+    "level": "advanced",
+    "exam": "toefl",
+    "examTarget": "toefl-100"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Today I want to look at an invention that saved thousands of lives, though most people have never heard of it.",
+      "zh": "今天我想談一項救了成千上萬條人命的發明，雖然大多數人從沒聽過它。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "invention",
+            "inSentence": "invention",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "發明",
+            "ipa": "/ɪnˈvɛnʃən/",
+            "collocations": ["a useful invention"],
+            "examples": [
+              {
+                "en": "The phone was a great invention.",
+                "zh": "電話是偉大的發明。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "though 引導讓步子句",
+            "quote": "though most people have never heard of it",
+            "explanation": "though 放在句子後半，表示「雖然；不過」，補充一個和前面相反的事實。",
+            "examples": [
+              {
+                "en": "The food was good, though it was expensive.",
+                "zh": "食物很好吃，雖然很貴。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "In the early nineteenth century, lighthouses relied on oil lamps and curved mirrors.",
+      "zh": "十九世紀初，燈塔靠的是油燈和曲面鏡。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "rely on",
+            "inSentence": "relied on",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "依靠；仰賴",
+            "ipa": "/rɪˈlaɪ ɑn/",
+            "collocations": ["rely on someone"],
+            "examples": [
+              {
+                "en": "Many farmers rely on rain.",
+                "zh": "許多農夫靠雨水過活。"
+              }
+            ]
+          },
+          {
+            "term": "curved",
+            "inSentence": "curved",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "彎曲的",
+            "ipa": "/kɜrvd/",
+            "collocations": ["a curved line"],
+            "examples": [
+              {
+                "en": "The road is curved here.",
+                "zh": "這段路是彎的。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The problem was that much of the light escaped in the wrong directions, so the beam was surprisingly weak.",
+      "zh": "問題是很多光往錯誤的方向散掉了，所以光束弱得出奇。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [
+          {
+            "text": "The problem was that",
+            "note": "講課中說出 the problem，接下來通常會介紹解決方法，是常見的考題結構。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "beam",
+            "inSentence": "beam",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "光束",
+            "ipa": "/bim/",
+            "collocations": ["a beam of light"],
+            "examples": [
+              {
+                "en": "A beam of sunlight came through the window.",
+                "zh": "一道陽光從窗戶照進來。"
+              }
+            ]
+          },
+          {
+            "term": "escape",
+            "inSentence": "escaped",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "（光、氣體）散失；逸出",
+            "ipa": "/ɪˈskeɪp/",
+            "collocations": ["heat escapes"],
+            "examples": [
+              {
+                "en": "Close the door so the heat doesn't escape.",
+                "zh": "把門關上，熱氣才不會散掉。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "In 1822, a French physicist named Augustin Fresnel proposed a completely different design.",
+      "zh": "1822 年，一位名叫菲涅耳的法國物理學家提出了截然不同的設計。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "physicist",
+            "inSentence": "physicist",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "物理學家",
+            "ipa": "/ˈfɪzɪsɪst/",
+            "collocations": ["a famous physicist"],
+            "examples": [
+              {
+                "en": "Einstein was a physicist.",
+                "zh": "愛因斯坦是物理學家。"
+              }
+            ]
+          },
+          {
+            "term": "propose",
+            "inSentence": "proposed",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "提出（計畫、想法）",
+            "ipa": "/prəˈpoʊz/",
+            "collocations": ["propose a plan"],
+            "examples": [
+              {
+                "en": "She proposed a new idea.",
+                "zh": "她提出了一個新點子。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Instead of one thick piece of glass, his lens used many rings of glass prisms.",
+      "zh": "他的透鏡不是一整塊厚玻璃，而是用了一圈圈的玻璃稜鏡。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "prism",
+            "inSentence": "prisms",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "稜鏡",
+            "ipa": "/ˈprɪzəm/",
+            "collocations": ["a glass prism"],
+            "examples": [
+              {
+                "en": "A prism splits light into colors.",
+                "zh": "稜鏡會把光分成各種顏色。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "instead of + 名詞",
+            "quote": "Instead of one thick piece of glass",
+            "explanation": "instead of 後面接名詞或動名詞，表示「不是……而是」。",
+            "examples": [
+              {
+                "en": "Instead of the bus, we took a taxi.",
+                "zh": "我們沒搭公車，改搭計程車。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Each ring bent the light so that almost all of it traveled out in a single, narrow beam.",
+      "zh": "每一圈都會折射光線，讓幾乎所有的光都集中成一道窄窄的光束射出去。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "bend",
+            "inSentence": "bent",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "使彎曲；（光）折射",
+            "ipa": "/bɛnd/",
+            "collocations": ["bend light", "bend a wire"],
+            "examples": [
+              {
+                "en": "Water bends light.",
+                "zh": "水會讓光折射。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "so that 表示結果或目的",
+            "quote": "so that almost all of it traveled out",
+            "explanation": "so that 引導子句，說明前面動作造成的結果或目的。",
+            "examples": [
+              {
+                "en": "He spoke slowly so that everyone could follow.",
+                "zh": "他講得很慢，讓大家都跟得上。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "As a result, ships could see the light from much farther away.",
+      "zh": "因此，船隻可以從遠得多的地方看到燈光。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "as a result",
+            "inSentence": "As a result",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "結果；因此",
+            "ipa": "/æz ə rɪˈzʌlt/",
+            "collocations": ["as a result of"],
+            "examples": [
+              {
+                "en": "It rained, and as a result the game was canceled.",
+                "zh": "下雨了，結果比賽取消。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The design also needed far less glass than an ordinary lens of the same power.",
+      "zh": "這種設計所需的玻璃也比同樣效能的一般透鏡少得多。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "ordinary",
+            "inSentence": "ordinary",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "普通的；一般的",
+            "ipa": "/ˈɔrdəˌnɛri/",
+            "collocations": ["an ordinary day"],
+            "examples": [
+              {
+                "en": "It was just an ordinary Monday.",
+                "zh": "那只是個普通的星期一。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "far + 比較級",
+            "quote": "far less glass",
+            "explanation": "far、much 放在比較級前面加強語氣，表示「……得多」。",
+            "examples": [
+              {
+                "en": "This road is far safer.",
+                "zh": "這條路安全得多。"
+              }
+            ],
+            "pitfall": "less 用在不可數名詞（glass），可數名詞要用 fewer。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Within a few decades, lighthouses along coastlines around the world had switched to Fresnel lenses.",
+      "zh": "短短幾十年內，世界各地海岸的燈塔都已改用菲涅耳透鏡。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "decade",
+            "inSentence": "decades",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "十年",
+            "ipa": "/ˈdɛkeɪd/",
+            "collocations": ["for decades", "the past decade"],
+            "examples": [
+              {
+                "en": "They have lived here for two decades.",
+                "zh": "他們在這裡住了二十年。"
+              }
+            ]
+          },
+          {
+            "term": "switch to",
+            "inSentence": "switched to",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "改用；轉換成",
+            "ipa": "/swɪtʃ tu/",
+            "collocations": ["switch to a new phone"],
+            "examples": [
+              {
+                "en": "We switched to online classes.",
+                "zh": "我們改成線上上課。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "過去完成式 had + p.p.",
+            "quote": "had switched",
+            "explanation": "過去完成式表示在過去某個時間點（幾十年後）之前已經完成的事。",
+            "examples": [
+              {
+                "en": "By 1900, most cities had built railways.",
+                "zh": "到了 1900 年，大多數城市都已建好鐵路。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "So when you study this period, remember that safer sea travel came not only from better ships, but also from better light.",
+      "zh": "所以研究這個時期時，要記得航海變得更安全，不只是因為船更好，也因為燈光更好。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [
+          {
+            "text": "remember that",
+            "note": "講者在結尾說 remember that…，通常就是這段講課的主旨。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "sea travel",
+            "inSentence": "sea travel",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "海上旅行；航海",
+            "ipa": "/si ˈtrævəl/",
+            "collocations": ["safe sea travel"],
+            "examples": [
+              {
+                "en": "Sea travel was slow in the past.",
+                "zh": "以前航海很慢。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "not only … but also …",
+            "quote": "not only from better ships, but also from better light",
+            "explanation": "not only A but also B 表示「不只 A，還有 B」，A 和 B 要用相同的詞性或結構（這裡都是 from + 名詞）。",
+            "examples": [
+              {
+                "en": "She is not only smart but also kind.",
+                "zh": "她不只聰明，也很善良。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

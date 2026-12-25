@@ -1,0 +1,423 @@
+{
+  "slug": "m-fire-drill-on-thursday",
+  "series": "exam",
+  "title": "Fire Drill This Thursday",
+  "titleZh": "本週四消防演習",
+  "subtitle": "多益風格公告：演習時間、集合地點與該注意的事",
+  "format": "monologue",
+  "accent": "us",
+  "meta": {
+    "category": "exam",
+    "scenario": "toeic-announcement",
+    "level": "intermediate",
+    "exam": "toeic",
+    "examTarget": "toeic-750"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Attention, all staff. This is a reminder that the building will hold a fire drill this Thursday at ten thirty a.m.",
+      "zh": "各位同仁請注意。提醒大家，本大樓將於本週四上午 10:30 舉行消防演習。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "this Thursday at ten thirty a.m.",
+            "note": "多益公告題常考時間，星期和幾點都要記下來。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "fire drill",
+            "inSentence": "fire drill",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "消防演習",
+            "ipa": "/faɪər drɪl/",
+            "collocations": ["hold a fire drill"],
+            "examples": [
+              {
+                "en": "We have a fire drill twice a year.",
+                "zh": "我們一年舉行兩次消防演習。"
+              }
+            ]
+          },
+          {
+            "term": "reminder",
+            "inSentence": "reminder",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "提醒（的通知）",
+            "ipa": "/rɪˈmaɪndər/",
+            "collocations": ["a friendly reminder"],
+            "examples": [
+              {
+                "en": "This is a reminder about tomorrow's meeting.",
+                "zh": "提醒大家明天的會議。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "When the alarm sounds, please stop what you are doing and leave by the nearest stairway.",
+      "zh": "警報響起時，請停下手邊的工作，從最近的樓梯離開。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "stairway",
+            "inSentence": "stairway",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "樓梯（間）",
+            "ipa": "/ˈstɛrˌweɪ/",
+            "collocations": ["the main stairway"],
+            "examples": [
+              {
+                "en": "Use the stairway on the left.",
+                "zh": "請走左邊的樓梯。"
+              }
+            ]
+          },
+          {
+            "term": "sound",
+            "inSentence": "sounds",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "（警報、鈴聲）響起",
+            "ipa": "/saʊnd/",
+            "collocations": ["the bell sounds"],
+            "examples": [
+              {
+                "en": "Leave when the bell sounds.",
+                "zh": "鈴響時就離開。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Do not use the elevators, and do not go back for personal belongings.",
+      "zh": "請勿搭乘電梯，也不要回頭拿個人物品。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "belongings",
+            "inSentence": "belongings",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "隨身物品；財物",
+            "ipa": "/bɪˈlɔŋɪŋz/",
+            "collocations": ["personal belongings"],
+            "examples": [
+              {
+                "en": "Keep your belongings with you.",
+                "zh": "請隨身攜帶個人物品。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Once you are outside, go directly to the assembly point in the north parking lot.",
+      "zh": "到了室外，請直接前往北側停車場的集合點。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "assembly point",
+            "inSentence": "assembly point",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "（緊急時的）集合點",
+            "ipa": "/əˈsɛmbli pɔɪnt/",
+            "collocations": ["go to the assembly point"],
+            "examples": [
+              {
+                "en": "The assembly point is near the gate.",
+                "zh": "集合點在大門附近。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "once 引導時間子句",
+            "quote": "Once you are outside",
+            "explanation": "once 當連接詞，意思是「一旦；一……就」。",
+            "examples": [
+              {
+                "en": "Once you finish, you can leave.",
+                "zh": "你一做完就可以離開。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Each floor's safety warden will be wearing an orange vest and will check that everyone has left.",
+      "zh": "各樓層的安全負責人會穿橘色背心，並確認每個人都已離開。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "warden",
+            "inSentence": "warden",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "負責人；管理員",
+            "ipa": "/ˈwɔrdən/",
+            "collocations": ["a fire warden"],
+            "examples": [
+              {
+                "en": "Ask the warden if you need help.",
+                "zh": "需要幫忙就問負責人。"
+              }
+            ]
+          },
+          {
+            "term": "vest",
+            "inSentence": "vest",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "背心",
+            "ipa": "/vɛst/",
+            "collocations": ["a safety vest"],
+            "examples": [
+              {
+                "en": "Workers wear yellow vests.",
+                "zh": "工人穿黃色背心。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "未來進行式 will be + V-ing",
+            "quote": "will be wearing",
+            "explanation": "未來進行式描述未來某個時刻正在進行的狀態，公告中常用來說明「到時候會看到什麼」。",
+            "examples": [
+              {
+                "en": "I'll be waiting at the door.",
+                "zh": "我會在門口等。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The drill should take about fifteen minutes.",
+      "zh": "演習大約需要十五分鐘。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "take",
+            "inSentence": "take",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "花費（時間）",
+            "ipa": "/teɪk/",
+            "collocations": ["take an hour"],
+            "examples": [
+              {
+                "en": "The trip takes two hours.",
+                "zh": "這趟路程要兩小時。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "If you are expecting visitors at that time, please let them know in advance, or consider rescheduling your meeting.",
+      "zh": "如果您那時有訪客，請事先告知對方，或考慮把會議改期。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "in advance",
+            "inSentence": "in advance",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "事先；提前",
+            "ipa": "/ɪn ədˈvæns/",
+            "collocations": ["book in advance"],
+            "examples": [
+              {
+                "en": "Please pay in advance.",
+                "zh": "請事先付款。"
+              }
+            ]
+          },
+          {
+            "term": "reschedule",
+            "inSentence": "rescheduling",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "改期；重新安排時間",
+            "ipa": "/riˈskɛdʒul/",
+            "collocations": ["reschedule a meeting"],
+            "examples": [
+              {
+                "en": "Can we reschedule for Friday?",
+                "zh": "我們可以改到星期五嗎？"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "consider + V-ing",
+            "quote": "consider rescheduling",
+            "explanation": "consider 後面接動名詞，不接 to 不定詞。",
+            "examples": [
+              {
+                "en": "Have you considered moving?",
+                "zh": "你考慮過搬家嗎？"
+              }
+            ],
+            "pitfall": "consider rescheduling，不是 consider to reschedule。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Employees who need assistance on the stairs should contact the facilities office by Wednesday afternoon.",
+      "zh": "在樓梯上需要協助的員工，請在週三下午前聯絡總務處。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "assistance",
+            "inSentence": "assistance",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "協助",
+            "ipa": "/əˈsɪstəns/",
+            "collocations": ["need assistance"],
+            "examples": [
+              {
+                "en": "Please ask if you need assistance.",
+                "zh": "需要協助請告訴我們。"
+              }
+            ]
+          },
+          {
+            "term": "facilities office",
+            "inSentence": "facilities office",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "總務處；設施管理處",
+            "ipa": "/fəˈsɪlətiz ˈɔfɪs/",
+            "collocations": ["call the facilities office"],
+            "examples": [
+              {
+                "en": "The facilities office fixed the light.",
+                "zh": "總務處修好了燈。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "by + 時間（期限）",
+            "quote": "by Wednesday afternoon",
+            "explanation": "by 表示「在……之前（最晚）」，是期限；until 表示動作一直持續到那時。",
+            "examples": [
+              {
+                "en": "Send it by Friday.",
+                "zh": "星期五前寄出。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Thank you for your cooperation.",
+      "zh": "謝謝大家的配合。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "cooperation",
+            "inSentence": "cooperation",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "合作；配合",
+            "ipa": "/koʊˌɑpəˈreɪʃən/",
+            "collocations": ["thank you for your cooperation"],
+            "examples": [
+              {
+                "en": "We need everyone's cooperation.",
+                "zh": "我們需要大家的配合。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

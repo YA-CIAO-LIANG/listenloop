@@ -1,0 +1,471 @@
+{
+  "slug": "m-withdrawing-from-a-course",
+  "series": "exam",
+  "title": "Withdrawing from a Course After the Deadline",
+  "titleZh": "過了退選期限還能停修嗎",
+  "subtitle": "托福風格校園對話：加退選結束後想放棄一門課，要注意什麼？",
+  "format": "dialogue",
+  "accent": "in",
+  "meta": {
+    "category": "exam",
+    "scenario": "toefl-campus",
+    "level": "intermediate",
+    "exam": "toefl",
+    "examTarget": "toefl-80"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Hi, I'd like to drop my statistics class, but the online system won't let me.",
+      "zh": "嗨，我想退選統計課，可是線上系統不讓我退。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "drop a class",
+            "inSentence": "drop my statistics class",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "退選一門課",
+            "ipa": "/drɑp ə klæs/",
+            "collocations": ["drop a course", "add or drop"],
+            "examples": [
+              {
+                "en": "I dropped my French class.",
+                "zh": "我退選了法文課。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "won't let + 受詞 + 原形動詞",
+            "quote": "won't let me",
+            "explanation": "let 後面接受詞和原形動詞，表示「讓某人做」；won't let 用在東西上，表示「怎麼試都不行」。",
+            "examples": [
+              {
+                "en": "The door won't let me in.",
+                "zh": "這扇門怎麼樣都進不去。"
+              }
+            ],
+            "pitfall": "let me drop，不是 let me to drop。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "That's because the add-drop period ended last Friday.",
+      "zh": "那是因為加退選期間上星期五就結束了。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "add-drop period",
+            "inSentence": "add-drop period",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "加退選期間",
+            "ipa": "/æd drɑp ˈpɪriəd/",
+            "collocations": ["during the add-drop period"],
+            "examples": [
+              {
+                "en": "You can change classes during the add-drop period.",
+                "zh": "加退選期間可以換課。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Oh no. Does that mean I'm stuck with it for the whole semester?",
+      "zh": "糟糕，那表示我整個學期都得上這門課嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "be stuck with",
+            "inSentence": "stuck with it",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "被迫接受；甩不掉",
+            "ipa": "/stʌk wɪð/",
+            "collocations": ["be stuck with a bill"],
+            "examples": [
+              {
+                "en": "We were stuck with the old computer.",
+                "zh": "我們只能將就用那台舊電腦。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Not necessarily. You can still withdraw until the end of week ten.",
+      "zh": "不一定。第十週結束前你還是可以停修。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [
+          {
+            "text": "Not necessarily",
+            "note": "托福對話常用這句轉折，後面才是真正的解決辦法，要專心聽。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "withdraw",
+            "inSentence": "withdraw",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "停修；退出",
+            "ipa": "/wɪðˈdrɔ/",
+            "collocations": ["withdraw from a course"],
+            "examples": [
+              {
+                "en": "She withdrew from the race.",
+                "zh": "她退出了比賽。"
+              }
+            ]
+          },
+          {
+            "term": "not necessarily",
+            "inSentence": "Not necessarily",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "不一定",
+            "ipa": "/nɑt ˌnɛsəˈsɛrəli/",
+            "collocations": ["not necessarily true"],
+            "examples": [
+              {
+                "en": "Expensive is not necessarily better.",
+                "zh": "貴的不一定比較好。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "The difference is that a withdrawal shows up on your transcript as a W.",
+      "zh": "差別在於停修會在成績單上顯示一個 W。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "transcript",
+            "inSentence": "transcript",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "成績單",
+            "ipa": "/ˈtrænskrɪpt/",
+            "collocations": ["an official transcript"],
+            "examples": [
+              {
+                "en": "Please send your transcript to the office.",
+                "zh": "請把成績單寄到辦公室。"
+              }
+            ]
+          },
+          {
+            "term": "show up",
+            "inSentence": "shows up",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "出現；顯示",
+            "ipa": "/ʃoʊ ʌp/",
+            "collocations": ["show up on the screen"],
+            "examples": [
+              {
+                "en": "The error shows up every time.",
+                "zh": "這個錯誤每次都會出現。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Will a W hurt my grade point average?",
+      "zh": "W 會影響我的平均成績嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "grade point average",
+            "inSentence": "grade point average",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "學業平均成績（GPA）",
+            "ipa": "/ɡreɪd pɔɪnt ˈævərɪdʒ/",
+            "collocations": ["raise your grade point average"],
+            "examples": [
+              {
+                "en": "Her grade point average is very high.",
+                "zh": "她的平均成績很高。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "No, it doesn't count toward your GPA, but you won't get a refund for the course.",
+      "zh": "不會，它不列入 GPA 計算，但這門課的學費不會退還。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "refund",
+            "inSentence": "refund",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "退款",
+            "ipa": "/ˈriˌfʌnd/",
+            "collocations": ["get a full refund"],
+            "examples": [
+              {
+                "en": "I asked for a refund.",
+                "zh": "我要求退款。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "count toward",
+            "quote": "count toward your GPA",
+            "explanation": "count toward 表示「計入；算進」某個總數或目標。",
+            "examples": [
+              {
+                "en": "These hours count toward your degree.",
+                "zh": "這些時數會算進你的學位要求。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "I see. And do I need my adviser's permission?",
+      "zh": "了解。那我需要指導老師同意嗎？",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "adviser",
+            "inSentence": "adviser's",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "（學業）指導老師",
+            "ipa": "/ədˈvaɪzər/",
+            "collocations": ["academic adviser"],
+            "examples": [
+              {
+                "en": "Talk to your adviser before you choose classes.",
+                "zh": "選課前先跟你的指導老師談談。"
+              }
+            ]
+          },
+          {
+            "term": "permission",
+            "inSentence": "permission",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "許可；同意",
+            "ipa": "/pərˈmɪʃən/",
+            "collocations": ["ask for permission"],
+            "examples": [
+              {
+                "en": "You need permission to use this room.",
+                "zh": "使用這間教室需要許可。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Yes. Fill out this form, get your adviser to sign it, and bring it back here.",
+      "zh": "需要。填好這張表，請你的指導老師簽名，再拿回來這裡。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "fill out",
+            "inSentence": "Fill out",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "填寫（表格）",
+            "ipa": "/fɪl aʊt/",
+            "collocations": ["fill out a form"],
+            "examples": [
+              {
+                "en": "Please fill out this application.",
+                "zh": "請填寫這份申請表。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "get + 人 + to + 原形動詞",
+            "quote": "get your adviser to sign it",
+            "explanation": "get someone to do something 表示「請（說服）某人做某事」，和 have someone do 意思接近，但 get 要加 to。",
+            "examples": [
+              {
+                "en": "I got my brother to help me.",
+                "zh": "我請我哥哥幫我。"
+              }
+            ],
+            "pitfall": "get 後面要用 to sign，have 後面才直接接 sign。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Just make sure you're still taking at least twelve credits, or your student visa could be affected.",
+      "zh": "只是要確認你還修至少十二學分，不然你的學生簽證可能會受影響。",
+      "speaker": 1,
+      "notes": {
+        "v": 2,
+        "difficulty": "hard",
+        "highlights": [
+          {
+            "text": "make sure",
+            "note": "托福校園對話最後的提醒常是考點，例如學分下限。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "credit",
+            "inSentence": "credits",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "學分",
+            "ipa": "/ˈkrɛdɪt/",
+            "collocations": ["earn credits", "a three-credit course"],
+            "examples": [
+              {
+                "en": "This course is worth three credits.",
+                "zh": "這門課三學分。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "祈使句 + or …（否則）",
+            "quote": "or your student visa could be affected",
+            "explanation": "祈使句後面接 or，表示「否則就會……」，常用來提醒後果。",
+            "examples": [
+              {
+                "en": "Hurry up, or you'll miss the bus.",
+                "zh": "快一點，不然你會錯過公車。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Good point. I'll check my schedule before I see my adviser.",
+      "zh": "說得好。我去找指導老師之前會先看一下我的課表。",
+      "speaker": 0,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "good point",
+            "inSentence": "Good point",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "說得有道理",
+            "ipa": "/ɡʊd pɔɪnt/",
+            "collocations": ["that's a good point"],
+            "examples": [
+              {
+                "en": "Good point. Let's ask her.",
+                "zh": "有道理，我們去問她。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "before 子句用現在式表示未來",
+            "quote": "before I see my adviser",
+            "explanation": "時間子句（before、when、after）裡用現在式表示未來，主要子句才用 will。",
+            "examples": [
+              {
+                "en": "I'll call you when I get home.",
+                "zh": "我到家時會打給你。"
+              }
+            ],
+            "pitfall": "不說 before I will see。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}

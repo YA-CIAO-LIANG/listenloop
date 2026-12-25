@@ -1,0 +1,382 @@
+{
+  "slug": "m-sports-day-announcement",
+  "series": "exam",
+  "title": "Sports Day Announcement",
+  "titleZh": "運動會宣布事項",
+  "subtitle": "全民英檢初級風格短講：運動會什麼時候、要帶什麼？",
+  "format": "monologue",
+  "accent": "in",
+  "meta": {
+    "category": "exam",
+    "scenario": "gept-short-talk",
+    "level": "beginner",
+    "exam": "gept",
+    "examTarget": "gept-elementary"
+  },
+  "source": {
+    "kind": "original"
+  },
+  "sentences": [
+    {
+      "en": "Good morning, students. This is an announcement about Sports Day.",
+      "zh": "同學們早安。這是一則關於運動會的宣布。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "announcement",
+            "inSentence": "announcement",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "宣布；公告",
+            "ipa": "/əˈnaʊnsmənt/",
+            "collocations": ["make an announcement"],
+            "examples": [
+              {
+                "en": "The teacher made an announcement.",
+                "zh": "老師宣布了一件事。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Sports Day will be next Friday, May tenth, on the school field.",
+      "zh": "運動會將在下週五，5 月 10 日，在學校操場舉行。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [
+          {
+            "text": "May tenth",
+            "note": "初級聽力常考日期，tenth 是序數，表示 10 日。"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "field",
+            "inSentence": "field",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "運動場；操場",
+            "ipa": "/fild/",
+            "collocations": ["a sports field"],
+            "examples": [
+              {
+                "en": "The boys are playing on the field.",
+                "zh": "男孩們在操場上玩。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Please come to school at seven forty, thirty minutes earlier than usual.",
+      "zh": "請在 7:40 到校，比平常早三十分鐘。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "than usual",
+            "inSentence": "than usual",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "比平常",
+            "ipa": "/ðæn ˈjuʒuəl/",
+            "collocations": ["earlier than usual", "later than usual"],
+            "examples": [
+              {
+                "en": "It's colder than usual today.",
+                "zh": "今天比平常冷。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Wear your sports uniform and comfortable shoes.",
+      "zh": "請穿運動服和舒適的鞋子。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "uniform",
+            "inSentence": "uniform",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "制服",
+            "ipa": "/ˈjunəˌfɔrm/",
+            "collocations": ["school uniform"],
+            "examples": [
+              {
+                "en": "We wear uniforms at school.",
+                "zh": "我們在學校穿制服。"
+              }
+            ]
+          },
+          {
+            "term": "comfortable",
+            "inSentence": "comfortable",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "舒服的",
+            "ipa": "/ˈkʌmftərbəl/",
+            "collocations": ["a comfortable chair"],
+            "examples": [
+              {
+                "en": "These shoes are comfortable.",
+                "zh": "這雙鞋很舒服。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Don't forget to bring a water bottle and a hat, because it may be hot.",
+      "zh": "別忘了帶水壺和帽子，因為天氣可能很熱。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "water bottle",
+            "inSentence": "water bottle",
+            "kind": "phrase",
+            "pos": "n.",
+            "zh": "水壺",
+            "ipa": "/ˈwɔtər ˈbɑtəl/",
+            "collocations": ["fill your water bottle"],
+            "examples": [
+              {
+                "en": "I left my water bottle at home.",
+                "zh": "我把水壺忘在家裡了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "Don't forget to + 原形動詞",
+            "quote": "Don't forget to bring",
+            "explanation": "Don't forget to do 是提醒別人「別忘了要去做」某事。",
+            "examples": [
+              {
+                "en": "Don't forget to call me.",
+                "zh": "別忘了打給我。"
+              }
+            ],
+            "pitfall": ""
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Each class will take part in the relay race and the tug-of-war.",
+      "zh": "每個班級都會參加大隊接力和拔河。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "take part in",
+            "inSentence": "take part in",
+            "kind": "phrase",
+            "pos": "phr. v.",
+            "zh": "參加",
+            "ipa": "/teɪk pɑrt ɪn/",
+            "collocations": ["take part in a game"],
+            "examples": [
+              {
+                "en": "I took part in the contest.",
+                "zh": "我參加了比賽。"
+              }
+            ]
+          },
+          {
+            "term": "tug-of-war",
+            "inSentence": "tug-of-war",
+            "kind": "word",
+            "pos": "n.",
+            "zh": "拔河",
+            "ipa": "/ˌtʌɡ əv ˈwɔr/",
+            "collocations": ["play tug-of-war"],
+            "examples": [
+              {
+                "en": "Our class won the tug-of-war.",
+                "zh": "我們班拔河贏了。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Parents are welcome to watch from the seats near the gym.",
+      "zh": "歡迎家長在體育館旁邊的座位區觀賽。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "be welcome to",
+            "inSentence": "are welcome to",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "歡迎（某人）做……",
+            "ipa": "/bi ˈwɛlkəm tu/",
+            "collocations": ["You're welcome to join us."],
+            "examples": [
+              {
+                "en": "You are welcome to visit us.",
+                "zh": "歡迎你來找我們。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "If it rains, Sports Day will move to the following Monday.",
+      "zh": "如果下雨，運動會會延到之後的那個星期一。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "medium",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "following",
+            "inSentence": "following",
+            "kind": "word",
+            "pos": "adj.",
+            "zh": "接下來的；之後的",
+            "ipa": "/ˈfɑloʊɪŋ/",
+            "collocations": ["the following day"],
+            "examples": [
+              {
+                "en": "We left the following morning.",
+                "zh": "我們隔天早上離開。"
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "point": "If + 現在式, will + 原形",
+            "quote": "If it rains, Sports Day will move",
+            "explanation": "條件句說未來可能發生的事：if 子句用現在式，主要子句用 will。",
+            "examples": [
+              {
+                "en": "If you study, you will pass.",
+                "zh": "如果你用功，就會及格。"
+              }
+            ],
+            "pitfall": "不說 If it will rain。"
+          }
+        ],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Lunch will be served in the classrooms at twelve.",
+      "zh": "午餐十二點在教室供應。",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "serve",
+            "inSentence": "served",
+            "kind": "word",
+            "pos": "v.",
+            "zh": "供應（餐點）",
+            "ipa": "/sɜrv/",
+            "collocations": ["serve dinner"],
+            "examples": [
+              {
+                "en": "Breakfast is served at seven.",
+                "zh": "早餐七點供應。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    },
+    {
+      "en": "Let's do our best and have fun together!",
+      "zh": "讓我們一起全力以赴、玩得開心！",
+      "speaker": null,
+      "notes": {
+        "v": 2,
+        "difficulty": "easy",
+        "highlights": [],
+        "vocab": [
+          {
+            "term": "do one's best",
+            "inSentence": "do our best",
+            "kind": "phrase",
+            "pos": "phr.",
+            "zh": "盡全力",
+            "ipa": "/du wʌnz bɛst/",
+            "collocations": ["do your best"],
+            "examples": [
+              {
+                "en": "Just do your best.",
+                "zh": "盡力就好。"
+              }
+            ]
+          }
+        ],
+        "grammar": [],
+        "chunks": [],
+        "connected": []
+      }
+    }
+  ]
+}
