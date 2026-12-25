@@ -3,7 +3,9 @@
  * .github/workflows/reminders.yml (off until REMINDERS_SCHEDULE=on). For
  * each subscription whose time has come today (in its own time zone) and
  * hasn't been sent today, it sends a push notification — unless the
- * learner has already practiced today — and notes the day. Subscriptions
+ * learner has already practiced today — and notes the day. The words
+ * encourage, and change from day to day (D310): the streak so far, or a
+ * welcome back after a break. Subscriptions
  * the push service says are gone (404, 410) are deleted. No paid API:
  * web push is free.
  *
@@ -12,7 +14,13 @@
 import { createClient } from "@supabase/supabase-js";
 // web-push 4 is ESM with named exports only (no default export).
 import * as webpush from "web-push";
-import { dueReminderDay, reminderMessage } from "../lib/reminders.ts";
+import en from "../messages/en.json" with { type: "json" };
+import zh from "../messages/zh-Hant.json" with { type: "json" };
+import {
+  dueReminderDay,
+  reminderMessage,
+  reminderStreak,
+} from "../lib/reminders.ts";
 
 const env = (name: string) => process.env[name]?.trim() ?? "";
 const url = env("NEXT_PUBLIC_SUPABASE_URL");
@@ -63,7 +71,12 @@ for (const row of rows ?? []) {
           endpoint: row.endpoint,
           keys: { p256dh: row.p256dh, auth: row.auth },
         },
-        JSON.stringify(reminderMessage(row.locale)),
+        JSON.stringify(
+          reminderMessage(
+            row.locale === "en" ? en.reminders.push : zh.reminders.push,
+            { day, ...reminderStreak(days, day) },
+          ),
+        ),
         { TTL: 60 * 60 },
       );
       sent += 1;
