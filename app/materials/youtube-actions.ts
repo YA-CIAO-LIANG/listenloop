@@ -1,5 +1,6 @@
 "use server";
 
+import { garbledLines } from "@/lib/transcript-check";
 import { revalidatePath } from "next/cache";
 import { creationAllowed } from "@/auth/creation-quota";
 import { getCreator } from "@/auth/creator";
@@ -69,6 +70,7 @@ export type CreateYouTubePracticeResult =
         | "invalid"
         | "not-found"
         | "too-long"
+        | "garbled"
         | "failed";
       max?: number;
     };
@@ -136,6 +138,10 @@ export async function createYouTubePractice(
   if (!video || !video.embeddable) return { ok: false, reason: "not-found" };
   const sentences = cleanSentences(raw.sentences, video.durationSeconds);
   if (!sentences) return { ok: false, reason: "invalid" };
+  // Garbled subtitles never become a practice (D302).
+  if (garbledLines(sentences.map((s) => s.en)).length > 0) {
+    return { ok: false, reason: "garbled" };
+  }
   const long = can(plan, {
     kind: "practice-seconds",
     seconds: excerptSeconds(sentences),

@@ -197,6 +197,46 @@ export function WatchTranscript({
                   )}
                 </span>
               </button>
+              {now && (line.vocab || line.grammar) && (
+                // The line being said, explained (D302): its words and
+                // grammar from the practice's notes.
+                <div className="space-y-3 border-l-4 border-accent bg-band px-3 pb-3 pl-16 text-supporting">
+                  {line.vocab && (
+                    <div>
+                      <h3 className="font-medium text-ink">{t("vocab")}</h3>
+                      <ul className="mt-1 space-y-1">
+                        {line.vocab.map((item) => (
+                          <li key={item.word}>
+                            <span lang="en" className="font-medium text-ink">
+                              {item.word}
+                            </span>{" "}
+                            <span className="text-ink-muted">
+                              {item.pos} {item.zh}
+                            </span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                  {line.grammar && (
+                    <div>
+                      <h3 className="font-medium text-ink">{t("grammar")}</h3>
+                      <ul className="mt-1 space-y-2">
+                        {line.grammar.map((item) => (
+                          <li key={item.point}>
+                            <span className="font-medium text-ink">
+                              {item.point}
+                            </span>
+                            <span className="block text-ink-muted">
+                              {item.explanation}
+                            </span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                </div>
+              )}
             </li>
           );
         })}

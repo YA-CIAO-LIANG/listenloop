@@ -23,14 +23,45 @@
     chrome.runtime.sendMessage({ mark: MARK, ...message }).catch(() => {});
   }
 
+  /** After a sentence ends, YouTube resuming within this time is undone. */
+  const HOLD_MS = 1_500;
+  let holdUntil = 0;
+  let holdVideo = null;
+
+  /** Pause through YouTube's own player too (src/youtube-main.js, D302). */
+  function pauseVideo(video) {
+    video.pause();
+    document.dispatchEvent(new CustomEvent("listenloop:pause"));
+  }
+
+  // The sentence is over: the video stays paused, even if the player
+  // tries to carry on (it sometimes resumes after a pause from outside).
+  function onHeldPlay() {
+    if (playing || !holdVideo) return;
+    if (Date.now() < holdUntil) pauseVideo(holdVideo);
+  }
+
+  function hold(video) {
+    holdVideo?.removeEventListener("playing", onHeldPlay);
+    holdVideo = video;
+    holdUntil = Date.now() + HOLD_MS;
+    video.addEventListener("playing", onHeldPlay);
+  }
+
+  function release() {
+    holdUntil = 0;
+  }
+
   function finish(kind) {
     if (!playing) return;
-    const { request, timer, video, onPause } = playing;
+    const { request, timer, video, onPause, onTime } = playing;
     playing = null;
     window.clearInterval(timer);
     video.removeEventListener("pause", onPause);
+    video.removeEventListener("timeupdate", onTime);
     if (kind === "ended") {
-      video.pause();
+      pauseVideo(video);
+      hold(video);
       send({ type: "tab:ended", request });
     } else if (kind === "stopped") {
       send({ type: "tab:stopped", request });
@@ -47,6 +78,7 @@
     if (document.querySelector("#movie_player.ad-showing")) {
       return { ok: false, status: "ad" };
     }
+    release();
     video.currentTime = start;
     try {
       await video.play();
@@ -57,11 +89,16 @@
     const onPause = () => {
       if (playing?.request === request) finish("stopped");
     };
-    const timer = window.setInterval(() => {
-      if (video.currentTime >= end) finish("ended");
-    }, POLL_MS);
-    playing = { request, timer, video, onPause };
+    // Checked often, and on every time update, so it stops on time.
+    const check = () => {
+      if (playing?.request === request && video.currentTime >= end) {
+        finish("ended");
+      }
+    };
+    const timer = window.setInterval(check, POLL_MS);
+    playing = { request, timer, video, onPause, onTime: check };
     video.addEventListener("pause", onPause);
+    video.addEventListener("timeupdate", check);
     return { ok: true };
   }
 
@@ -81,6 +118,7 @@
   /** A sentence tapped in the transcript: play on from its start. */
   async function seek({ youtubeId, time: to }) {
     finish("replaced");
+    release();
     const video = mainVideo();
     if (currentId() !== youtubeId || !video) return { ok: false };
     video.currentTime = to;
@@ -93,9 +131,9 @@
   }
 
   function stop() {
-    const video = playing?.video;
+    const video = playing?.video ?? mainVideo();
     finish("silent");
-    video?.pause();
+    if (video && !video.paused) pauseVideo(video);
   }
 
   // ---- The transcript YouTube shows ("Show transcript") ----

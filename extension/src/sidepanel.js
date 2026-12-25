@@ -262,6 +262,26 @@
     }, WATCH_MS);
   }
 
+  /**
+   * Pause the video (D302): the tab a sentence played in, else the tab
+   * showing the practice's video (it may be playing on from the
+   * transcript, or by the learner's own play).
+   */
+  async function stopTab() {
+    const tabId =
+      playingTab ?? (watched ? ((await tabWith(watched))?.id ?? null) : null);
+    if (tabId === null) return;
+    await chrome.tabs
+      .sendMessage(tabId, { mark: MARK, type: "tab:stop" })
+      .catch(() => {});
+  }
+
+  // The panel closing: nothing should go on playing for a practice that
+  // isn't shown any more.
+  window.addEventListener("pagehide", () => {
+    void stopTab();
+  });
+
   /** The captions on the video (D300): to the tab that shows it. */
   async function sendCaptions({ youtubeId, lines }) {
     const tab = await tabWith(youtubeId);
@@ -341,11 +361,7 @@
         void sendCaptions(message);
         return;
       case "player:stop":
-        if (playingTab !== null) {
-          chrome.tabs
-            .sendMessage(playingTab, { mark: MARK, type: "tab:stop" })
-            .catch(() => {});
-        }
+        void stopTab();
         return;
       case "transcript:get":
         void transcript(message.youtubeId);

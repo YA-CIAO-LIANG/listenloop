@@ -1,5 +1,6 @@
 "use client";
 
+import { garbledLines } from "@/lib/transcript-check";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useTranslations } from "next-intl";
@@ -203,6 +204,17 @@ export function YouTubeCreate({
       setError(t("errors.transcript"));
       return;
     }
+    // Garbled lines (D302): stop before anything is translated.
+    const garbled = garbledLines(sentences.map((s) => s.en));
+    if (garbled.length > 0) {
+      setError(
+        t("errors.garbled", {
+          lines: garbled.slice(0, 5).join(", "),
+          count: garbled.length,
+        }),
+      );
+      return;
+    }
     if (maxSeconds !== null && excerptSeconds(sentences) > maxSeconds) {
       setError(
         t("errors.tooLong", {
@@ -261,9 +273,16 @@ export function YouTubeCreate({
               length: duration(excerptSeconds(rows)),
               max: duration(result.max),
             })
-          : t(
-              `errors.${result.reason === "too-long" ? "failed" : result.reason}`,
-            ),
+          : result.reason === "garbled"
+            ? t("errors.garbled", {
+                lines: garbledLines(rows.map((r) => r.en))
+                  .slice(0, 5)
+                  .join(", "),
+                count: garbledLines(rows.map((r) => r.en)).length,
+              })
+            : t(
+                `errors.${result.reason === "too-long" ? "failed" : result.reason}`,
+              ),
       );
       return;
     }

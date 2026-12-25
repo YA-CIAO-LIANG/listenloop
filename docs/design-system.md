@@ -1045,5 +1045,6 @@ CardLink，內容由上到下：
 
 ### 擴充功能側邊欄的頁首（D281）
 
-- 在側邊欄裡（`<html data-frame="extension">`）頁首只顯示 Logo、「學習進度」與帳號；其他連結、建立按鈕、語言與主題切換用 `ext:hidden` 隱藏。頁尾照常顯示。
+- 在側邊欄裡（`<html data-frame="extension">`）頁首和網站一樣（教材庫、學習進度、學習分析、建立按鈕、語言與主題切換、帳號），只用 `ext:hidden` 藏起「聽力／寫作」分頁：擴充功能只有聽力（D302，取代 D281 的精簡頁首）。頁尾照常顯示。
+- 雙語字幕目前那句的講解（D302）：在那句下方，同樣 `border-l-4 border-accent bg-band`，小標「單字」「文法」（`font-medium text-ink`），單字英文 `lang="en"`、詞性與中文 `text-ink-muted`；文法重點下一行是說明。
 - 雙語字幕：每句一列，左邊時間（`text-supporting text-ink-muted`），英文（`lang="en"`）下方中文（`text-ink-muted`）；目前那句用 `border-l-4 border-accent bg-band`，`aria-current="true"`。
