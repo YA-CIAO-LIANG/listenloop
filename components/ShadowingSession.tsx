@@ -4,7 +4,14 @@ import { usePlayback } from "./usePlayback";
 import { oneLineTitle } from "@/lib/titles";
 import Link from "next/link";
 import { useFormatter, useTranslations } from "next-intl";
-import { Fragment, useEffect, useRef, useState, type ReactNode } from "react";
+import {
+  Fragment,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  type ReactNode,
+} from "react";
 import { toLocalDate } from "@/lib/dates";
 import { recordTask } from "@/lib/activity";
 import { perfectSentences } from "@/lib/score-points";
@@ -47,6 +54,8 @@ import { ReportSentence } from "./ReportSentence";
 import { SentenceExplanation } from "./SentenceExplanation";
 import { missedPieces } from "@/lib/custom-practice/marks";
 import { notesForSentence } from "@/lib/videos";
+import { practiceLines } from "@/lib/extension-watch";
+import { ShadowingCaptions } from "./extension/VideoCaptions";
 import { PassTarget } from "./PassTarget";
 import { ProgressBar } from "./ProgressBar";
 import { RewardGainedNote } from "./RewardBadge";
@@ -129,8 +138,9 @@ export function ShadowingSession({
   const [kept, changePlayback] = usePlayback();
   const speed = kept.speed;
   const setSpeed = (next: Speed) => changePlayback({ speed: next });
-  const player = useSentencePlayer(video, speed);
+  const player = useSentencePlayer(video, speed, { markOnPage: true });
   usePracticeTimer(video.id, player.isPlaying);
+  const watchLines = useMemo(() => practiceLines([video]), [video]);
   const speech = useSpeechRecognition();
   const stores = useStores();
   const progressStore = store ?? stores.progress;
@@ -377,13 +387,46 @@ export function ShadowingSession({
     if (next !== progress) void save(next);
   }
 
-  /** Play the sentence, then (unless in manual mode) listen automatically. */
-  function attempt(index: number) {
+  /**
+   * Play the sentence, then (unless in manual mode) listen automatically.
+   * `listenOnly`: no playing first, straight to reading it (Joe,
+   * 2026-12-26: the audio ended before they were ready to speak).
+   */
+  function attempt(index: number, { listenOnly = false } = {}) {
     if (index !== current) troubleRef.current = [];
     // Reading a done sentence again is practice: it never asks to skip it.
     const wasDone = records[index]?.done ?? false;
     setCurrent(index);
     setLastResult(null);
+    const listen = () => {
+      setPhase("listening");
+      speech.start((heard) => {
+        const result = scoreShadowing(
+          sentences[index].en,
+          heard,
+          passRulesOf(progress).shadowingMin,
+        );
+        record(index, { coverage: result.coverage });
+        setLastResult({
+          heard,
+          coverage: result.coverage,
+          complete: result.complete,
+        });
+        setResultCount((count) => count + 1);
+        setPhase("result");
+        const tries =
+          wasDone || result.coverage >= TROUBLE_COVERAGE
+            ? []
+            : [...troubleRef.current, { coverage: result.coverage, heard }];
+        troubleRef.current = tries;
+        if (isStuck(tries)) setTroubleOpen(true);
+      });
+    };
+    if (listenOnly) {
+      player.stop();
+      listen();
+      return;
+    }
     setPhase("playing");
     // Taken elsewhere in the YouTube tab (D305): ready to play it again.
     const stopped = () => setPhase("ready");
@@ -394,28 +437,7 @@ export function ShadowingSession({
           setPhase("ready");
           return;
         }
-        setPhase("listening");
-        speech.start((heard) => {
-          const result = scoreShadowing(
-            sentences[index].en,
-            heard,
-            passRulesOf(progress).shadowingMin,
-          );
-          record(index, { coverage: result.coverage });
-          setLastResult({
-            heard,
-            coverage: result.coverage,
-            complete: result.complete,
-          });
-          setResultCount((count) => count + 1);
-          setPhase("result");
-          const tries =
-            wasDone || result.coverage >= TROUBLE_COVERAGE
-              ? []
-              : [...troubleRef.current, { coverage: result.coverage, heard }];
-          troubleRef.current = tries;
-          if (isStuck(tries)) setTroubleOpen(true);
-        });
+        listen();
       },
       stopped,
     );
@@ -829,6 +851,28 @@ export function ShadowingSession({
             ) : null
           }
         >
+          {/* Hear it without reading after, or read it without hearing it
+              first (Joe, 2026-12-26: the audio ends before they're ready). */}
+          {!manual &&
+            !(handsFree && !started) &&
+            (phase === "ready" || phase === "result") &&
+            !(showingResult && currentDone) && (
+              <>
+                <Button
+                  variant="secondary"
+                  disabled={player.status !== "ready"}
+                  onClick={() => playback.play()}
+                >
+                  {t("hearOnly")}
+                </Button>
+                <Button
+                  variant="secondary"
+                  onClick={() => attempt(current, { listenOnly: true })}
+                >
+                  {t("readOnly")}
+                </Button>
+              </>
+            )}
           {/* A sentence that is done can still be heard and read again
               (D273); the record keeps its best try. */}
           {!manual && showingResult && currentDone && (
@@ -847,6 +891,12 @@ export function ShadowingSession({
               >
                 {t("readAgain")}
               </Button>
+              <Button
+                variant="secondary"
+                onClick={() => attempt(current, { listenOnly: true })}
+              >
+                {t("readOnly")}
+              </Button>
             </>
           )}
           {reviewing && phase === "ready" && !showingResult && (
@@ -864,6 +914,11 @@ export function ShadowingSession({
           {t("shortcuts")}
         </p>
         <HandsFreeSetting compact />
+        {/* In the side panel: captions on the YouTube tab's video, the
+            way the learner picks (Joe, 2026-12-26). */}
+        {"remote" in player && video.youtubeId && (
+          <ShadowingCaptions youtubeId={video.youtubeId} lines={watchLines} />
+        )}
         {saveError}
         <div className="space-y-4 border-t border-line pt-6">
           {/* Reporting sits at the top of every sentence's notes, in the
@@ -876,24 +931,25 @@ export function ShadowingSession({
               index={current}
             />
           </div>
-          {video.audioUrls && (
-            <div>
-              {/* After an attempt, the words not said are highlighted (D68). */}
-              <SentenceExplanation
-                en={sentence.en}
-                zh={sentence.zh}
-                showZh={false}
-                rich={video.richNotes?.[current] ?? null}
-                legacy={notesForSentence(video, current)}
-                missed={
-                  showingResult && lastResult
-                    ? missedPieces(sentence.en, lastResult.heard)
-                    : null
-                }
-                showSentence={!!video.richNotes?.[current]?.highlights.length}
-              />
-            </div>
-          )}
+          {/* Every practice's notes, a YouTube one's too (Joe, 2026-12-26):
+              its words and grammar under the sentence, not only its
+              meaning. */}
+          <div>
+            {/* After an attempt, the words not said are highlighted (D68). */}
+            <SentenceExplanation
+              en={sentence.en}
+              zh={sentence.zh}
+              showZh={false}
+              rich={video.richNotes?.[current] ?? null}
+              legacy={notesForSentence(video, current)}
+              missed={
+                showingResult && lastResult
+                  ? missedPieces(sentence.en, lastResult.heard)
+                  : null
+              }
+              showSentence={!!video.richNotes?.[current]?.highlights.length}
+            />
+          </div>
         </div>
         {troubleOpen && (
           <Dialog

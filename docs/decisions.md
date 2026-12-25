@@ -4865,3 +4865,13 @@ Joe 在正式站用擴充功能時發現的問題，一次修正：
 - **為什麼單字只用講義**：單字與詞性來自練習建立時已產生的講義，不另外呼叫 AI，所以沒有額外費用；沒有練習的影片選單字模式時，提示先建立練習。沉浸式翻譯那種「任何影片都即時翻譯單字」需要每支影片呼叫 AI，要另外估費用、經 Joe 同意。
 - **側邊欄的「只看英文」**只影響側邊欄的字幕列表，影片上的字幕改由新的設定控制（兩者分開，像沉浸式翻譯的影片字幕與側邊欄各自設定）。
 - 要改：顯示方式與單字比對在 `lib/caption-modes.ts`；畫法在 `extension/src/youtube.js` 的 `line`／`drawCaptions`；暫停處理在 `extension/src/youtube.js` 的 `onPause`／`onPlay` 與 `components/extension/useRemotePlayer.ts`。
+
+## D306 跟讀講解與只聽／只念、跟讀時影片字幕、講義排版與欄位、文章螢光筆（2026-12-26，Joe 要求）
+
+- **跟讀講解**：跟讀頁原本只有音檔教材顯示單字、文法講解（YouTube 影片只有翻譯）。改成所有教材都顯示，和聽寫一致。講解在 Day 1 聽寫後才看到的原則不受影響（跟讀本來就顯示英文與中文）。
+- **只聽、只念**：Joe 回報音檔播完常常來不及念，要重唸。跟讀多「只聽這句」（不收音）和「只念（不播放）」（直接收音），計分和「播放並跟讀」相同（只念也取最高涵蓋率，D273）。
+- **跟讀時影片上的字幕**：擴充功能的跟讀頁送出這份練習的字幕到 YouTube 分頁，用 D305 的顯示方式（雙語、只有英文…）。跟讀畫面本來就顯示句子，所以不會洩漏；聽寫不顯示。字幕設定和雙語字幕頁共用（`components/extension/VideoCaptions.tsx`）。
+- **講義排版與欄位**：講義加「分開列表／逐句講解」與可勾選的內容（中文翻譯、句子結構、連音、單字、文法、例句、音標），存在裝置（`ll-handout:v1`，存選項編號，同 D305 避免 CodeQL 誤判）。逐句講解把單字、文法放在各自那句下面，像沉浸式翻譯的逐句對照。列印照目前的選擇，所以也能印精簡版。
+- **文章螢光筆**：用右鍵選取文字建立的練習，聆聽與跟讀時在原文章頁標出正在播放的句子。用右鍵選單點擊時 Chrome 給的 `activeTab` 權限（只限那個分頁、到換頁為止），**不加** `<all_urls>` 這種會讓使用者害怕的權限；用 CSS Custom Highlight API，不改網頁的 DOM 結構。比對時忽略大小寫、空白與彎引號；句子被改寫時用前 40 個字找，再延伸到那句的句號。聽寫不標（會洩漏答案）。Safari 18 以上支援 Highlight API；不支援的瀏覽器就不標。
+- **官方教材每類 20 份**：內容工作（找授權素材、逐句翻譯講解、校正時間點）量很大，依 CLAUDE.md 內容工作暫停到功能完成；已向 Joe 確認做法。
+- 要改：跟讀按鈕在 `components/ShadowingSession.tsx` 的 `attempt`（`listenOnly`）；講義在 `lib/handout-prefs.ts`、`components/Handout.tsx`；螢光筆在 `extension/src/highlight.js`、`extension/src/sidepanel.js` 的 `highlightPage`、`components/useSentencePlayer.ts` 的 `markOnPage`。

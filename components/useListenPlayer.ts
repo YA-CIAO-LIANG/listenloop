@@ -44,7 +44,7 @@ export function useListenPlayer(
     start = 0,
   }: { rate: number; loop: LoopMode; title: string; start?: number },
 ): ListenPlayer {
-  const player = useSentencePlayer(material, rate);
+  const player = useSentencePlayer(material, rate, { markOnPage: true });
   const count = material.sentences.length;
   // Begins at `start` when it's a sentence of this material.
   const [current, setCurrent] = useState(() =>

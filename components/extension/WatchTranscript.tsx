@@ -1,70 +1,11 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import {
-  useEffect,
-  useMemo,
-  useRef,
-  useState,
-  useSyncExternalStore,
-} from "react";
-import {
-  CAPTION_MODES,
-  CAPTION_PREFS_KEY,
-  CAPTION_SIZES,
-  DEFAULT_CAPTION_PREFS,
-  OLD_CAPTIONS_KEY,
-  captionLines,
-  hasWords,
-  parseCaptionPrefs,
-  serializeCaptionPrefs,
-  type CaptionPrefs,
-} from "@/lib/caption-modes";
-import { MAX_CAPTION_LINES } from "@/lib/extension";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { formatClock, lineAt, type WatchLine } from "@/lib/extension-watch";
-import { SegmentedControl } from "../SegmentedControl";
-import { sendToPanel } from "./bridge";
+import { CaptionSettings, useVideoCaptions } from "./VideoCaptions";
 import { usePracticeTimer } from "../usePracticeTimer";
 import { useTabTime } from "./useTabTime";
-
-/** The learner's captions on the video (D300, D305), on this device. */
-const PREFS_EVENT = "ll-ext-captions";
-
-let cachedKey: string | null = null;
-let cachedPrefs: CaptionPrefs = DEFAULT_CAPTION_PREFS;
-
-function readPrefs(): CaptionPrefs {
-  try {
-    const saved = window.localStorage.getItem(CAPTION_PREFS_KEY);
-    const old = window.localStorage.getItem(OLD_CAPTIONS_KEY);
-    // The same object while nothing changed (useSyncExternalStore).
-    const key = JSON.stringify([saved, old]);
-    if (key !== cachedKey) {
-      cachedKey = key;
-      cachedPrefs = parseCaptionPrefs(saved, old);
-    }
-  } catch {
-    // Private mode: the default.
-  }
-  return cachedPrefs;
-}
-
-function subscribePrefs(changed: () => void) {
-  window.addEventListener(PREFS_EVENT, changed);
-  return () => window.removeEventListener(PREFS_EVENT, changed);
-}
-
-function writePrefs(prefs: CaptionPrefs) {
-  try {
-    window.localStorage.setItem(
-      CAPTION_PREFS_KEY,
-      serializeCaptionPrefs(prefs),
-    );
-  } catch {
-    // Private mode: nothing kept, so the default stays.
-  }
-  window.dispatchEvent(new Event(PREFS_EVENT));
-}
 
 /** After the learner scrolls the list, it stops following for this long. */
 const FOLLOW_PAUSE_MS = 4_000;
@@ -91,32 +32,8 @@ export function WatchTranscript({
   const hasZh = useMemo(() => lines.some((line) => line.zh), [lines]);
   const current = time === null ? null : lineAt(lines, time);
 
-  // Captions on the video itself (D300), drawn the way the learner picks
-  // (D305, like Immersive Translate's subtitle settings): bilingual by
-  // default; off once the learner leaves this page (practicing would show
-  // the answer).
-  const prefs = useSyncExternalStore(
-    subscribePrefs,
-    readPrefs,
-    () => DEFAULT_CAPTION_PREFS,
-  );
-  const withWords = hasWords(lines);
-  useEffect(() => {
-    const shown = captionLines(lines, prefs.mode, MAX_CAPTION_LINES);
-    const send = () =>
-      sendToPanel({
-        type: "captions:set",
-        youtubeId,
-        lines: shown,
-        size: prefs.size,
-      });
-    send();
-    window.addEventListener("focus", send);
-    return () => {
-      window.removeEventListener("focus", send);
-      sendToPanel({ type: "captions:set", youtubeId, lines: [] });
-    };
-  }, [prefs, lines, youtubeId]);
+  // Captions on the video itself (D300), the way the learner picks (D305).
+  useVideoCaptions(youtubeId, lines);
 
   const listRef = useRef<HTMLOListElement>(null);
   const scrolledAt = useRef(0);
@@ -174,38 +91,7 @@ export function WatchTranscript({
       <p className="text-supporting text-ink-muted">
         {time === null ? t("connecting") : t("hint")}
       </p>
-      <div className="space-y-2 border-y border-line py-3">
-        <h3 className="text-supporting font-medium text-ink">
-          {t("onVideo.title")}
-        </h3>
-        <SegmentedControl
-          legend={t("onVideo.modeLegend")}
-          value={prefs.mode}
-          options={CAPTION_MODES.map((mode) => ({
-            value: mode,
-            label: t(`onVideo.modes.${mode}`),
-          }))}
-          onChange={(mode) => writePrefs({ ...prefs, mode })}
-          optionWidthClassName="min-w-12"
-        />
-        {prefs.mode !== "off" && (
-          <SegmentedControl
-            legend={t("onVideo.sizeLegend")}
-            value={prefs.size}
-            options={CAPTION_SIZES.map((size) => ({
-              value: size,
-              label: t(`onVideo.sizes.${size}`),
-            }))}
-            onChange={(size) => writePrefs({ ...prefs, size })}
-            optionWidthClassName="min-w-12"
-          />
-        )}
-        {(prefs.mode === "words" || prefs.mode === "explain") && (
-          <p className="text-supporting text-ink-muted">
-            {withWords ? t("onVideo.wordsHint") : t("onVideo.noWords")}
-          </p>
-        )}
-      </div>
+      <CaptionSettings lines={lines} />
       <ol ref={listRef} className="divide-y divide-line border-y border-line">
         {lines.map((line, index) => {
           const now = index === current;

@@ -94,7 +94,12 @@ export type FrameMessage =
   /** The text the learner selected on a page (the context menu). */
   | { type: "selection:get" }
   /** Open a page of this site in a new tab (signing in can't be framed). */
-  | { type: "open"; path: string };
+  | { type: "open"; path: string }
+  /**
+   * Mark the sentence being practiced on the page its text was selected
+   * from, like a karaoke highlighter (D306); null takes the mark off.
+   */
+  | { type: "page:highlight"; text: string | null };
 
 /** Part of an English caption line: a word with its Chinese over it. */
 export type CaptionPart = { text: string; gloss: string | null };

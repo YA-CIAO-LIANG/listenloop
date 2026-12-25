@@ -125,6 +125,14 @@
         return isId(data.youtubeId)
           ? { type: data.type, youtubeId: data.youtubeId }
           : null;
+      case "page:highlight":
+        return typeof data.text === "string" || data.text === null
+          ? {
+              type: data.type,
+              text:
+                typeof data.text === "string" ? data.text.slice(0, 2000) : null,
+            }
+          : null;
       case "open":
         return isSitePath(data.path)
           ? { type: data.type, path: data.path }
