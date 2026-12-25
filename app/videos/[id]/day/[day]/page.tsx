@@ -33,10 +33,11 @@ async function dayTexts(day: CycleDay) {
     redictation: redictation("title"),
     shadowing: shadowing("title", { day }),
   };
-  const intros: Record<DayTask, string> = {
+  // Shadowing's intro names the practice's own threshold (D293), which only
+  // the browser knows: DaySession writes it.
+  const intros: Record<Exclude<DayTask, "shadowing">, string> = {
     dictation: day === 7 ? dictation("introLast") : dictation("intro"),
     redictation: redictation("intro"),
-    shadowing: day === 7 ? shadowing("introLast") : shadowing("intro"),
   };
   return { titles, intros };
 }

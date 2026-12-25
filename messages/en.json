@@ -586,7 +586,7 @@
   },
   "shadowing": {
     "title": "Day {day}: Shadowing",
-    "intro": "Listen to a sentence, then say it. Saying at least 70% of the words completes it; finish every sentence each day. Chrome on a computer works best.",
+    "intro": "Listen to a sentence, then say it. Saying at least {min}% of the words completes it; finish every sentence each day. Chrome on a computer works best.",
     "loading": "Loading your progress…",
     "position": "Sentence {n} / {total}",
     "playAndShadow": "Play and shadow",

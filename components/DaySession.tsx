@@ -1,15 +1,17 @@
 "use client";
 
 import dynamic from "next/dynamic";
+import { useTranslations } from "next-intl";
 import type { ReactNode } from "react";
 import { taskForDay, type CycleDay, type DayTask } from "@/lib/cycle";
 import { DEFAULT_DICTATION_PLAN } from "@/lib/dictation-plan";
+import { DEFAULT_PASS_RULES } from "@/lib/pass-rules";
 import {
   isCustomPracticeId,
   type PracticeMaterial,
 } from "@/lib/practice-material";
 import { PracticeLoading } from "./DayGate";
-import { useDayPlan } from "./useDictationPlan";
+import { useDayPlan, useDayRules } from "./useDictationPlan";
 
 // A day is dictation or shadowing, never both: the page loads only the
 // one it shows (D120). DayGate renders on the server instead of the session
@@ -53,18 +55,28 @@ export function DaySession({
   video: PracticeMaterial;
   day: CycleDay;
   titles: Record<DayTask, string>;
-  intros: Record<DayTask, string>;
+  /** Shadowing's intro is written here, with the practice's threshold. */
+  intros: Record<Exclude<DayTask, "shadowing">, string>;
   startInRetry: boolean;
   /** Credits, below the intro. */
   children?: ReactNode;
 }) {
   const plan = useDayPlan() ?? DEFAULT_DICTATION_PLAN;
   const task = taskForDay(day, plan);
+  const rules = useDayRules() ?? DEFAULT_PASS_RULES;
+  const tShadowing = useTranslations("shadowing");
+  // The threshold is the practice's own (D92), 60% unless changed (D293).
+  const intro =
+    task !== "shadowing"
+      ? intros[task]
+      : day === 7
+        ? tShadowing("introLast")
+        : tShadowing("intro", { min: Math.round(rules.shadowingMin * 100) });
   // The practice area comes first so a whole sentence fits on one screen;
   // the intro and credits sit below it.
   const below = (
     <div className="practice-column mt-12 space-y-12">
-      <p className="text-ink-muted">{intros[task]}</p>
+      <p className="text-ink-muted">{intro}</p>
       {children}
     </div>
   );

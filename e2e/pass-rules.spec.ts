@@ -75,4 +75,41 @@ test("shadowing shows the custom coverage threshold (D272)", async ({
   await expect(page.getByTestId("pass-target")).toContainText(
     "每句念到 80% 以上算念完",
   );
+  // The intro under the practice says the same threshold (D293).
+  await expect(
+    page.getByText("念出 80% 以上的字就算完成", { exact: false }),
+  ).toBeVisible();
+});
+
+test("shadowing's intro names the default 60% threshold (D293)", async ({
+  page,
+}) => {
+  await setToday(page, "2026-11-02");
+  await page.addInitScript(() => {
+    localStorage.setItem("ll-hands-free:v1", "off");
+    localStorage.setItem(
+      "ll-progress:v1:sintel",
+      JSON.stringify({
+        videoId: "sintel",
+        week: 1,
+        startedAt: "2026-11-01",
+        days: {
+          "1": {
+            done: true,
+            date: "2026-11-01",
+            score: 1,
+            answers: Array(15).fill("the"),
+          },
+        },
+        status: "in-progress",
+        history: [],
+        dictation: "both",
+      }),
+    );
+  });
+  await page.goto("/videos/sintel/day/2");
+  await expect(
+    page.getByText("念出 60% 以上的字就算完成", { exact: false }),
+  ).toBeVisible();
+  await expect(page.getByText("七成")).toHaveCount(0);
 });

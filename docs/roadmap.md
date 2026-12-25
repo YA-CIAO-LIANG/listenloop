@@ -99,7 +99,7 @@
 5. **F5 考試聽力**：要不要再補考試類聽力（會用到語音額度）。
 6. **Sprite Fright (2)**：台詞有 _bloody hell_ 與性暗示俚語，草稿沒發布，要不要發布。
 7. **NASA 影片的受訪者**：Lucy 系列 4 支（受訪者是西南研究院的科學家等）、`nasa-sungrazer-5000-comets`（美國海軍研究實驗室，也是聯邦機構）、`nasa-box-pinhole-projector`（旁白身分沒寫）的說話者不一定是 NASA 員工；其他有受訪者的影片沒有逐一查證。影片由 NASA 官方製作上傳，一般屬於公有領域；想保守處理可以下架這幾支。
-8. **Pro「優先產生」**：定價頁列為 Pro 功能，但排隊還沒做（D102），要不要標「即將推出」。
+8. ~~**Pro「優先產生」**~~：不用決定。查證後排隊在 D162 已經做好、Pro 優先，定價頁照舊（D294）。
 9. **登出時要不要也清掉題庫篩選與問卷已回答標記**（目前保留，不是個人內容）。
 10. **YouTube 貼連結建立練習（D270，#324）**：正式站還沒有 `YOUTUBE_API_KEY`，一般使用者看不到這個選項。設定步驟（免費配額，不需要帳單）：Google Cloud 啟用 YouTube Data API v3 → 建立 API 金鑰 → 放進 Vercel Production 的 `YOUTUBE_API_KEY` → Redeploy。另外請決定要不要也開給免費會員（長度算進每週自建額度；目前只有聽力付費方案與管理員）。
 11. **（知道就好）安全警示**：GitHub 顯示 main 有 5 個 Dependabot 警示（1 critical、2 high、2 moderate），還有多個 Dependabot 升級 PR 開著，這次沒有處理。

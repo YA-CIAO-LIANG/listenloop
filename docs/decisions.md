@@ -1785,7 +1785,7 @@
   - Pro 的每日 AI 費用上限是 Plus 的 3 倍（分鐘數是 3 倍）。
   - **語速、完整學習分析的假門**：免費方案看到說明與「看方案」（帶來源 `speed`、`stats`）。
     - 學習分析保留摘要、練習時間與分數；其他圖表改成說明卡片。
-  - **優先產生**：目前所有教材都是馬上產生，沒有排隊，所以先只是方案上的標示。
+  - **優先產生**：目前所有教材都是馬上產生，沒有排隊，所以先只是方案上的標示。（2026-11-13 起由 D162 的排隊生效，見 D294。）
   - **批次 PDF**：還沒做，比較表標「即將推出」。
 - **價格**（`lib/payments/pricing.ts`，見 `docs/payments.md`）：
   - Plus 月繳 NT$149、年繳 NT$1,290、兩年 NT$2,290；
@@ -4709,3 +4709,25 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
   - 分享的不是 YouTube 影片 → 說明怎麼分享。
 - **限制**：iPhone 的 Safari 不支援 Web Share Target；iPhone 要另做 Safari 擴充功能或原生 App（需要 Mac 的 Xcode 與每年 US$99 的 Apple 開發者帳號），列在 roadmap 等 Joe 決定。Android 要先「安裝」ListenLoop（Chrome 選單 →「安裝應用程式」，或之後上架的 Google Play 版）才會出現在分享選單。
 - **要改時看**：`lib/share.ts`、`app/share/page.tsx`、`app/manifest.ts`、`components/YouTubeCreate.tsx`（`shared`）、`components/CreatePracticeForm.tsx`（`sharedYouTubeId`）；測試 `tests/share.test.ts`、`e2e/share.spec.ts`。
+
+## D293 跟讀說明照這份練習的門檻顯示（2026-12-25，全站檢查嚴重度 1）
+
+- **問題**：跟讀頁下方的說明寫「念出七成以上的字就算完成」，但預設門檻是 60%（D92），而且每份練習可以自己調（50%～90%）。
+- **決定**：說明改成「念出 {min}% 以上的字就算完成」，數字讀這份練習的 `rules.shadowingMin`（沒有設定時用 `DEFAULT_PASS_RULES` 的 60%）。
+- **怎麼做**：規則存在瀏覽器的進度裡，伺服器不知道，所以跟讀的說明改由 `DaySession`（client）寫；`DayGate` 在提供聽寫安排（`DayPlanContext`）的同時提供 `DayRulesContext`（`passRulesOf(progress)`）。頁面只再傳聽寫與重新聽寫的說明。
+- **業界做法**：說明文字和實際判斷用同一個設定來源，不在文案裡寫死數字。
+- **和其他 PR 的分工**：同一句的瀏覽器建議（Chrome／Safari）由嚴重度 1 文字修正的 PR 處理，這裡只換門檻數字。
+- **要改時看**：`components/DaySession.tsx`、`components/DayGate.tsx`、`components/useDictationPlan.ts`、`app/videos/[id]/day/[day]/page.tsx`、翻譯檔 `shadowing.intro`；測試 `e2e/pass-rules.spec.ts`、`tests/shadowing-intro.test.ts`。
+
+## D294 定價頁「優先產生」維持原樣：排隊已經生效（2026-12-25，全站檢查待決定第 8 項）
+
+- **查證**：全站檢查報告寫「排隊還沒做（D102），要不要標即將推出」，但 D162（2026-11-13）已經做了排隊（`lib/queue.ts`、`auth/queue.ts`、`work_queue`）：建立教材的語音與上傳錄音的轉文字都排隊，Pro 聽力與管理員的優先度是 2（等於提早 6 分鐘排入），聽力 Plus 是 1。D102 寫的「先只是方案上的標示」是排隊做之前的狀態，已在 D102 補註。
+- **決定**：定價頁照舊列為 Pro 的功能，不標「即將推出」；沒有改任何價格或額度。roadmap 報告第 7 節第 8 項改成已解決。
+- **要改時看**：`lib/queue.ts`（`queuePriority`）、`components/PricingPlans.tsx`（`priority`）。
+
+## D296 日曆的滑鼠提示不超出畫面（2026-12-25，全站檢查嚴重度 1）
+
+- **問題**：日曆每一天的提示固定置中在那一天上方、最寬 256px。視窗約 400px 寬時，滑鼠移到最右邊（或最左邊）的日期，提示會超出畫面被切掉。聽力日曆和寫作日曆都一樣。
+- **決定**：兩個日曆改用共用的 `components/CalendarTooltip.tsx`：先照原本置中，繪製前（`useLayoutEffect`）量提示的位置，超出視窗就往內移，和視窗邊緣至少留 8px（`shiftIntoView`）；寬度上限改成 `min(16rem, 100vw - 1rem)`，極窄的視窗也放得下。
+- **業界做法**：浮動提示依可用空間調整位置（collision detection），Popper／Floating UI 也是這樣做；這裡只需要水平方向，所以不加套件。
+- **要改時看**：`components/CalendarTooltip.tsx`、`components/PracticeCalendar.tsx`、`components/writing/WritingCalendar.tsx`；測試 `tests/components/calendar-tooltip.test.tsx`、`e2e/calendar-tooltip.spec.ts`（400px 寬，兩個日曆最右邊的日期）。

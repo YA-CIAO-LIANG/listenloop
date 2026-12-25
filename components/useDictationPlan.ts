@@ -11,6 +11,7 @@ import {
   parseStoredPlan,
   type DictationPlan,
 } from "@/lib/dictation-plan";
+import type { PassRules } from "@/lib/pass-rules";
 import { settingsChanged } from "@/lib/personal-settings";
 
 const EVENT = "ll-dictation-plan";
@@ -62,4 +63,14 @@ export const DayPlanContext = createContext<DictationPlan | null>(null);
 
 export function useDayPlan(): DictationPlan | null {
   return useContext(DayPlanContext);
+}
+
+/**
+ * The open day's pass rules (D92), provided by DayGate with the plan, so
+ * the intro names the practice's own threshold (D293); null outside a day.
+ */
+export const DayRulesContext = createContext<PassRules | null>(null);
+
+export function useDayRules(): PassRules | null {
+  return useContext(DayRulesContext);
 }

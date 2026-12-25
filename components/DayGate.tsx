@@ -11,7 +11,12 @@ import type { ProgressStore } from "@/lib/storage/progress-store";
 import { ButtonLink } from "./ButtonLink";
 import { PracticeSkeleton } from "./Skeleton";
 import { useVideoProgress } from "./useVideoProgress";
-import { DayPlanContext, usePreferredPlan } from "./useDictationPlan";
+import {
+  DayPlanContext,
+  DayRulesContext,
+  usePreferredPlan,
+} from "./useDictationPlan";
+import { passRulesOf } from "@/lib/pass-rules";
 import { dictationPlanOf } from "@/lib/dictation-plan";
 
 type DayGateProps = {
@@ -51,7 +56,9 @@ export function DayGate({
   if (!reason) {
     return (
       <DayPlanContext value={dictationPlanOf(progress, preferred)}>
-        {children}
+        <DayRulesContext value={passRulesOf(progress)}>
+          {children}
+        </DayRulesContext>
       </DayPlanContext>
     );
   }

@@ -1,5 +1,6 @@
 "use client";
 
+import { CalendarTooltip } from "../CalendarTooltip";
 import Link from "next/link";
 import { useFormatter, useTranslations } from "next-intl";
 import { useEffect, useState, type FocusEvent, type PointerEvent } from "react";
@@ -374,12 +375,7 @@ function CalendarMonth({
                       </span>
                     </button>
                     {hovered === date && (
-                      <div
-                        id={tipId}
-                        role="tooltip"
-                        data-testid="writing-calendar-tip"
-                        className="absolute bottom-full left-1/2 z-10 mb-1 w-max max-w-64 -translate-x-1/2 rounded-base border border-line surface-card p-3 text-left text-supporting"
-                      >
+                      <CalendarTooltip id={tipId} testId="writing-calendar-tip">
                         <p className="mb-1 text-metadata text-ink-muted">
                           {dayName(date)} ·{" "}
                           {tc("tipCount", { count: d.tasks.length })}
@@ -389,7 +385,7 @@ function CalendarMonth({
                           <RingLevel minutes={minutesOn(date)} />
                         </div>
                         <DayItems day={d} titleOf={titleOf} />
-                      </div>
+                      </CalendarTooltip>
                     )}
                   </td>
                 );
