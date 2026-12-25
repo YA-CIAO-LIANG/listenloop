@@ -11,7 +11,18 @@ export type RemotePlayer = {
   /** null until the side panel answers the first check. */
   status: RemotePlayerStatus | null;
   isPlaying: boolean;
-  playSegment: (start: number, end: number, onEnd?: () => void) => void;
+  /** The learner paused the sentence in the tab (D305); it isn't over. */
+  paused: boolean;
+  /**
+   * `onEnd` once the sentence ends; `onStop` if the learner takes the
+   * video elsewhere instead, so it never will.
+   */
+  playSegment: (
+    start: number,
+    end: number,
+    onEnd?: () => void,
+    onStop?: () => void,
+  ) => void;
   stop: () => void;
 };
 
@@ -24,9 +35,11 @@ export type RemotePlayer = {
 export function useRemotePlayer(youtubeId: string | null): RemotePlayer {
   const [status, setStatus] = useState<RemotePlayerStatus | null>(null);
   const [isPlaying, setIsPlaying] = useState(false);
+  const [paused, setPaused] = useState(false);
   const current = useRef<{
     request: number;
     onEnd?: () => void;
+    onStop?: () => void;
     timer?: number;
   } | null>(null);
   const nextRequest = useRef(1);
@@ -55,14 +68,35 @@ export function useRemotePlayer(youtubeId: string | null): RemotePlayer {
           clearTimer();
           current.current = null;
           setIsPlaying(false);
+          setPaused(false);
           playing.onEnd?.();
+          return;
+        case "player:paused":
+          if (playing?.request !== message.request) return;
+          setIsPlaying(false);
+          setPaused(true);
+          return;
+        case "player:resumed":
+          if (playing?.request !== message.request) return;
+          setIsPlaying(true);
+          setPaused(false);
+          return;
+        case "player:stopped":
+          if (playing?.request !== message.request) return;
+          clearTimer();
+          current.current = null;
+          setIsPlaying(false);
+          setPaused(false);
+          playing.onStop?.();
           return;
         case "player:failed":
           if (playing?.request !== message.request) return;
           clearTimer();
           current.current = null;
           setIsPlaying(false);
+          setPaused(false);
           setStatus(message.status);
+          playing.onStop?.();
           return;
       }
     });
@@ -84,17 +118,19 @@ export function useRemotePlayer(youtubeId: string | null): RemotePlayer {
   }, [youtubeId]);
 
   const playSegment = useCallback(
-    (start: number, end: number, onEnd?: () => void) => {
+    (start: number, end: number, onEnd?: () => void, onStop?: () => void) => {
       if (!youtubeId) return;
       window.clearTimeout(current.current?.timer);
+      setPaused(false);
       const request = nextRequest.current++;
       const timer = window.setTimeout(() => {
         if (current.current?.request !== request) return;
         current.current = null;
         setIsPlaying(false);
         setStatus("noTab");
+        onStop?.();
       }, REMOTE_START_TIMEOUT_MS);
-      current.current = { request, onEnd, timer };
+      current.current = { request, onEnd, onStop, timer };
       sendToPanel({ type: "player:play", request, youtubeId, start, end });
     },
     [youtubeId],
@@ -104,8 +140,9 @@ export function useRemotePlayer(youtubeId: string | null): RemotePlayer {
     window.clearTimeout(current.current?.timer);
     current.current = null;
     setIsPlaying(false);
+    setPaused(false);
     sendToPanel({ type: "player:stop" });
   }, []);
 
-  return { status, isPlaying, playSegment, stop };
+  return { status, isPlaying, paused, playSegment, stop };
 }

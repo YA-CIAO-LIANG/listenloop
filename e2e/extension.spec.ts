@@ -261,6 +261,37 @@ test("a library video: the side panel's practice plays each sentence in the YouT
   await expect(
     frame.getByText(/YouTube 分頁現在不是|找不到 YouTube 分頁/),
   ).toHaveCount(0);
+
+  // The learner pausing in the tab mid-sentence (D305): no error, and
+  // playing on there still stops at the sentence's end.
+  await frame
+    .getByRole("button", { name: /^(播放|重播)$/ })
+    .first()
+    .click();
+  await expect
+    .poll(() =>
+      youtube.evaluate(() => document.querySelector("video")!.currentTime),
+    )
+    .toBeGreaterThan(1);
+  await youtube.evaluate(() => document.querySelector("video")!.pause());
+  await youtube.waitForTimeout(500);
+  await expect(
+    frame.getByText(/YouTube 分頁現在不是|找不到 YouTube 分頁/),
+  ).toHaveCount(0);
+  await youtube.evaluate(() => document.querySelector("video")!.play());
+  await expect
+    .poll(
+      () =>
+        youtube.evaluate(() => {
+          const video = document.querySelector("video")!;
+          return video.paused && video.currentTime > 3.5;
+        }),
+      { timeout: 10_000 },
+    )
+    .toBe(true);
+  expect(
+    await youtube.evaluate(() => document.querySelector("video")!.currentTime),
+  ).toBeLessThan(5);
 });
 
 test("the bilingual transcript follows the YouTube tab, and a tap on a line plays from it", async () => {
@@ -314,16 +345,36 @@ test("the bilingual transcript follows the YouTube tab, and a tap on a line play
   await expect(nav.getByRole("link", { name: "教材庫" })).toBeVisible();
   await expect(nav.getByText("寫作", { exact: true })).toBeHidden();
 
-  // Chinese can be hidden, for listening first.
+  // Chinese can be hidden in the transcript, for listening first.
   await frame.getByRole("button", { name: "只看英文" }).click();
   await expect(lines.first()).not.toContainText("所以，你想找到");
-  await expect(onVideo.locator("div")).toHaveCount(1);
 
-  // Off the video by choice, and back.
-  await frame.getByRole("button", { name: "收起影片上的字幕" }).click();
-  await expect(onVideo.locator("div")).toHaveCount(0);
-  await frame.getByRole("button", { name: "影片上顯示雙語字幕" }).click();
+  // The captions on the video, the way the learner picks (D305).
+  const pickOnVideo = (label: string) =>
+    frame
+      .locator("label")
+      .filter({ hasText: new RegExp(`^${label}$`) })
+      .click();
+  await pickOnVideo("只有英文");
   await expect(onVideo.locator("div")).toHaveCount(1);
+  await pickOnVideo("只有中文");
+  await expect(onVideo.locator("div")).toHaveCount(1);
+  await expect(onVideo).not.toContainText("fancy ones");
+  // Word glosses: the word's Chinese over it.
+  await pickOnVideo("單字翻譯");
+  await expect(onVideo.locator("ruby", { hasText: "fancy" })).toHaveCount(1);
+  await expect(onVideo.locator("rt")).not.toHaveCount(0);
+  // Word notes: both lines, then the words explained.
+  await pickOnVideo("單字解釋");
+  await expect(onVideo.locator("div")).toHaveCount(3);
+  await pickOnVideo("大");
+  await expect
+    .poll(() => onVideo.evaluate((box) => (box as HTMLElement).style.fontSize))
+    .toContain("2.8vw");
+  await pickOnVideo("關閉");
+  await expect(onVideo.locator("div")).toHaveCount(0);
+  await pickOnVideo("雙語");
+  await expect(onVideo.locator("div")).toHaveCount(2);
 
   // Practicing would show the answer: the captions come off the video,
   // and the video playing on from the transcript pauses (D302).

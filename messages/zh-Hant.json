@@ -650,7 +650,9 @@
       "skip": "跳過這句並回報",
       "note": "跳過的句子算完成，不影響今天的任務。回報只包含涵蓋率和辨識出的文字，不包含錄音。"
     },
-    "introLast": "最後一天：聽一句，跟著念一句。每句都完成，就通過這一週。建議用 Chrome（電腦或 Android），iPhone 用 Safari。"
+    "introLast": "最後一天：聽一句，跟著念一句。每句都完成，就通過這一週。建議用 Chrome（電腦或 Android），iPhone 用 Safari。",
+    "pausedHint": "已暫停：在 YouTube 按播放繼續，或按這裡重播這句",
+    "replayPaused": "重播這句"
   },
   "account": {
     "signIn": "登入",
@@ -5434,10 +5436,28 @@
       "noTranscript": "讀不到這支影片的字幕。請確認 YouTube 分頁還開著這支影片，而且影片有英文字幕。",
       "retry": "再讀一次",
       "open": "看這支影片的雙語字幕",
-      "showOnVideo": "影片上顯示雙語字幕",
-      "hideOnVideo": "收起影片上的字幕",
       "vocab": "單字",
-      "grammar": "文法"
+      "grammar": "文法",
+      "onVideo": {
+        "title": "影片上的字幕",
+        "modeLegend": "影片上的字幕顯示方式",
+        "modes": {
+          "bilingual": "雙語",
+          "en": "只有英文",
+          "zh": "只有中文",
+          "words": "單字翻譯",
+          "explain": "單字解釋",
+          "off": "關閉"
+        },
+        "sizeLegend": "字幕大小",
+        "sizes": {
+          "small": "小",
+          "medium": "中",
+          "large": "大"
+        },
+        "wordsHint": "單字取自這份練習的講義；有講義單字的句子才會標註。",
+        "noWords": "這支影片還沒有練習，沒有單字可以標註。按「練習這支影片」建立後，AI 會挑出單字。"
+      }
     }
   },
   "share": {

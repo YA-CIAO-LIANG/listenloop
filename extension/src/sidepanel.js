@@ -283,7 +283,7 @@
   });
 
   /** The captions on the video (D300): to the tab that shows it. */
-  async function sendCaptions({ youtubeId, lines }) {
+  async function sendCaptions({ youtubeId, lines, size }) {
     const tab = await tabWith(youtubeId);
     if (!tab) return;
     await chrome.tabs
@@ -292,6 +292,7 @@
         type: "tab:captions",
         youtubeId,
         lines,
+        size,
       })
       .catch(() => {});
   }
@@ -322,11 +323,11 @@
     if (message.type === "tab:ended") {
       post({ type: "player:ended", request: message.request });
     } else if (message.type === "tab:stopped") {
-      post({
-        type: "player:failed",
-        request: message.request,
-        status: "ready",
-      });
+      post({ type: "player:stopped", request: message.request });
+    } else if (message.type === "tab:paused") {
+      post({ type: "player:paused", request: message.request });
+    } else if (message.type === "tab:resumed") {
+      post({ type: "player:resumed", request: message.request });
     }
   });
 

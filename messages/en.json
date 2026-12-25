@@ -650,7 +650,9 @@
       "skip": "Skip this sentence and report it",
       "note": "A skipped sentence counts as done and doesn’t affect today’s task. The report includes only the coverage and the recognized text, never a recording."
     },
-    "introLast": "The last day: listen to a sentence, then say it. Finish every sentence to pass the week. Use Chrome (computer or Android), or Safari on iPhone."
+    "introLast": "The last day: listen to a sentence, then say it. Finish every sentence to pass the week. Use Chrome (computer or Android), or Safari on iPhone.",
+    "pausedHint": "Paused: press play in YouTube to go on, or replay the sentence here",
+    "replayPaused": "Replay this sentence"
   },
   "account": {
     "signIn": "Sign in",
@@ -5436,10 +5438,28 @@
       "noTranscript": "Couldn't read this video's transcript. Check that the YouTube tab still shows this video and that it has English captions.",
       "retry": "Try again",
       "open": "See this video's bilingual transcript",
-      "showOnVideo": "Show captions on the video",
-      "hideOnVideo": "Hide captions on the video",
       "vocab": "Words",
-      "grammar": "Grammar"
+      "grammar": "Grammar",
+      "onVideo": {
+        "title": "Captions on the video",
+        "modeLegend": "How captions show on the video",
+        "modes": {
+          "bilingual": "Bilingual",
+          "en": "English",
+          "zh": "Chinese",
+          "words": "Word glosses",
+          "explain": "Word notes",
+          "off": "Off"
+        },
+        "sizeLegend": "Caption size",
+        "sizes": {
+          "small": "S",
+          "medium": "M",
+          "large": "L"
+        },
+        "wordsHint": "Words come from this practice's notes; only lines with noted words are marked.",
+        "noWords": "This video has no practice yet, so there are no words to mark. Practice it and the AI picks out its words."
+      }
     }
   },
   "share": {

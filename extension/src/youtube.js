@@ -54,11 +54,12 @@
 
   function finish(kind) {
     if (!playing) return;
-    const { request, timer, video, onPause, onTime } = playing;
+    const { request, timer, video, onPause, onTime, onPlay } = playing;
     playing = null;
     window.clearInterval(timer);
     video.removeEventListener("pause", onPause);
     video.removeEventListener("timeupdate", onTime);
+    video.removeEventListener("playing", onPlay);
     if (kind === "ended") {
       pauseVideo(video);
       hold(video);
@@ -85,19 +86,46 @@
     } catch {
       return { ok: false, status: "blocked" };
     }
-    // The learner pausing in the tab ends the sentence without "ended".
+    // The learner pausing in the tab (D305): the sentence waits, and goes
+    // on to its end when they press play again in it. Played from
+    // somewhere else, it's over without an end.
     const onPause = () => {
-      if (playing?.request === request) finish("stopped");
+      if (playing?.request !== request || playing.paused) return;
+      playing.paused = true;
+      send({ type: "tab:paused", request });
+    };
+    const onPlay = () => {
+      if (playing?.request !== request || !playing.paused) return;
+      const at = video.currentTime;
+      if (at < start - 1 || at >= end) {
+        finish("stopped");
+        return;
+      }
+      playing.paused = false;
+      send({ type: "tab:resumed", request });
     };
     // Checked often, and on every time update, so it stops on time.
     const check = () => {
-      if (playing?.request === request && video.currentTime >= end) {
+      if (
+        playing?.request === request &&
+        !playing.paused &&
+        video.currentTime >= end
+      ) {
         finish("ended");
       }
     };
     const timer = window.setInterval(check, POLL_MS);
-    playing = { request, timer, video, onPause, onTime: check };
+    playing = {
+      request,
+      timer,
+      video,
+      onPause,
+      onTime: check,
+      onPlay,
+      paused: false,
+    };
     video.addEventListener("pause", onPause);
+    video.addEventListener("playing", onPlay);
     video.addEventListener("timeupdate", check);
     return { ok: true };
   }
@@ -223,7 +251,13 @@
   // learner's practice in the panel would show the answer.
 
   const CAPTIONS_ID = "listenloop-captions";
-  /** The captions set for a video: { youtubeId, lines }, or null. */
+  /** Caption text size (D305): its font, scaled with the player. */
+  const CAPTION_FONTS = {
+    small: "clamp(12px, 1.7vw, 20px)",
+    medium: "clamp(14px, 2.2vw, 26px)",
+    large: "clamp(16px, 2.8vw, 34px)",
+  };
+  /** The captions set for a video: { youtubeId, lines, size }, or null. */
   let captions = null;
   let captionsTimer = null;
   let shownIndex = -2;
@@ -266,13 +300,39 @@
         font: "500 clamp(14px, 2.2vw, 26px)/1.35 system-ui, sans-serif",
       });
     }
+    box.style.fontSize = CAPTION_FONTS[captions?.size] ?? CAPTION_FONTS.medium;
     if (box.parentElement !== player) player.append(box);
     return box;
   }
 
-  function line(text, size) {
+  /**
+   * A caption line: `text`, or `parts` with each word's Chinese drawn over
+   * it (ruby, D305) like Immersive Translate's word glosses.
+   */
+  function line(text, size, parts) {
     const span = document.createElement("span");
-    span.textContent = text;
+    if (parts?.length) {
+      for (const part of parts) {
+        if (!part.gloss) {
+          span.append(part.text);
+          continue;
+        }
+        const ruby = document.createElement("ruby");
+        ruby.append(part.text);
+        const gloss = document.createElement("rt");
+        gloss.textContent = part.gloss;
+        Object.assign(gloss.style, {
+          fontSize: "0.62em",
+          color: "#FFC48A",
+          fontWeight: "400",
+        });
+        ruby.append(gloss);
+        span.append(ruby);
+      }
+      span.style.lineHeight = "1.9";
+    } else {
+      span.textContent = text;
+    }
     Object.assign(span.style, {
       display: "inline-block",
       margin: "2px 0",
@@ -301,13 +361,15 @@
     shownIndex = index;
     box.replaceChildren();
     if (index < 0) return;
-    const { en, zh } = captions.lines[index];
-    box.append(line(en, "1em"));
+    const { en, zh, parts, notes } = captions.lines[index];
+    if (en) box.append(line(en, "1em", parts));
     if (zh) box.append(line(zh, "0.92em"));
+    // Its words explained (D305), smaller, one line.
+    if (notes?.length) box.append(line(notes.join(" · "), "0.7em"));
   }
 
-  function setCaptions({ youtubeId, lines }) {
-    captions = lines.length > 0 ? { youtubeId, lines } : null;
+  function setCaptions({ youtubeId, lines, size }) {
+    captions = lines.length > 0 ? { youtubeId, lines, size } : null;
     shownIndex = -2;
     window.clearInterval(captionsTimer);
     captionsTimer = null;

@@ -16,8 +16,9 @@ export function useSentencePlayback(
   const { playSentence } = player;
 
   const playAt = useCallback(
-    (target: number, onEnd?: () => void) => {
-      playSentence(target, onEnd);
+    (target: number, onEnd?: () => void, onStop?: () => void) => {
+      if (onStop) playSentence(target, onEnd, onStop);
+      else playSentence(target, onEnd);
       setPlayedIndex(target);
     },
     [playSentence],

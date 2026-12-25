@@ -385,34 +385,40 @@ export function ShadowingSession({
     setCurrent(index);
     setLastResult(null);
     setPhase("playing");
-    playback.playAt(index, () => {
-      if (manual) {
-        setPhase("ready");
-        return;
-      }
-      setPhase("listening");
-      speech.start((heard) => {
-        const result = scoreShadowing(
-          sentences[index].en,
-          heard,
-          passRulesOf(progress).shadowingMin,
-        );
-        record(index, { coverage: result.coverage });
-        setLastResult({
-          heard,
-          coverage: result.coverage,
-          complete: result.complete,
+    // Taken elsewhere in the YouTube tab (D305): ready to play it again.
+    const stopped = () => setPhase("ready");
+    playback.playAt(
+      index,
+      () => {
+        if (manual) {
+          setPhase("ready");
+          return;
+        }
+        setPhase("listening");
+        speech.start((heard) => {
+          const result = scoreShadowing(
+            sentences[index].en,
+            heard,
+            passRulesOf(progress).shadowingMin,
+          );
+          record(index, { coverage: result.coverage });
+          setLastResult({
+            heard,
+            coverage: result.coverage,
+            complete: result.complete,
+          });
+          setResultCount((count) => count + 1);
+          setPhase("result");
+          const tries =
+            wasDone || result.coverage >= TROUBLE_COVERAGE
+              ? []
+              : [...troubleRef.current, { coverage: result.coverage, heard }];
+          troubleRef.current = tries;
+          if (isStuck(tries)) setTroubleOpen(true);
         });
-        setResultCount((count) => count + 1);
-        setPhase("result");
-        const tries =
-          wasDone || result.coverage >= TROUBLE_COVERAGE
-            ? []
-            : [...troubleRef.current, { coverage: result.coverage, heard }];
-        troubleRef.current = tries;
-        if (isStuck(tries)) setTroubleOpen(true);
-      });
-    });
+      },
+      stopped,
+    );
   }
 
   function goNext() {
@@ -758,6 +764,13 @@ export function ShadowingSession({
           <p className="mt-1 text-supporting text-ink-muted">{sentence.zh}</p>
         </div>
 
+        {phase === "playing" && player.paused && (
+          // Paused in the YouTube tab (D305).
+          <p role="status" className="text-supporting text-ink-muted">
+            {t("pausedHint")}
+          </p>
+        )}
+
         <PracticeActions
           primary={
             handsFree && !started ? (
@@ -772,6 +785,12 @@ export function ShadowingSession({
             ) : manual ? (
               <Button variant="primary" onClick={markSaidIt}>
                 {t("iSaidIt")}
+              </Button>
+            ) : phase === "playing" && player.paused ? (
+              // Paused in the YouTube tab (D305): play there to go on, or
+              // start the sentence again here.
+              <Button variant="primary" onClick={() => attempt(current)}>
+                {t("replayPaused")}
               </Button>
             ) : phase === "playing" ? (
               <Button variant="primary" disabled>

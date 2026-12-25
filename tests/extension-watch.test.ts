@@ -160,7 +160,56 @@ describe("the messages", () => {
         { start: 1, end: 3, en: "Hello", zh: "你好" },
         { start: 4, end: 6, en: "x".repeat(500), zh: null },
       ],
+      size: "medium",
     });
+    // Word glosses, notes, size (D305); a Chinese-only line is kept.
+    expect(
+      parse({
+        ...mark,
+        type: "captions:set",
+        youtubeId: "9G5hE_tJIpA",
+        size: "large",
+        lines: [
+          {
+            start: 1,
+            end: 3,
+            en: "fancy ones",
+            zh: null,
+            parts: [{ text: "fancy", gloss: "花俏的" }, { text: " ones" }, 7],
+            notes: ["fancy (adj.) 花俏的", 3],
+          },
+          { start: 4, end: 6, en: null, zh: "只有中文" },
+          { start: 7, end: 8, en: null, zh: null },
+        ],
+      }),
+    ).toEqual({
+      type: "captions:set",
+      youtubeId: "9G5hE_tJIpA",
+      size: "large",
+      lines: [
+        {
+          start: 1,
+          end: 3,
+          en: "fancy ones",
+          zh: null,
+          parts: [
+            { text: "fancy", gloss: "花俏的" },
+            { text: " ones", gloss: null },
+          ],
+          notes: ["fancy (adj.) 花俏的"],
+        },
+        { start: 4, end: 6, en: null, zh: "只有中文" },
+      ],
+    });
+    expect(
+      parse({
+        ...mark,
+        type: "captions:set",
+        youtubeId: "9G5hE_tJIpA",
+        size: "huge",
+        lines: [],
+      }),
+    ).toMatchObject({ size: "medium" });
     expect(
       parse({ ...mark, type: "captions:set", youtubeId: "9G5hE_tJIpA" }),
     ).toBeNull();

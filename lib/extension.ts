@@ -78,7 +78,13 @@ export type FrameMessage =
    * Bilingual captions drawn on the tab's video (D300): the lines, or
    * none (`lines: []`) to take them off, as practicing does.
    */
-  | { type: "captions:set"; youtubeId: string; lines: CaptionLine[] }
+  | {
+      type: "captions:set";
+      youtubeId: string;
+      lines: CaptionLine[];
+      /** Caption text size (D305); medium when missing. */
+      size?: "small" | "medium" | "large";
+    }
   /** Jump the tab's video to `time` (seconds) and play on from there. */
   | { type: "player:seek"; youtubeId: string; time: number }
   /** Is the tab showing this video, ready to play? */
@@ -90,12 +96,21 @@ export type FrameMessage =
   /** Open a page of this site in a new tab (signing in can't be framed). */
   | { type: "open"; path: string };
 
-/** A line of the captions on the video: English, and Chinese if any. */
+/** Part of an English caption line: a word with its Chinese over it. */
+export type CaptionPart = { text: string; gloss: string | null };
+
+/**
+ * A line of the captions on the video (D300, D305): English (null when the
+ * learner shows Chinese only), Chinese if any; `parts`: the English cut
+ * into words with their Chinese; `notes`: its words explained.
+ */
 export type CaptionLine = {
   start: number;
   end: number;
-  en: string;
+  en: string | null;
   zh: string | null;
+  parts?: CaptionPart[];
+  notes?: string[];
 };
 
 /** The most caption lines sent to the tab (a long video has fewer). */
@@ -114,6 +129,14 @@ export type PanelMessage =
   | { type: "player:status"; status: RemotePlayerStatus; youtubeId?: string }
   | { type: "player:playing"; request: number }
   | { type: "player:ended"; request: number }
+  /**
+   * The learner paused or resumed the sentence in the tab (D305): it
+   * stays the current one, and ends as usual once resumed.
+   */
+  | { type: "player:paused"; request: number }
+  | { type: "player:resumed"; request: number }
+  /** The learner took the video elsewhere: the sentence won't end. */
+  | { type: "player:stopped"; request: number }
   | { type: "player:failed"; request: number; status: RemotePlayerStatus }
   /** The tab's video time while watched (a few times a second, D281). */
   | { type: "player:time"; youtubeId: string; time: number; playing: boolean }
@@ -148,6 +171,9 @@ export function parsePanelMessage(data: unknown): PanelMessage | null {
         : null;
     case "player:playing":
     case "player:ended":
+    case "player:paused":
+    case "player:resumed":
+    case "player:stopped":
       return request === null ? null : { type, request };
     case "player:failed":
       return request === null || !status ? null : { type, request, status };
