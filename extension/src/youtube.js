@@ -162,6 +162,10 @@
       case "tab:seek":
         seek(message).then(sendResponse);
         return true;
+      case "tab:captions":
+        if (Array.isArray(message.lines)) setCaptions(message);
+        sendResponse({ ok: true });
+        return;
       case "tab:stop":
         stop();
         sendResponse({ ok: true });
@@ -171,6 +175,116 @@
           .catch(() => null)
           .then((text) => sendResponse({ text }));
         return true;
+    }
+  });
+
+  // ---- Bilingual captions on the video (D300) ----
+  // Drawn inside the player, at the bottom, like YouTube's own captions:
+  // the English line, the Chinese under it. Never catches a click (the
+  // player's controls stay usable), hidden during ads and when the
+  // learner's practice in the panel would show the answer.
+
+  const CAPTIONS_ID = "listenloop-captions";
+  /** The captions set for a video: { youtubeId, lines }, or null. */
+  let captions = null;
+  let captionsTimer = null;
+  let shownIndex = -2;
+
+  function lineAt(lines, time) {
+    let low = 0;
+    let high = lines.length - 1;
+    let found = -1;
+    while (low <= high) {
+      const middle = (low + high) >> 1;
+      if (lines[middle].start <= time) {
+        found = middle;
+        low = middle + 1;
+      } else {
+        high = middle - 1;
+      }
+    }
+    // Past a line's end by a moment (a pause between lines): nothing.
+    if (found >= 0 && time > lines[found].end + 0.6) return -1;
+    return found;
+  }
+
+  function captionsBox() {
+    let box = document.getElementById(CAPTIONS_ID);
+    const player = document.getElementById("movie_player");
+    if (!player) return null;
+    if (!box) {
+      box = document.createElement("div");
+      box.id = CAPTIONS_ID;
+      box.setAttribute("aria-hidden", "true");
+      Object.assign(box.style, {
+        position: "absolute",
+        left: "50%",
+        bottom: "12%",
+        transform: "translateX(-50%)",
+        maxWidth: "86%",
+        zIndex: "40",
+        pointerEvents: "none",
+        textAlign: "center",
+        font: "500 clamp(14px, 2.2vw, 26px)/1.35 system-ui, sans-serif",
+      });
+    }
+    if (box.parentElement !== player) player.append(box);
+    return box;
+  }
+
+  function line(text, size) {
+    const span = document.createElement("span");
+    span.textContent = text;
+    Object.assign(span.style, {
+      display: "inline-block",
+      margin: "2px 0",
+      padding: "2px 10px",
+      borderRadius: "4px",
+      background: "rgba(8, 8, 8, 0.75)",
+      color: "#FFFFFF",
+      fontSize: size,
+      whiteSpace: "pre-wrap",
+    });
+    const row = document.createElement("div");
+    row.append(span);
+    return row;
+  }
+
+  function drawCaptions() {
+    const video = mainVideo();
+    const box = captionsBox();
+    if (!box) return;
+    const ad = !!document.querySelector("#movie_player.ad-showing");
+    const index =
+      !captions || ad || !video || currentId() !== captions.youtubeId
+        ? -1
+        : lineAt(captions.lines, video.currentTime);
+    if (index === shownIndex) return;
+    shownIndex = index;
+    box.replaceChildren();
+    if (index < 0) return;
+    const { en, zh } = captions.lines[index];
+    box.append(line(en, "1em"));
+    if (zh) box.append(line(zh, "0.92em"));
+  }
+
+  function setCaptions({ youtubeId, lines }) {
+    captions = lines.length > 0 ? { youtubeId, lines } : null;
+    shownIndex = -2;
+    window.clearInterval(captionsTimer);
+    captionsTimer = null;
+    if (captions) {
+      captionsTimer = window.setInterval(drawCaptions, 200);
+      drawCaptions();
+    } else {
+      document.getElementById(CAPTIONS_ID)?.remove();
+    }
+  }
+
+  // Another video: its captions aren't these.
+  document.addEventListener("yt-navigate-finish", () => {
+    if (captions && currentId() !== captions.youtubeId) {
+      setCaptions({ youtubeId: captions.youtubeId, lines: [] });
     }
   });
 

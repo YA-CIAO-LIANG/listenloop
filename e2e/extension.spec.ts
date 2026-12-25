@@ -282,6 +282,12 @@ test("the bilingual transcript follows the YouTube tab, and a tap on a line play
   await expect(frame.locator('[aria-current="true"]')).toContainText(
     "But, before you get to all the fancy ones",
   );
+  // The same line, English and Chinese, on the video itself (D300).
+  const onVideo = youtube.locator("#movie_player #listenloop-captions");
+  await expect(onVideo).toContainText(
+    "But, before you get to all the fancy ones",
+  );
+  await expect(onVideo.locator("div")).toHaveCount(2);
 
   // A tap on a line: the tab's video plays from its start.
   await lines.nth(1).click();
@@ -302,6 +308,17 @@ test("the bilingual transcript follows the YouTube tab, and a tap on a line play
   // Chinese can be hidden, for listening first.
   await frame.getByRole("button", { name: "只看英文" }).click();
   await expect(lines.first()).not.toContainText("所以，你想找到");
+  await expect(onVideo.locator("div")).toHaveCount(1);
+
+  // Off the video by choice, and back.
+  await frame.getByRole("button", { name: "收起影片上的字幕" }).click();
+  await expect(onVideo.locator("div")).toHaveCount(0);
+  await frame.getByRole("button", { name: "影片上顯示雙語字幕" }).click();
+  await expect(onVideo.locator("div")).toHaveCount(1);
+
+  // Practicing would show the answer: the captions come off the video.
+  await frame.getByRole("link", { name: /練習這支影片/ }).click();
+  await expect(onVideo.locator("div")).toHaveCount(0);
 });
 
 test("signed in, an answer in the side panel is saved to the account", async () => {

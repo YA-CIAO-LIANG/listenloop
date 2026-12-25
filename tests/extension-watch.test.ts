@@ -141,5 +141,28 @@ describe("the messages", () => {
     expect(
       parse({ ...mark, type: "player:watch", youtubeId: "bad" }),
     ).toBeNull();
+    // Captions for the video (D300): well-formed lines only, text capped.
+    expect(
+      parse({
+        ...mark,
+        type: "captions:set",
+        youtubeId: "9G5hE_tJIpA",
+        lines: [
+          { start: 1, end: 3, en: "Hello", zh: "你好" },
+          { start: "x", end: 3, en: "bad" },
+          { start: 4, end: 6, en: "x".repeat(900) },
+        ],
+      }),
+    ).toEqual({
+      type: "captions:set",
+      youtubeId: "9G5hE_tJIpA",
+      lines: [
+        { start: 1, end: 3, en: "Hello", zh: "你好" },
+        { start: 4, end: 6, en: "x".repeat(500), zh: null },
+      ],
+    });
+    expect(
+      parse({ ...mark, type: "captions:set", youtubeId: "9G5hE_tJIpA" }),
+    ).toBeNull();
   });
 });
