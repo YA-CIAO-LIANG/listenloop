@@ -1,5 +1,6 @@
 "use client";
 
+import { CalendarTooltip } from "./CalendarTooltip";
 import { useFormatter, useTranslations } from "next-intl";
 import {
   useEffect,
@@ -377,10 +378,9 @@ function CalendarMonth({
                       </span>
                     </button>
                     {hovered === date && (
-                      <div
+                      <CalendarTooltip
                         id={tipId}
-                        role="tooltip"
-                        className="absolute bottom-full left-1/2 z-10 mb-1 w-max max-w-64 -translate-x-1/2 rounded-base border border-line surface-card p-3 text-left text-supporting"
+                        testId="practice-calendar-tip"
                       >
                         <p className="mb-1 text-metadata text-ink-muted">
                           {dayName(date)} · {t("tipCount", { count })}
@@ -394,7 +394,7 @@ function CalendarMonth({
                           customTitles={customTitles}
                           planOf={planOf}
                         />
-                      </div>
+                      </CalendarTooltip>
                     )}
                   </td>
                 );

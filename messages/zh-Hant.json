@@ -586,7 +586,7 @@
   },
   "shadowing": {
     "title": "第 {day} 天：跟讀",
-    "intro": "聽一句，跟著念一句。念出七成以上的字就算完成，每天要完成全部句子。建議使用電腦版 Chrome。",
+    "intro": "聽一句，跟著念一句。念出 {min}% 以上的字就算完成，每天要完成全部句子。建議使用電腦版 Chrome。",
     "loading": "載入進度中…",
     "position": "第 {n} / {total} 句",
     "playAndShadow": "播放並跟讀",
