@@ -4717,6 +4717,12 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **理由**：只模仿題型、內容自寫，避免官方題目的著作權問題；英文、翻譯、單字、文法都手寫，不呼叫付費 AI；語音用 Azure F0（本次上限 15,000 字元），保留 Beta 額度。學測、高中英聽、會考要等 `exam_tracks` migration 套用，這次不做。
 - **要改時看**：`data/official/m-*.json`、`docs/content-sources.md`（2026-12-25 補充）、`scripts/official-written.record.ts`。
 
+## D291 web-push 升到 4：提醒腳本改用 namespace import（2026-12-25）
+
+- **原因**：web-push 4 改成 ESM，只有具名 export、沒有 default export。`scripts/send-reminders.mts` 原本的 `import webpush from "web-push"` 在載入時就會丟 `SyntaxError: ... does not provide an export named 'default'`，提醒排程（`.github/workflows/reminders.yml`）會每次都失敗。Dependabot PR 的 CI 是綠的，因為這支腳本只在排程裡跑，型別也還是 `@types/web-push` 3.6.4（宣告的是具名 export，namespace import 一樣對得上）。
+- **做法**：改成 `import * as webpush from "web-push"`；`tests/web-push-import.test.ts` 檢查套件提供腳本用到的函式，並檢查腳本沒有改回 default import。只在排程或部署時才跑的程式，升大版本時要另外確認它載入得起來，這是業界升級依賴時常見的「冒煙測試」。
+- **要改時看**：`scripts/send-reminders.mts`、`tests/web-push-import.test.ts`。
+
 ## D293 跟讀說明照這份練習的門檻顯示（2026-12-25，全站檢查嚴重度 1）
 
 - **問題**：跟讀頁下方的說明寫「念出七成以上的字就算完成」，但預設門檻是 60%（D92），而且每份練習可以自己調（50%～90%）。
