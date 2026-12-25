@@ -11,7 +11,9 @@ export async function BetaNote({ className = "" }: { className?: string }) {
     <p
       className={`max-w-reading rounded-base border border-line bg-band px-4 py-3 text-supporting ${className}`}
     >
-      <span className="font-medium">{t("label")}</span> {t("body")}{" "}
+      {/* The body starts with its own colon, so no space before it (D298). */}
+      <span className="font-medium">{t("label")}</span>
+      {t("body")}{" "}
       <Link
         href="/feedback"
         className="text-accent-ink underline decoration-1 underline-offset-4 hover:text-ink"

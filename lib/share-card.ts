@@ -16,6 +16,12 @@ export const SHARE_CARD_COLORS = {
   success: "#2d784c",
 } as const;
 
+/**
+ * The writing area's light accent (app/globals.css, D217): WritingLoop's
+ * Day 7 card is teal, not listening's orange (D297).
+ */
+export const SHARE_CARD_WRITING_ACCENT = "#0d9488";
+
 export type ShareCardText = {
   heading: string;
   day1Label: string;
@@ -28,6 +34,8 @@ export type ShareCardText = {
   title: string;
   titleZh: string | null;
   site: string;
+  /** The accent color; listening's orange when left out (D297). */
+  accent?: string;
 };
 
 /** The parts of a canvas context the card uses (a stand-in in tests). */
@@ -78,7 +86,10 @@ export function wrapText(
 export function drawShareCard(ctx: CardContext, text: ShareCardText): void {
   const size = SHARE_CARD_SIZE;
   const pad = 96;
-  const c = SHARE_CARD_COLORS;
+  const c = {
+    ...SHARE_CARD_COLORS,
+    accent: text.accent ?? SHARE_CARD_COLORS.accent,
+  };
   ctx.fillStyle = c.ground;
   ctx.fillRect(0, 0, size, size);
   ctx.fillStyle = c.accent;
