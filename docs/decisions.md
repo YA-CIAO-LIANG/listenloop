@@ -4695,3 +4695,17 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **一部片有好幾份練習**（例如切段的官方影片）：字幕用句子最多的那份（通常是完整版）。
 - **要改時看**：`lib/extension-watch.ts`、`components/extension/WatchTranscript.tsx`、`TabTranscript.tsx`、`useTabTime.ts`、`app/ext/youtube/[youtubeId]/page.tsx`、`extension/src/youtube.js`、`sidepanel.js`、`shared.js`；測試 `tests/extension-watch.test.ts`、`e2e/extension.spec.ts`。
 - **側邊欄的精簡頁首**（2026-12-24 補充）：側邊欄很窄，網站導覽列原本佔掉上半部。`lib/theme.ts` 的開頭腳本在網站被擴充功能框住時（只有我們的擴充功能能框住網站，CSP `frame-ancestors`）在 `<html>` 標上 `data-frame="extension"`，第一次繪製前就生效、不會閃動；`app/globals.css` 的 `ext:` 變體依此隱藏頁首其他連結、建立按鈕、語言與主題切換，只留 Logo、學習進度、帳號。頁尾保留：第一版連頁尾一起藏，頁面變短後建立頁最下面的「斷句並翻譯」按鈕點了沒反應（E2E 抓到，原因未完全查清），所以不藏頁尾。要改時看 `components/SiteHeader.tsx`（`ext:hidden` 的包裝）。
+
+## D282
+
+**2026-12-25：手機從 YouTube App 分享影片到 ListenLoop（Joe 要求手機也能用）**
+
+- **為什麼不是擴充功能**：手機的 Chrome 和 Safari 都不支援擴充功能，也沒有側邊欄。業界做法是讓安裝成 App 的網站（PWA，或 Google Play 的 TWA）出現在系統的「分享」選單（Web Share Target API）。
+- **做了什麼**：`app/manifest.ts` 加上 `share_target`（GET `/share?title=&text=&url=`）。`app/share/page.tsx` 從分享內容找 YouTube 連結（YouTube App 把連結放在 `text`，瀏覽器放在 `url`；`lib/share.ts` `sharedYouTubeId`）：
+  - 有一份練習（官方或自己的）→ 直接打開影片頁，練習紀錄存在同一個帳號。
+  - 好幾份 → 讓使用者選。
+  - 沒有練習、可以建立（付費方案或管理員，正式站有 `YOUTUBE_API_KEY`）→ 建立頁 `/materials/new?from=share&youtube=<id>`，自動查影片資料。手機上沒有分頁可讀字幕，字幕記錄要從 YouTube 的「顯示字幕記錄」複製貼上。
+  - 沒登入 → 登入後回到 `/share?v=<id>`；不能建立 → 看方案。
+  - 分享的不是 YouTube 影片 → 說明怎麼分享。
+- **限制**：iPhone 的 Safari 不支援 Web Share Target；iPhone 要另做 Safari 擴充功能或原生 App（需要 Mac 的 Xcode 與每年 US$99 的 Apple 開發者帳號），列在 roadmap 等 Joe 決定。Android 要先「安裝」ListenLoop（Chrome 選單 →「安裝應用程式」，或之後上架的 Google Play 版）才會出現在分享選單。
+- **要改時看**：`lib/share.ts`、`app/share/page.tsx`、`app/manifest.ts`、`components/YouTubeCreate.tsx`（`shared`）、`components/CreatePracticeForm.tsx`（`sharedYouTubeId`）；測試 `tests/share.test.ts`、`e2e/share.spec.ts`。

@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { SHARE_PATH } from "@/lib/share";
 
 /**
  * The web app manifest (P2, D64): installable from the browser, and what
@@ -22,6 +23,13 @@ export default function manifest(): MetadataRoute.Manifest {
     background_color: "#fafaf8",
     theme_color: "#141414",
     categories: ["education"],
+    // Android's share menu (D282): a YouTube video shared to ListenLoop
+    // opens its practice (app/share/page.tsx).
+    share_target: {
+      action: SHARE_PATH,
+      method: "GET",
+      params: { title: "title", text: "text", url: "url" },
+    },
     icons: [
       {
         src: "/icons/icon-192.png",

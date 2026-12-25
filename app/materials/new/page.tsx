@@ -8,6 +8,7 @@ import { onWaitlist } from "@/app/plans/actions";
 import { getPriceView } from "@/auth/prices";
 import { CreatePracticeForm } from "@/components/CreatePracticeForm";
 import { youtubeEnabled } from "@/auth/youtube";
+import { parseShareCreateSource } from "@/lib/share";
 import { YOUTUBE_LINK_PRACTICES_ENABLED } from "@/lib/features";
 import { PaidPlanCard } from "@/components/PaidPlanCard";
 import { planFor } from "@/lib/plans";
@@ -58,6 +59,8 @@ export default async function NewMaterialPage({
   const official = query.official === "1" && creator.user.role === "admin";
   // ?from=extension: the extension's side panel opened it (D280).
   const fromExtension = official ? null : parseExtensionCreateSource(query);
+  // ?from=share: a video shared from the phone's share menu (D282).
+  const sharedYouTubeId = official ? null : parseShareCreateSource(query);
   const {
     check: allowed,
     week,
@@ -152,6 +155,7 @@ export default async function NewMaterialPage({
             sitePace={await getGenerationPace()}
             allowance={official ? null : allowanceLeft}
             fromExtension={fromExtension}
+            sharedYouTubeId={sharedYouTubeId}
             planChars={official ? null : limits.charsPerPractice}
             // Speech to text set up (D130); the plan is checked inside.
             upload={
