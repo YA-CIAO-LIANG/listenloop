@@ -8,6 +8,7 @@ import { getPaymentProvider } from "@/auth/payments";
 import { ConsentSetting } from "@/components/AnalyticsConsent";
 import { UsageNoticeText } from "@/components/UsageNotice";
 import { BackgroundPicker } from "@/components/BackgroundPicker";
+import { PhotoBackgroundSettings } from "@/components/PhotoBackgroundSettings";
 import { clarityProjectId } from "@/lib/analytics-consent";
 import { HandsFreeSetting } from "@/components/HandsFreeSetting";
 import { DictationAutoSetting } from "@/components/DictationAutoSetting";
@@ -77,6 +78,7 @@ export default async function AccountPage({
             canManage={getPaymentProvider() !== null}
           />
           <BackgroundPicker />
+          <PhotoBackgroundSettings />
           <section className="mt-16 max-w-reading border-t border-line pt-8">
             <h2 className="font-display text-h2">{tHands("settingsTitle")}</h2>
             <div className="mt-4 space-y-6">

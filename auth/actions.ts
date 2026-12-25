@@ -1,5 +1,6 @@
 "use server";
 
+import { WALLPAPERS_BUCKET } from "@/lib/supabase/config";
 import { audioOnlyFor, removeAudio, removeUploads } from "./account-data";
 import { getAdminSupabase } from "./admin";
 import { logEvent } from "./events";
@@ -33,6 +34,10 @@ export async function deleteAccount(): Promise<DeleteAccountResult> {
   // Their own recordings (D130), all in their folder.
   await removeUploads(admin, user.id).catch((e: unknown) =>
     console.error(`[account] recordings not removed: ${String(e)}`),
+  );
+  // Their photo backgrounds (D309), in their folder too.
+  await removeUploads(admin, user.id, WALLPAPERS_BUCKET).catch((e: unknown) =>
+    console.error(`[account] photo backgrounds not removed: ${String(e)}`),
   );
   // The account's own events went with it; this one keeps only its number.
   await logEvent(null, {

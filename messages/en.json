@@ -744,7 +744,7 @@
   },
   "privacy": {
     "title": "Privacy policy",
-    "updated": "Last updated: December 23, 2026",
+    "updated": "Last updated: December 26, 2026",
     "intro": "ListenLoop is an English listening and writing practice site. This policy explains what data we collect, how we use it, where it’s kept, and how you can delete it. Every practice feature works without signing in.",
     "sections": [
       {
@@ -757,6 +757,7 @@
           "One account: whichever way you sign in, one email is one account, and your progress is combined.",
           "Practice data: your progress on each video (which days are done, dictation answers and accuracy, shadowing status) and a daily practice log.",
           "Created practices: the text you type or upload when creating a practice, its sentences and translations, the vocabulary and grammar notes, and the generated audio; for a practice from your own recording, the recording you upload (your browser first turns it into a smaller MP3; for a video, only the sound is uploaded, never the picture).",
+          "Photo backgrounds: photos you upload as a background (your browser first shrinks them and saves them again as JPEG, which removes EXIF details such as where they were taken), and which one you use. Only you can see them.",
           "Sharing and reports: anyone can see a public practice's title, sentences, translations, notes, and audio, but not its author's account details. When you report a practice, we keep the reason, your details, and your account ID only to review it; the author isn't told who reported it.",
           "Sign-in state: a sign-in token in a browser cookie.",
           "Account data: the user number the system gives you, your role (user or admin), account status, and when you joined and were last active. The admin pages identify users by number and don’t show emails.",
@@ -789,7 +790,7 @@
         "title": "Where it's kept and who processes it",
         "paragraphs": [],
         "items": [
-          "Supabase: the database for accounts and cloud practice data, in the United States (us-east-1). Recordings you upload are kept in Supabase's private storage and can only be read through links that expire.",
+          "Supabase: the database for accounts and cloud practice data, in the United States (us-east-1). Recordings and photo backgrounds you upload are kept in Supabase's private storage and can only be read through links that expire.",
           "Vercel: the web host, which handles the technical data a connection needs (such as IP addresses) to serve and protect the site.",
           "Google: Google sign-in.",
           "Microsoft Azure AI services: when you create a practice, its text is sent to Azure OpenAI (the gpt-5-mini model) to split it into sentences, translate it, and write vocabulary and grammar notes, or to write practice text for the situation you pick; its English sentences go to Azure Speech for audio; for a practice from your own recording, the recording is sent in short pieces to Azure Speech's speech to text, which writes it down with each sentence's times. Under Microsoft's terms, what's sent and what's generated aren't used to train models. Azure OpenAI may keep them for up to 30 days to detect abuse, and may process them in any of Microsoft's regions (a Global Standard deployment); Azure Speech processes them in the United Arab Emirates. Even so, please don't put personal or sensitive information in practice text.",
@@ -836,7 +837,7 @@
       {
         "title": "How long we keep it",
         "paragraphs": [
-          "Your account and practice data are kept while your account exists. The activity log is kept 180 days and hard-sentence reports 365 days, then deleted automatically. The API usage log (number of calls, tokens, characters, estimated cost — no text) is kept to account for service costs; deleting your account removes its link to you. When you delete your account, your account, practices, activity, reports, and feedback are deleted from the database right away; audio files of your practices are deleted too, unless another practice shares them; recordings you uploaded are deleted with their practice or your account. Service providers’ system backups are cleared when their retention ends.",
+          "Your account and practice data are kept while your account exists. The activity log is kept 180 days and hard-sentence reports 365 days, then deleted automatically. The API usage log (number of calls, tokens, characters, estimated cost — no text) is kept to account for service costs; deleting your account removes its link to you. When you delete your account, your account, practices, activity, reports, and feedback are deleted from the database right away; audio files of your practices are deleted too, unless another practice shares them; recordings you uploaded are deleted with their practice or your account; photo backgrounds are deleted when you remove them or your account. Service providers’ system backups are cleared when their retention ends.",
           "Other records are kept for: error logs 90 days, abuse-prevention IP hashes 90 days, rate-limit counters 1 day, encrypted backups 14 days; survey answers while your account exists, deleted with it. Interest records are kept for 365 days; price survey answers while your account exists, and deleted with it."
         ]
       },
@@ -3759,6 +3760,35 @@
       "stars": "Starry sky",
       "pastel": "Soft pastels",
       "high-contrast": "High contrast"
+    },
+    "photo": {
+      "title": "My photo background",
+      "intro": "Use a photo of your own as the background; it follows your account to other devices. {price} each, bought once and kept for good, and you can swap it for another photo later.",
+      "loading": "Loading your photos…",
+      "unavailable": "Photo backgrounds aren't available right now. Please try again later.",
+      "choose": "Choose a photo background",
+      "none": "No photo",
+      "inUse": "In use",
+      "photoLabel": "Photo {n}",
+      "remove": "Remove",
+      "removeLabel": "Remove photo {n}",
+      "confirmRemove": "Yes, remove",
+      "cancel": "Cancel",
+      "add": "Upload a photo",
+      "left": "{n} more you can add",
+      "buy": "Add a photo background for {price}",
+      "working": "Preparing your photo…",
+      "added": "Added, and now in use.",
+      "unreadable": "This file couldn't be read. Try a JPEG, PNG, or HEIC photo.",
+      "tooBig": "That photo is too big (25 MB at most).",
+      "noSlot": "There's no place left for another photo.",
+      "failed": "That didn't work. Please try again later.",
+      "note": "Upload only photos you may use. Your device shrinks the photo and removes details like where it was taken; it's kept in your account only, and no one else can see it. With a photo background, the colors are the default light or dark ones, and the wash over the photo is set from the photo so text stays clear.",
+      "offerTitle": "Add a photo background",
+      "offerBody": "Photo backgrounds are coming soon, at {price} each, kept for good. You won't be charged now; join the list to hear when they arrive.",
+      "offerJoin": "Join the list",
+      "offerJoined": "You're on the list. We'll let you know.",
+      "offerClose": "Close"
     }
   },
   "blog": {

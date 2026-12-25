@@ -443,6 +443,14 @@ Button、Card、ProgressBar、SentenceRow、DayTracker（7 天進度）、ScoreB
 - **儲存**：這個瀏覽器的 `ll-background`（登入後跟著帳號同步，D138）；`<head>` 的主題 script 在畫面出現前套用（`data-bg` on `<html>`），不會閃一下預設底色。
 - **styleguide**：「背景主題」區塊列出全部主題的淺色與深色，各有首頁與練習頁縮圖，以及 `surface-card` 卡片上的一般、次要、強調三種文字與卡片樣式名稱。
 
+## 照片背景 `PhotoBackgroundSettings`、`PhotoBackdrop`（D309）
+
+- **是什麼**：使用者自己的照片當整個網站的背景，在帳號設定的主題下面。每買一次（NT$80）就有一個放照片的位置，永久保存，可以換成別張；管理員不限。金流開放前，「新增一張照片背景」是假門（記錄意願、加入名單）。
+- **怎麼畫**：照片放在 `body::before`（固定、`cover`、`blur(6px)`），上面蓋一層頁面底色 `--ll-ground`，蓋的濃度是 `--ll-photo-scrim`（淺色與深色各一個值，`app/photo-background.css`）。濃度在上傳時依照片算出：把照片縮成約 64 格寬的小圖，找出讓所有文字色（ink、ink-muted、accent-ink）在每一格上都達到 WCAG AA 4.5:1（再多留 8%）的最淡濃度（`lib/photo-background.ts` 的 `scrimFor`，範圍 55%～97%）。
+- **配色固定為預設**：使用照片時，不套主題的紋理和自選強調色（`data-bg`、`data-accent` 拿掉，頁首腳本改標 `data-photo`），因為濃度是依預設配色算的。卡片仍是預設的純色卡片。
+- **列印**：不印照片。
+- **元件**：選擇卡片和主題卡片相同（邊框、選中時 accent 邊框、焦點框），第一張是「不使用照片」；每張照片下有「移除」→「確定移除／取消」兩步。上傳用隱藏的檔案輸入，由主要按鈕觸發。
+
 ## 用 YouTube 建立練習 `YouTubeCreate`（D97）
 
 - 建立教材的「文字來源」多一個選項「YouTube 連結」（只在設定了 YouTube API 時出現）。

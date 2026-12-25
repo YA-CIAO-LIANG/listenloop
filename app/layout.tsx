@@ -24,6 +24,7 @@ import { AnalyticsConsent } from "@/components/AnalyticsConsent";
 import { getAccountConsent, getUsageNoticeDismissed } from "@/auth/consent";
 import { clarityProjectId } from "@/lib/analytics-consent";
 import { SiteHeader } from "@/components/SiteHeader";
+import { PhotoBackdrop } from "@/components/PhotoBackdrop";
 import { PlanProvider } from "@/components/PlanProvider";
 import { StoresProvider } from "@/components/StoresProvider";
 import { clientMessages } from "@/lib/i18n/client-messages";
@@ -34,6 +35,7 @@ import { themeInitScript } from "@/lib/theme";
 import { SITE_URL, siteVerification } from "@/lib/site";
 import "./globals.css";
 import "./backgrounds.css";
+import "./photo-background.css";
 
 /**
  * Every page is laid out at the phone's own width (D140), stated here
@@ -111,6 +113,8 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
           timeZone={await getTimeZone()}
         >
           <PlanProvider plan={planFor(user)}>
+            {/* The learner's photo background, on every page (D309). */}
+            {user && <PhotoBackdrop />}
             {/* Signed in: progress syncs with the account (b3). */}
             <StoresProvider
               key={user?.id ?? "guest"}

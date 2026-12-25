@@ -4885,3 +4885,20 @@ Joe 在正式站用擴充功能時發現的問題，一次修正：
   - App 內建瀏覽器（用 User-Agent 判斷）：顯示「請用 Chrome 或 Safari 開啟」並提供「複製網址」。App 內建瀏覽器不能由網頁強制跳到外部瀏覽器，所以只能請使用者自己開。
 - 手機的 Chrome、Safari 本來就能「列印 → 儲存為 PDF」（iPhone 在分享選單的「列印」裡，用兩指放大預覽再分享就是 PDF），不需要另外產生 PDF 檔。如果 Joe 回報的是其他情況（例如版面跑掉），再另外修。
 - 要改：判斷在 `lib/print-handout.ts`；按鈕與自動列印在 `components/HandoutGate.tsx`。
+
+## D309 自訂照片背景（2026-12-26，Joe 要求）
+
+- **需求**：Joe：「背景主題現在是點數換，多加一個客製化主題，可以上傳自己照片當背景，一次 80 元，壁紙可以永久保存。」
+- **方案**：每買一次（NT$80，`PHOTO_BACKGROUND_PRICE`）就有一個放照片的位置，**永久保存在帳號**、換裝置也跟著，位置裡的照片可以隨時換成別張（移除後位置還在）。管理員不限張數。Joe 說的「一次 80 元」理解為「每張照片一次付清」；如果要改成「付一次就能放無限張」，把 `lib/photo-background.ts` 的 `photoSlots` 改成有買過就不限即可。
+- **金流**：正式金流還沒開（`PAYMENTS_PROVIDER` 是空的），所以一般使用者看到的是假門（和動態主題的「永久解鎖」相同）：記錄 `unlock_click`／`waitlist_join`（`item: "bg-photo"`），不收費。金流開放時，webhook 收到這個商品就在 `photo_background_credits` 加一列（`source: 'purchase'`）。管理員現在就能用（Joe 可以先試）。
+- **隱私與安全（業界做法）**：
+  - 照片在瀏覽器先縮成最長 1920 px 的 JPEG（品質 0.82）。因為是重新畫過再存，**拍攝地點等 EXIF 資料會一併移除**。
+  - 用伺服器產生的**簽名上傳網址**直接傳到 Supabase 的私人 bucket `wallpapers`（只收 JPEG、最大 3 MB），路徑是 `<使用者 id>/<uuid>.jpg`。
+  - 讀取只透過一小時有效的簽名網址。所有寫入都經過伺服器動作，用 service role 寫；RLS 只讓本人讀自己的列。
+  - 完成上傳時伺服器會再檢查一次：可用位置、路徑是不是本人的、檔案是否存在，避免同時上傳超過位置數。
+  - 刪除帳號時一併刪除照片資料夾；隱私權政策已補上說明。
+  - 照片只有本人看得到，所以不需要檢舉或審核。上傳畫面提醒「請上傳你有權使用的照片」。
+- **可讀性**：照片上面蓋一層頁面底色，濃度依照片算出（`scrimFor`）：每個文字色在照片每一格都要達到 AA。使用照片時配色固定為預設，不套主題紋理與自選強調色（見 `docs/design-system.md`）。
+- **裝置上的快取**：選用的照片存在 Cache Storage（`ll-photo-bg`），每頁直接顯示，不必每次下載。選擇存在 `ll-photo-bg:v1`（同步設定，跟著帳號）。
+- **資料表**：遷移 `20261226000000_photo_backgrounds.sql` 只新增 bucket 和兩張表。
+- 要改：價格、尺寸、濃度範圍在 `lib/photo-background.ts`；伺服器動作在 `app/account/photo-actions.ts`；畫面在 `components/PhotoBackgroundSettings.tsx`；全站顯示在 `components/PhotoBackdrop.tsx`、`app/photo-background.css`。

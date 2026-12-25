@@ -138,16 +138,23 @@ export async function removeAudio(admin: Supabase, paths: readonly string[]) {
     .in("path", [...paths]);
 }
 
-/** Removes every recording the user uploaded (D130): their folder. */
-export async function removeUploads(admin: Supabase, userId: string) {
+/**
+ * Removes every file the user uploaded: their folder of recordings
+ * (D130), or of photo backgrounds (D309) with `bucket`.
+ */
+export async function removeUploads(
+  admin: Supabase,
+  userId: string,
+  bucket: string = UPLOADS_BUCKET,
+) {
   for (;;) {
     const { data, error } = await admin.storage
-      .from(UPLOADS_BUCKET)
+      .from(bucket)
       .list(userId, { limit: 100 });
     if (error) throw new Error(error.message);
     if (!data || data.length === 0) return;
     const { error: removeError } = await admin.storage
-      .from(UPLOADS_BUCKET)
+      .from(bucket)
       .remove(data.map((file) => `${userId}/${file.name}`));
     if (removeError) throw new Error(removeError.message);
     if (data.length < 100) return;

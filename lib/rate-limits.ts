@@ -28,6 +28,8 @@ export const RATE_LIMITS = {
   betaWaitlist: { windowSeconds: 3600, max: 5 },
   /** Steps toward paying, from the fake doors (D93). */
   intent: { windowSeconds: 3600, max: 120 },
+  /** Adding, removing, and loading photo backgrounds (D309). */
+  photo: { windowSeconds: 3600, max: 120 },
 } as const;
 
 export type RateLimitedAction = keyof typeof RATE_LIMITS;

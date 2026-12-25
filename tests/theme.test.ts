@@ -33,13 +33,18 @@ describe("themeAttribute", () => {
 describe("themeInitScript", () => {
   function run(
     stored: string | null,
-    { throws = false, accent = null as string | null } = {},
+    {
+      throws = false,
+      accent = null as string | null,
+      photo = null as string | null,
+    } = {},
   ) {
     const attributes: Record<string, string> = {};
     const localStorage = {
       getItem: (key: string) => {
         if (throws) throw new Error("blocked");
         if (key === "ll-accent") return accent;
+        if (key === "ll-photo-bg:v1") return photo;
         return key === THEME_STORAGE_KEY ? stored : null;
       },
     };
@@ -76,6 +81,13 @@ describe("themeInitScript", () => {
     });
     expect(run(null, { accent: "orange" })).toEqual({});
     expect(run(null, { accent: '"><script>' })).toEqual({});
+  });
+
+  it("marks a photo background instead of the accent (D309)", () => {
+    expect(run("dark", { accent: "teal", photo: "{}" })).toEqual({
+      "data-theme": "dark",
+      "data-photo": "",
+    });
   });
 
   it("does not throw when storage is unavailable", () => {
