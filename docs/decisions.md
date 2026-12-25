@@ -4731,3 +4731,9 @@ Joe 對 AI 虛擬使用者測試留下的待決定事項（D179 的 F11、F16）
 - **決定**：兩個日曆改用共用的 `components/CalendarTooltip.tsx`：先照原本置中，繪製前（`useLayoutEffect`）量提示的位置，超出視窗就往內移，和視窗邊緣至少留 8px（`shiftIntoView`）；寬度上限改成 `min(16rem, 100vw - 1rem)`，極窄的視窗也放得下。
 - **業界做法**：浮動提示依可用空間調整位置（collision detection），Popper／Floating UI 也是這樣做；這裡只需要水平方向，所以不加套件。
 - **要改時看**：`components/CalendarTooltip.tsx`、`components/PracticeCalendar.tsx`、`components/writing/WritingCalendar.tsx`；測試 `tests/components/calendar-tooltip.test.tsx`、`e2e/calendar-tooltip.spec.ts`（400px 寬，兩個日曆最右邊的日期）。
+
+## D287 修正 Dependabot 安全警示；vite 暫時固定在 8.3.x（2026-12-25，全站檢查收尾）
+
+- **做了什麼**：更新 lockfile，處理 GitHub 列出的 7 個 Dependabot 警示（critical：vite、cross-spawn；high：cross-spawn；medium：semver、minimatch），以及 `npm audit` 另外發現的 parse5（high）。都是間接依賴，只更新 lockfile，`npm audit` 0 個漏洞。
+- **vite 用 `overrides` 固定在 `~8.3.7`**：vite 8.4.x 讓 vitest 無法解析位在點開頭資料夾（`app/.well-known/`）裡的 `@/` 路徑，`tests/twa.test.ts` 會失敗。8.3.7 已修補安全問題，所以先固定在 8.3.x，之後 vite 修好再拿掉。Dependabot 的 #306（升到 8.4.4）因此不合併。
+- **要改時看**：`package.json` 的 `overrides`；拿掉後要確認 `tests/twa.test.ts` 通過。
