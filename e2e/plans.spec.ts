@@ -16,7 +16,7 @@ test("past this week's free minutes, the create page offers the paid plan's wait
 }) => {
   await signInAsAuthor(page);
   await page.goto("/materials/new");
-  // Only when it comes back: the card below says it's used up (D283).
+  // Only when it comes back: the card below says it's used up (D298).
   await expect(page.getByTestId("week-allowance")).toContainText(
     /本週的額度會在 \d+\/\d+（週一）\s?00:00 重設/,
   );
