@@ -8,6 +8,7 @@ import { LIBRARY_DEFAULT_STORAGE_KEY } from "./library-config";
 import { LISTEN_STORAGE_KEY } from "./listen";
 import { LOOP_STORAGE_KEY } from "./player/loop";
 import { PLAYBACK_KEY } from "./playback";
+import { PHOTO_BACKGROUND_KEY } from "./photo-background-key";
 import { THEME_STORAGE_KEY } from "./theme";
 
 /**
@@ -33,6 +34,8 @@ export const PERSONAL_SETTING_KEYS = [
   DICTATION_PLAN_KEY,
   // Dictation's auto mode, off by default (D274).
   DICTATION_AUTO_KEY,
+  // The photo background in use (D309).
+  PHOTO_BACKGROUND_KEY,
 ] as const;
 
 /** When this device's settings last changed (ms), to merge with the account's. */
@@ -169,6 +172,8 @@ export function mergeSettings(
 }
 
 export const SETTINGS_EVENT = "ll-settings-changed";
+/** Sent after the look settings were put on <html> again (applyLook). */
+export const LOOK_APPLIED_EVENT = "ll-look-applied";
 
 /**
  * Every place that saves a personal setting calls this: it stamps the
@@ -191,6 +196,23 @@ export function applyLook(storage: Storage, root: HTMLElement) {
   };
   const theme = storage.getItem(THEME_STORAGE_KEY);
   set("data-theme", theme === "light" || theme === "dark" ? theme : null, "");
-  set("data-accent", storage.getItem(ACCENT_STORAGE_KEY), DEFAULT_ACCENT);
-  set("data-bg", storage.getItem(BACKGROUND_STORAGE_KEY), DEFAULT_BACKGROUND);
+  // A photo background (D309) uses the default colors and no texture.
+  const photo = storage.getItem(PHOTO_BACKGROUND_KEY);
+  set(
+    "data-accent",
+    photo ? null : storage.getItem(ACCENT_STORAGE_KEY),
+    DEFAULT_ACCENT,
+  );
+  set(
+    "data-bg",
+    photo ? null : storage.getItem(BACKGROUND_STORAGE_KEY),
+    DEFAULT_BACKGROUND,
+  );
+  if (photo) root.setAttribute("data-photo", "");
+  else root.removeAttribute("data-photo");
+  try {
+    window.dispatchEvent(new Event(LOOK_APPLIED_EVENT));
+  } catch {
+    // Not in a browser.
+  }
 }

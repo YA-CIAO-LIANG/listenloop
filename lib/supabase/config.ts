@@ -53,6 +53,8 @@ export const SPEECH_BUCKET = "speech";
  * signed URLs only.
  */
 export const UPLOADS_BUCKET = "uploads";
+/** Photo backgrounds (D309): private, read through signed URLs. */
+export const WALLPAPERS_BUCKET = "wallpapers";
 
 /** The public URL of a generated audio file, or null without Supabase. */
 export function speechAudioUrl(

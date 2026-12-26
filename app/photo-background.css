@@ -1,0 +1,57 @@
+/*
+ * A photo of the learner's own behind every page (D309). The photo is
+ * blurred a little and washed with the page's ground color, as strongly
+ * as that photo needs for every text color to pass WCAG AA (measured
+ * when it's added, lib/photo-background.ts): --ll-photo-scrim-light and
+ * -dark are set on <html> by components/PhotoBackdrop.tsx. The default
+ * colors are used (no theme texture or accent), which is what the wash
+ * was measured against.
+ */
+html[data-photo] {
+  --ll-photo-scrim: var(--ll-photo-scrim-light, 0.97);
+}
+@media (prefers-color-scheme: dark) {
+  html[data-photo]:not([data-theme="light"]) {
+    --ll-photo-scrim: var(--ll-photo-scrim-dark, 0.97);
+  }
+}
+html[data-photo][data-theme="dark"] {
+  --ll-photo-scrim: var(--ll-photo-scrim-dark, 0.97);
+}
+
+html[data-photo] body::before {
+  content: "";
+  position: fixed;
+  /* Past the edges, so the blur doesn't fade them. */
+  inset: -24px;
+  z-index: -1;
+  pointer-events: none;
+  background-color: var(--ll-ground);
+  background-image:
+    linear-gradient(
+      color-mix(
+        in srgb,
+        var(--ll-ground) calc(var(--ll-photo-scrim) * 100%),
+        transparent
+      ),
+      color-mix(
+        in srgb,
+        var(--ll-ground) calc(var(--ll-photo-scrim) * 100%),
+        transparent
+      )
+    ),
+    var(--ll-photo, none);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: blur(6px);
+}
+html[data-photo] body::after {
+  display: none;
+}
+
+@media print {
+  html[data-photo] body::before {
+    display: none;
+  }
+}

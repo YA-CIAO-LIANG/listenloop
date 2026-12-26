@@ -860,6 +860,57 @@ export type Database = {
         };
         Relationships: [];
       };
+      photo_background_credits: {
+        Row: {
+          created_at: string;
+          id: string;
+          payment_id: string | null;
+          source: string;
+          user_id: string;
+        };
+        Insert: {
+          created_at?: string;
+          id?: string;
+          payment_id?: string | null;
+          source: string;
+          user_id: string;
+        };
+        Update: {
+          created_at?: string;
+          id?: string;
+          payment_id?: string | null;
+          source?: string;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
+      photo_backgrounds: {
+        Row: {
+          created_at: string;
+          id: string;
+          path: string;
+          scrim_dark: number;
+          scrim_light: number;
+          user_id: string;
+        };
+        Insert: {
+          created_at?: string;
+          id?: string;
+          path: string;
+          scrim_dark: number;
+          scrim_light: number;
+          user_id: string;
+        };
+        Update: {
+          created_at?: string;
+          id?: string;
+          path?: string;
+          scrim_dark?: number;
+          scrim_light?: number;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
       practice_creations: {
         Row: {
           created_at: string;
