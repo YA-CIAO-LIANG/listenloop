@@ -1,4 +1,4 @@
-import type { AccountPlan } from "../plans";
+import type { AccountPlan, PaidAccountPlan } from "../plans";
 import type { PaymentEvent, SubscriptionStatus } from "./types";
 
 /**
@@ -9,7 +9,8 @@ import type { PaymentEvent, SubscriptionStatus } from "./types";
  *   retry never pays, refunds, or changes a plan twice. An event whose
  *   changes fail is released, so the provider's retry can apply it.
  * - Ordered: a subscription update older than the one stored is skipped
- *   (webhooks can arrive out of order).
+ *   (webhooks can arrive out of order), and so is the end of a
+ *   subscription other than the account's current one.
  * - profiles.plan follows the subscription: paid while it's active or
  *   past due (the provider is still retrying the card), free once it has
  *   expired. Materials are never deleted; a free account just can't add
@@ -18,6 +19,8 @@ import type { PaymentEvent, SubscriptionStatus } from "./types";
 export type StoredSubscription = {
   status: SubscriptionStatus;
   updatedAt: string;
+  /** The provider's id for it; an older one ending changes nothing. */
+  subscriptionId?: string;
 };
 
 export interface PaymentStore {
@@ -58,8 +61,10 @@ export type ApplyResult =
   | { ok: true; outcome: "applied" | "duplicate" | "stale" }
   | { ok: false; reason: "failed" | "unknown-payment" };
 
-export const planForStatus = (status: SubscriptionStatus): AccountPlan =>
-  status === "expired" ? "free" : "paid";
+export const planForStatus = (
+  status: SubscriptionStatus,
+  plan: PaidAccountPlan = "paid",
+): AccountPlan => (status === "expired" ? "free" : plan);
 
 export async function applyPaymentEvent(
   store: PaymentStore,
@@ -93,6 +98,16 @@ async function applyClaimed(
       ) {
         return { ok: true, outcome: "stale" };
       }
+      // An old subscription ending (after an upgrade, or a new purchase)
+      // doesn't end the account's newer one.
+      if (
+        event.status === "expired" &&
+        stored?.subscriptionId &&
+        stored.subscriptionId !== event.subscriptionId &&
+        stored.status !== "expired"
+      ) {
+        return { ok: true, outcome: "stale" };
+      }
       await store.saveSubscription({
         userId: event.userId,
         provider,
@@ -104,7 +119,10 @@ async function applyClaimed(
         test: event.test,
         updatedAt: event.occurredAt,
       });
-      await store.setPlan(event.userId, planForStatus(event.status));
+      await store.setPlan(
+        event.userId,
+        planForStatus(event.status, event.plan),
+      );
       return { ok: true, outcome: "applied" };
     }
     case "payment.succeeded":

@@ -3,6 +3,10 @@ import { getFormatter, getTranslations } from "next-intl/server";
 import { setCancelAtPeriodEnd } from "@/app/billing/actions";
 import type { Payment, Subscription } from "@/auth/billing";
 import { formatPrice, PLAN_PRICES, PRICES } from "@/lib/payments/pricing";
+import {
+  PLAY_PROVIDER_ID,
+  playSubscriptionsUrl,
+} from "@/lib/payments/google-play";
 import { planLabel, type PlanNameTranslator } from "@/lib/plan-names";
 import { isPayingPlan, planParts, type AccountPlan } from "@/lib/plans";
 import { Button } from "./Button";
@@ -98,22 +102,36 @@ export async function BillingSection({
           ) : (
             <p>{t("renews", { date: date(subscription.periodEnd) })}</p>
           )}
-          {live && canManage && (
-            <form action={setCancelAtPeriodEnd} className="space-y-2">
-              <input
-                type="hidden"
-                name="cancel"
-                value={subscription.cancelAtPeriodEnd ? "0" : "1"}
-              />
-              <Button type="submit">
-                {subscription.cancelAtPeriodEnd ? t("resume") : t("cancel")}
-              </Button>
-              {!subscription.cancelAtPeriodEnd && (
-                <p className="text-supporting text-ink-muted">
-                  {t("cancelHint")}
-                </p>
-              )}
-            </form>
+          {live && subscription.provider === PLAY_PROVIDER_ID ? (
+            <p>
+              <a
+                href={playSubscriptionsUrl()}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={linkClassName}
+              >
+                {t("managePlay")}
+              </a>
+            </p>
+          ) : (
+            live &&
+            canManage && (
+              <form action={setCancelAtPeriodEnd} className="space-y-2">
+                <input
+                  type="hidden"
+                  name="cancel"
+                  value={subscription.cancelAtPeriodEnd ? "0" : "1"}
+                />
+                <Button type="submit">
+                  {subscription.cancelAtPeriodEnd ? t("resume") : t("cancel")}
+                </Button>
+                {!subscription.cancelAtPeriodEnd && (
+                  <p className="text-supporting text-ink-muted">
+                    {t("cancelHint")}
+                  </p>
+                )}
+              </form>
+            )
           )}
         </div>
       )}

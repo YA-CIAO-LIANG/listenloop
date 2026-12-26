@@ -3,7 +3,12 @@
 ## 官方教材每類補到 20 份（2026-12-26，D307）
 
 - 一個晚上做了 308／348 份：173 份已上架，135 份等 1 月 1 日 Azure 免費語音重置後補配音（`FINISH=1 OFFICIAL_YES=1 npm run official:night`）。花費 US$6.77（預算 US$8）。
-- 高中英聽、國中會考的 40 份要等 Joe 同意套用 migration `20261205000000_exam_tracks.sql`（D215 漏套用）才能做。
+- 高中英聽、國中會考：migration 已在 12-26 套用，40 份補做中（配音同樣等 1 月）。
+
+## Google Play 付款（2026-12-26，D311）
+
+- Android App 裡用 Google Play 訂閱：伺服器向 Google 查證後才開方案，續訂、取消、退款由 Play 的即時通知更新。Joe 照 `docs/twa.md` 第 9 節設定後開放。網頁付款（綠界）之後再接。
+- 照片背景（D309，#355）已合併，管理員可以先用。
 
 ## 擴充功能雙語字幕（2026-12-24，D281）
 
@@ -1986,10 +1991,10 @@ launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.listenloop.auto-cont
 
 ### 0000000000. 2026-12-26 新增（官方教材、照片背景、遠端生成、App、提醒管道）
 
-1. **同意套用 migration**：`npm run db:push`。會套用 `20261205000000_exam_tracks.sql`（D215，讓高中英聽、國中會考教材能存檔；只放寬檢查）；PR #355 合併前再套用照片背景的 `20261226000000_photo_backgrounds.sql`（只新增資料表與儲存空間）。
-2. **補配音方式**：等 1 月 1 日 Azure F0 重置（免費），或改用 Google Chirp 3 HD（每月 100 萬字元免費，但帳戶綁信用卡）。
-3. **遠端生成（手機用 YouTube 建立教材）**：需要付費的遠端瀏覽器或住宅代理服務；定價建議一包 5 次 NT$69（含配音 NT$99），要 Joe 決定與同意服務。
-4. **App**：Google Play 開發者帳號（US$25）；Apple 開發者帳號（US$99／年）。
+1. ~~**同意套用 migration**~~：12-26 已套用（考試類別、照片背景）。
+2. **補配音**：Joe 決定等 1 月 1 日 Azure F0 重置後補（`FINISH=1 OFFICIAL_YES=1 npm run official:night`）。
+3. **遠端生成（手機用 YouTube 建立教材）**：Joe 決定只賣「5 次、共 20 分鐘、含配音」NT$99 一種；要等金流開通，以及 Joe 同意付費的遠端瀏覽器或住宅代理服務。
+4. **Google Play（Joe 決定先上）**：開發者帳號 US$25（一次付清，永久有效）→ 照 `docs/twa.md` 打包上架、找 12 位測試者測 14 天 → 照第 9 節設定 Google Play 付款（付款資料、18 個訂閱、服務帳戶、Pub/Sub 通知、Vercel 變數）。iOS（US$99／年）之後再說。
 5. **提醒管道**：寄信服務帳號（例如 Resend 免費方案）；LINE 官方帳號與 Messaging API（台灣免費方案每月 200 則）。
 
 ### 000000000. 2026-12-24 新增（瀏覽器擴充功能，D280）

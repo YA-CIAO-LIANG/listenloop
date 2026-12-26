@@ -4928,3 +4928,19 @@ Joe 在正式站用擴充功能時發現的問題，一次修正：
 - 句子放在翻譯檔 `reminders.push`（兩種語言 key 一致），排程腳本直接讀 JSON；不呼叫 AI、沒有費用。
 - **其他管道（LINE、Gmail）還沒做**：要 Joe 申請帳號（LINE 官方帳號 Messaging API、寄信服務），列在 roadmap 的「需要 Joe 操作的事」。LINE Notify 已在 2025 年 3 月停止服務，所以 LINE 只能用官方帳號推播；台灣免費方案每月 200 則，超過要付費。
 - 要改：句子在 `messages/*.json` 的 `reminders.push`；選句與連續天數在 `lib/reminders.ts` 的 `reminderMessage`、`reminderStreak`。
+
+## D311 先上 Google Play：App 內用 Google Play 付款（2026-12-26，Joe：「好，先上 Google Play」）
+
+- **決定**：Android App 裡的訂閱用 **Google Play 帳款服務**。Play 政策規定 App 內賣數位內容要用它；Google 負責收款與大部分的稅，Joe 不用另外跟金流公司簽約。網頁付款（綠界，D184）之後再接，兩邊都寫進同一個 `subscriptions`，在哪裡買都能用。
+- **商品**：每個方案、每種週期各是一個 Play 訂閱，id 是 `<線>_<等級>_<month|year>`（例如 `all_plus_month`、`listening_pro_year`），各有一個自動續訂的基本方案，價格照 `lib/payments/pricing.ts` 設。不用「一個訂閱兩個基本方案」，因為 App 端的 Digital Goods API 只能用 id 買，沒辦法選基本方案。
+- **流程**（業界做法：伺服器才是依據，不相信 App 或通知說了什麼）：
+  1. App（TWA）裡按「用 Google Play 訂閱」，Chrome 的 Digital Goods API 與 Payment Request 跳出 Play 的付款畫面。
+  2. 付款後 App 把購買權杖交給伺服器（`confirmPlayPurchase`）。伺服器用服務帳戶向 Android Publisher API 查這筆購買，確認是我們的方案、已付款，才把方案套用到登入的帳號，並「確認購買」（acknowledge）。Play 會在 3 天內退還沒確認的購買。
+  3. 續訂、取消、扣款失敗、退款：Play 透過 Pub/Sub 推送「即時開發人員通知」到 `/payments/google-play?token=…`。通知只當作「再查一次」：伺服器用權杖重新向 Google 查狀態，所以偽造的通知改不了任何東西。
+  4. 權杖和帳號的對應存在 `play_purchases`（只有伺服器能讀寫）。一個權杖只能用在一個帳號。
+- **狀態對應**：有效、寬限期都算付費；保留（扣款一直失敗、Play 還在重試）算 past_due，仍是付費；已取消的在到期前仍是付費；到期就變免費。舊的訂閱到期（升級或重新購買後）不會蓋掉帳號目前的訂閱（`apply.ts` 新增的規則）。
+- **付款紀錄的金額**：用我們的新台幣價格記錄；Play 實際收的是 Play Console 設定的當地價格，台灣設成一樣。
+- **管理訂閱**：帳號頁顯示「在 Google Play 管理訂閱」連結；取消、換付款方式都在 Play 商店做（Play 的規定）。網頁的取消按鈕只會改由網頁金流付款的訂閱。
+- **App 外**：網頁的定價頁顯示「在 Android App 裡可以用 Google Play 訂閱」，名單照舊；iPhone 和電腦使用者要等網頁金流。
+- **抽成**：Play 對訂閱抽 15%。以保本價（D185）的最壞情況檢查時，要把手續費 2.9% 換成 15%；之後若改用 Play 為主，再重算。
+- 要改：商品 id 與狀態對應在 `lib/payments/google-play.ts`；查證與通知在 `auth/google-play.ts`；按鈕在 `components/PricingPlans.tsx`、`components/usePlayBilling.ts`；設定步驟在 `docs/twa.md` 第 9 節。

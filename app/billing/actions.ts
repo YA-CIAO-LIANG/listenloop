@@ -63,7 +63,12 @@ export async function setCancelAtPeriodEnd(formData: FormData): Promise<void> {
   if (!user || !provider) redirect("/account");
   if (!(await allowAction("billing", user.id))) redirect("/account#billing");
   const { subscription } = await getOwnBilling(user.id);
-  if (subscription && subscription.status !== "expired") {
+  // Only the provider that bills it can change it (Play: D311).
+  if (
+    subscription &&
+    subscription.status !== "expired" &&
+    subscription.provider === provider.id
+  ) {
     await provider.setCancelAtPeriodEnd(
       { ...subscription, userId: user.id },
       cancel,

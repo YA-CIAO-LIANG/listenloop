@@ -3037,7 +3037,8 @@
       "refunded": "Refunded"
     },
     "test": "Test",
-    "refundPolicy": "Refund policy"
+    "refundPolicy": "Refund policy",
+    "managePlay": "Manage your subscription in Google Play (cancel, change payment)"
   },
   "refund": {
     "title": "Refund policy",
@@ -3409,7 +3410,17 @@
       "freeListening": "As on Free ({words, number} words a week)",
       "freeWriting": "Free trial ({n} a week)"
     },
-    "essaysPerWeek": "{n} a week"
+    "essaysPerWeek": "{n} a week",
+    "play": {
+      "subscribe": "Subscribe with Google Play",
+      "buying": "Processing…",
+      "done": "You're subscribed! Your plan is updated.",
+      "manage": "Payment, renewal, and cancelling are managed in Google Play.",
+      "failed": "The subscription didn't go through. Please try again. If you were charged, your plan updates within a few minutes.",
+      "pending": "Your payment is still processing. Your plan updates when it's done.",
+      "taken": "This purchase is already used by another account.",
+      "inApp": "You can subscribe with Google Play in the Android app; paying on the web is coming soon. Join the list for an early-bird offer when it opens."
+    }
   },
   "classroom": {
     "title": "My classes",

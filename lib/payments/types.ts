@@ -1,3 +1,4 @@
+import type { PaidAccountPlan } from "../plans";
 import type { BillingInterval } from "./pricing";
 
 /**
@@ -29,6 +30,8 @@ export type PaymentEvent = {
       /** When the paid period ends (and renews, unless cancelled). */
       periodEnd: string;
       cancelAtPeriodEnd: boolean;
+      /** The plan bought (D210); "paid" (Plus on "all") when unsaid. */
+      plan?: PaidAccountPlan;
     }
   | {
       type: "payment.succeeded";

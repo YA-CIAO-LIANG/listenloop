@@ -3035,7 +3035,8 @@
       "refunded": "已退款"
     },
     "test": "測試",
-    "refundPolicy": "退款政策"
+    "refundPolicy": "退款政策",
+    "managePlay": "在 Google Play 管理訂閱（取消、改付款方式）"
   },
   "refund": {
     "title": "退款政策",
@@ -3407,7 +3408,17 @@
       "freeListening": "免費版（每週 {words, number} 字）",
       "freeWriting": "免費試用（每週 {n} 篇）"
     },
-    "essaysPerWeek": "每週 {n} 篇"
+    "essaysPerWeek": "每週 {n} 篇",
+    "play": {
+      "subscribe": "用 Google Play 訂閱",
+      "buying": "處理中…",
+      "done": "訂閱成功！方案已經更新。",
+      "manage": "付款、續訂與取消都在 Google Play 管理。",
+      "failed": "訂閱沒有完成，請再試一次。如果已經扣款，方案會在幾分鐘內自動更新。",
+      "pending": "付款還在處理中，完成後方案會自動更新。",
+      "taken": "這筆購買已經用在另一個帳號。",
+      "inApp": "在 Android App 裡可以用 Google Play 訂閱；網頁付款即將推出。加入名單，開放時享早鳥優惠。"
+    }
   },
   "classroom": {
     "title": "我的班級",

@@ -93,13 +93,14 @@ export function supabasePaymentStore(admin: Admin): PaymentStore {
     async getSubscription(userId) {
       const { data } = await admin
         .from("subscriptions")
-        .select("status, updated_at")
+        .select("status, updated_at, provider_subscription_id")
         .eq("user_id", userId)
         .maybeSingle();
       return data
         ? {
             status: data.status as "active" | "past_due" | "expired",
             updatedAt: data.updated_at,
+            subscriptionId: data.provider_subscription_id,
           }
         : null;
     },
