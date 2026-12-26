@@ -4,6 +4,8 @@ import type { SubscriptionStatus } from "@/lib/payments/types";
 
 export type Subscription = {
   subscriptionId: string;
+  /** Who bills it ("google-play" is managed in the Play Store, D311). */
+  provider: string;
   status: SubscriptionStatus;
   interval: BillingInterval;
   periodEnd: string;
@@ -35,7 +37,7 @@ export async function getOwnBilling(userId: string): Promise<{
     supabase
       .from("subscriptions")
       .select(
-        "provider_subscription_id, status, billing_interval, current_period_end, cancel_at_period_end, test",
+        "provider, provider_subscription_id, status, billing_interval, current_period_end, cancel_at_period_end, test",
       )
       .eq("user_id", userId)
       .maybeSingle(),
@@ -52,6 +54,7 @@ export async function getOwnBilling(userId: string): Promise<{
     subscription: sub
       ? {
           subscriptionId: sub.provider_subscription_id,
+          provider: sub.provider,
           status: sub.status as SubscriptionStatus,
           interval: sub.billing_interval as BillingInterval,
           periodEnd: sub.current_period_end,

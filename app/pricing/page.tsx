@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
+import { playBillingEnabled } from "@/auth/google-play";
 import { getPriceView } from "@/auth/prices";
 import { getSignedInUser } from "@/auth/session";
 import { onWaitlist } from "@/app/plans/actions";
@@ -57,6 +58,7 @@ export default async function PricingPage({
           initialLine={isPlanLine(params.line) ? params.line : undefined}
           student={user ? studentStatus(user.studentVerifiedAt) : null}
           prices={view.prices}
+          playBilling={playBillingEnabled()}
         />
       </div>
       {/* After a while on the page, once per device (D174). */}

@@ -148,3 +148,30 @@ TWA 要網站證明「這個 App 是我的」（Digital Asset Links），否則 
 - **外部網站**（授權條款、原始影片、部落格的外部連結）：用新分頁開啟，在 App 裡會是 Custom Tab（上方有網址與關閉鈕），關掉就回到 App。
 - **偵測是不是在 App 裡**：Android 開啟 App 的第一頁時，`document.referrer` 是 `android-app://app.listenloop.twa/`；`components/TwaMarker.tsx` 記在這個分頁的 sessionStorage，並在 `<html>` 加上 `data-twa`。目前畫面沒有差異（網站沒有「安裝 App」的提示），之後付費功能等需要區分時用它。
 - **通知**：`enableNotifications: true`，練習提醒（網頁推播）會變成 Android 通知；Android 13 以上第一次會詢問通知權限。
+
+## 9. Google Play 付款（D311）
+
+`android/twa-manifest.json` 已經開啟 `playBilling`，打包後 App 才能使用 Google Play 付款。網頁版不受影響。以下都由 Joe 操作，**金鑰檔不要貼進對話、不要放進 repo**。
+
+1. **付款資料**：Play Console → 設定 → 付款資料，建立並填台灣銀行帳戶。Google 會把收入撥到這裡。
+2. **建立訂閱**：Play Console → 你的 App → 營利 → 產品 → 訂閱。每個方案、每種週期各建一個，**產品 ID 一定要完全照下表**：
+   - 產品 ID：`<線>_<等級>_<month|year>`。線是 `listening`、`writing`、`all`，等級是 `student`、`plus`、`pro`，例如 `all_plus_month`、`listening_pro_year`，共 18 個。
+   - 每個訂閱加一個「自動續訂」基本方案：月繳的週期 1 個月、年繳 1 年。價格照 `/pricing` 頁或 `lib/payments/pricing.ts`（台灣新台幣，年繳 = 月繳 × 10）。
+   - 學生方案要先認證學校帳號才會出現購買按鈕。
+3. **服務帳戶**（讓伺服器向 Google 查購買）：
+   - Google Cloud Console → 選一個專案 → 啟用「Google Play Android Developer API」。
+   - IAM 與管理 → 服務帳戶 → 建立，再到「金鑰」新增 JSON 金鑰並下載。
+   - Play Console → 使用者和權限 → 邀請新使用者，填服務帳戶的電子郵件，App 權限勾「查看財務資料」和「管理訂單和訂閱項目」。
+4. **即時開發人員通知**（續訂、取消、退款）：
+   - Google Cloud → Pub/Sub → 建立主題（例如 `play-billing`）。在主題的權限加上 `google-play-developer-notifications@system.gserviceaccount.com`，角色「Pub/Sub 發布者」。
+   - 在主題下建立「推送」訂閱，端點是 `https://listenloop-three.vercel.app/payments/google-play?token=<一串長的隨機字>`。隨機字可以在終端機用 `openssl rand -hex 24` 產生。
+   - Play Console → 營利設定 → 即時開發人員通知，填主題名稱（`projects/<專案 ID>/topics/play-billing`），按「傳送測試通知」。
+5. **Vercel 環境變數**（Production），設好後 Redeploy：
+   - `GOOGLE_PLAY_SERVICE_ACCOUNT`：整個 JSON 金鑰檔的內容。
+   - `GOOGLE_PLAY_RTDN_TOKEN`：第 4 步的那串隨機字（至少 24 字）。
+   - `TWA_PACKAGE_NAME`：`app.listenloop.twa`（第 4 節已經設定過）。
+6. **測試**：Play Console → 設定 → 授權測試，加入自己的 Gmail。測試帳號在 App 裡購買不會真的扣款，訂閱會在幾分鐘內續訂、到期，方便看續訂與到期是否正確。帳號頁的付款紀錄會標「測試」。
+
+### 9a. 費用
+
+Google 對訂閱抽 **15%**。例如 NT$149 的方案，Joe 實拿約 NT$127（未扣稅）。

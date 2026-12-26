@@ -5,6 +5,9 @@ import Link from "next/link";
 import { useFormatter, useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
 import { recordIntent } from "@/app/intent-actions";
+import { confirmPlayPurchase } from "@/app/billing/play-actions";
+import { buyWithPlay, usePlayBilling } from "./usePlayBilling";
+import { playProductId } from "@/lib/payments/google-play";
 import { YOUTUBE_LINK_PRACTICES_ENABLED } from "@/lib/features";
 import {
   joinWaitlist as joinWaitlistAction,
@@ -106,6 +109,9 @@ export function PricingPlans({
   prices = PLAN_PRICES,
   joinWaitlist = joinWaitlistAction,
   record = recordIntent,
+  playBilling = false,
+  buyPlay = (productId: string) => buyWithPlay(productId, confirmPlayPurchase),
+  playAvailable: playAvailableOverride,
 }: {
   signedIn: boolean;
   /** The account's plan, to mark it; null signed out or an admin. */
@@ -124,6 +130,12 @@ export function PricingPlans({
   /** Injected in tests; the Server Actions otherwise. */
   joinWaitlist?: typeof joinWaitlistAction;
   record?: typeof recordIntent;
+  /** Google Play Billing is set up on the server (D311). */
+  playBilling?: boolean;
+  /** Injected in tests: Play's sheet and the server's confirm. */
+  buyPlay?: (productId: string) => ReturnType<typeof buyWithPlay>;
+  /** Injected in tests: whether this is the Android app with Play. */
+  playAvailable?: boolean;
 }) {
   const t = useTranslations("plansPage");
   const tn = useTranslations("planNames") as unknown as PlanNameTranslator;
@@ -164,6 +176,11 @@ export function PricingPlans({
   const [pending, setPending] = useState(false);
   const [failed, setFailed] = useState(false);
   const viewed = useRef(false);
+  const detectedPlay = usePlayBilling(playBilling);
+  const inPlayApp = playAvailableOverride ?? detectedPlay;
+  const [playState, setPlayState] = useState<
+    "idle" | "buying" | "done" | "failed" | "pending" | "taken"
+  >("idle");
 
   useEffect(() => {
     if (viewed.current) return;
@@ -199,6 +216,18 @@ export function PricingPlans({
     setPending(false);
     if (result.ok) setJoined(true);
     else setFailed(true);
+  }
+
+  async function buy(plan: PricedPlan) {
+    setPlayState("buying");
+    const result = await buyPlay(
+      playProductId({ line: plan.line, tier: plan.tier, interval: period }),
+    );
+    if (result.ok) setPlayState("done");
+    else if (result.reason === "cancelled") setPlayState("idle");
+    else if (result.reason === "pending" || result.reason === "taken") {
+      setPlayState(result.reason);
+    } else setPlayState("failed");
   }
 
   const isCurrent = (plan: PricedPlan) =>
@@ -649,7 +678,9 @@ export function PricingPlans({
             size="md"
             monthsFree={monthsSaved(offer)}
           />
-          <p>{t("comingSoon")}</p>
+          {inPlayApp && signedIn ? null : (
+            <p>{playBilling ? t("play.inApp") : t("comingSoon")}</p>
+          )}
           {offer.tier === "student" && !verified ? (
             // Verified by signing in with a school account (D144).
             <>
@@ -662,6 +693,35 @@ export function PricingPlans({
                 {t("student.signInSchool")}
               </ButtonLink>
             </>
+          ) : inPlayApp && signedIn ? (
+            playState === "done" ? (
+              <p role="status" className="text-success">
+                <span aria-hidden="true">✓ </span>
+                {t("play.done")}
+              </p>
+            ) : (
+              <>
+                <Button
+                  variant="primary"
+                  onClick={() => buy(offer)}
+                  disabled={playState === "buying"}
+                >
+                  {playState === "buying"
+                    ? t("play.buying")
+                    : t("play.subscribe")}
+                </Button>
+                <p className="text-supporting text-ink-muted">
+                  {t("play.manage")}
+                </p>
+                {(playState === "failed" ||
+                  playState === "pending" ||
+                  playState === "taken") && (
+                  <p role="alert" className="text-supporting text-error">
+                    {t(`play.${playState}`)}
+                  </p>
+                )}
+              </>
+            )
           ) : joined ? (
             <p role="status" className="text-success">
               <span aria-hidden="true">✓ </span>
