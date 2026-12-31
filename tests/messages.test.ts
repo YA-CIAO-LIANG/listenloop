@@ -32,6 +32,18 @@ function argumentNames(message: string): string[] {
 const catalogs = { "zh-Hant": flatten(zhHant), en: flatten(en) };
 
 describe("messages", () => {
+  // Learners don't know our docs: only admin pages may point to them
+  // (Joe, 2026-12-31, D312).
+  it("never names an internal doc outside the admin pages", () => {
+    for (const catalog of Object.values(catalogs)) {
+      const named = Object.entries(catalog)
+        .filter(([key]) => !key.startsWith("admin."))
+        .filter(([, message]) => /[\w-]+\.md\b/.test(message))
+        .map(([key]) => key);
+      expect(named).toEqual([]);
+    }
+  });
+
   it("zh-Hant and en have exactly the same keys", () => {
     expect(Object.keys(catalogs.en).sort()).toEqual(
       Object.keys(catalogs["zh-Hant"]).sort(),

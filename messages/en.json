@@ -3737,6 +3737,7 @@
   },
   "backgrounds": {
     "title": "Background themes",
+    "photoLink": "Want your own photo as the background? Upload it under “My photo background” →",
     "intro": "Each theme is a complete set: background texture, card style (solid, paper, or frosted glass), accent color, lines, and shadows, in a light and a dark version, and text and buttons stay easy to read on all of them. Signed in, your choice follows your account to any device; signing out puts this device back to the default.",
     "previewNote": "Each thumbnail shows the home page (left) and a practice page (right) in that theme, in your current light or dark mode.",
     "recommended": "Recommended",
@@ -4975,7 +4976,7 @@
       "blankWrong": "✗ You wrote “{answer}”; it's “{word}”",
       "viewed": "{n} of {total} sentences seen",
       "settingsTitle": "How days 2–6 practise",
-      "settingsIntro": "From easiest to hardest, following memory research (learning-science.md §17). Change any day to the way you like; sentences you got wrong come first the next day.",
+      "settingsIntro": "A different way to practice each day, from easy to hard, so the sentences stick step by step. Change any day to the way you like; sentences you got wrong come first the next day.",
       "day": "Day {n}",
       "legacyNote": "This week began before the new ways of practising, so it goes on with back-translation.",
       "dictation": {
@@ -5536,9 +5537,17 @@
           "bilingual": "Bilingual",
           "en": "English",
           "zh": "Chinese",
-          "words": "Word glosses",
-          "explain": "Word notes",
+          "words": "English + word meanings",
+          "explain": "Bilingual + word cards",
           "off": "Off"
+        },
+        "modeHints": {
+          "bilingual": "English on top, Chinese below.",
+          "en": "English only, for when you want to train your ear.",
+          "zh": "Chinese only.",
+          "words": "English only, with the Chinese of new words right above them.",
+          "explain": "English and Chinese, plus a small card for each new word: the word, its part of speech, and its meaning.",
+          "off": "No captions on the video."
         },
         "sizeLegend": "Caption size",
         "sizes": {

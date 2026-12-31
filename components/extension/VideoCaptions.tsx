@@ -114,6 +114,9 @@ export function CaptionSettings({ lines }: { lines: readonly WatchLine[] }) {
         onChange={(mode) => writePrefs({ ...prefs, mode })}
         optionWidthClassName="min-w-12"
       />
+      <p className="text-supporting text-ink-muted">
+        {t(`onVideo.modeHints.${prefs.mode}`)}
+      </p>
       {prefs.mode !== "off" && (
         <SegmentedControl
           legend={t("onVideo.sizeLegend")}
