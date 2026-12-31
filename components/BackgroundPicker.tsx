@@ -253,6 +253,15 @@ export function BackgroundPicker() {
         {t("title")}
       </h2>
       <p className="mt-4 max-w-reading text-ink-muted">{t("intro")}</p>
+      {/* The photo backgrounds sit further down the page (D312). */}
+      <p className="mt-2 max-w-reading">
+        <a
+          href="#photo-backgrounds"
+          className="tap text-supporting text-accent-ink underline decoration-1 underline-offset-4 hover:text-ink"
+        >
+          {t("photoLink")}
+        </a>
+      </p>
       <p className="mt-2 max-w-reading text-supporting text-ink-muted">
         {t("previewNote")}
       </p>

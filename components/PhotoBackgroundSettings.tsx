@@ -229,7 +229,10 @@ export function PhotoBackgroundSettings({
   const message = messages[status];
 
   return (
-    <section className="mt-16 border-t border-line pt-8">
+    <section
+      id="photo-backgrounds"
+      className="mt-16 scroll-mt-8 border-t border-line pt-8"
+    >
       <h2 className="font-display text-h2">{t("title")}</h2>
       <p className="mt-2 max-w-reading text-supporting text-ink-muted">
         {t("intro", { price })}

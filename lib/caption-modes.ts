@@ -1,4 +1,4 @@
-import type { CaptionLine, CaptionPart } from "./extension";
+import type { CaptionLine, CaptionNote, CaptionPart } from "./extension";
 import type { WatchLine } from "./extension-watch";
 
 /**
@@ -139,11 +139,15 @@ export function glossParts(
   return parts;
 }
 
-/** A line's words explained: "word (pos) 中文". */
-function explained(vocab: WatchLine["vocab"]): string[] {
-  return (vocab ?? []).map(({ word, pos, zh }) =>
-    [word, pos ? `(${pos})` : "", zh].filter(Boolean).join(" "),
-  );
+/** A line's words explained: each word, its part of speech, its Chinese. */
+function explained(vocab: WatchLine["vocab"]): CaptionNote[] {
+  return (vocab ?? [])
+    .filter(({ word, zh }) => word.trim() && zh.trim())
+    .map(({ word, pos, zh }) => ({
+      word: word.trim(),
+      pos: pos?.trim() || null,
+      zh: zh.trim(),
+    }));
 }
 
 /** The caption lines to draw on the video for `mode`. */

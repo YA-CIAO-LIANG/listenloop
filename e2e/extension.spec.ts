@@ -361,16 +361,19 @@ test("the bilingual transcript follows the YouTube tab, and a tap on a line play
   await expect(onVideo.locator("div")).toHaveCount(1);
   await expect(onVideo).not.toContainText("fancy ones");
   // Word glosses: the word's Chinese over it.
-  await pickOnVideo("單字翻譯");
+  await pickOnVideo("英文＋生字中文");
   await expect(onVideo.locator("ruby", { hasText: "fancy" })).toHaveCount(1);
   await expect(onVideo.locator("rt")).not.toHaveCount(0);
   // Word notes: both lines, then the words explained.
-  await pickOnVideo("單字解釋");
+  await pickOnVideo("雙語＋生字卡");
   await expect(onVideo.locator("div")).toHaveCount(3);
+  // One card per word: the word, then its Chinese (D312).
+  await expect(onVideo.locator("div").nth(2)).toContainText("fancy");
+  await expect(onVideo.locator("div").nth(2)).toContainText("花俏的");
   await pickOnVideo("大");
   await expect
     .poll(() => onVideo.evaluate((box) => (box as HTMLElement).style.fontSize))
-    .toContain("2.8vw");
+    .toContain("3.4vw");
   await pickOnVideo("關閉");
   await expect(onVideo.locator("div")).toHaveCount(0);
   await pickOnVideo("雙語");

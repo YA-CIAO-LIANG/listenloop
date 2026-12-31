@@ -104,6 +104,9 @@ export type FrameMessage =
 /** Part of an English caption line: a word with its Chinese over it. */
 export type CaptionPart = { text: string; gloss: string | null };
 
+/** A word of a caption line explained: the word, part of speech, Chinese. */
+export type CaptionNote = { word: string; pos: string | null; zh: string };
+
 /**
  * A line of the captions on the video (D300, D305): English (null when the
  * learner shows Chinese only), Chinese if any; `parts`: the English cut
@@ -115,7 +118,7 @@ export type CaptionLine = {
   en: string | null;
   zh: string | null;
   parts?: CaptionPart[];
-  notes?: string[];
+  notes?: CaptionNote[];
 };
 
 /** The most caption lines sent to the tab (a long video has fewer). */

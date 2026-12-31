@@ -253,9 +253,10 @@
   const CAPTIONS_ID = "listenloop-captions";
   /** Caption text size (D305): its font, scaled with the player. */
   const CAPTION_FONTS = {
-    small: "clamp(12px, 1.7vw, 20px)",
-    medium: "clamp(14px, 2.2vw, 26px)",
-    large: "clamp(16px, 2.8vw, 34px)",
+    // Bigger than at first: Joe found the default small (D312).
+    small: "clamp(14px, 2.2vw, 26px)",
+    medium: "clamp(16px, 2.8vw, 34px)",
+    large: "clamp(18px, 3.4vw, 42px)",
   };
   /** The captions set for a video: { youtubeId, lines, size }, or null. */
   let captions = null;
@@ -364,8 +365,59 @@
     const { en, zh, parts, notes } = captions.lines[index];
     if (en) box.append(line(en, "1em", parts));
     if (zh) box.append(line(zh, "0.92em"));
-    // Its words explained (D305), smaller, one line.
-    if (notes?.length) box.append(line(notes.join(" · "), "0.7em"));
+    // Its words explained (D305): one tidy card per word (D312).
+    if (notes?.length) box.append(noteRow(notes));
+  }
+
+  /**
+   * The words of a line explained, one card each: the word in orange, its
+   * part of speech in grey, its Chinese in white (D312).
+   */
+  function noteRow(notes) {
+    const row = document.createElement("div");
+    Object.assign(row.style, {
+      display: "flex",
+      flexWrap: "wrap",
+      justifyContent: "center",
+      gap: "6px",
+      marginTop: "4px",
+      fontSize: "0.8em",
+    });
+    for (const { word, pos, zh } of notes) {
+      const card = document.createElement("span");
+      Object.assign(card.style, {
+        display: "inline-flex",
+        alignItems: "baseline",
+        gap: "6px",
+        padding: "3px 10px",
+        borderRadius: "4px",
+        background: "rgba(8, 8, 8, 0.8)",
+        borderLeft: "3px solid #E8590C",
+        whiteSpace: "nowrap",
+      });
+      const head = document.createElement("span");
+      head.textContent = word;
+      Object.assign(head.style, { color: "#FFB36B", fontWeight: "600" });
+      card.append(head);
+      if (pos) {
+        const kind = document.createElement("span");
+        kind.textContent = pos;
+        Object.assign(kind.style, {
+          color: "#B8B8B8",
+          fontStyle: "italic",
+          fontSize: "0.85em",
+        });
+        card.append(kind);
+      }
+      if (zh) {
+        const meaning = document.createElement("span");
+        meaning.textContent = zh;
+        meaning.style.color = "#FFFFFF";
+        card.append(meaning);
+      }
+      row.append(card);
+    }
+    return row;
   }
 
   function setCaptions({ youtubeId, lines, size }) {

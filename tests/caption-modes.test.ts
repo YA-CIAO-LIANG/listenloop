@@ -40,7 +40,9 @@ describe("captionLines (D305)", () => {
     expect(words[0].parts).toContainEqual({ text: "fancy", gloss: "花俏的" });
     expect(words[1].parts).toBeUndefined();
     const explain = captionLines(lines, "explain", 10);
-    expect(explain[0].notes).toEqual(["fancy (adj.) 花俏的"]);
+    expect(explain[0].notes).toEqual([
+      { word: "fancy", pos: "adj.", zh: "花俏的" },
+    ]);
     expect(explain[0].zh).toBe(lines[0].zh);
     expect(explain[1].notes).toBeUndefined();
   });

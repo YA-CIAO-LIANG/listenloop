@@ -108,7 +108,24 @@
                 : null,
             ),
             // Its words explained (D305).
-            notes: list(line.notes, 12, (note) => text(note, 200)),
+            // Each { word, pos, zh }; an older page's "word (pos) 中文"
+            // string stays a word with no part of speech.
+            notes: list(line.notes, 12, (note) => {
+              if (typeof note === "string") {
+                return note
+                  ? { word: note.slice(0, 200), pos: null, zh: "" }
+                  : null;
+              }
+              return note &&
+                typeof note.word === "string" &&
+                typeof note.zh === "string"
+                ? {
+                    word: note.word.slice(0, 80),
+                    pos: text(note.pos, 20),
+                    zh: note.zh.slice(0, 120),
+                  }
+                : null;
+            }),
           }));
         const size = ["small", "medium", "large"].includes(data.size)
           ? data.size
